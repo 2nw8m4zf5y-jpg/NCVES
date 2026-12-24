@@ -167,6 +167,23 @@ const sys288Assessment = await read("specifications/verification/NCVES_SYS288_AT
 assert.ok(sys288Assessment.includes("SYS-288: NOT SATISFIED / INCOMPLETE DRAFT"), "SYS-288 assessment must explicitly preserve its incomplete disposition");
 assert.ok(sys288Assessment.includes("275/310"), "SYS-288 assessment must state the unmapped stakeholder count");
 
+
+const ph00SemanticReviewPath = "specifications/traceability/NCVES_PH00_STAKEHOLDER_MAPPING_PRELIMINARY_REVIEW_Rev0.1.0_DRAFT.csv";
+const ph00SemanticReview = parseCsv(await read(ph00SemanticReviewPath));
+assert.equal(ph00SemanticReview.length, 13, "PH-00 semantic review must contain 12 requirement records");
+assert.equal(ph00SemanticReview[0].length, 11, "PH-00 semantic review must contain 11 columns");
+assert.ok(ph00SemanticReview.slice(1).every((row) => row.length === 11), "PH-00 semantic review rows must have consistent columns");
+const ph00ReviewIds = ph00SemanticReview.slice(1).map((row) => row[0]);
+assert.equal(new Set(ph00ReviewIds).size, 12, "PH-00 semantic review requirement IDs must be unique");
+const expectedPh00Unmapped = register.slice(1).filter((row) => row[4].split(";").includes("PH-00") && row[15] === "UNMAPPED_PENDING_REVIEW").map((row) => row[0]).sort();
+assert.deepEqual([...ph00ReviewIds].sort(), expectedPh00Unmapped, "PH-00 semantic review must cover exactly the current unmapped PH-00 requirement set");
+const allowedPreliminaryDispositions = new Set(["PROPOSED_LINKS_FOR_REVIEW", "PARTIAL_LINK_AND_NEED_GAP", "NO_DIRECT_NEED_IDENTIFIED"]);
+assert.ok(ph00SemanticReview.slice(1).every((row) => allowedPreliminaryDispositions.has(row[2])), "PH-00 review must use an allowed preliminary disposition");
+assert.ok(ph00SemanticReview.slice(1).every((row) => row[10] === "PRELIMINARY_ANALYST_REVIEW_ONLY"), "PH-00 review must not claim independent or owner acceptance");
+assert.ok(ph00SemanticReview.slice(1).every((row) => row[7].length > 0 && row[8].length > 0 && row[9].length > 0), "Every preliminary mapping must state reviewer, owner and register-change controls");
+const ph00NeedGap = await read("specifications/requirements/NCVES_STAKEHOLDER_NEED_GAP_PROPOSALS_Rev0.1.0_DRAFT.md");
+assert.ok(ph00NeedGap.includes("SN-013") && ph00NeedGap.includes("NOT APPROVED"), "Stakeholder-need gap proposal must remain explicitly unapproved");
+
 process.stdout.write(JSON.stringify({
   result: "FOUNDATION_STATIC_VALIDATION_PASS",
   contract_requirements: sourceDeclarations.length,

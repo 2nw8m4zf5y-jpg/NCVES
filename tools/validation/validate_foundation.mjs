@@ -1,0 +1,147 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+
+async function read(path) {
+  return readFile(path, "utf8");
+}
+
+function parseCsv(input) {
+  const rows = [];
+  let row = [];
+  let field = "";
+  let quoted = false;
+
+  for (let i = 0; i < input.length; i += 1) {
+    const char = input[i];
+
+    if (quoted) {
+      if (char === '"' && input[i + 1] === '"') {
+        field += '"';
+        i += 1;
+      } else if (char === '"') {
+        quoted = false;
+      } else {
+        field += char;
+      }
+      continue;
+    }
+
+    if (char === '"') quoted = true;
+    else if (char === ",") {
+      row.push(field);
+      field = "";
+    } else if (char === "\n") {
+      row.push(field.replace(/\r$/, ""));
+      rows.push(row);
+      row = [];
+      field = "";
+    } else {
+      field += char;
+    }
+  }
+
+  assert.equal(quoted, false, "CSV contains an unterminated quoted field");
+  if (field.length > 0 || row.length > 0) {
+    row.push(field.replace(/\r$/, ""));
+    rows.push(row);
+  }
+  return rows;
+}
+
+const contractPath = "specifications/NCVES_UNIVERSAL_SYSTEM_CONTRACT_Rev0.3.0.md";
+const traceabilityPath = "specifications/traceability/NCVES_UNIVERSAL_SYSTEM_CONTRACT_TRACEABILITY_Rev0.3.0.csv";
+const registerPath = "specifications/requirements/NCVES_SYSTEM_REQUIREMENTS_REGISTER_Rev0.1.0_DRAFT.csv";
+const testsPath = "specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv";
+const fixturePath = "specifications/fixtures/synthetic/NCVES_THREE_FAMILY_MODEL_FIXTURES_Rev0.1.0_DRAFT.json";
+
+const contract = await read(contractPath);
+const sourceDeclarations = contract
+  .split(/\r?\n/)
+  .map((line) => line.trimEnd())
+  .filter((line) => /^\*\*NCVES-SYS-\d{3}/.test(line));
+
+assert.equal(sourceDeclarations.length, 310, "Pinned contract must expose 310 requirement declarations");
+const sourceIds = sourceDeclarations.map((line) => line.match(/^\*\*(NCVES-SYS-\d{3})/)[1]);
+assert.equal(new Set(sourceIds).size, 310, "Contract requirement IDs must be unique");
+assert.deepEqual(
+  sourceIds,
+  Array.from({ length: 310 }, (_, index) => `NCVES-SYS-${String(index + 1).padStart(3, "0")}`),
+  "Contract requirement IDs must be sequential from 001 through 310",
+);
+
+const traceability = parseCsv(await read(traceabilityPath));
+assert.equal(traceability.length, 311, "Traceability matrix must contain 310 data rows");
+assert.equal(traceability[0].length, 12, "Traceability header must contain 12 columns");
+assert.ok(traceability.slice(1).every((row) => row.length === 12), "Traceability rows must have consistent columns");
+assert.deepEqual(traceability.slice(1).map((row) => row[0]), sourceIds, "Traceability IDs must match contract order");
+assert.ok(traceability.slice(1).every((row) => row[7] === "PROPOSED_CANDIDATE"), "Candidate mappings must remain explicitly proposed");
+
+const register = parseCsv(await read(registerPath));
+assert.equal(register.length, 311, "Requirement register must contain 310 data rows");
+assert.equal(register[0].length, 15, "Requirement register must contain 15 columns");
+assert.ok(register.slice(1).every((row) => row.length === 15), "Requirement register rows must have consistent columns");
+assert.deepEqual(register.slice(1).map((row) => row[0]), sourceIds, "Requirement register IDs must match contract");
+assert.deepEqual(
+  register.slice(1).map((row) => row[2]),
+  sourceDeclarations,
+  "Requirement declarations must exactly match the pinned contract text",
+);
+assert.ok(
+  register.slice(1).every((row) => row[12] === "PROPOSED" && row[13] === "DRAFT_INPUT_ONLY" && row[14] === "NOT_RECORDED"),
+  "Draft requirements must not be silently promoted to approved",
+);
+
+const acceptance = parseCsv(await read(testsPath));
+assert.equal(acceptance.length, 42, "Foundation acceptance suite must contain 41 data rows");
+assert.equal(acceptance[0].length, 10, "Acceptance test header must contain 10 columns");
+assert.ok(acceptance.slice(1).every((row) => row.length === 10), "Acceptance test rows must have consistent columns");
+const testIds = acceptance.slice(1).map((row) => row[0]);
+assert.equal(new Set(testIds).size, 41, "Acceptance test IDs must be unique");
+assert.ok(acceptance.slice(1).every((row) => row[9] === "NOT_EXECUTED"), "Test definitions must not claim execution");
+
+const fixture = JSON.parse(await read(fixturePath));
+assert.equal(fixture.subjects.length, 3, "Exactly three synthetic subjects are required");
+assert.equal(new Set(fixture.subjects.map((subject) => subject.subject_family)).size, 3, "Subject families must be distinct");
+const ids = [];
+for (const subject of fixture.subjects) {
+  for (const field of fixture.common_core_fields) {
+    assert.ok(Object.hasOwn(subject, field), `Missing common field ${field}`);
+  }
+  assert.equal(subject.session.active_subject_id, subject.subject.id);
+  assert.ok(subject.extension_data && typeof subject.extension_data === "object");
+  ids.push(subject.project.id, subject.session.id, subject.subject.id, subject.source_artifact.id, subject.source_revision.id);
+  for (const item of subject.source_items) {
+    assert.equal(item.source_revision_id, subject.source_revision.id);
+    ids.push(item.id);
+  }
+  for (const item of subject.research_items) {
+    assert.ok(subject.source_items.some((source) => source.id === item.source_item_id));
+    ids.push(item.id);
+  }
+  for (const requirement of subject.requirements) {
+    assert.ok(subject.source_items.some((source) => source.id === requirement.derived_from));
+    ids.push(requirement.id);
+  }
+  for (const question of subject.questions) ids.push(question.id);
+  assert.equal(subject.source_revision.content_digest, "sha256:synthetic-placeholder-not-a-real-digest");
+}
+assert.equal(new Set(ids).size, ids.length, "Illustrative fixture IDs must be unique");
+
+const charter = await read("specifications/architecture/NCVES_PRODUCT_CHARTER_DRAFT.md");
+const readme = await read("README.md");
+assert.ok(charter.includes("new standalone product"), "Charter must identify NCVES as a new standalone product");
+assert.ok(charter.includes("not the starting backlog"), "Historical Level 4 must not become the new product baseline");
+assert.ok(readme.includes("PH-00"), "README must identify PH-00 as the starting phase");
+
+process.stdout.write(JSON.stringify({
+  result: "FOUNDATION_STATIC_VALIDATION_PASS",
+  contract_requirements: sourceDeclarations.length,
+  traceability_rows: traceability.length - 1,
+  requirement_register_rows: register.length - 1,
+  candidate_mappings_preserved: true,
+  acceptance_test_definitions: testIds.length,
+  executed_acceptance_tests: 0,
+  synthetic_subject_families: fixture.subjects.map((subject) => subject.subject_family),
+  illustrative_ids: ids.length,
+  scope_limit: "Static integrity and structural validation only; no semantic acceptance, runtime engine or production behavior is tested."
+}, null, 2) + "\n");

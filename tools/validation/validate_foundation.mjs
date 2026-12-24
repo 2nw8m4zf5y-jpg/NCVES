@@ -150,6 +150,21 @@ assert.ok(ownerDecisionIds.every((id) => /^ODR-PH00-\d{3}$/.test(id)), "Owner de
 assert.ok(ownerDecisions.slice(1).every((row) => row[9] === "PENDING_OWNER_DECISION" && row[10] === "NOT_RECORDED"), "Owner decisions must remain pending until an explicit owner disposition is recorded");
 assert.ok(ownerDecisions.slice(1).every((row) => row[1].length > 0 && row[2].length > 0 && row[4].length > 0), "Every owner decision must state its question, candidate default and evidence needed");
 
+
+const lexicalCandidatePath = "specifications/traceability/NCVES_STAKEHOLDER_NEEDS_LEXICAL_CANDIDATES_Rev0.1.0_DRAFT.csv";
+const lexicalCandidates = parseCsv(await read(lexicalCandidatePath));
+assert.equal(lexicalCandidates.length, 276, "Lexical candidate matrix must contain 275 unmapped requirement records");
+assert.equal(lexicalCandidates[0].length, 13, "Lexical candidate matrix must contain 13 columns");
+assert.ok(lexicalCandidates.slice(1).every((row) => row.length === 13), "Lexical candidate rows must have consistent columns");
+const lexicalCandidateIds = lexicalCandidates.slice(1).map((row) => row[0]);
+assert.equal(new Set(lexicalCandidateIds).size, 275, "Lexical candidate requirement IDs must be unique");
+assert.ok(lexicalCandidates.slice(1).every((row) => row[2] === "UNMAPPED_PENDING_REVIEW" && row[11] === "UNREVIEWED"), "Lexical candidates must remain unreviewed and unmapped");
+assert.ok(lexicalCandidates.slice(1).every((row) => row[9].startsWith("TF-IDF cosine") && row[10] === "UNREVIEWED" ? false : true), "Candidate matrix must not be interpreted as accepted semantic mappings");
+assert.ok(lexicalCandidates.slice(1).every((row) => row[12].includes("Do not write candidate IDs")), "Candidate rows must preserve the no-auto-promotion warning");
+const sys288Assessment = await read("specifications/verification/NCVES_SYS288_ATTRIBUTE_GAP_ASSESSMENT_Rev0.1.0_DRAFT.md");
+assert.ok(sys288Assessment.includes("SYS-288: NOT SATISFIED / INCOMPLETE DRAFT"), "SYS-288 assessment must explicitly preserve its incomplete disposition");
+assert.ok(sys288Assessment.includes("275/310"), "SYS-288 assessment must state the unmapped stakeholder count");
+
 process.stdout.write(JSON.stringify({
   result: "FOUNDATION_STATIC_VALIDATION_PASS",
   contract_requirements: sourceDeclarations.length,

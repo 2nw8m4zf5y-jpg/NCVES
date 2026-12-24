@@ -62,13 +62,13 @@ FND-005 retains SYS-286 as a separate non-interference guard. This does not impo
 
 ### PH00-F-001 — Requirement record lacks mandatory acceptance attributes
 
-**Evidence:** the current 15-column requirements register includes rationale, verification and evidence fields, but does not provide dedicated fields for accountable owner, priority, risk/criticality, applicability, measurable acceptance criterion, validation method and change-history reference.
+**Evidence:** the initial 15-column requirements register included rationale, verification and evidence fields but omitted dedicated SYS-288 attributes. The register schema has now been expanded to 24 columns, adding candidate stakeholder links, accountable owner, priority, risk/criticality, applicability, acceptance criterion, validation method, change-history reference and an explicit attribute-assessment status. These fields currently contain controlled pending/UNASSESSED values; they are not yet semantically populated or owner-approved.
 
 **Impact:** the draft register cannot yet demonstrate all attributes required by NCVES-SYS-288.
 
-**Required action:** revise the register schema or provide an equivalent controlled linked record. Unknown values must be explicit, not silently blank. Do not invent owner assignments, priorities or risk ratings.
+**Required action:** populate the new fields through controlled analysis and owner/reviewer decisions. Preserve PENDING/UNASSESSED states until evidence supports a value. Do not invent owner assignments, priorities or risk ratings.
 
-**Status:** OPEN / DESIGN REMEDIATION REQUIRED.
+**Status:** SCHEMA REMEDIATION IMPLEMENTED / ATTRIBUTE VALUES STILL OPEN.
 
 ### PH00-F-002 — Stakeholder-needs trace is explicitly incomplete
 

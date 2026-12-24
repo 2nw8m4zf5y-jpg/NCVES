@@ -1,0 +1,268 @@
+{
+  "fixture_set_id": "NCVES-SYN-3FAMILY-001",
+  "revision": "0.1.0",
+  "status": "DRAFT / SYNTHETIC / NOT OWNER APPROVED",
+  "purpose": "Validate that three distinct subject families fit one domain-neutral core model.",
+  "model_reference": "specifications/architecture/NCVES_CONCEPTUAL_DATA_MODEL_Rev0.1.0_DRAFT.md",
+  "ids_are_illustrative": true,
+  "subjects": [
+    {
+      "subject_family": "commercial_agreement",
+      "project": {
+        "id": "PRJ-SYN-AGR-001",
+        "title": "Synthetic Supply Agreement Research",
+        "owner_role": "OWNER"
+      },
+      "session": {
+        "id": "RS-SYN-AGR-001",
+        "active_subject_id": "SUB-SYN-AGR-001",
+        "scope": "Review payment obligation wording only",
+        "exclusions": [
+          "No legal advice",
+          "No assessment of enforceability"
+        ],
+        "state": "NOT_STARTED"
+      },
+      "subject": {
+        "id": "SUB-SYN-AGR-001",
+        "title": "Synthetic Supply Agreement",
+        "family": "commercial_agreement"
+      },
+      "source_artifact": {
+        "id": "SRC-SYN-AGR-001",
+        "source_type": "synthetic_document",
+        "authority_class": "synthetic_fixture",
+        "acquisition_channel": "repository_fixture"
+      },
+      "source_revision": {
+        "id": "REV-SYN-AGR-001",
+        "source_id": "SRC-SYN-AGR-001",
+        "revision_label": "1",
+        "media_type": "text/markdown",
+        "content_digest": "sha256:synthetic-placeholder-not-a-real-digest",
+        "byte_length": null
+      },
+      "source_items": [
+        {
+          "id": "ITEM-SYN-AGR-001",
+          "source_revision_id": "REV-SYN-AGR-001",
+          "location": {
+            "type": "section",
+            "locator": "2.1"
+          },
+          "verbatim_text": "Buyer shall pay each undisputed invoice within 30 calendar days of receipt."
+        }
+      ],
+      "research_items": [
+        {
+          "id": "RITEM-SYN-AGR-001",
+          "source_item_id": "ITEM-SYN-AGR-001",
+          "research_state": "NOT_STARTED",
+          "evidence_state": "MISSING"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "REQ-SYN-AGR-001",
+          "derived_from": "ITEM-SYN-AGR-001",
+          "statement": "Identify the stated payment deadline and its trigger.",
+          "status": "PROPOSED"
+        }
+      ],
+      "questions": [
+        {
+          "id": "Q-SYN-AGR-001",
+          "question": "How is receipt of an invoice evidenced?",
+          "status": "UNKNOWN"
+        }
+      ],
+      "findings": [],
+      "evidence_records": [],
+      "extension_data": {
+        "agreement": {
+          "clause_type": "payment",
+          "defined_terms": [
+            "Buyer",
+            "undisputed invoice"
+          ],
+          "jurisdiction": "NOT_SPECIFIED"
+        }
+      }
+    },
+    {
+      "subject_family": "software_interface_specification",
+      "project": {
+        "id": "PRJ-SYN-API-001",
+        "title": "Synthetic Inventory API Research",
+        "owner_role": "OWNER"
+      },
+      "session": {
+        "id": "RS-SYN-API-001",
+        "active_subject_id": "SUB-SYN-API-001",
+        "scope": "Review one API operation contract",
+        "exclusions": [
+          "No live network calls",
+          "No production credentials"
+        ],
+        "state": "NOT_STARTED"
+      },
+      "subject": {
+        "id": "SUB-SYN-API-001",
+        "title": "Synthetic Inventory API",
+        "family": "software_interface_specification"
+      },
+      "source_artifact": {
+        "id": "SRC-SYN-API-001",
+        "source_type": "synthetic_document",
+        "authority_class": "synthetic_fixture",
+        "acquisition_channel": "repository_fixture"
+      },
+      "source_revision": {
+        "id": "REV-SYN-API-001",
+        "source_id": "SRC-SYN-API-001",
+        "revision_label": "1",
+        "media_type": "text/markdown",
+        "content_digest": "sha256:synthetic-placeholder-not-a-real-digest",
+        "byte_length": null
+      },
+      "source_items": [
+        {
+          "id": "ITEM-SYN-API-001",
+          "source_revision_id": "REV-SYN-API-001",
+          "location": {
+            "type": "section",
+            "locator": "GET /v1/items"
+          },
+          "verbatim_text": "The endpoint returns a paginated list of inventory items and requires an authenticated caller."
+        }
+      ],
+      "research_items": [
+        {
+          "id": "RITEM-SYN-API-001",
+          "source_item_id": "ITEM-SYN-API-001",
+          "research_state": "NOT_STARTED",
+          "evidence_state": "MISSING"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "REQ-SYN-API-001",
+          "derived_from": "ITEM-SYN-API-001",
+          "statement": "Determine authentication and pagination obligations for the operation.",
+          "status": "PROPOSED"
+        }
+      ],
+      "questions": [
+        {
+          "id": "Q-SYN-API-001",
+          "question": "What is the maximum permitted page size?",
+          "status": "UNKNOWN"
+        }
+      ],
+      "findings": [],
+      "evidence_records": [],
+      "extension_data": {
+        "api": {
+          "http_method": "GET",
+          "path": "/v1/items",
+          "authentication": "required",
+          "pagination": "declared_but_limit_unknown"
+        }
+      }
+    },
+    {
+      "subject_family": "operational_policy",
+      "project": {
+        "id": "PRJ-SYN-POL-001",
+        "title": "Synthetic Access Policy Research",
+        "owner_role": "OWNER"
+      },
+      "session": {
+        "id": "RS-SYN-POL-001",
+        "active_subject_id": "SUB-SYN-POL-001",
+        "scope": "Review approval workflow for temporary access",
+        "exclusions": [
+          "No real user identities",
+          "No actual permission changes"
+        ],
+        "state": "NOT_STARTED"
+      },
+      "subject": {
+        "id": "SUB-SYN-POL-001",
+        "title": "Synthetic Temporary Access Policy",
+        "family": "operational_policy"
+      },
+      "source_artifact": {
+        "id": "SRC-SYN-POL-001",
+        "source_type": "synthetic_document",
+        "authority_class": "synthetic_fixture",
+        "acquisition_channel": "repository_fixture"
+      },
+      "source_revision": {
+        "id": "REV-SYN-POL-001",
+        "source_id": "SRC-SYN-POL-001",
+        "revision_label": "1",
+        "media_type": "text/markdown",
+        "content_digest": "sha256:synthetic-placeholder-not-a-real-digest",
+        "byte_length": null
+      },
+      "source_items": [
+        {
+          "id": "ITEM-SYN-POL-001",
+          "source_revision_id": "REV-SYN-POL-001",
+          "location": {
+            "type": "section",
+            "locator": "4.3"
+          },
+          "verbatim_text": "Temporary access requires approval by the resource owner and expires at the end of the approved period."
+        }
+      ],
+      "research_items": [
+        {
+          "id": "RITEM-SYN-POL-001",
+          "source_item_id": "ITEM-SYN-POL-001",
+          "research_state": "NOT_STARTED",
+          "evidence_state": "MISSING"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "REQ-SYN-POL-001",
+          "derived_from": "ITEM-SYN-POL-001",
+          "statement": "Identify the required approver and expiry condition.",
+          "status": "PROPOSED"
+        }
+      ],
+      "questions": [
+        {
+          "id": "Q-SYN-POL-001",
+          "question": "What event records the approved period?",
+          "status": "UNKNOWN"
+        }
+      ],
+      "findings": [],
+      "evidence_records": [],
+      "extension_data": {
+        "policy": {
+          "access_type": "temporary",
+          "required_approver": "resource_owner",
+          "expiry_rule": "end_of_approved_period"
+        }
+      }
+    }
+  ],
+  "common_core_fields": [
+    "project",
+    "session",
+    "subject",
+    "source_artifact",
+    "source_revision",
+    "source_items",
+    "research_items",
+    "requirements",
+    "questions",
+    "findings",
+    "evidence_records"
+  ],
+  "note": "content_digest values are placeholders and must never be treated as valid cryptographic digests or evidence."
+}

@@ -750,21 +750,21 @@ No phase is accepted merely because its documents exist. The following gates tra
 
 | Gate | Name | Minimum acceptance evidence |
 |---|---|---|
-| G-00 | Charter and authority | Approved mission, scope, role model, exclusions, authority matrix, success criteria |
-| G-01 | Source and provenance | Exact source identity, revision pinning, integrity check, read-back, drift test |
-| G-02 | Universal conceptual model | Three distinct synthetic subject families represented without domain-specific core changes |
-| G-03 | Itemization and identity | Complete item accounting, stable IDs, collision/split/merge/round-trip tests |
-| G-04 | Traceability | Bidirectional source-to-requirement-to-finding-to-evidence-to-decision paths |
-| G-05 | Roadmap and state machine | Valid transitions, dependency graph, blocker handling, aggregate reconciliation |
-| G-06 | Evidence foundation | Claim mapping, provenance, transformation history, integrity and freshness tests |
-| G-07 | Method and extension model | Versioned method pack, permission boundary, conformance and failure isolation tests |
-| G-08 | Evaluation and Oracle | Critical claim criteria, expected-result authority, common-mode assessment, negative tests |
-| G-09 | Security and privacy | Threat model, classification, access controls, untrusted-content handling, data lifecycle tests |
-| G-10 | First vertical slice | One end-to-end subject completed with traceable evidence and bounded unresolved work |
-| G-11 | Independent challenge | Reviewer reproduces or challenges selected critical results against exact artifacts |
-| G-12 | Domain pilots | At least three materially different subject families pass core conformance |
-| G-13 | Operational readiness | Backup/restore, migration, monitoring, incident, recovery, and release evidence |
-| G-14 | Owner acceptance | Owner decision against exact revision, known limitations, and residual risk |
+| NCVES-GATE-00 | Charter and authority | Approved mission, scope, role model, exclusions, authority matrix, success criteria |
+| NCVES-GATE-01 | Source and provenance | Exact source identity, revision pinning, integrity check, read-back, drift test |
+| NCVES-GATE-02 | Universal conceptual model | Three distinct synthetic subject families represented without domain-specific core changes |
+| NCVES-GATE-03 | Itemization and identity | Complete item accounting, stable IDs, collision/split/merge/round-trip tests |
+| NCVES-GATE-04 | Traceability | Bidirectional source-to-requirement-to-finding-to-evidence-to-decision paths |
+| NCVES-GATE-05 | Roadmap and state machine | Valid transitions, dependency graph, blocker handling, aggregate reconciliation |
+| NCVES-GATE-06 | Evidence foundation | Claim mapping, provenance, transformation history, integrity and freshness tests |
+| NCVES-GATE-07 | Method and extension model | Versioned method pack, permission boundary, conformance and failure isolation tests |
+| NCVES-GATE-08 | Evaluation and Oracle | Critical claim criteria, expected-result authority, common-mode assessment, negative tests |
+| NCVES-GATE-09 | Security and privacy | Threat model, classification, access controls, untrusted-content handling, data lifecycle tests |
+| NCVES-GATE-10 | First vertical slice | One end-to-end subject completed with traceable evidence and bounded unresolved work |
+| NCVES-GATE-11 | Independent challenge | Reviewer reproduces or challenges selected critical results against exact artifacts |
+| NCVES-GATE-12 | Domain pilots | At least three materially different subject families pass core conformance |
+| NCVES-GATE-13 | Operational readiness | Backup/restore, migration, monitoring, incident, recovery, and release evidence |
+| NCVES-GATE-14 | Owner acceptance | Owner decision against exact revision, known limitations, and residual risk |
 
 Each gate record MUST include: gate ID, scope, entry criteria, evidence package, exact artifact versions, tests performed, results, unresolved defects, residual risks, reviewer status, owner decision, and date.
 
@@ -1009,3 +1009,34 @@ A session may be reported as COMPLETED only if:
 | 0.1.0 | 2026-12-24 | Initial universal system contract derived from NCVES Universal Roadmap Rev1.0.0 and public engineering, AI risk, evaluation, security, and provenance references | DRAFT / INDEPENDENT REVIEW REQUIRED / OWNER APPROVAL REQUIRED |
 
 **End of contract.**
+
+
+# Appendix E. Provisional contract-to-roadmap traceability crosswalk
+
+This crosswalk connects requirement families to the roadmap phases. It is a first-level mapping, not a substitute for the row-by-row verification matrix required by Appendix A. Before owner approval, every individual requirement ID MUST be assigned an exact roadmap work item, gate, verification procedure, and evidence record in the controlled traceability registry.
+
+| Requirement IDs | Primary roadmap phase(s) | Related roadmap gate(s) | Traceability note |
+|---|---|---|---|
+| NCVES-SYS-001–018 | PH-00, PH-02, PH-06, PH-08, PH-11 | GATE-00, GATE-02, GATE-05, GATE-08 | Foundational principles, uncertainty, evidence, independence, privacy |
+| NCVES-SYS-019–025 | PH-00, PH-11 | GATE-00, GATE-08 | Roles, permissions, reviewer and owner authority |
+| NCVES-SYS-026–034 | PH-00, PH-01, PH-09, PH-12 | GATE-00, GATE-01, GATE-07 | Session scope, isolation, pause/recovery, scope change |
+| NCVES-SYS-035–048 | PH-01, PH-06, PH-11 | GATE-01, GATE-05 | Source identity, ingestion, fidelity, drift, access and retention |
+| NCVES-SYS-049–062 | PH-02, PH-03 | GATE-02, GATE-03 | Domain-neutral model, relations, itemization completeness |
+| NCVES-SYS-063–071 | PH-03 | GATE-03 | Stable IDs, sidecar registry, lifecycle relations, bidirectional traceability |
+| NCVES-SYS-072–081 | PH-04, PH-05 | GATE-04 | Finite work decomposition, dependencies, prioritization, change impact |
+| NCVES-SYS-082–097 | PH-05, PH-10 | GATE-04 | State machine, append-only events, truthful dashboard and reports |
+| NCVES-SYS-098–119 | PH-07, PH-08 | GATE-06, GATE-08 | Research methods, AI behavior, eval-driven and adversarial research |
+| NCVES-SYS-120–136 | PH-08, PH-12, PH-14 | GATE-07, GATE-08, GATE-10 | Scenarios, Oracles, verification, validation, end-to-end testing |
+| NCVES-SYS-137–147 | PH-06 | GATE-05 | Evidence provenance, integrity, freshness, reproducibility |
+| NCVES-SYS-148–171 | PH-11 | GATE-09 | Risk, threat modeling, security, privacy, confidentiality, IP |
+| NCVES-SYS-172–187 | PH-07, PH-09 | GATE-06, GATE-07 | Modular architecture, interfaces, extension governance |
+| NCVES-SYS-188–199 | PH-14 | GATE-10 | Reliability, performance, durability, accessibility, operations |
+| NCVES-SYS-200–210 | PH-12, PH-14 | GATE-07, GATE-08, GATE-10 | Verification strategy, exact-SHA evidence, defects, independent verification |
+| NCVES-SYS-211–220 | PH-14 | GATE-10 | Configuration, controlled change, release and retirement |
+| NCVES-SYS-221–226 | PH-10 | GATE-07 | Reports, exports, scope, source baseline and unresolved work |
+| NCVES-SYS-227–233 | PH-14 | GATE-10 | Defect, incident, corrective-action lifecycle |
+| NCVES-SYS-234–239 | PH-13 | GATE-09 | Legacy preservation, migration, crosswalk and non-transferable elements |
+| NCVES-SYS-240–245 | PH-09, PH-14 | GATE-07, GATE-10 | Technology selection, implementation discipline and exit strategy |
+
+The contract introduces GATE-11 through GATE-14 as additional acceptance controls for independent challenge, domain pilots, operational readiness, and owner acceptance. These extend the roadmap's GATE-00 through GATE-10; they do not replace or weaken the roadmap gates.
+

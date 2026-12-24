@@ -33,6 +33,13 @@ This product starts at PH-00. The historical NAGAPLAS Level 4 250-case register 
 - [PH-00 to PH-14 Phase Tracker](reports/foundation/20261224_NCVES_PHASE_STATUS_TRACKER.md)
 - [Stakeholder Needs Traceability](specifications/traceability/NCVES_STAKEHOLDER_NEEDS_TRACEABILITY_Rev0.1.0_DRAFT.csv)
 - [Public Engineering Method Adaptation](specifications/architecture/NCVES_ENGINEERING_METHOD_ADAPTATION_Rev0.1.0_DRAFT.md)
+- [Pinned Roadmap Rev1.2.0 Identifier Catalog](specifications/traceability/NCVES_ROADMAP_REFERENCE_CATALOG_Rev1.2.0_DRAFT.csv)
+- [Requirement Origin and SYS-288 Completion Worksheet](specifications/requirements/NCVES_REQUIREMENT_ORIGIN_AND_SYS288_COMPLETION_WORKSHEET_Rev0.1.0_DRAFT.csv)
+- [Requirement Origin and SYS-288 Method](specifications/verification/NCVES_REQUIREMENT_ORIGIN_AND_SYS288_COMPLETION_METHOD_Rev0.1.0_DRAFT.md)
+- [Threat and Data-Flow Assessment Worksheet](specifications/security/NCVES_THREAT_AND_DATA_FLOW_ASSESSMENT_WORKSHEET_Rev0.1.0_DRAFT.csv)
+- [PH-00 Acceptance Readiness Matrix](specifications/verification/NCVES_PH00_ACCEPTANCE_READINESS_MATRIX_Rev0.1.0_DRAFT.csv)
+- [Oracle Registry Schema](specifications/verification/NCVES_ORACLE_REGISTRY_SCHEMA_Rev0.1.0_DRAFT.csv)
+- [Owner Decision Reconciliation Proposal](specifications/governance/NCVES_PH00_OWNER_DECISION_RECONCILIATION_PROPOSAL_Rev0.1.0_DRAFT.md)
 
 ## Engineering sequence
 

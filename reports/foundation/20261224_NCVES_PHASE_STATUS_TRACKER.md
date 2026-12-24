@@ -30,7 +30,7 @@ Current work includes the Product Charter, ConOps, Stakeholder Needs Register, I
 PH-00 is not complete because:
 - the owner has not recorded approval of the Charter or its scope decisions;
 - the stakeholder-needs-to-requirement crosswalk remains a candidate mapping;
-- the requirement register does not yet satisfy all acceptance attributes in NCVES-SYS-288;
+- the requirement register now exposes all SYS-288 attribute fields, but owner, priority, risk, applicability, acceptance, validation and change-history values remain explicitly pending/unassessed;
 - retention/deletion policy decisions and accessibility target decisions remain open;
 - threat/risk review is preliminary and has not been independently reviewed;
 - all acceptance test definitions remain NOT_EXECUTED.

@@ -9,50 +9,128 @@ function parseCsv(input) {
   const rows = [];
   let row = [];
   let field = "";
-  let quoted = false;
+  let state = "FIELD_START";
+  let recordTouched = false;
+  const source = input.charCodeAt(0) === 0xfeff ? input.slice(1) : input;
 
-  for (let i = 0; i < input.length; i += 1) {
-    const char = input[i];
+  function endField() {
+    row.push(field);
+    field = "";
+    state = "FIELD_START";
+  }
 
-    if (quoted) {
-      if (char === '"' && input[i + 1] === '"') {
+  function endRecord() {
+    endField();
+    rows.push(row);
+    row = [];
+    recordTouched = false;
+  }
+
+  for (let i = 0; i < source.length; i += 1) {
+    const char = source[i];
+    const next = source[i + 1];
+
+    if (state === "QUOTED") {
+      recordTouched = true;
+      if (char === '"' && next === '"') {
         field += '"';
         i += 1;
       } else if (char === '"') {
-        quoted = false;
+        state = "AFTER_QUOTE";
       } else {
         field += char;
       }
       continue;
     }
 
-    if (char === '"') quoted = true;
-    else if (char === ",") {
-      row.push(field);
-      field = "";
-    } else if (char === "\n") {
-      row.push(field.replace(/\r$/, ""));
-      rows.push(row);
-      row = [];
-      field = "";
+    if (char === "\r") {
+      assert.equal(next, "\n", "CSV contains a bare carriage return outside a quoted field");
+      endRecord();
+      i += 1;
+      continue;
+    }
+
+    if (char === "\n") {
+      endRecord();
+      continue;
+    }
+
+    if (state === "AFTER_QUOTE") {
+      if (char === ",") {
+        endField();
+        recordTouched = true;
+      } else {
+        assert.fail(`CSV contains character ${JSON.stringify(char)} after a closing quote at offset ${i}`);
+      }
+      continue;
+    }
+
+    if (state === "FIELD_START") {
+      if (char === '"') {
+        state = "QUOTED";
+        recordTouched = true;
+      } else if (char === ",") {
+        endField();
+        recordTouched = true;
+      } else {
+        field += char;
+        state = "UNQUOTED";
+        recordTouched = true;
+      }
+      continue;
+    }
+
+    assert.equal(state, "UNQUOTED");
+    if (char === '"') {
+      assert.fail(`CSV contains a quote inside an unquoted field at offset ${i}`);
+    } else if (char === ",") {
+      endField();
+      recordTouched = true;
     } else {
       field += char;
+      recordTouched = true;
     }
   }
 
-  assert.equal(quoted, false, "CSV contains an unterminated quoted field");
-  if (field.length > 0 || row.length > 0) {
-    row.push(field.replace(/\r$/, ""));
+  assert.notEqual(state, "QUOTED", "CSV contains an unterminated quoted field");
+  if (recordTouched || row.length > 0 || field.length > 0 || state === "AFTER_QUOTE") {
+    endField();
     rows.push(row);
   }
   return rows;
 }
+
+function validateCsvParser() {
+  const valid = [
+    { input: "a,b\n1,2", expected: [["a", "b"], ["1", "2"]] },
+    { input: '"a,b","c""d"\n"x\ny",z', expected: [["a,b", 'c"d'], ["x\ny", "z"]] },
+    { input: '," "\n,', expected: [["", " "], ["", ""]] },
+    { input: "a,b\r\n1,2\r\n", expected: [["a", "b"], ["1", "2"]] },
+  ];
+  for (const fixture of valid) {
+    assert.deepEqual(parseCsv(fixture.input), fixture.expected, "Strict CSV parser must preserve valid CSV semantics");
+  }
+
+  const invalid = [
+    'a"b",c',
+    '"a"x,b',
+    '"unterminated,b',
+    'a,b\rX',
+    '"a", "b"',
+  ];
+  for (const fixture of invalid) {
+    assert.throws(() => parseCsv(fixture), undefined, `Strict CSV parser must reject malformed input: ${JSON.stringify(fixture)}`);
+  }
+}
+
 
 const contractPath = "specifications/NCVES_UNIVERSAL_SYSTEM_CONTRACT_Rev0.3.0.md";
 const traceabilityPath = "specifications/traceability/NCVES_UNIVERSAL_SYSTEM_CONTRACT_TRACEABILITY_Rev0.3.0.csv";
 const registerPath = "specifications/requirements/NCVES_SYSTEM_REQUIREMENTS_REGISTER_Rev0.1.0_DRAFT.csv";
 const testsPath = "specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv";
 const fixturePath = "specifications/fixtures/synthetic/NCVES_THREE_FAMILY_MODEL_FIXTURES_Rev0.1.0_DRAFT.json";
+
+validateCsvParser();
 
 const contract = await read(contractPath);
 const sourceDeclarations = contract
@@ -103,6 +181,93 @@ assert.ok(acceptance.slice(1).every((row) => row.length === 10), "Acceptance tes
 const testIds = acceptance.slice(1).map((row) => row[0]);
 assert.equal(new Set(testIds).size, 55, "Acceptance test IDs must be unique");
 assert.ok(acceptance.slice(1).every((row) => row[9] === "NOT_EXECUTED"), "Test definitions must not claim execution");
+
+const stakeholderTraceability = parseCsv(await read("specifications/traceability/NCVES_STAKEHOLDER_NEEDS_TRACEABILITY_Rev0.1.0_DRAFT.csv"));
+assert.equal(stakeholderTraceability.length, 13, "Stakeholder traceability must contain 12 need records");
+assert.equal(stakeholderTraceability[0].length, 8, "Stakeholder traceability must contain 8 columns");
+assert.ok(stakeholderTraceability.slice(1).every((row) => row.length === 8), "Stakeholder traceability rows must have consistent columns");
+const stakeholderNeedIds = stakeholderTraceability.slice(1).map((row) => row[0]);
+assert.equal(new Set(stakeholderNeedIds).size, 12, "Stakeholder need IDs must be unique");
+const validNeedIds = new Set(stakeholderNeedIds);
+
+const roadmapCatalogPath = "specifications/traceability/NCVES_ROADMAP_REFERENCE_CATALOG_Rev1.2.0_DRAFT.csv";
+const roadmapCatalog = parseCsv(await read(roadmapCatalogPath));
+assert.equal(roadmapCatalog.length, 121, "Pinned Roadmap Rev1.2.0 catalog must contain 120 identifiers");
+assert.deepEqual(roadmapCatalog[0], ["identifier_type", "identifier", "roadmap_revision", "roadmap_git_blob_sha", "authority_status"], "Roadmap catalog header must match");
+assert.ok(roadmapCatalog.slice(1).every((row) => row.length === 5 && row[2] === "1.2.0" && row[3] === "dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7" && row[4] === "PINNED_DRAFT_REFERENCE_ONLY"), "Every roadmap catalog entry must bind to the exact pinned Rev1.2.0 blob");
+const validPhaseIds = new Set(roadmapCatalog.slice(1).filter((row) => row[0] === "PHASE").map((row) => row[1]));
+const validWorkItemIds = new Set(roadmapCatalog.slice(1).filter((row) => row[0] === "WORK_ITEM").map((row) => row[1]));
+const validGateIds = new Set(roadmapCatalog.slice(1).filter((row) => row[0] === "GATE").map((row) => row[1]));
+assert.equal(validPhaseIds.size, 15, "Pinned roadmap catalog must contain 15 phase IDs");
+assert.equal(validWorkItemIds.size, 94, "Pinned roadmap catalog must contain 94 work-item IDs");
+assert.equal(validGateIds.size, 11, "Pinned roadmap catalog must contain 11 gate IDs");
+
+function splitIds(value, label, allowed) {
+  if (value === "") return [];
+  const ids = value.split(";");
+  assert.ok(ids.every((id) => id.length > 0 && id === id.trim()), `${label} contains an empty or whitespace-padded identifier`);
+  assert.equal(new Set(ids).size, ids.length, `${label} contains duplicate identifiers`);
+  if (allowed) {
+    for (const id of ids) assert.ok(allowed.has(id), `${label} contains unknown identifier ${id}`);
+  }
+  return ids;
+}
+
+assert.throws(() => splitIds("NCVES-SYS-999", "mutation unknown requirement", acceptanceRequirementIds));
+assert.throws(() => splitIds("SN-999", "mutation unknown need", validNeedIds));
+assert.throws(() => splitIds("SN-001;SN-001", "mutation duplicate need", validNeedIds));
+assert.throws(() => splitIds("SN-001;;SN-002", "mutation empty reference", validNeedIds));
+assert.throws(() => splitIds("PH-99", "mutation unknown phase", validPhaseIds));
+assert.throws(() => splitIds("RM-NCVES-PH-00-WI-999", "mutation unknown work item", validWorkItemIds));
+assert.throws(() => splitIds("NCVES-GATE-99", "mutation unknown gate", validGateIds));
+
+const traceById = new Map(traceability.slice(1).map((row) => [row[0], row]));
+for (const row of register.slice(1)) {
+  const trace = traceById.get(row[0]);
+  assert.ok(trace, `Missing contract traceability row for ${row[0]}`);
+  assert.equal(row[2], trace[2], `Requirement declaration mismatch between register and traceability for ${row[0]}`);
+  for (const [index, label, allowed] of [
+    [4, "requirement candidate phase IDs", validPhaseIds],
+    [5, "requirement candidate work-item IDs", validWorkItemIds],
+    [6, "requirement candidate gate IDs", validGateIds],
+  ]) {
+    const registerIds = splitIds(row[index], `${label} ${row[0]}`, allowed);
+    const traceIds = splitIds(trace[index], `traceability ${label} ${row[0]}`, allowed);
+    assert.deepEqual(registerIds, traceIds, `Requirement and traceability references differ for ${row[0]} at ${label}`);
+  }
+  if (row[15] !== "UNMAPPED_PENDING_REVIEW") splitIds(row[15], `stakeholder need IDs ${row[0]}`, validNeedIds);
+}
+
+for (const row of traceability.slice(1)) {
+  splitIds(row[4], `traceability phase IDs ${row[0]}`, validPhaseIds);
+  splitIds(row[5], `traceability work-item IDs ${row[0]}`, validWorkItemIds);
+  splitIds(row[6], `traceability gate IDs ${row[0]}`, validGateIds);
+}
+
+const acceptanceRequirementIds = new Set(register.slice(1).map((row) => row[0]));
+const testWorkItems = new Set(validWorkItemIds);
+const testPhases = new Set(validPhaseIds);
+for (const row of acceptance.slice(1)) {
+  assert.ok(testPhases.has(row[1]), `Unknown phase ID in test ${row[0]}`);
+  assert.ok(testWorkItems.has(row[2]), `Unknown roadmap work-item ID in test ${row[0]}`);
+  assert.equal(row[2].split("-WI-")[0].slice("RM-NCVES-".length), row[1], `Test phase and work-item phase disagree for ${row[0]}`);
+  const requirementIds = splitIds(row[3], `acceptance requirement IDs ${row[0]}`, acceptanceRequirementIds);
+  assert.ok(requirementIds.length > 0, `Acceptance test ${row[0]} must reference at least one requirement`);
+}
+const charterReviewMatrix = parseCsv(await read("specifications/architecture/NCVES_CHARTER_REVIEW_MATRIX_DRAFT.csv"));
+const charterReviewIds = charterReviewMatrix.slice(1).map((row) => row[0]);
+const expectedPh00TestIds = Array.from({ length: 21 }, (_, index) => `FND-${String(index + 1).padStart(3, "0")}`);
+const actualPh00TestIds = acceptance.slice(1).filter((row) => row[1] === "PH-00").map((row) => row[0]);
+assert.deepEqual(actualPh00TestIds, expectedPh00TestIds, "PH-00 acceptance test inventory must match the reviewed 21-case baseline");
+const ph00CandidateRequirementIds = register.slice(1).filter((row) => row[4].split(";").includes("PH-00")).map((row) => row[0]);
+const testedPh00RequirementIds = new Set(acceptance.slice(1).filter((row) => row[1] === "PH-00").flatMap((row) => splitIds(row[3], "PH-00 test requirement IDs", acceptanceRequirementIds)));
+assert.ok(ph00CandidateRequirementIds.every((id) => testedPh00RequirementIds.has(id)), "PH-00 tests must cover every current PH-00 candidate requirement; additional cross-phase references are permitted");
+
+for (const row of stakeholderTraceability.slice(1)) {
+  splitIds(row[3], `stakeholder candidate requirement IDs ${row[0]}`, acceptanceRequirementIds);
+  splitIds(row[4], `stakeholder validation case IDs ${row[0]}`, new Set(testIds));
+  splitIds(row[5], `stakeholder candidate phase IDs ${row[0]}`, validPhaseIds);
+}
 
 const fixture = JSON.parse(await read(fixturePath));
 assert.equal(fixture.subjects.length, 3, "Exactly three synthetic subjects are required");
@@ -181,8 +346,50 @@ const allowedPreliminaryDispositions = new Set(["PROPOSED_LINKS_FOR_REVIEW", "PA
 assert.ok(ph00SemanticReview.slice(1).every((row) => allowedPreliminaryDispositions.has(row[2])), "PH-00 review must use an allowed preliminary disposition");
 assert.ok(ph00SemanticReview.slice(1).every((row) => row[10] === "PRELIMINARY_ANALYST_REVIEW_ONLY"), "PH-00 review must not claim independent or owner acceptance");
 assert.ok(ph00SemanticReview.slice(1).every((row) => row[7].length > 0 && row[8].length > 0 && row[9].length > 0), "Every preliminary mapping must state reviewer, owner and register-change controls");
+for (const row of ph00SemanticReview.slice(1)) {
+  assert.equal(row[1], register.slice(1).find((requirement) => requirement[0] === row[0])?.[2], `PH-00 mapping review declaration mismatch for ${row[0]}`);
+  splitIds(row[3], `PH-00 proposed stakeholder need IDs ${row[0]}`, validNeedIds);
+}
+
 const ph00NeedGap = await read("specifications/requirements/NCVES_STAKEHOLDER_NEED_GAP_PROPOSALS_Rev0.1.0_DRAFT.md");
 assert.ok(ph00NeedGap.includes("SN-013") && ph00NeedGap.includes("NOT APPROVED"), "Stakeholder-need gap proposal must remain explicitly unapproved");
+
+const originWorksheet = parseCsv(await read("specifications/requirements/NCVES_REQUIREMENT_ORIGIN_AND_SYS288_COMPLETION_WORKSHEET_Rev0.1.0_DRAFT.csv"));
+assert.equal(originWorksheet.length, 311, "Requirement origin worksheet must contain 310 requirement records");
+assert.equal(originWorksheet[0].length, 21, "Requirement origin worksheet must contain 21 columns");
+assert.ok(originWorksheet.slice(1).every((row) => row.length === 21), "Requirement origin worksheet rows must have consistent columns");
+assert.deepEqual(originWorksheet.slice(1).map((row) => row[0]), sourceIds, "Origin worksheet must preserve all 310 requirement IDs in contract order");
+assert.ok(originWorksheet.slice(1).every((row, index) => row[2] === register[index + 1][2] && row[7] === register[index + 1][15]), "Origin worksheet must preserve exact requirement declarations and existing candidate stakeholder links");
+assert.ok(originWorksheet.slice(1).every((row) => row[4] === "UNASSESSED" && row[5] === "NOT_RECORDED" && row[6] === "NOT_ESTABLISHED" && row[19] === "PENDING_DECOMPOSITION" && row[20] === "INCOMPLETE_DRAFT"), "Origin worksheet must not invent or promote origin and SYS-288 attributes");
+
+const threatWorksheet = parseCsv(await read("specifications/security/NCVES_THREAT_AND_DATA_FLOW_ASSESSMENT_WORKSHEET_Rev0.1.0_DRAFT.csv"));
+assert.equal(threatWorksheet.length, 16, "Threat assessment worksheet must contain 15 threat records");
+assert.equal(threatWorksheet[0].length, 17, "Threat assessment worksheet must contain 17 columns");
+assert.ok(threatWorksheet.slice(1).every((row) => row.length === 17), "Threat assessment worksheet rows must have consistent columns");
+assert.deepEqual(threatWorksheet.slice(1).map((row) => row[0]), Array.from({ length: 15 }, (_, index) => "TM-" + String(index + 1).padStart(3, "0")), "Threat worksheet must preserve all 15 threat IDs in order");
+assert.ok(threatWorksheet.slice(1).every((row) => row[5] === "UNASSESSED" && row[6] === "UNASSESSED" && row[7] === "UNASSESSED" && row[11] === "UNASSESSED" && row[12] === "PENDING_OWNER_ASSIGNMENT" && row[15] === "PENDING_OWNER_DECISION" && row[16] === "DRAFT_NOT_TESTED"), "Threat worksheet must preserve unknown risk values and Owner authority");
+
+const readinessMatrix = parseCsv(await read("specifications/verification/NCVES_PH00_ACCEPTANCE_READINESS_MATRIX_Rev0.1.0_DRAFT.csv"));
+assert.equal(readinessMatrix.length, 34, "PH-00 readiness matrix must contain 33 case records");
+assert.equal(readinessMatrix[0].length, 19, "PH-00 readiness matrix must contain 19 columns");
+assert.ok(readinessMatrix.slice(1).every((row) => row.length === 19), "PH-00 readiness matrix rows must have consistent columns");
+const expectedReadinessIds = [...expectedPh00TestIds, ...charterReviewIds];
+assert.deepEqual(readinessMatrix.slice(1).map((row) => row[0]), expectedReadinessIds, "Readiness matrix must preserve the 21 PH-00 tests and 12 charter review cases");
+assert.ok(readinessMatrix.slice(1).every((row) => row[17] === "NOT_READY" && row[18] === "NOT_EXECUTED"), "Readiness matrix must not claim readiness or execution");
+
+const oracleRegistry = parseCsv(await read("specifications/verification/NCVES_ORACLE_REGISTRY_SCHEMA_Rev0.1.0_DRAFT.csv"));
+assert.equal(oracleRegistry.length, 1, "Oracle registry schema must contain zero instantiated Oracle records");
+assert.equal(oracleRegistry[0].length, 19, "Oracle registry schema must contain 19 columns");
+
+const phaseTracker = await read("reports/foundation/20261224_NCVES_PHASE_STATUS_TRACKER.md");
+assert.ok(phaseTracker.includes("| NCVES-GATE-08 | Oracle and evaluation readiness | NOT STARTED |"), "Tracker Gate-08 label and status must match pinned Roadmap Rev1.2.0");
+assert.ok(!phaseTracker.includes("| NCVES-GATE-08 | Independent review |"), "Independent review must not be conflated with Gate-08");
+assert.ok(phaseTracker.includes("Independent review is tracked separately"), "Tracker must distinguish independent review from Gate-08");
+
+const ownerDecisionProposal = await read("specifications/governance/NCVES_PH00_OWNER_DECISION_RECONCILIATION_PROPOSAL_Rev0.1.0_DRAFT.md");
+assert.ok(ownerDecisionProposal.includes("ID intentionally NOT ALLOCATED"), "Missing methodology applicability decision must not receive an unauthorized ID");
+assert.ok(ownerDecisionProposal.includes("ODR-PH00-011A") && ownerDecisionProposal.includes("ODR-PH00-011B"), "ODR-011 split candidates must be explicitly identified as placeholders");
+assert.ok(ownerDecisionProposal.includes("does not close F-008"), "Owner decision proposal must preserve its non-approval status");
 
 process.stdout.write(JSON.stringify({
   result: "FOUNDATION_STATIC_VALIDATION_PASS",
@@ -195,6 +402,9 @@ process.stdout.write(JSON.stringify({
   owner_decisions_recorded: 0,
   executed_acceptance_tests: 0,
   synthetic_subject_families: fixture.subjects.map((subject) => subject.subject_family),
+  pinned_roadmap_catalog: { phases: validPhaseIds.size, work_items: validWorkItemIds.size, gates: validGateIds.size },
+  reference_integrity: "PASS",
+  strict_csv_parser_self_tests: "PASS",
   illustrative_ids: ids.length,
   scope_limit: "Static integrity and structural validation only; no semantic acceptance, runtime engine or production behavior is tested."
 }, null, 2) + "\n");

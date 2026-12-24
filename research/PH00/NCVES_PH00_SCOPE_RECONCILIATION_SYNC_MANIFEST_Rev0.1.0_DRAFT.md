@@ -1,6 +1,6 @@
 # NCVES PH-00 Scope Reconciliation — Synchronization Manifest
 
-**Status:** DRAFT / EXACT READ-BACK VERIFICATION PENDING  
+**Status:** SYNCHRONIZED / CORE ARTIFACTS VERIFIED BY EXACT READ-BACK  
 **Branch:** research/ncves-ph00-scope-reconciliation-20261224  
 **Base NCVES HEAD:** 3a786061bf5155d120a15dc5156069393feabebe  
 **Base Documents HEAD:** 60969f47c03951e4be409f69068a301bb4800022  
@@ -26,8 +26,13 @@
 - Batches 01–04: PH-00 in-scope for SYS-001–034.
 - Batches 05–14: preserved cross-phase research, not PH-00 completion evidence.
 - SYS-023 evidence matrix omission: corrected by addendum, base matrix preserved.
+- SYS-017 base-matrix omission: covered by Batch 02 Evidence Matrix Addendum 001.
 - Remaining PH-00 research: SYS-287–289 and SYS-309.
 - PH-00 completion: NOT COMPLETE.
+
+## Exact read-back
+
+The four substantive artifacts and this manifest were independently fetched from NCVES and Documents. Git blob SHA and complete UTF-8 content matched for each pair. The separate verification record is stored at both paths and is checked by its own final read-back.
 
 ## Governance
 

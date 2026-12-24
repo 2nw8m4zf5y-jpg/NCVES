@@ -33,6 +33,8 @@
 - All findings remain PROPOSED; no normative effect.
 
 ### EVT-PH00-B02-004 — Synchronization
-- Research report and evidence matrix are to be committed as immutable new files.
-- This log records the batch-level progress. Exact commit and blob identities are populated by repository read-back after persistence.
+- Research report committed and read back: `research/PH00/NCVES_PH00_RESEARCH_BATCH_02_SYS008_SYS018_Rev0.1.0_DRAFT.md`, blob `bdf9a6a200de9741df29c7b25e1d6893c9c8dccb`.
+- Evidence matrix committed and read back: `research/PH00/NCVES_PH00_RESEARCH_BATCH_02_EVIDENCE_MATRIX_Rev0.1.0_DRAFT.csv`, blob `244b7de1d116a8ba222995dcfdc8d54e51c0e830`.
+- This log initial commit: `3e8d8be66805e3dd76bef0dfa40f086c7e255e19`; initial log blob `ac3b93f47ed68835021c35fa1457fb209687d3f9`.
+- Log update is appended by a new commit; the updated blob and final branch HEAD are recorded after read-back.
 - EAX raw transcript records are maintained separately in NAGAPLAS-EAX under the required archive protocol.

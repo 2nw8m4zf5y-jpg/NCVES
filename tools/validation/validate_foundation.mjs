@@ -254,6 +254,8 @@ for (const row of acceptance.slice(1)) {
   const requirementIds = splitIds(row[3], `acceptance requirement IDs ${row[0]}`, acceptanceRequirementIds);
   assert.ok(requirementIds.length > 0, `Acceptance test ${row[0]} must reference at least one requirement`);
 }
+const charterReviewMatrix = parseCsv(await read("specifications/architecture/NCVES_CHARTER_REVIEW_MATRIX_DRAFT.csv"));
+const charterReviewIds = charterReviewMatrix.slice(1).map((row) => row[0]);
 const expectedPh00TestIds = Array.from({ length: 21 }, (_, index) => `FND-${String(index + 1).padStart(3, "0")}`);
 const actualPh00TestIds = acceptance.slice(1).filter((row) => row[1] === "PH-00").map((row) => row[0]);
 assert.deepEqual(actualPh00TestIds, expectedPh00TestIds, "PH-00 acceptance test inventory must match the reviewed 21-case baseline");
@@ -351,6 +353,33 @@ assert.ok(ph00SemanticReview.slice(1).every((row) => row[10] === "PRELIMINARY_AN
 assert.ok(ph00SemanticReview.slice(1).every((row) => row[7].length > 0 && row[8].length > 0 && row[9].length > 0), "Every preliminary mapping must state reviewer, owner and register-change controls");
 const ph00NeedGap = await read("specifications/requirements/NCVES_STAKEHOLDER_NEED_GAP_PROPOSALS_Rev0.1.0_DRAFT.md");
 assert.ok(ph00NeedGap.includes("SN-013") && ph00NeedGap.includes("NOT APPROVED"), "Stakeholder-need gap proposal must remain explicitly unapproved");
+
+const originWorksheet = parseCsv(await read("specifications/requirements/NCVES_REQUIREMENT_ORIGIN_AND_SYS288_COMPLETION_WORKSHEET_Rev0.1.0_DRAFT.csv"));
+assert.equal(originWorksheet.length, 311, "Requirement origin worksheet must contain 310 requirement records");
+assert.equal(originWorksheet[0].length, 21, "Requirement origin worksheet must contain 21 columns");
+assert.ok(originWorksheet.slice(1).every((row) => row.length === 21), "Requirement origin worksheet rows must have consistent columns");
+assert.deepEqual(originWorksheet.slice(1).map((row) => row[0]), sourceIds, "Origin worksheet must preserve all 310 requirement IDs in contract order");
+assert.ok(originWorksheet.slice(1).every((row, index) => row[2] === register[index + 1][2] && row[7] === register[index + 1][15]), "Origin worksheet must preserve exact requirement declarations and existing candidate stakeholder links");
+assert.ok(originWorksheet.slice(1).every((row) => row[4] === "UNASSESSED" && row[5] === "NOT_RECORDED" && row[6] === "NOT_ESTABLISHED" && row[19] === "PENDING_DECOMPOSITION" && row[20] === "INCOMPLETE_DRAFT"), "Origin worksheet must not invent or promote origin and SYS-288 attributes");
+
+const threatWorksheet = parseCsv(await read("specifications/security/NCVES_THREAT_AND_DATA_FLOW_ASSESSMENT_WORKSHEET_Rev0.1.0_DRAFT.csv"));
+assert.equal(threatWorksheet.length, 16, "Threat assessment worksheet must contain 15 threat records");
+assert.equal(threatWorksheet[0].length, 17, "Threat assessment worksheet must contain 17 columns");
+assert.ok(threatWorksheet.slice(1).every((row) => row.length === 17), "Threat assessment worksheet rows must have consistent columns");
+assert.deepEqual(threatWorksheet.slice(1).map((row) => row[0]), Array.from({ length: 15 }, (_, index) => "TM-" + String(index + 1).padStart(3, "0")), "Threat worksheet must preserve all 15 threat IDs in order");
+assert.ok(threatWorksheet.slice(1).every((row) => row[5] === "UNASSESSED" && row[6] === "UNASSESSED" && row[7] === "UNASSESSED" && row[11] === "UNASSESSED" && row[12] === "PENDING_OWNER_ASSIGNMENT" && row[15] === "PENDING_OWNER_DECISION" && row[16] === "DRAFT_NOT_TESTED"), "Threat worksheet must preserve unknown risk values and Owner authority");
+
+const readinessMatrix = parseCsv(await read("specifications/verification/NCVES_PH00_ACCEPTANCE_READINESS_MATRIX_Rev0.1.0_DRAFT.csv"));
+assert.equal(readinessMatrix.length, 34, "PH-00 readiness matrix must contain 33 case records");
+assert.equal(readinessMatrix[0].length, 19, "PH-00 readiness matrix must contain 19 columns");
+assert.ok(readinessMatrix.slice(1).every((row) => row.length === 19), "PH-00 readiness matrix rows must have consistent columns");
+const expectedReadinessIds = [...expectedPh00TestIds, ...charterReviewIds];
+assert.deepEqual(readinessMatrix.slice(1).map((row) => row[0]), expectedReadinessIds, "Readiness matrix must preserve the 21 PH-00 tests and 12 charter review cases");
+assert.ok(readinessMatrix.slice(1).every((row) => row[17] === "NOT_READY" && row[18] === "NOT_EXECUTED"), "Readiness matrix must not claim readiness or execution");
+
+const oracleRegistry = parseCsv(await read("specifications/verification/NCVES_ORACLE_REGISTRY_SCHEMA_Rev0.1.0_DRAFT.csv"));
+assert.equal(oracleRegistry.length, 1, "Oracle registry schema must contain zero instantiated Oracle records");
+assert.equal(oracleRegistry[0].length, 19, "Oracle registry schema must contain 19 columns");
 
 process.stdout.write(JSON.stringify({
   result: "FOUNDATION_STATIC_VALIDATION_PASS",

@@ -160,7 +160,7 @@ const lexicalCandidateIds = lexicalCandidates.slice(1).map((row) => row[0]);
 assert.equal(new Set(lexicalCandidateIds).size, 275, "Lexical candidate requirement IDs must be unique");
 assert.ok(lexicalCandidates.slice(1).every((row) => row[2] === "UNMAPPED_PENDING_REVIEW" && row[11] === "UNREVIEWED"), "Lexical candidates must remain unreviewed and unmapped");
 assert.ok(lexicalCandidates.slice(1).every((row) => row[10] === "TF-IDF cosine over requirement declaration and stakeholder need statement; lexical ranking only, not semantic inference"), "Candidate generation method must be explicit and non-semantic");
-assert.ok(lexicalCandidates.slice(1).every((row) => row[3] === "NO_LEXICAL_CANDIDATE" || /^SN-\\d{3}$/.test(row[3])), "Candidate rank must be a stakeholder need ID or explicit no-candidate marker");
+assert.ok(lexicalCandidates.slice(1).every((row) => row[3] === "NO_LEXICAL_CANDIDATE" || /^SN-\d{3}$/.test(row[3])), "Candidate rank must be a stakeholder need ID or explicit no-candidate marker");
 assert.ok(lexicalCandidates.slice(1).every((row) => Number.isFinite(Number(row[4])) && Number(row[4]) >= 0 && Number(row[4]) <= 1), "Candidate similarity scores must be numeric cosine scores");
 assert.ok(lexicalCandidates.slice(1).every((row) => row[12].includes("Do not write candidate IDs")), "Candidate rows must preserve the no-auto-promotion warning");
 const sys288Assessment = await read("specifications/verification/NCVES_SYS288_ATTRIBUTE_GAP_ASSESSMENT_Rev0.1.0_DRAFT.md");

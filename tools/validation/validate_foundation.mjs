@@ -381,6 +381,16 @@ const oracleRegistry = parseCsv(await read("specifications/verification/NCVES_OR
 assert.equal(oracleRegistry.length, 1, "Oracle registry schema must contain zero instantiated Oracle records");
 assert.equal(oracleRegistry[0].length, 19, "Oracle registry schema must contain 19 columns");
 
+const phaseTracker = await read("reports/foundation/20261224_NCVES_PHASE_STATUS_TRACKER.md");
+assert.ok(phaseTracker.includes("| NCVES-GATE-08 | Oracle and evaluation readiness | NOT STARTED |"), "Tracker Gate-08 label and status must match pinned Roadmap Rev1.2.0");
+assert.ok(!phaseTracker.includes("| NCVES-GATE-08 | Independent review |"), "Independent review must not be conflated with Gate-08");
+assert.ok(phaseTracker.includes("Independent review is tracked separately"), "Tracker must distinguish independent review from Gate-08");
+
+const ownerDecisionProposal = await read("specifications/governance/NCVES_PH00_OWNER_DECISION_RECONCILIATION_PROPOSAL_Rev0.1.0_DRAFT.md");
+assert.ok(ownerDecisionProposal.includes("ID intentionally NOT ALLOCATED"), "Missing methodology applicability decision must not receive an unauthorized ID");
+assert.ok(ownerDecisionProposal.includes("ODR-PH00-011A") && ownerDecisionProposal.includes("ODR-PH00-011B"), "ODR-011 split candidates must be explicitly identified as placeholders");
+assert.ok(ownerDecisionProposal.includes("does not close F-008"), "Owner decision proposal must preserve its non-approval status");
+
 process.stdout.write(JSON.stringify({
   result: "FOUNDATION_STATIC_VALIDATION_PASS",
   contract_requirements: sourceDeclarations.length,

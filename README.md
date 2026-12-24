@@ -1,0 +1,49 @@
+# NCVES — Universal Research Platform
+
+**Product status:** FOUNDATION / DRAFT  
+**Current starting phase:** PH-00 — Mission, user needs and research charter  
+**Current gate:** NCVES-GATE-00 — Charter  
+**System contract input:** Rev0.3.0 — DRAFT / NOT EFFECTIVE  
+**Roadmap input:** Rev1.2.0 — DRAFT / NOT EFFECTIVE
+
+NCVES is a new, standalone, domain-neutral research platform. It is designed to turn research of a clearly scoped subject into a traceable workflow with stable identities, finite work, explicit uncertainty, independently challengeable evaluation and reproducible evidence.
+
+## Clean-start rule
+
+This product starts at PH-00. The historical NAGAPLAS Level 4 250-case register is not the starting backlog, product requirements baseline, architecture, acceptance suite or progress denominator. Historical artifacts remain separate and preserved. Any future reuse requires an explicit scope and owner-authorized migration decision.
+
+## Current foundation
+
+- [Product Charter](specifications/architecture/NCVES_PRODUCT_CHARTER_DRAFT.md)
+- [Concept of Operations](specifications/architecture/NCVES_CONOPS_Rev0.1.0_DRAFT.md)
+- [Stakeholder Needs](specifications/requirements/NCVES_STAKEHOLDER_NEEDS_Rev0.1.0_DRAFT.md)
+- [Initial Threat Model](specifications/security/NCVES_INITIAL_THREAT_MODEL_Rev0.1.0_DRAFT.md)
+- [Conceptual Data Model](specifications/architecture/NCVES_CONCEPTUAL_DATA_MODEL_Rev0.1.0_DRAFT.md)
+- [Identity and Traceability](specifications/architecture/NCVES_IDENTITY_AND_TRACEABILITY_STANDARD_Rev0.1.0_DRAFT.md)
+- [Lifecycle and State Machine](specifications/architecture/NCVES_LIFECYCLE_AND_STATE_MACHINE_Rev0.1.0_DRAFT.md)
+- [Source and Evidence Provenance](specifications/architecture/NCVES_SOURCE_AND_EVIDENCE_PROVENANCE_Rev0.1.0_DRAFT.md)
+- [Roadmap and Work-Package Model](specifications/architecture/NCVES_WORK_PACKAGE_AND_ROADMAP_MODEL_Rev0.1.0_DRAFT.md)
+- [Oracle and Evaluation Model](specifications/architecture/NCVES_ORACLE_AND_EVALUATION_MODEL_Rev0.1.0_DRAFT.md)
+- [Capability and Extension Model](specifications/architecture/NCVES_EXTENSION_AND_CAPABILITY_MODEL_Rev0.1.0_DRAFT.md)
+- [310-item Proposed Requirements Register](specifications/requirements/NCVES_SYSTEM_REQUIREMENTS_REGISTER_Rev0.1.0_DRAFT.csv)
+- [PH-00 to PH-08 Foundation Acceptance Suite](specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv)
+- [Three-Family Synthetic Fixtures](specifications/fixtures/synthetic/NCVES_THREE_FAMILY_MODEL_FIXTURES_Rev0.1.0_DRAFT.json)
+- [Bounded Structural Check Record](reports/foundation/20261224_NCVES_THREE_FAMILY_FIXTURE_STRUCTURAL_CHECK.md)
+
+## Engineering sequence
+
+The initial roadmap order is PH-00 through PH-08 foundation definition and validation, followed by PH-09 execution core, PH-10 interface/dashboard, PH-11 security hardening, PH-12 first vertical slice, PH-13 domain pilots and carefully governed historical knowledge migration, and PH-14 production hardening.
+
+The execution engine is deliberately not being started before the foundational data model, identity, state, evidence, work-package, extension and Oracle contracts are reviewed and validated. Technology selection remains open until the roadmap's data, security, scale, offline, concurrency and budget constraints are established.
+
+## Current truthful status
+
+- Foundation specifications: DRAFT / OWNER REVIEW REQUIRED.
+- System requirements: 310 records; all PROPOSED / DRAFT_INPUT_ONLY.
+- Foundation acceptance suite: 41 cases defined; all NOT_EXECUTED.
+- Three-family fixture structural check: bounded OBSERVATION recorded; not a gate verdict.
+- Independent review: PENDING.
+- Owner approval: NOT RECORDED.
+- Runtime engine, real-source connectors, production persistence, build, deployment and production use: NOT IMPLEMENTED.
+
+A document, commit, test definition or successful structural check does not by itself pass an acceptance gate.

@@ -112,7 +112,7 @@ Required tests include collision under concurrent allocation, retry with same id
 
 ## 9. Requirement and roadmap trace
 
-Primary requirements: NCVES-SYS-063–071, 049–056, 070–071, 187–? (registry and function identity requirements must be mapped from the pinned contract before implementation).  
+Primary requirements: NCVES-SYS-049–071 and the applicable capability/function identity requirements in the pinned Rev0.3.0 contract. Exact row-level mapping remains subject to semantic review of the contract traceability companion.  
 Primary work items: PH-03-WI-001 through PH-03-WI-007.  
 Related gates: NCVES-GATE-03 and NCVES-GATE-04.
 

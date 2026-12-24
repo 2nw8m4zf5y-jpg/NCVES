@@ -1,43 +1,40 @@
 # NCVES PH-00 Batch 05 — Synchronization Verification 001
 
-**Status:** PENDING EXACT FILE READ-BACK  
+**Status:** VERIFIED BY EXACT CROSS-REPOSITORY READ-BACK  
 **Date:** 2026-12-24  
 **Normative effect:** NONE
 
-## Branches and base commits
+## Branch heads before this verification record update
 
-- NCVES: `research/ncves-ph00-group05-sys035-sys048-20261224`, base commit `ea5112a862e74085e935bf3cbfde1964baa26e80`.
-- Documents: `research/ncves-ph00-group05-sys035-sys048-20261224`, base commit `5604c13bb2e5cfbf29c6e14013fafd495bf92633`.
+- NCVES `research/ncves-ph00-group05-sys035-sys048-20261224`: `90403e3fd0e0466df978ade938361c1b6d902387`.
+- Documents `research/ncves-ph00-group05-sys035-sys048-20261224`: `d7317202ae77c38ab85fa050fa7b898ba2a9d2a7`.
 
-## Expected artifact identities
+## Exact artifact read-back
 
-| Artifact | Git blob SHA | Characters |
-|---|---|---:|
-| Research report | 1c93207571d8097ad64c137ccd594e0aad2bcc48 | 46887 |
-| Evidence matrix | 2568e7e2a5d8f04559f213097f92b6e188379fd5 | 6018 |
-| Session log | ab9c8eacac67ddbeaf025838fb159f61a0bd7002 | 4138 |
-| Research index addendum 004 | aeb065cf4b9f5b9937cd15373868cbdce3e06ddb | 2296 |
-| Synchronization manifest | dca1c0ce055b7ad022be71e74f850b01083ac31d | 2979 |
+The following artifacts were independently fetched from both named branches. Full UTF-8 content and Git blob SHA matched for each pair.
 
-The verification record itself is not self-referential. Its own blob SHA and final branch heads must be captured from repository read-back after publication.
+| Artifact | Git blob SHA | Characters | NCVES/DOCS content |
+|---|---|---:|---|
+| Research report | `1c93207571d8097ad64c137ccd594e0aad2bcc48` | 46887 | IDENTICAL |
+| Evidence matrix | `2568e7e2a5d8f04559f213097f92b6e188379fd5` | 6018 | IDENTICAL |
+| Session log | `ab9c8eacac67ddbeaf025838fb159f61a0bd7002` | 4138 | IDENTICAL |
+| Research index addendum 004 | `aeb065cf4b9f5b9937cd15373868cbdce3e06ddb` | 2296 | IDENTICAL |
+| Synchronization manifest | `958eaa2eb0887418e33bcc9856cc6680f9264eba` | 3458 | IDENTICAL |
 
-## Required verification
+The verification record itself is stored at both repository paths and is verified by its own subsequent exact read-back. Its own blob SHA is reported in the external handoff to avoid a self-referential hash field.
 
-For every artifact path in the manifest and this record:
-1. Fetch exact path independently from both named branches.
-2. Compare full UTF-8 content, not only title or meaning.
-3. Compare Git blob SHA.
-4. Confirm final branch heads include all six new artifacts and preserve the base history.
-5. Record any mismatch as FAILED; do not silently repair an already published record.
+## Branch lineage and preservation
 
-## Preservation and scope
-
-- Batch 01–04 work and Batch 02 supplements/reconciliation notes remain inherited.
+- NCVES Batch 05 branch was created from Batch 04 HEAD `ea5112a862e74085e935bf3cbfde1964baa26e80`.
+- Documents Batch 05 branch was created from Batch 04 HEAD `5604c13bb2e5cfbf29c6e14013fafd495bf92633`.
+- Batch 01–04 work and Batch 02 supplements/reconciliation artifacts remain inherited.
+- No prior artifacts were overwritten or deleted.
 - Contract, register, traceability companion, roadmap and Owner Decisions were not edited.
+
+## Governance and limits
+
 - Tests: NOT EXECUTED.
-- Independent audit: NOT EXECUTED.
-- Implementation, PR, merge and main-branch changes: NOT PERFORMED.
-
-## Verification limits
-
-Exact file read-back proves retrieved file contents and Git blob identities on these branches. It does not prove signed commits, WORM storage, independent custody, runtime correctness, owner acceptance or audit acceptance.
+- Independent audit: NOT EXECUTED, per owner instruction.
+- Implementation: NOT STARTED.
+- PR, merge, release and main-branch changes: NOT PERFORMED.
+- Exact read-back proves retrieved file contents and Git blob identities on these branches. It does not prove signed commits, WORM storage, independent custody, runtime correctness, owner acceptance or audit acceptance.

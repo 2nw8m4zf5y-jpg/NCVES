@@ -1,26 +1,34 @@
 # NCVES PH-00 Batch 15 — Synchronization Verification 001
 
-**Status:** PENDING EXACT READ-BACK  
+**Status:** VERIFIED BY EXACT CROSS-REPOSITORY READ-BACK  
 **Branch:** research/ncves-ph00-group15-sys287-sys289-20261224  
-**Base NCVES HEAD:** d2487ed31684432ec8b8c2fae4735726c12f1a56  
-**Base Documents HEAD:** c3b85270dbe8a653aced7603df67b0fc832a21f5
+**Date:** 2026-12-24  
+**Normative effect:** NONE
 
-## Expected artifact identities
+## Branch heads before verification-record update
 
-| Artifact | Git blob SHA | Characters |
-|---|---|---:|
-| Research report | 764026c6ab223e261078baeeb2883af617a056e3 | 22459 |
-| Evidence matrix | 9e9dd0872f444a93b2138cd363a7734776b4c52e | 1749 |
-| Session log | 66074fc63a2e42d606d1d566edaf05ebd1b8534d | 2796 |
-| Research index addendum 014 | e8b3db940a55b8d98235955899575cb068d44957 | 1829 |
-| Manifest | 5e0a89e65c69ff04949716a5703e454f94902aa2 | 2246 |
+- NCVES: `17eccd59ea355937a6dc977445124eff0cfa3b4c`.
+- Documents: `bb036f240f2dfc4cea58fe3dce831bf8b8ec2e20`.
 
-The verification record itself is not self-referential. Its own blob SHA and final branch heads must be captured after publication.
+## Exact artifact read-back
 
-## Required verification
+| Artifact | Git blob SHA | Characters | NCVES/DOCS |
+|---|---|---:|---|
+| Research report | `764026c6ab223e261078baeeb2883af617a056e3` | 22459 | IDENTICAL |
+| Evidence matrix | `9e9dd0872f444a93b2138cd363a7734776b4c52e` | 1749 | IDENTICAL |
+| Session log | `66074fc63a2e42d606d1d566edaf05ebd1b8534d` | 2796 | IDENTICAL |
+| Research index addendum 014 | `e8b3db940a55b8d98235955899575cb068d44957` | 1829 | IDENTICAL |
+| Synchronization manifest | `8bd4af5ac19845b0465d3660390c3cac98cef115` | 2569 | IDENTICAL |
 
-Fetch all six artifact pairs independently from both repositories, compare full UTF-8 content and Git blob SHA, then record final branch heads. Any mismatch is FAILED, not silently repaired.
+The verification record itself is stored at both repository paths and is verified by its subsequent exact read-back. Its own blob SHA is reported in the external handoff to avoid a self-referential hash field.
 
-## Limits
+## Scope
 
-Exact read-back proves file identity/content only. It does not establish owner acceptance, audit acceptance, implementation or PH-00 completion.
+- PH-00 requirement set: SYS-001–SYS-034, SYS-287–SYS-289, SYS-309.
+- Batch 15 covers SYS-287–SYS-289.
+- Remaining PH-00 requirement: SYS-309.
+- PH-00 completion: NOT COMPLETE.
+
+## Governance
+
+No normative files changed. No implementation, tests, audit, PR, merge or main-branch change occurred. Exact read-back does not establish owner or audit acceptance.

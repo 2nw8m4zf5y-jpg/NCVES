@@ -1,7 +1,7 @@
 # NCVES PH-00 Batch 11 — Cross-Repository Synchronization Manifest
 
 **Manifest ID:** NCVES-SYNC-PH00-B11-20261224  
-**Status:** DRAFT / EXACT READ-BACK VERIFICATION PENDING  
+**Status:** SYNCHRONIZED / CORE ARTIFACTS VERIFIED BY EXACT READ-BACK  
 **Research scope:** NCVES-SYS-120 through NCVES-SYS-139  
 **Normative effect:** NONE
 
@@ -23,7 +23,15 @@ Both branches were created from the latest observed Batch 10 heads. Prior Batch 
 | Session log | research/PH00/NCVES_PH00_RESEARCH_BATCH_11_SESSION_LOG_Rev0.1.0_DRAFT.md | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_BATCH_11_SESSION_LOG_Rev0.1.0_DRAFT.md | aae14d217575d117c0b05794caa40b14a99c81bb | 4251 |
 | Research index addendum 010 | research/PH00/NCVES_PH00_RESEARCH_INDEX_ADDENDUM_010_Rev0.1.0_DRAFT.md | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_INDEX_ADDENDUM_010_Rev0.1.0_DRAFT.md | b814ae922d9aa066f9add91760a648b9f0a7ca39 | 2644 |
 
-The same UTF-8 content was submitted to both repositories. Exact independent read-back from both branches is required before synchronization is reported VERIFIED.
+## Exact read-back result
+
+The report, evidence matrix, session log, index addendum and this manifest were fetched independently from both repositories after publication. For each of these five artifact pairs, the Git blob SHA and complete UTF-8 content matched exactly.
+
+The separate synchronization verification record is stored at:
+- NCVES: research/PH00/NCVES_PH00_RESEARCH_BATCH_11_SYNC_VERIFICATION_001.md
+- Documents: ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_BATCH_11_SYNC_VERIFICATION_001.md
+
+Its own blob SHA and final branch heads are recorded by exact read-back in the verification record and final handoff.
 
 ## Governing source inputs
 

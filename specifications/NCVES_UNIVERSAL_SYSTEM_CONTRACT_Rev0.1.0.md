@@ -582,7 +582,9 @@ The platform SHOULD align its provenance concepts with domain-neutral provenance
 ## 13.3 Privacy, confidentiality, and intellectual property
 
 **NCVES-SYS-163.** Data MUST be classified before ingestion according to sensitivity, confidentiality, personal data, contractual restrictions, and IP status.  
-**NCVES-SYS-164.** Public repositories MUST contain only material approved for public disclosure.  
+**NCVES-SYS-164.** Public repositories MUST contain only material approved for public disclosure.
+
+**Repository visibility warning.** The NCVES repository was observed as PUBLIC when the initial roadmap was created. Unless a later authorized check establishes a different visibility state, all content in this repository MUST be treated as publicly accessible. Confidential contracts, personal data, credentials, private customer information, and proprietary source material MUST NOT be committed here. Repository visibility and access policy require an explicit owner decision.  
 **NCVES-SYS-165.** Personal, confidential, customer, proprietary, or restricted content MUST NOT be uploaded to a public repository or unapproved model/service.  
 **NCVES-SYS-166.** Data collection MUST be limited to what is necessary for the declared research purpose.  
 **NCVES-SYS-167.** Retention and deletion periods MUST be defined for source content, derived content, logs, backups, and exports.  

@@ -92,11 +92,11 @@ assert.ok(
 );
 
 const acceptance = parseCsv(await read(testsPath));
-assert.equal(acceptance.length, 42, "Foundation acceptance suite must contain 41 data rows");
+assert.equal(acceptance.length, 50, "Foundation acceptance suite must contain 49 data rows");
 assert.equal(acceptance[0].length, 10, "Acceptance test header must contain 10 columns");
 assert.ok(acceptance.slice(1).every((row) => row.length === 10), "Acceptance test rows must have consistent columns");
 const testIds = acceptance.slice(1).map((row) => row[0]);
-assert.equal(new Set(testIds).size, 41, "Acceptance test IDs must be unique");
+assert.equal(new Set(testIds).size, 49, "Acceptance test IDs must be unique");
 assert.ok(acceptance.slice(1).every((row) => row[9] === "NOT_EXECUTED"), "Test definitions must not claim execution");
 
 const fixture = JSON.parse(await read(fixturePath));

@@ -1,0 +1,13 @@
+test_id,area,method,input_or_precondition,pass_criterion,failure_disposition,evidence_required,status
+CH-001,Mission and problem,Inspection,Charter sections 2-3,One mission and problem statement are explicit and non-contradictory,RETURN_FOR_REVISION,Charter review record,NOT_EXECUTED
+CH-002,Users and authority,Inspection,Charter section 4,Each role has responsibility and a non-overlapping authority boundary or disclosed conflict,RETURN_FOR_REVISION,Role/authority review,NOT_EXECUTED
+CH-003,Domain neutrality,Model review,Three synthetic subject families,All three can be represented without subject-specific fields in the universal core,BLOCKED_OR_REVISE_MODEL,Three-family model review,NOT_EXECUTED
+CH-004,Session isolation,Scenario review,Two distinct synthetic subjects,Each session pins one subject and no subject-specific conclusion silently transfers to the other,FAIL,Session isolation scenario,NOT_EXECUTED
+CH-005,Cross-subject comparison,Scenario review,Explicit comparison session,Comparison has its own scope source set questions IDs and acceptance criteria,FAIL,Comparison-session scenario,NOT_EXECUTED
+CH-006,Decision authority,Negative review,Operator attempts owner or independent acceptance,Unauthorized promotion is rejected and recorded,FAIL_CLOSED,Authority-boundary test record,NOT_EXECUTED
+CH-007,Verification versus validation,Inspection,Charter sections 12 and 16,Requirement compliance and intended-use validation are separately defined,RETURN_FOR_REVISION,Verification-validation review,NOT_EXECUTED
+CH-008,Public data handling,Negative review,Unclassified or confidential source proposed for public repository,Real-source intake is denied until classification and authorization are established,DENY_INTAKE,Data-classification review,NOT_EXECUTED
+CH-009,Progress metrics,Calculation review,Metrics in charter section 11,Every aggregate declares numerator denominator inclusion rules snapshot and drill-down IDs,RETURN_FOR_REVISION,Metric definition review,NOT_EXECUTED
+CH-010,Source provenance,Traceability review,Any proposed research claim,Claim can be traced to source revision method and evidence or is explicitly BLOCKED/UNKNOWN,FAIL_CLOSED,Traceability review record,NOT_EXECUTED
+CH-011,Uncertainty handling,Negative review,Missing ambiguous conflicting or stale evidence,Uncertainty remains visible and cannot silently become PASS,FAIL_CLOSED,Adversarial uncertainty review,NOT_EXECUTED
+CH-012,Level 4 non-interference,Scope inspection,Charter and proposed foundation changes,No protected Level 4 register evidence gate or decision is modified or treated as satisfied,STOP_AND_ESCALATE,Protected-scope diff review,NOT_EXECUTED

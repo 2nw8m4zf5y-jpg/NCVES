@@ -138,13 +138,25 @@ assert.ok(charter.includes("new standalone product"), "Charter must identify NCV
 assert.ok(charter.includes("not the starting backlog"), "Historical Level 4 must not become the new product baseline");
 assert.ok(readme.includes("PH-00"), "README must identify PH-00 as the starting phase");
 
+
+const ownerDecisionPath = "specifications/governance/NCVES_PH00_OWNER_DECISION_REGISTER_Rev0.1.0_DRAFT.csv";
+const ownerDecisions = parseCsv(await read(ownerDecisionPath));
+assert.equal(ownerDecisions.length, 16, "PH-00 owner decision register must contain 15 decision records");
+assert.equal(ownerDecisions[0].length, 12, "PH-00 owner decision register must contain 12 columns");
+assert.ok(ownerDecisions.slice(1).every((row) => row.length === 12), "Owner decision rows must have consistent columns");
+const ownerDecisionIds = ownerDecisions.slice(1).map((row) => row[0]);
+assert.equal(new Set(ownerDecisionIds).size, 15, "Owner decision IDs must be unique");
+assert.ok(ownerDecisionIds.every((id) => /^ODR-PH00-\\d{3}$/.test(id)), "Owner decision IDs must use the ODR-PH00-NNN format");
+assert.ok(ownerDecisions.slice(1).every((row) => row[9] === "PENDING_OWNER_DECISION" && row[10] === "NOT_RECORDED"), "Owner decisions must remain pending until an explicit owner disposition is recorded");
+assert.ok(ownerDecisions.slice(1).every((row) => row[1].length > 0 && row[2].length > 0 && row[4].length > 0), "Every owner decision must state its question, candidate default and evidence needed");
+
 process.stdout.write(JSON.stringify({
   result: "FOUNDATION_STATIC_VALIDATION_PASS",
   contract_requirements: sourceDeclarations.length,
   traceability_rows: traceability.length - 1,
   requirement_register_rows: register.length - 1,
   candidate_mappings_preserved: true,
-  acceptance_test_definitions: testIds.length,
+  acceptance_test_definitions: testIds.length,\n  owner_decision_records: ownerDecisionIds.length,\n  owner_decisions_recorded: 0,
   executed_acceptance_tests: 0,
   synthetic_subject_families: fixture.subjects.map((subject) => subject.subject_family),
   illustrative_ids: ids.length,

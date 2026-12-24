@@ -269,11 +269,6 @@ for (const row of stakeholderTraceability.slice(1)) {
   splitIds(row[5], `stakeholder candidate phase IDs ${row[0]}`, validPhaseIds);
 }
 
-for (const row of ph00SemanticReview.slice(1)) {
-  assert.equal(row[1], register.slice(1).find((requirement) => requirement[0] === row[0])?.[2], `PH-00 mapping review declaration mismatch for ${row[0]}`);
-  splitIds(row[3], `PH-00 proposed stakeholder need IDs ${row[0]}`, validNeedIds);
-}
-
 const fixture = JSON.parse(await read(fixturePath));
 assert.equal(fixture.subjects.length, 3, "Exactly three synthetic subjects are required");
 assert.equal(new Set(fixture.subjects.map((subject) => subject.subject_family)).size, 3, "Subject families must be distinct");
@@ -351,6 +346,11 @@ const allowedPreliminaryDispositions = new Set(["PROPOSED_LINKS_FOR_REVIEW", "PA
 assert.ok(ph00SemanticReview.slice(1).every((row) => allowedPreliminaryDispositions.has(row[2])), "PH-00 review must use an allowed preliminary disposition");
 assert.ok(ph00SemanticReview.slice(1).every((row) => row[10] === "PRELIMINARY_ANALYST_REVIEW_ONLY"), "PH-00 review must not claim independent or owner acceptance");
 assert.ok(ph00SemanticReview.slice(1).every((row) => row[7].length > 0 && row[8].length > 0 && row[9].length > 0), "Every preliminary mapping must state reviewer, owner and register-change controls");
+for (const row of ph00SemanticReview.slice(1)) {
+  assert.equal(row[1], register.slice(1).find((requirement) => requirement[0] === row[0])?.[2], `PH-00 mapping review declaration mismatch for ${row[0]}`);
+  splitIds(row[3], `PH-00 proposed stakeholder need IDs ${row[0]}`, validNeedIds);
+}
+
 const ph00NeedGap = await read("specifications/requirements/NCVES_STAKEHOLDER_NEED_GAP_PROPOSALS_Rev0.1.0_DRAFT.md");
 assert.ok(ph00NeedGap.includes("SN-013") && ph00NeedGap.includes("NOT APPROVED"), "Stakeholder-need gap proposal must remain explicitly unapproved");
 

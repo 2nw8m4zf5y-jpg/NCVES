@@ -154,3 +154,24 @@ Do not report CI success until this run completes successfully against the exact
 ### 7.5 Current PH-00 disposition
 
 PH-00 remains IN_PROGRESS. NCVES-GATE-00 remains OPEN / NOT ACCEPTED. The new artifacts improve decision readiness and gap visibility; they do not satisfy owner approval, semantic traceability review, SYS-288 completion, independent audit or acceptance-test execution.
+
+
+## 8. PH-00 semantic mapping review — 2026-12-24
+
+A preliminary analyst review was added for the 12 requirements that are both currently unmapped and assigned PH-00 as a candidate phase:
+
+- `specifications/traceability/NCVES_PH00_STAKEHOLDER_MAPPING_PRELIMINARY_REVIEW_Rev0.1.0_DRAFT.csv`
+- `specifications/traceability/NCVES_PH00_STAKEHOLDER_MAPPING_REVIEW_REPORT_Rev0.1.0_DRAFT.md`
+- 6 requirements have proposed links for independent review.
+- 2 have partial links with explicit need gaps.
+- 4 have no direct stakeholder need identified; this is not a requirement rejection. Their true origin must be established rather than forcing a weak stakeholder mapping.
+- Every row remains PRELIMINARY_ANALYST_REVIEW_ONLY. The controlled requirements register and stakeholder-needs register remain unchanged.
+
+A separate gap proposal was created:
+- `specifications/requirements/NCVES_STAKEHOLDER_NEED_GAP_PROPOSALS_Rev0.1.0_DRAFT.md`
+- Candidate SN-013 addresses accessibility and inclusive use, which is not established by current SN-009.
+- SN-013 remains PROPOSED / NOT APPROVED and must not be added to the controlled needs register without Owner approval.
+
+The static validator was extended to require exact coverage of the 12 PH-00 unmapped requirements, valid preliminary dispositions, explicit reviewer/Owner controls, and the unapproved SN-013 gap proposal. The new review is not an independent audit and does not change requirement authority.
+
+PH-00 remains IN PROGRESS; NCVES-GATE-00 remains OPEN / NOT ACCEPTED. The 55 acceptance tests remain NOT_EXECUTED. Independent review and Owner approval remain pending.

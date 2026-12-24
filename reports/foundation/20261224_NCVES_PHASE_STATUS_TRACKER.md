@@ -216,8 +216,8 @@ The tracker label is corrected to the exact pinned Roadmap Rev1.2.0 meaning: **O
 ### 9.4 Audit disposition
 
 Engineering has prepared the following non-normative responses on the remediation branch:
-- F-001: validator assertions now check the pinned Roadmap Rev1.2.0 catalog (15 phases, 94 work items, 11 gates), requirement/register/traceability declaration equality, valid need/phase/WI/gate references, exact 21-case PH-00 inventory, all 38 PH-00 candidate requirements, and the 12-row preliminary mapping review. Adversarial reference mutations are included as validator self-checks. Status: IMPLEMENTED IN DRAFT / NOT EXECUTED / AUDITOR RETEST REQUIRED.
-- F-002: permissive CSV parsing replaced with a strict field-state parser; positive and negative parser self-checks added. A separate local Node.js reproduction of the parser cases passed 4 valid and 5 malformed cases. This is not a run of the repository validator or CI. Status: IMPLEMENTED IN DRAFT / FULL VALIDATOR NOT EXECUTED / AUDITOR RETEST REQUIRED.
+- F-001: validator assertions now check the pinned Roadmap Rev1.2.0 catalog (15 phases, 94 work items, 11 gates), requirement/register/traceability declaration equality, valid need/phase/WI/gate references, exact 21-case PH-00 inventory, all 38 PH-00 candidate requirements, and the 12-row preliminary mapping review. Adversarial reference mutations are included as validator self-checks. Status: IMPLEMENTED IN DRAFT / CI STATIC VALIDATION PASS ON EXACT HEAD a8fc566ffb6b8b81aee0227e099758f9c065e723 (Runs #64/#65) / AUDITOR RETEST REQUIRED.
+- F-002: permissive CSV parsing replaced with a strict field-state parser; positive and negative parser self-checks added. A separate local Node.js reproduction of the parser cases passed 4 valid and 5 malformed cases. This is not a run of the repository validator or CI. Status: IMPLEMENTED IN DRAFT / STRICT PARSER SELF-TESTS PASS IN EXACT-HEAD CI RUNS #64/#65 / AUDITOR RETEST REQUIRED.
 - F-003/F-004: created a 310-row requirement-origin and SYS-288 completion worksheet. All origin classifications remain UNASSESSED; source evidence, owners, priority, risk, applicability, acceptance, validation and change-history values remain unresolved. Candidate stakeholder links remain candidate-only.
 - F-005: created a 15-row threat/data-flow assessment worksheet. Actors, entry points, preconditions, impact, likelihood, severity, owners and residual-risk values remain unassessed. Real-source intake and non-public provider transmission remain disabled.
 - F-006: created a 33-case PH-00 readiness matrix covering 21 acceptance definitions and 12 charter review cases. Every case remains NOT_READY / NOT_EXECUTED.
@@ -226,3 +226,25 @@ Engineering has prepared the following non-normative responses on the remediatio
 - F-009: corrected the tracker label to the pinned Roadmap Rev1.2.0 meaning, “Oracle and evaluation readiness”. Independent review is tracked separately. Gate-08 remains NOT STARTED.
 
 These are engineering work products, not Auditor closure. All nine findings remain OPEN pending exact-SHA independent retest. NCVES-GATE-00 remains OPEN / NOT ACCEPTED. PH-00 remains IN_PROGRESS. No Owner acceptance is recorded.
+
+
+## 9.5 Exact-SHA validation update — 2026-12-24
+
+The remediation branch advanced after two CI-discovered validator defects were corrected. The current exact branch HEAD is `a8fc566ffb6b8b81aee0227e099758f9c065e723`.
+
+Exact-head CI:
+- Run #64 / ID `51569687331`, event push, exact HEAD `a8fc566ffb6b8b81aee0227e099758f9c065e723`: SUCCESS.
+- Run #65 / ID `51569694458`, event pull_request, exact HEAD `a8fc566ffb6b8b81aee0227e099758f9c065e723`: SUCCESS.
+- Both jobs completed `Validate three-family fixture` and `Validate contract inventory, traceability and foundation suite`.
+- Output confirms 310 requirements, 310 traceability rows, 310 register rows, 55 acceptance definitions, 15 Owner decision records, 15 phases, 94 work items, 11 gates, reference integrity PASS and strict CSV parser self-tests PASS.
+- Executed acceptance tests remain 0/55. Owner decisions recorded remain 0/15.
+
+Failure history retained:
+- Runs #56/#57 failed due a literal newline syntax error in the validator output object.
+- Runs #58/#59 then exposed the explicit `UNMAPPED_PENDING_REVIEW` sentinel being passed to the stakeholder-ID validator.
+- Runs #60/#61 exposed a mapping-review check running before its matrix was initialized.
+- Each defect was corrected on the remediation branch; final exact-head Runs #64/#65 pass. Earlier failed runs are not erased or reclassified.
+
+Current PR #2 remains OPEN / DRAFT / NOT MERGED. Main remains `6e09ce3561e8cd12d7c221c7cd948921cf4f8d5b`; the audited PH-00 branch remains `dcb7708771da946476369bdd6c73335cc8ebf875`. No merge was performed.
+
+**Interpretation:** F-001/F-002/F-009 now have successful structural validator and parser self-check evidence on the exact remediation SHA. This is not independent Auditor closure. F-003/F-004 remain unassessed at requirement level; F-005 risk analysis remains incomplete; F-006 acceptance cases remain NOT_READY / NOT_EXECUTED; F-007 has zero Oracle instances; F-008 still requires Owner decisions. NCVES-GATE-00 remains OPEN / NOT ACCEPTED and PH-00 remains IN_PROGRESS.

@@ -259,7 +259,7 @@ const actualPh00TestIds = acceptance.slice(1).filter((row) => row[1] === "PH-00"
 assert.deepEqual(actualPh00TestIds, expectedPh00TestIds, "PH-00 acceptance test inventory must match the reviewed 21-case baseline");
 const ph00CandidateRequirementIds = register.slice(1).filter((row) => row[4].split(";").includes("PH-00")).map((row) => row[0]);
 const testedPh00RequirementIds = new Set(acceptance.slice(1).filter((row) => row[1] === "PH-00").flatMap((row) => splitIds(row[3], "PH-00 test requirement IDs", acceptanceRequirementIds)));
-assert.deepEqual([...testedPh00RequirementIds].sort(), [...ph00CandidateRequirementIds].sort(), "PH-00 tests must cover exactly the current PH-00 candidate requirement set");
+assert.ok(ph00CandidateRequirementIds.every((id) => testedPh00RequirementIds.has(id)), "PH-00 tests must cover every current PH-00 candidate requirement; additional cross-phase references are permitted");
 
 for (const row of stakeholderTraceability.slice(1)) {
   splitIds(row[3], `stakeholder candidate requirement IDs ${row[0]}`, acceptanceRequirementIds);

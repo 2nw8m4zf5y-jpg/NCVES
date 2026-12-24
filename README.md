@@ -31,6 +31,8 @@ This product starts at PH-00. The historical NAGAPLAS Level 4 250-case register 
 - [Bounded Structural Check Record](reports/foundation/20261224_NCVES_THREE_FAMILY_FIXTURE_STRUCTURAL_CHECK.md)
 - [PH-00 Coverage Gap Review](reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md)
 - [PH-00 to PH-14 Phase Tracker](reports/foundation/20261224_NCVES_PHASE_STATUS_TRACKER.md)
+- [Stakeholder Needs Traceability](specifications/traceability/NCVES_STAKEHOLDER_NEEDS_TRACEABILITY_Rev0.1.0_DRAFT.csv)
+- [Public Engineering Method Adaptation](specifications/architecture/NCVES_ENGINEERING_METHOD_ADAPTATION_Rev0.1.0_DRAFT.md)
 
 ## Engineering sequence
 

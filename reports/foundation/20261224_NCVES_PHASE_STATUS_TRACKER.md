@@ -71,7 +71,7 @@ The pinned Roadmap Rev1.2.0 defines eleven gates:
 | NCVES-GATE-05 | Evidence | OPEN / NOT ACCEPTED |
 | NCVES-GATE-06 | Extension model | OPEN / NOT ACCEPTED |
 | NCVES-GATE-07 | Vertical slice | NOT STARTED |
-| NCVES-GATE-08 | Independent review | NOT STARTED |
+| NCVES-GATE-08 | Oracle and evaluation readiness | NOT STARTED |
 | NCVES-GATE-09 | Pilot universality | NOT STARTED |
 | NCVES-GATE-10 | Production readiness | NOT STARTED |
 
@@ -88,7 +88,7 @@ A gate status can advance only with its defined proof package, exact revision id
 - Executed acceptance tests: 0/55.
 - Owner decision register: 15 decisions, all PENDING_OWNER_DECISION.
 - SYS-288 attribute assessment: NOT SATISFIED / INCOMPLETE DRAFT; substantive rationale 66/310, verification 83/310, evidence 66/310; owner, priority, risk, applicability, acceptance, validation and change-history values remain unresolved.
-- Independent review: PENDING.
+- Independent review: NCVES-AUDIT-028 completed with limitations; Oracle independence remains NOT ESTABLISHED and Gate-08 remains NOT STARTED.
 - Owner approval: NOT RECORDED.
 - Runtime engine: NOT IMPLEMENTED.
 - Real-source connectors: NOT ENABLED.
@@ -175,3 +175,30 @@ A separate gap proposal was created:
 The static validator was extended to require exact coverage of the 12 PH-00 unmapped requirements, valid preliminary dispositions, explicit reviewer/Owner controls, and the unapproved SN-013 gap proposal. The new review is not an independent audit and does not change requirement authority.
 
 PH-00 remains IN PROGRESS; NCVES-GATE-00 remains OPEN / NOT ACCEPTED. The 55 acceptance tests remain NOT_EXECUTED. Independent review and Owner approval remain pending.
+
+
+## 9. NCVES-AUDIT-028 response — 2026-12-24
+
+Independent audit NCVES-AUDIT-028 was published in Documents. Verdict: AUDIT FAILED; PH-00 NOT ACCEPTABLE; NCVES-GATE-00 OPEN / NOT ACCEPTED. The report identifies nine findings (F-001 through F-009). No finding is considered closed by publication or by this engineering response.
+
+### 9.1 Exact audit baseline
+
+- Audited product commit: `dcb7708771da946476369bdd6c73335cc8ebf875`.
+- Audited PR #1: OPEN / DRAFT / NOT MERGED; base is the contract feature branch, not main.
+- Main remains `6e09ce3561e8cd12d7c221c7cd948921cf4f8d5b`.
+- CI Run #52 / ID `51552680801`: SUCCESS on the exact audited HEAD; configured static validation only.
+- Auditor report: `NCVES-AUDIT-028`; companion findings register contains nine open findings.
+
+### 9.2 Engineering response boundary
+
+A separate remediation branch is being used. The initial remediation scope is limited to deterministic validator/parser corrections and reconciliation of the tracker with the pinned Roadmap Rev1.2.0. No Owner decision is made, no requirement or stakeholder mapping is promoted, no risk is accepted, and no test is marked executed.
+
+F-003 through F-008 require additional evidence, structured proposals and/or Owner-controlled decisions. Their work remains open; the presence of a plan or placeholder is not closure. Real-source intake and non-public provider transmission remain disabled. PH-09 remains NOT_STARTED.
+
+### 9.3 Gate-08 naming correction
+
+The tracker label is corrected to the exact pinned Roadmap Rev1.2.0 meaning: **Oracle and evaluation readiness**. Independent review is tracked separately and is not Gate-08. This documentation correction does not advance Gate-08 or change its acceptance criteria.
+
+### 9.4 Audit disposition
+
+All nine findings remain OPEN pending exact-SHA independent retest. NCVES-GATE-00 remains OPEN / NOT ACCEPTED. PH-00 remains IN_PROGRESS. No Owner acceptance is recorded.

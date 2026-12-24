@@ -29,6 +29,8 @@ This product starts at PH-00. The historical NAGAPLAS Level 4 250-case register 
 - [PH-00 to PH-08 Foundation Acceptance Suite](specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv)
 - [Three-Family Synthetic Fixtures](specifications/fixtures/synthetic/NCVES_THREE_FAMILY_MODEL_FIXTURES_Rev0.1.0_DRAFT.json)
 - [Bounded Structural Check Record](reports/foundation/20261224_NCVES_THREE_FAMILY_FIXTURE_STRUCTURAL_CHECK.md)
+- [PH-00 Coverage Gap Review](reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md)
+- [PH-00 to PH-14 Phase Tracker](reports/foundation/20261224_NCVES_PHASE_STATUS_TRACKER.md)
 
 ## Engineering sequence
 
@@ -40,7 +42,7 @@ The execution engine is deliberately not being started before the foundational d
 
 - Foundation specifications: DRAFT / OWNER REVIEW REQUIRED.
 - System requirements: 310 records; all PROPOSED / DRAFT_INPUT_ONLY.
-- Foundation acceptance suite: 41 cases defined; all NOT_EXECUTED.
+- Foundation acceptance suite: 49 cases defined; all NOT_EXECUTED (15 PH-00 cases).
 - Three-family fixture structural check: bounded OBSERVATION recorded; not a gate verdict.
 - Independent review: PENDING.
 - Owner approval: NOT RECORDED.

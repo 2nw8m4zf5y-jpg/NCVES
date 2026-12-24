@@ -130,7 +130,9 @@ const registerPath = "specifications/requirements/NCVES_SYSTEM_REQUIREMENTS_REGI
 const testsPath = "specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv";
 const fixturePath = "specifications/fixtures/synthetic/NCVES_THREE_FAMILY_MODEL_FIXTURES_Rev0.1.0_DRAFT.json";
 
-validateCsvParser();\n\nconst contract = await read(contractPath);
+validateCsvParser();
+
+const contract = await read(contractPath);
 const sourceDeclarations = contract
   .split(/\r?\n/)
   .map((line) => line.trimEnd())

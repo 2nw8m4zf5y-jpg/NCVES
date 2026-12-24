@@ -391,7 +391,10 @@ process.stdout.write(JSON.stringify({
   owner_decision_records: ownerDecisionIds.length,
   owner_decisions_recorded: 0,
   executed_acceptance_tests: 0,
-  synthetic_subject_families: fixture.subjects.map((subject) => subject.subject_family),\n  pinned_roadmap_catalog: { phases: validPhaseIds.size, work_items: validWorkItemIds.size, gates: validGateIds.size },\n  reference_integrity: "PASS",\n  strict_csv_parser_self_tests: "PASS",
+  synthetic_subject_families: fixture.subjects.map((subject) => subject.subject_family),
+  pinned_roadmap_catalog: { phases: validPhaseIds.size, work_items: validWorkItemIds.size, gates: validGateIds.size },
+  reference_integrity: "PASS",
+  strict_csv_parser_self_tests: "PASS",
   illustrative_ids: ids.length,
   scope_limit: "Static integrity and structural validation only; no semantic acceptance, runtime engine or production behavior is tested."
 }, null, 2) + "\n");

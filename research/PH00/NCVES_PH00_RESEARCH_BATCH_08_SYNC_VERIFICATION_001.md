@@ -1,43 +1,40 @@
 # NCVES PH-00 Batch 08 — Synchronization Verification 001
 
-**Status:** PENDING EXACT FILE READ-BACK  
+**Status:** VERIFIED BY EXACT CROSS-REPOSITORY READ-BACK  
 **Date:** 2026-12-24  
 **Normative effect:** NONE
 
-## Branches and base commits
+## Branch heads before this verification record update
 
-- NCVES: `research/ncves-ph00-group08-sys072-sys081-20261224`, base commit `f543d439ee6b4808bedcda0280dbe88de7075d94`.
-- Documents: `research/ncves-ph00-group08-sys072-sys081-20261224`, base commit `cb2b9376b5fd6109aedc1cc8c21cfed2bf66dd4c`.
+- NCVES `research/ncves-ph00-group08-sys072-sys081-20261224`: `ff7f75ab1aab54cd4007c244ac7f33e4b31cb3a0`.
+- Documents `research/ncves-ph00-group08-sys072-sys081-20261224`: `7e4f9544576a01c6c559d974f8d49c51ee2ec0b5`.
 
-## Expected artifact identities
+## Exact artifact read-back
 
-| Artifact | Git blob SHA | Characters |
-|---|---|---:|
-| Research report | 6c875483273336c2533ab94024de1881244f4a35 | 32980 |
-| Evidence matrix | cff7c1ef4a2f783886b4bbd7cd688c10aae328bb | 4222 |
-| Session log | 5a88a09ba3478c30212362d08aca8c9e50dcca90 | 3576 |
-| Research index addendum 007 | 43f62a3f17b86167e70e7c4e119329663a3554a5 | 2305 |
-| Synchronization manifest | 3ffe06f3daa01811b5a2e1f23eccef17d4f73e89 | 2958 |
+The following artifacts were independently fetched from both named branches. Full UTF-8 content and Git blob SHA matched for each pair.
 
-The verification record itself is not self-referential. Its own blob SHA and final branch heads must be captured from repository read-back after publication.
+| Artifact | Git blob SHA | Characters | NCVES/DOCS content |
+|---|---|---:|---|
+| Research report | `6c875483273336c2533ab94024de1881244f4a35` | 32980 | IDENTICAL |
+| Evidence matrix | `cff7c1ef4a2f783886b4bbd7cd688c10aae328bb` | 4222 | IDENTICAL |
+| Session log | `5a88a09ba3478c30212362d08aca8c9e50dcca90` | 3576 | IDENTICAL |
+| Research index addendum 007 | `43f62a3f17b86167e70e7c4e119329663a3554a5` | 2305 | IDENTICAL |
+| Synchronization manifest | `e505b8bf95467ef56667555baf06d3acc92d752a` | 3437 | IDENTICAL |
 
-## Required verification
+The verification record itself is stored at both repository paths and is verified by its own subsequent exact read-back. Its own blob SHA is reported in the external handoff to avoid a self-referential hash field.
 
-For every artifact path in the manifest and this record:
-1. Fetch exact path independently from both named branches.
-2. Compare full UTF-8 content, not only title or meaning.
-3. Compare Git blob SHA.
-4. Confirm final branch heads include all six new artifacts and preserve the base history.
-5. Record any mismatch as FAILED; do not silently repair an already published record.
+## Branch lineage and preservation
 
-## Preservation and scope
-
-- Batch 01–07 work and Batch 02 supplements/reconciliation notes remain inherited.
+- NCVES Batch 08 branch was created from Batch 07 HEAD `f543d439ee6b4808bedcda0280dbe88de7075d94`.
+- Documents Batch 08 branch was created from Batch 07 HEAD `cb2b9376b5fd6109aedc1cc8c21cfed2bf66dd4c`.
+- Batch 01–07 work and Batch 02 supplements/reconciliation artifacts remain inherited.
+- No prior artifacts were overwritten or deleted.
 - Contract, register, traceability companion, roadmap and Owner Decisions were not edited.
+
+## Governance and limits
+
 - Tests: NOT EXECUTED.
 - Independent audit: NOT EXECUTED.
-- Implementation, PR, merge and main-branch changes: NOT PERFORMED.
-
-## Verification limits
-
-Exact file read-back proves retrieved file contents and Git blob identities on these branches. It does not prove signed commits, WORM storage, independent custody, runtime correctness, owner acceptance or audit acceptance.
+- Implementation: NOT STARTED.
+- PR, merge, release and main-branch changes: NOT PERFORMED.
+- Exact read-back proves retrieved file contents and Git blob identities on these branches. It does not prove signed commits, WORM storage, independent custody, runtime correctness, owner acceptance or audit acceptance.

@@ -3,7 +3,7 @@ name: NCVES Foundation Validation
 on:
   push:
     branches:
-      - engineering/ncves-foundation-charter-20261224
+      - engineering/ncves-foundation-charter-20261224\n      - engineering/ncves-ph00-audit028-remediation-20261224
   pull_request:
     branches:
       - engineering/ncves-universal-system-contract-rev0.3.0-20261224

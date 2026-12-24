@@ -78,8 +78,8 @@ assert.ok(traceability.slice(1).every((row) => row[7] === "PROPOSED_CANDIDATE"),
 
 const register = parseCsv(await read(registerPath));
 assert.equal(register.length, 311, "Requirement register must contain 310 data rows");
-assert.equal(register[0].length, 15, "Requirement register must contain 15 columns");
-assert.ok(register.slice(1).every((row) => row.length === 15), "Requirement register rows must have consistent columns");
+assert.equal(register[0].length, 24, "Requirement register must contain 24 columns");
+assert.ok(register.slice(1).every((row) => row.length === 24), "Requirement register rows must have consistent columns");
 assert.deepEqual(register.slice(1).map((row) => row[0]), sourceIds, "Requirement register IDs must match contract");
 assert.deepEqual(
   register.slice(1).map((row) => row[2]),
@@ -90,6 +90,11 @@ assert.ok(
   register.slice(1).every((row) => row[12] === "PROPOSED" && row[13] === "DRAFT_INPUT_ONLY" && row[14] === "NOT_RECORDED"),
   "Draft requirements must not be silently promoted to approved",
 );
+assert.ok(
+  register.slice(1).every((row) => row[15].length > 0 && row[16] === "PENDING_OWNER_ASSIGNMENT" && row[17] === "UNASSESSED" && row[18] === "UNASSESSED" && row[19] === "UNASSESSED" && row[20] === "PENDING_DECOMPOSITION" && row[21] === "PENDING_VALIDATION_PLAN" && row[22] === "PENDING_CHANGE_CONTROL_RECORD" && row[23] === "INCOMPLETE_DRAFT"),
+  "SYS-288 acceptance attributes must be explicit, including unresolved placeholders; no field may be silently omitted",
+);
+
 
 const acceptance = parseCsv(await read(testsPath));
 assert.equal(acceptance.length, 56, "Foundation acceptance suite must contain 55 data rows");

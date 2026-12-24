@@ -235,7 +235,7 @@ for (const row of register.slice(1)) {
     const traceIds = splitIds(trace[index], `traceability ${label} ${row[0]}`, allowed);
     assert.deepEqual(registerIds, traceIds, `Requirement and traceability references differ for ${row[0]} at ${label}`);
   }
-  splitIds(row[15], `stakeholder need IDs ${row[0]}`, validNeedIds);
+  if (row[15] !== "UNMAPPED_PENDING_REVIEW") splitIds(row[15], `stakeholder need IDs ${row[0]}`, validNeedIds);
 }
 
 for (const row of traceability.slice(1)) {

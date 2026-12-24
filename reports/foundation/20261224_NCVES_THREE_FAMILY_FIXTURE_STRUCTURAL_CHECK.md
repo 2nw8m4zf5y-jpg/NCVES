@@ -35,7 +35,7 @@ The fixture content was fetched from the exact feature branch and parsed as JSON
 9. All illustrative IDs across the fixture set are unique.
 10. Digest fields are explicit non-digest placeholders and are not represented as real SHA-256 values.
 
-A repeatable Node.js validator source was also committed. The committed script itself was NOT executed from a repository checkout in this check. It is provided for subsequent CI/local execution.
+A repeatable Node.js validator source was committed and then executed from an exact GitHub Actions checkout. The workflow ran both the fixture validator and the broader foundation integrity validator.
 
 ## 4. Observed result
 
@@ -55,6 +55,21 @@ A repeatable Node.js validator source was also committed. The committed script i
 
 **Bounded observation:** the three synthetic examples share the same declared core record shape while carrying distinct extension data. No structural link defect was observed in the tested predicates.
 
+## 4A. Automated execution evidence
+
+- Workflow: `NCVES Foundation Validation` (workflow ID `466595342`).
+- Run ID: `51546727176`.
+- Job ID: `159308610294`.
+- Executed commit: `70e8512a683e386b4dfd3f4ef9a64eec2016fd3b`.
+- Runner: GitHub-hosted Ubuntu runner.
+- Node.js: `v20.20.2`.
+- Job status/conclusion: `completed / success`.
+- Step `Validate three-family fixture`: `success`.
+- Step `Validate contract inventory, traceability and foundation suite`: `success`.
+- Observed output: 310 contract declarations; 310 traceability rows; 310 requirement-register rows; 41 acceptance definitions; 0 executed acceptance tests; 3 distinct synthetic subject families; 27 unique illustrative IDs.
+
+Run URL: https://github.com/2nw8m4zf5y-jpg/NCVES/actions/runs/51546727176
+
 ## 5. Limitations
 
 This check does NOT establish:
@@ -66,14 +81,14 @@ This check does NOT establish:
 - source authenticity, cryptographic integrity or evidence custody;
 - independent review, owner acceptance or gate completion.
 
-The 41-case foundation acceptance suite remains entirely NOT_EXECUTED. In particular, PH-02-WI-005 and NCVES-GATE-02 remain OPEN.
+The 41-case foundation acceptance suite remains entirely NOT_EXECUTED. The static integrity workflow validates artifact structure only. In particular, PH-02-WI-005 and NCVES-GATE-02 remain OPEN.
 
 ## 6. Next required work
 
 - Review the common-core and extension boundary with a domain expert.
 - Add counterexamples where one subject family appears to require domain-specific core fields.
 - Define and validate the typed relation registry.
-- Add machine-readable schemas and run the committed validator in a controlled CI environment.
+- Add machine-readable schemas and expand CI coverage to typed relation, lifecycle and traceability graph invariants.
 - Obtain independent challenge and owner disposition before declaring PH-02 complete.
 
 **Conclusion:** OBSERVED structural consistency only. No acceptance gate passed and no product implementation capability is claimed.

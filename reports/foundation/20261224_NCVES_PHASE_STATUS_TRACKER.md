@@ -81,10 +81,13 @@ A gate status can advance only with its defined proof package, exact revision id
 
 - Contract source: Rev0.3.0, 310 declared requirements.
 - Derived requirement register: 310 records, all PROPOSED / DRAFT_INPUT_ONLY.
-- Traceability matrix: 310 rows, all candidate mappings remain PROPOSED_CANDIDATE.
+- Requirement-to-stakeholder links: 35/310 have candidate mappings; 275/310 remain UNMAPPED_PENDING_REVIEW.
+- Lexical candidate matrix: 275 records with ranked TF-IDF suggestions; all remain UNREVIEWED and are not written into the controlled requirement register.
 - Foundation acceptance suite: 55 test definitions.
 - PH-00 acceptance definitions: 21.
 - Executed acceptance tests: 0/55.
+- Owner decision register: 15 decisions, all PENDING_OWNER_DECISION.
+- SYS-288 attribute assessment: NOT SATISFIED / INCOMPLETE DRAFT; substantive rationale 66/310, verification 83/310, evidence 66/310; owner, priority, risk, applicability, acceptance, validation and change-history values remain unresolved.
 - Independent review: PENDING.
 - Owner approval: NOT RECORDED.
 - Runtime engine: NOT IMPLEMENTED.
@@ -105,3 +108,49 @@ A phase can be marked ACCEPTED only when:
 7. the next phase's entry conditions are met.
 
 **Current decision:** remain in PH-00. Do not start PH-09 runtime implementation merely because draft artifacts exist.
+
+
+## 7. PH-00 continuation evidence — 2026-12-24
+
+### 7.1 Owner decision register
+
+Created `specifications/governance/NCVES_PH00_OWNER_DECISION_REGISTER_Rev0.1.0_DRAFT.csv`.
+
+The register contains 15 discrete Owner decisions covering mission/scope, subject families, session boundaries, role authority, publication/data classification, real-source intake, retention, deletion/legal hold/backups, risk acceptance, accessibility/human factors, success measures, first vertical slice, external model-provider data boundaries, session interruption/recovery, and pilot composition.
+
+All 15 records remain `PENDING_OWNER_DECISION`; none is treated as approved.
+
+### 7.2 Stakeholder mapping candidates
+
+Created `specifications/traceability/NCVES_STAKEHOLDER_NEEDS_LEXICAL_CANDIDATES_Rev0.1.0_DRAFT.csv` with 275 rows for the requirements currently marked `UNMAPPED_PENDING_REVIEW`.
+
+The candidate ranking uses TF-IDF cosine similarity between each requirement declaration and the 12 stakeholder need statements. It is a lexical retrieval aid only. Scores are not semantic confidence, and the ranked suggestions must not be copied into the controlled requirement register without human review of stakeholder intent and exact requirement scope. All rows remain `UNREVIEWED`.
+
+### 7.3 SYS-288 attribute gap assessment
+
+Created `specifications/verification/NCVES_SYS288_ATTRIBUTE_GAP_ASSESSMENT_Rev0.1.0_DRAFT.md`.
+
+Observed substantive population:
+- Rationale: 66/310.
+- Verification method: 83/310.
+- Evidence expectation: 66/310.
+- Stakeholder mappings: 35/310 candidate links.
+- Accountable owner, priority, risk/criticality, applicability, measurable acceptance criterion, validation method and change-history reference: 0/310 substantively assessed.
+
+SYS-288 remains NOT SATISFIED / INCOMPLETE DRAFT. The report explicitly distinguishes source-section provenance from stakeholder origin, and verification from validation.
+
+### 7.4 Static validator and CI
+
+The foundation validator now checks the owner decision register, lexical candidate matrix and SYS-288 gap report. A malformed validator output insertion caused Run #29 (ID 51549961153) to fail with a JavaScript syntax error; the exact defect was corrected. A separate stakeholder-ID regular-expression escaping issue was also corrected before the latest run.
+
+Latest push run:
+- Run #43 / ID 51551329909.
+- HEAD: `9068937c1b0b190cfa7bfab0ff76563f4304d54a`.
+- Status at snapshot: PENDING.
+- URL: https://github.com/2nw8m4zf5y-jpg/NCVES/actions/runs/51551329909
+
+Do not report CI success until this run completes successfully against the exact HEAD.
+
+### 7.5 Current PH-00 disposition
+
+PH-00 remains IN_PROGRESS. NCVES-GATE-00 remains OPEN / NOT ACCEPTED. The new artifacts improve decision readiness and gap visibility; they do not satisfy owner approval, semantic traceability review, SYS-288 completion, independent audit or acceptance-test execution.

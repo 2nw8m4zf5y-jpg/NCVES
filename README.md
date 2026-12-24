@@ -42,7 +42,7 @@ The execution engine is deliberately not being started before the foundational d
 
 - Foundation specifications: DRAFT / OWNER REVIEW REQUIRED.
 - System requirements: 310 records; all PROPOSED / DRAFT_INPUT_ONLY.
-- Foundation acceptance suite: 49 cases defined; all NOT_EXECUTED (15 PH-00 cases).
+- Foundation acceptance suite: 55 cases defined; all NOT_EXECUTED (21 PH-00 cases).
 - Three-family fixture structural check: bounded OBSERVATION recorded; not a gate verdict.
 - Independent review: PENDING.
 - Owner approval: NOT RECORDED.

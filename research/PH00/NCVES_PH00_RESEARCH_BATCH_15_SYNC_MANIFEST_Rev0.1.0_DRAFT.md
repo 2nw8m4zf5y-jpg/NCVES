@@ -1,7 +1,7 @@
 # NCVES PH-00 Batch 15 — Cross-Repository Synchronization Manifest
 
 **Manifest ID:** NCVES-SYNC-PH00-B15-20261224  
-**Status:** DRAFT / EXACT READ-BACK VERIFICATION PENDING  
+**Status:** SYNCHRONIZED / CORE ARTIFACTS VERIFIED BY EXACT READ-BACK  
 **Research scope:** NCVES-SYS-287 through NCVES-SYS-289  
 **Normative effect:** NONE
 
@@ -33,6 +33,10 @@
 - SYS-287–SYS-289: CONDITIONAL.
 - PH-00 remaining after this batch: SYS-309.
 - PH-00 completion: NOT COMPLETE.
+
+## Exact read-back
+
+The report, evidence matrix, session log, index addendum and this manifest were independently fetched from both repositories. Git blob SHA and complete UTF-8 content matched for each pair. The separate verification record is stored at both paths and is checked by its own final read-back.
 
 ## Governance
 

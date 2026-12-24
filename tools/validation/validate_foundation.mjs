@@ -45,7 +45,6 @@ function parseCsv(input) {
 
     if (char === "\r") {
       assert.equal(next, "\n", "CSV contains a bare carriage return outside a quoted field");
-      assert.notEqual(state, "UNQUOTED", "CSV record separator encountered unexpectedly");
       endRecord();
       i += 1;
       continue;
@@ -103,10 +102,10 @@ function parseCsv(input) {
 
 function validateCsvParser() {
   const valid = [
-    { input: "a,b\\n1,2", expected: [["a", "b"], ["1", "2"]] },
-    { input: '"a,b","c""d"\\n"x\\ny",z', expected: [["a,b", 'c"d'], ["x\\ny", "z"]] },
-    { input: ', ""\\n,', expected: [["", " "], ["", ""]] },
-    { input: "a,b\\r\\n1,2\\r\\n", expected: [["a", "b"], ["1", "2"]] },
+    { input: "a,b\n1,2", expected: [["a", "b"], ["1", "2"]] },
+    { input: '"a,b","c""d"\n"x\ny",z', expected: [["a,b", 'c"d'], ["x\ny", "z"]] },
+    { input: '," "\n,', expected: [["", " "], ["", ""]] },
+    { input: "a,b\r\n1,2\r\n", expected: [["a", "b"], ["1", "2"]] },
   ];
   for (const fixture of valid) {
     assert.deepEqual(parseCsv(fixture.input), fixture.expected, "Strict CSV parser must preserve valid CSV semantics");
@@ -116,7 +115,7 @@ function validateCsvParser() {
     'a"b",c',
     '"a"x,b',
     '"unterminated,b',
-    'a,b\\rX',
+    'a,b\rX',
     '"a", "b"',
   ];
   for (const fixture of invalid) {
@@ -241,6 +240,7 @@ const testPhases = new Set(validPhaseIds);
 for (const row of acceptance.slice(1)) {
   assert.ok(testPhases.has(row[1]), `Unknown phase ID in test ${row[0]}`);
   assert.ok(testWorkItems.has(row[2]), `Unknown roadmap work-item ID in test ${row[0]}`);
+  assert.equal(row[2].match(/^RM-NCVES-(PH-\\d{2})-WI-/)?.[1], row[1], `Test phase and work-item phase disagree for ${row[0]}`);
   const requirementIds = splitIds(row[3], `acceptance requirement IDs ${row[0]}`, acceptanceRequirementIds);
   assert.ok(requirementIds.length > 0, `Acceptance test ${row[0]} must reference at least one requirement`);
 }
@@ -251,7 +251,7 @@ const ph00CandidateRequirementIds = register.slice(1).filter((row) => row[4].spl
 const testedPh00RequirementIds = new Set(acceptance.slice(1).filter((row) => row[1] === "PH-00").flatMap((row) => splitIds(row[3], "PH-00 test requirement IDs", acceptanceRequirementIds)));
 assert.deepEqual([...testedPh00RequirementIds].sort(), [...ph00CandidateRequirementIds].sort(), "PH-00 tests must cover exactly the current PH-00 candidate requirement set");
 
-for (const row of ph00SemanticReview.slice(1)) {
+for (const row of stakeholderTraceability.slice(1)) {\n  splitIds(row[3], `stakeholder candidate requirement IDs ${row[0]}`, acceptanceRequirementIds);\n  splitIds(row[4], `stakeholder validation case IDs ${row[0]}`, new Set(testIds));\n  splitIds(row[5], `stakeholder candidate phase IDs ${row[0]}`, validPhaseIds);\n}\n\nfor (const row of ph00SemanticReview.slice(1)) {
   assert.equal(row[1], register.slice(1).find((requirement) => requirement[0] === row[0])?.[2], `PH-00 mapping review declaration mismatch for ${row[0]}`);
   splitIds(row[3], `PH-00 proposed stakeholder need IDs ${row[0]}`, validNeedIds);
 }

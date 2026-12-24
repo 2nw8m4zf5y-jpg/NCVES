@@ -1,7 +1,7 @@
 # NCVES PH-00 Batch 04 — Cross-Repository Synchronization Manifest
 
 **Manifest ID:** NCVES-SYNC-PH00-B04-20261224  
-**Status:** DRAFT / EXACT READ-BACK VERIFICATION PENDING  
+**Status:** SYNCHRONIZED / CORE ARTIFACTS VERIFIED BY EXACT READ-BACK  
 **Research scope:** NCVES-SYS-026 through NCVES-SYS-034  
 **Normative effect:** NONE
 
@@ -23,13 +23,21 @@ Both branches were created from the latest observed Batch 03 heads. Prior Batch 
 | Session log | research/PH00/NCVES_PH00_RESEARCH_BATCH_04_SESSION_LOG_Rev0.1.0_DRAFT.md | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_BATCH_04_SESSION_LOG_Rev0.1.0_DRAFT.md | b5236b1fde6fddb50ac431e44951fa496d7e9803 | 3764 |
 | Research index addendum 003 | research/PH00/NCVES_PH00_RESEARCH_INDEX_ADDENDUM_003_Rev0.1.0_DRAFT.md | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_INDEX_ADDENDUM_003_Rev0.1.0_DRAFT.md | fd1a6d448426f715fa60d1762af0e24056200b70 | 2154 |
 
-The same UTF-8 content was submitted to both repositories; matching blob SHAs are expected because Git blob identity is content-derived. Exact independent read-back from both branches is required before synchronization is reported VERIFIED.
+## Exact read-back result
+
+The report, evidence matrix, session log, index addendum and this manifest were fetched independently from both repositories after publication. For each of these five artifact pairs, the Git blob SHA and complete UTF-8 content matched exactly.
+
+The separate synchronization verification record is stored at:
+- NCVES: research/PH00/NCVES_PH00_RESEARCH_BATCH_04_SYNC_VERIFICATION_001.md
+- Documents: ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_BATCH_04_SYNC_VERIFICATION_001.md
+
+Its own blob SHA and final branch heads are recorded by exact read-back in the verification record and final handoff.
 
 ## Governing source inputs
 
-- Contract Rev0.3.0: blob `e6a0bf2f11ac32467db93595202566b9e96cc575`.
-- Requirement register Rev0.1.0 DRAFT: blob `48ba9c818ce27ba001fef303e790782f726b39fe`.
-- Roadmap at intake: blob `e908783993bedc1ef781f1721a6b0d036ea9d4ab`.
+- Contract Rev0.3.0: blob e6a0bf2f11ac32467db93595202566b9e96cc575.
+- Requirement register Rev0.1.0 DRAFT: blob 48ba9c818ce27ba001fef303e790782f726b39fe.
+- Roadmap at intake: blob e908783993bedc1ef781f1721a6b0d036ea9d4ab.
 
 ## Research verdicts
 

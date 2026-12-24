@@ -146,7 +146,7 @@ assert.equal(ownerDecisions[0].length, 12, "PH-00 owner decision register must c
 assert.ok(ownerDecisions.slice(1).every((row) => row.length === 12), "Owner decision rows must have consistent columns");
 const ownerDecisionIds = ownerDecisions.slice(1).map((row) => row[0]);
 assert.equal(new Set(ownerDecisionIds).size, 15, "Owner decision IDs must be unique");
-assert.ok(ownerDecisionIds.every((id) => /^ODR-PH00-\\d{3}$/.test(id)), "Owner decision IDs must use the ODR-PH00-NNN format");
+assert.ok(ownerDecisionIds.every((id) => /^ODR-PH00-\d{3}$/.test(id)), "Owner decision IDs must use the ODR-PH00-NNN format");
 assert.ok(ownerDecisions.slice(1).every((row) => row[9] === "PENDING_OWNER_DECISION" && row[10] === "NOT_RECORDED"), "Owner decisions must remain pending until an explicit owner disposition is recorded");
 assert.ok(ownerDecisions.slice(1).every((row) => row[1].length > 0 && row[2].length > 0 && row[4].length > 0), "Every owner decision must state its question, candidate default and evidence needed");
 

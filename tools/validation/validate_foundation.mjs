@@ -213,6 +213,14 @@ function splitIds(value, label, allowed) {
   return ids;
 }
 
+assert.throws(() => splitIds("NCVES-SYS-999", "mutation unknown requirement", acceptanceRequirementIds));
+assert.throws(() => splitIds("SN-999", "mutation unknown need", validNeedIds));
+assert.throws(() => splitIds("SN-001;SN-001", "mutation duplicate need", validNeedIds));
+assert.throws(() => splitIds("SN-001;;SN-002", "mutation empty reference", validNeedIds));
+assert.throws(() => splitIds("PH-99", "mutation unknown phase", validPhaseIds));
+assert.throws(() => splitIds("RM-NCVES-PH-00-WI-999", "mutation unknown work item", validWorkItemIds));
+assert.throws(() => splitIds("NCVES-GATE-99", "mutation unknown gate", validGateIds));
+
 const traceById = new Map(traceability.slice(1).map((row) => [row[0], row]));
 for (const row of register.slice(1)) {
   const trace = traceById.get(row[0]);

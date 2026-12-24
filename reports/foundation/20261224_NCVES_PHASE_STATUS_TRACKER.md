@@ -179,6 +179,20 @@ PH-00 remains IN PROGRESS; NCVES-GATE-00 remains OPEN / NOT ACCEPTED. The 55 acc
 
 ## 9. NCVES-AUDIT-028 response — 2026-12-24
 
+Additional draft artifacts are linked in the repository README and are all non-normative.
+
+## 9.1 Additional engineering artifacts
+
+- [Pinned Roadmap Rev1.2.0 Identifier Catalog](specifications/traceability/NCVES_ROADMAP_REFERENCE_CATALOG_Rev1.2.0_DRAFT.csv)
+- [Requirement Origin and SYS-288 Completion Worksheet](specifications/requirements/NCVES_REQUIREMENT_ORIGIN_AND_SYS288_COMPLETION_WORKSHEET_Rev0.1.0_DRAFT.csv)
+- [Requirement Origin and SYS-288 Method](specifications/verification/NCVES_REQUIREMENT_ORIGIN_AND_SYS288_COMPLETION_METHOD_Rev0.1.0_DRAFT.md)
+- [Threat and Data-Flow Assessment Worksheet](specifications/security/NCVES_THREAT_AND_DATA_FLOW_ASSESSMENT_WORKSHEET_Rev0.1.0_DRAFT.csv)
+- [PH-00 Acceptance Readiness Matrix](specifications/verification/NCVES_PH00_ACCEPTANCE_READINESS_MATRIX_Rev0.1.0_DRAFT.csv)
+- [Oracle Registry Schema](specifications/verification/NCVES_ORACLE_REGISTRY_SCHEMA_Rev0.1.0_DRAFT.csv)
+- [Owner Decision Reconciliation Proposal](specifications/governance/NCVES_PH00_OWNER_DECISION_RECONCILIATION_PROPOSAL_Rev0.1.0_DRAFT.md)
+
+## 9.2 Exact audit baseline
+
 Independent audit NCVES-AUDIT-028 was published in Documents. Verdict: AUDIT FAILED; PH-00 NOT ACCEPTABLE; NCVES-GATE-00 OPEN / NOT ACCEPTED. The report identifies nine findings (F-001 through F-009). No finding is considered closed by publication or by this engineering response.
 
 ### 9.1 Exact audit baseline
@@ -201,4 +215,14 @@ The tracker label is corrected to the exact pinned Roadmap Rev1.2.0 meaning: **O
 
 ### 9.4 Audit disposition
 
-All nine findings remain OPEN pending exact-SHA independent retest. NCVES-GATE-00 remains OPEN / NOT ACCEPTED. PH-00 remains IN_PROGRESS. No Owner acceptance is recorded.
+Engineering has prepared the following non-normative responses on the remediation branch:
+- F-001: validator assertions now check the pinned Roadmap Rev1.2.0 catalog (15 phases, 94 work items, 11 gates), requirement/register/traceability declaration equality, valid need/phase/WI/gate references, exact 21-case PH-00 inventory, all 38 PH-00 candidate requirements, and the 12-row preliminary mapping review. Adversarial reference mutations are included as validator self-checks. Status: IMPLEMENTED IN DRAFT / NOT EXECUTED / AUDITOR RETEST REQUIRED.
+- F-002: permissive CSV parsing replaced with a strict field-state parser; positive and negative parser self-checks added. A separate local Node.js reproduction of the parser cases passed 4 valid and 5 malformed cases. This is not a run of the repository validator or CI. Status: IMPLEMENTED IN DRAFT / FULL VALIDATOR NOT EXECUTED / AUDITOR RETEST REQUIRED.
+- F-003/F-004: created a 310-row requirement-origin and SYS-288 completion worksheet. All origin classifications remain UNASSESSED; source evidence, owners, priority, risk, applicability, acceptance, validation and change-history values remain unresolved. Candidate stakeholder links remain candidate-only.
+- F-005: created a 15-row threat/data-flow assessment worksheet. Actors, entry points, preconditions, impact, likelihood, severity, owners and residual-risk values remain unassessed. Real-source intake and non-public provider transmission remain disabled.
+- F-006: created a 33-case PH-00 readiness matrix covering 21 acceptance definitions and 12 charter review cases. Every case remains NOT_READY / NOT_EXECUTED.
+- F-007: created an Oracle registry schema and instantiation plan. The registry intentionally has zero instances; independence remains NOT ESTABLISHED.
+- F-008: created a proposal to reconcile Charter §15 and split the compound ODR-011 question. No decision ID is allocated for the missing methodology-applicability decision; proposed split IDs are placeholders only. The controlled 15-row register is unchanged.
+- F-009: corrected the tracker label to the pinned Roadmap Rev1.2.0 meaning, “Oracle and evaluation readiness”. Independent review is tracked separately. Gate-08 remains NOT STARTED.
+
+These are engineering work products, not Auditor closure. All nine findings remain OPEN pending exact-SHA independent retest. NCVES-GATE-00 remains OPEN / NOT ACCEPTED. PH-00 remains IN_PROGRESS. No Owner acceptance is recorded.

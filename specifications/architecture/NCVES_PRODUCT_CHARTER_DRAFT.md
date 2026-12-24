@@ -14,6 +14,8 @@
 
 ## 1. Purpose and authority
 
+**Product identity / clean-start directive (Owner, 2026-12-24):** NCVES Universal Research Platform is a new standalone product. Its engineering starts at PH-00 / NCVES-GATE-00. The historical NAGAPLAS Level 4 250-case register is not the starting backlog, product requirements baseline, architecture, acceptance suite, or progress denominator for this new product. Historical artifacts remain separately preserved; any later reuse is a distinct, explicit, owner-authorized historical migration activity. This clean-start decision does not authorize deletion or alteration of those historical records.
+
 This document establishes the initial product charter candidate for the NCVES Universal Research Platform. It is the first bounded foundation work product. It is not an approved product specification, implementation contract, production authorization, or evidence that a roadmap gate has passed.
 
 The owner explicitly authorized engineering to begin NCVES development in an isolated feature branch. That authorization permits this scoped foundation work and its necessary reviewable Git operations. It does not convert draft source documents into approved normative baselines. It does not authorize changes to protected branches, protected NAGAPLAS/NCVES records, Level 4 obligations, releases, deployments, repository settings, or production activation.
@@ -102,8 +104,8 @@ Parallel multi-subject execution is out of initial scope until isolation, status
 - real-source connectors or ingestion of confidential/customer material;
 - production database, hosting, deployment, or user interface selection;
 - a fixed executable-function count;
-- migration or modification of the legacy 250-case Level 4 register;
-- changes to NCGS, ICM-001, the Frozen Master Test Register, existing Level 4 evidence, or owner decisions;
+- using the historical NAGAPLAS Level 4 250-case register as the new product's starting backlog, requirements baseline, acceptance suite, or progress denominator;
+- modifying unrelated historical NAGAPLAS/NCGS records as part of the new NCVES product foundation;
 - claims of NASA, Microsoft, Apple, NIST, ISO/IEC, IEEE, or OpenAI endorsement or certification.
 
 ## 6. Primary user outcomes
@@ -272,7 +274,7 @@ The model passes this design exercise only if all three can be represented witho
 | AI interpretation appears authoritative | False research conclusions | Preserve source text separately; require evidence and review boundaries |
 | Oracle shares SUT failure modes | False-positive evaluation | Record dependency and common-mode analysis; fail closed when independence is unknown |
 | Status dashboard hides incomplete work | Misleading progress | Event-backed dimensions, explicit denominators, drill-down reconciliation |
-| Legacy Level 4 data is silently reused | Existing obligations become altered or obscured | Keep Level 4 separate; any crosswalk is append-only and requires owner approval |
+| Historical NAGAPLAS artifacts are mistaken for current NCVES product data | New product scope and evidence become contaminated by legacy assumptions | Start from PH-00; do not import historical Level 4 cases as baseline; any later historical reuse requires a separate owner-authorized migration record |
 | Over-engineering | Cost and maintenance burden | Modular monolith is a starting hypothesis; justify complexity with evidence |
 
 ## 15. Owner decisions required before foundation baseline acceptance
@@ -336,4 +338,4 @@ No edit to this draft retroactively changes the status of earlier evidence or de
 
 ---
 
-**Final status:** DRAFT / OWNER REVIEW REQUIRED. Normative effect NONE. Independent review NOT PERFORMED. Owner acceptance NOT RECORDED. No software engine, build, runtime test, security penetration test, or production deployment is claimed.
+**Final status:** DRAFT / OWNER REVIEW REQUIRED. Normative effect NONE. Independent review NOT PERFORMED. Owner acceptance NOT RECORDED. This is a new product foundation beginning at PH-00; historical NAGAPLAS Level 4 is not its starting point. No software engine, build, runtime test, security penetration test, or production deployment is claimed.

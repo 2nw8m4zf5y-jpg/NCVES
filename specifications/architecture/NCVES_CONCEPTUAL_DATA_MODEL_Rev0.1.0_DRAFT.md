@@ -117,6 +117,8 @@ Primary requirements: NCVES-SYS-026–034, 049–062, 063–071, 172–180, 181�
 Primary work items: PH-02-WI-001 through PH-02-WI-005.  
 Related gates: NCVES-GATE-02 and NCVES-GATE-03.
 
+**Explicit scope disposition for SYS-186/187:** These requirements are not primary requirements of the generic conceptual data model. SYS-186's default-deny treatment for untrusted extensions and SYS-187's method-pack competence/applicability limits are addressed by the Capability, Function Registry and Extension Model (§5). This model represents generic extension and method-pack records/relations where applicable; it does not claim ownership of extension trust policy or competence review. This is a draft scope boundary, not an Owner-approved traceability mapping.
+
 ## 10. Acceptance criteria
 
 - Entity responsibilities and authoritative ownership are explicit.

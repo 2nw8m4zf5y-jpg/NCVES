@@ -83,6 +83,25 @@ Rev0.3.0 mandate exists on two feature branches:
 
 The current candidate Contract Rev0.3.0 and Roadmap Rev1.2.0 are not published as an approved pair in main. The Contract is in an engineering feature branch; the Roadmap is in a separate Documents feature branch. Their status fields explicitly remain DRAFT / OWNER REVIEW REQUIRED / NORMATIVE EFFECT NONE.
 
+### 2.3. NGRE-100 batch provenance
+
+All ten batch reports were read from Documents main. The Execution Index records the following individual commit/blob identities:
+
+| Batch | Commit SHA | Git blob SHA |
+|---|---|---|
+| B01 | eab0e8e5844d58fcbad11ae5a1443c3499e103ad | 1bac8d11a1578b9bfe6c1b1a68e74ff27216cb32 |
+| B02 | d2d6f953bfc1e7a7ac7165572102c296cc040545 | 40cae453755c6f04d2f4336c5f09d9269fc66b0b |
+| B03 | 813de56a8964069ab2e9c61f4ee53f24004718ee | 6d6565e6a4edd0e1be7123f2b7e9e2f744f7a728 |
+| B04 | 5bd0e4094119179471f2a1d02071f3f87445dd38 | ced6102942571785a86bff655aac02bfccfcf912 |
+| B05 | 5787b0c1961e7cdf9991299ffe5056684215b7d9 | 3bb124be39645134f7b69f915121514466966bf5 |
+| B06 | 6a5f72f904469f3b1d5a0087b1abc3462281ecab | 053c54b99ccf61782ad2091bfaafec7469412a35 |
+| B07 | c9934c7e4c13e68cb8733047d5de458a4aeb2a12 | ac4d99fd0a84dc3af52a3bb1820f3cff8a9ffbd0 |
+| B08 | beb7aac12fbe3b9f294259db10b16435dbf11bc0 | 130b1778f9bd5d0487431ff3ea9ad5895b3f55ed |
+| B09 | 671b8a7ebcc58bda9917014febee2fc0a065f062 | f35263c700c72c9c23aa2b9bc49c0a065f7b2d46 |
+| B10 | 2bc571d8553ba4dd72d6297be6a7044a804c9a8f | d9c69909ec5311e514b69a03a84072ccd32cd461 |
+
+The index reports 90 screening records in B02–B10: 58 located public-source URLs, 2 external sector-analysis sources, 1 PARTIAL record and 32 SOURCE GAP / UNKNOWN records. B01 is a separate preliminary research pass.
+
 ## 3. F-001 — PH-00 baseline reconciliation
 
 **Disposition: OPEN / HIGH.**

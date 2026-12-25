@@ -1,0 +1,4857 @@
+{
+  "artifact_id": "NCVES-CONTRACT-ELEMENT-BATCH-REGISTER-001",
+  "revision": "0.1.0",
+  "status": "ENGINEERING_BATCH_PLAN / NOT_AUDITED",
+  "source": {
+    "repository": "2nw8m4zf5y-jpg/NCVES",
+    "ref": "engineering/ncves-id-universe-layered-20261225",
+    "commit_sha": "3d03671ab2eb806ce34ef7753167b12e6819cd3d",
+    "path": "specifications/NCVES_UNIVERSAL_SYSTEM_CONTRACT_Rev0.1.0.md",
+    "blob_sha": "120407d9cd749348f0de242bd045beba831f4d7b"
+  },
+  "ordering": "namespace_id ASC, native_id ASC, repository ASC, path ASC, source_line ASC; all entries currently share one native namespace and source",
+  "max_items_per_batch": 25,
+  "total_elements": 656,
+  "total_batches": 27,
+  "counts": {
+    "full_batches": 26,
+    "partial_final_batch": 6
+  },
+  "batches": [
+    {
+      "batch_id": "NCVES-CEL-B001",
+      "sequence": 1,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000001",
+      "last_element_id": "NCVES-CEL-000025",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000001",
+          "uits_id": "UITS-CONTRACT-00000001",
+          "element_type": "DOCUMENT_ROOT",
+          "source_line": 1,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000002",
+          "uits_id": "UITS-CONTRACT-00000002",
+          "element_type": "HEADING",
+          "source_line": 1,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000003",
+          "uits_id": "UITS-CONTRACT-00000003",
+          "element_type": "HEADING",
+          "source_line": 2,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000004",
+          "uits_id": "UITS-CONTRACT-00000004",
+          "element_type": "HEADING",
+          "source_line": 17,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000005",
+          "uits_id": "UITS-CONTRACT-00000005",
+          "element_type": "HEADING",
+          "source_line": 19,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000006",
+          "uits_id": "UITS-CONTRACT-00000006",
+          "element_type": "HEADING",
+          "source_line": 27,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000007",
+          "uits_id": "UITS-CONTRACT-00000007",
+          "element_type": "LIST_ITEM",
+          "source_line": 29,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000008",
+          "uits_id": "UITS-CONTRACT-00000008",
+          "element_type": "LIST_ITEM",
+          "source_line": 30,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000009",
+          "uits_id": "UITS-CONTRACT-00000009",
+          "element_type": "LIST_ITEM",
+          "source_line": 31,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000010",
+          "uits_id": "UITS-CONTRACT-00000010",
+          "element_type": "LIST_ITEM",
+          "source_line": 32,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000011",
+          "uits_id": "UITS-CONTRACT-00000011",
+          "element_type": "LIST_ITEM",
+          "source_line": 33,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000012",
+          "uits_id": "UITS-CONTRACT-00000012",
+          "element_type": "LIST_ITEM",
+          "source_line": 34,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000013",
+          "uits_id": "UITS-CONTRACT-00000013",
+          "element_type": "HEADING",
+          "source_line": 36,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000014",
+          "uits_id": "UITS-CONTRACT-00000014",
+          "element_type": "LIST_ITEM",
+          "source_line": 40,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000015",
+          "uits_id": "UITS-CONTRACT-00000015",
+          "element_type": "LIST_ITEM",
+          "source_line": 41,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000016",
+          "uits_id": "UITS-CONTRACT-00000016",
+          "element_type": "LIST_ITEM",
+          "source_line": 42,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000017",
+          "uits_id": "UITS-CONTRACT-00000017",
+          "element_type": "HEADING",
+          "source_line": 46,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000018",
+          "uits_id": "UITS-CONTRACT-00000018",
+          "element_type": "LIST_ITEM",
+          "source_line": 51,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000019",
+          "uits_id": "UITS-CONTRACT-00000019",
+          "element_type": "LIST_ITEM",
+          "source_line": 52,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000020",
+          "uits_id": "UITS-CONTRACT-00000020",
+          "element_type": "LIST_ITEM",
+          "source_line": 53,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000021",
+          "uits_id": "UITS-CONTRACT-00000021",
+          "element_type": "LIST_ITEM",
+          "source_line": 54,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000022",
+          "uits_id": "UITS-CONTRACT-00000022",
+          "element_type": "LIST_ITEM",
+          "source_line": 55,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000023",
+          "uits_id": "UITS-CONTRACT-00000023",
+          "element_type": "LIST_ITEM",
+          "source_line": 56,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000024",
+          "uits_id": "UITS-CONTRACT-00000024",
+          "element_type": "LIST_ITEM",
+          "source_line": 57,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000025",
+          "uits_id": "UITS-CONTRACT-00000025",
+          "element_type": "LIST_ITEM",
+          "source_line": 58,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B002",
+      "sequence": 2,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000026",
+      "last_element_id": "NCVES-CEL-000050",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000026",
+          "uits_id": "UITS-CONTRACT-00000026",
+          "element_type": "LIST_ITEM",
+          "source_line": 59,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000027",
+          "uits_id": "UITS-CONTRACT-00000027",
+          "element_type": "HEADING",
+          "source_line": 63,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000028",
+          "uits_id": "UITS-CONTRACT-00000028",
+          "element_type": "LIST_ITEM",
+          "source_line": 68,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000029",
+          "uits_id": "UITS-CONTRACT-00000029",
+          "element_type": "LIST_ITEM",
+          "source_line": 69,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000030",
+          "uits_id": "UITS-CONTRACT-00000030",
+          "element_type": "LIST_ITEM",
+          "source_line": 70,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000031",
+          "uits_id": "UITS-CONTRACT-00000031",
+          "element_type": "LIST_ITEM",
+          "source_line": 71,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000032",
+          "uits_id": "UITS-CONTRACT-00000032",
+          "element_type": "LIST_ITEM",
+          "source_line": 72,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000033",
+          "uits_id": "UITS-CONTRACT-00000033",
+          "element_type": "LIST_ITEM",
+          "source_line": 73,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000034",
+          "uits_id": "UITS-CONTRACT-00000034",
+          "element_type": "HEADING",
+          "source_line": 77,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000035",
+          "uits_id": "UITS-CONTRACT-00000035",
+          "element_type": "HEADING",
+          "source_line": 85,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000036",
+          "uits_id": "UITS-CONTRACT-00000036",
+          "element_type": "HEADING",
+          "source_line": 87,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000037",
+          "uits_id": "UITS-CONTRACT-00000037",
+          "element_type": "HEADING",
+          "source_line": 91,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000038",
+          "uits_id": "UITS-CONTRACT-00000038",
+          "element_type": "HEADING",
+          "source_line": 95,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000039",
+          "uits_id": "UITS-CONTRACT-00000039",
+          "element_type": "LIST_ITEM",
+          "source_line": 98,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000040",
+          "uits_id": "UITS-CONTRACT-00000040",
+          "element_type": "LIST_ITEM",
+          "source_line": 99,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000041",
+          "uits_id": "UITS-CONTRACT-00000041",
+          "element_type": "LIST_ITEM",
+          "source_line": 100,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000042",
+          "uits_id": "UITS-CONTRACT-00000042",
+          "element_type": "LIST_ITEM",
+          "source_line": 101,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000043",
+          "uits_id": "UITS-CONTRACT-00000043",
+          "element_type": "LIST_ITEM",
+          "source_line": 102,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000044",
+          "uits_id": "UITS-CONTRACT-00000044",
+          "element_type": "LIST_ITEM",
+          "source_line": 103,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000045",
+          "uits_id": "UITS-CONTRACT-00000045",
+          "element_type": "LIST_ITEM",
+          "source_line": 104,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000046",
+          "uits_id": "UITS-CONTRACT-00000046",
+          "element_type": "LIST_ITEM",
+          "source_line": 105,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000047",
+          "uits_id": "UITS-CONTRACT-00000047",
+          "element_type": "LIST_ITEM",
+          "source_line": 106,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000048",
+          "uits_id": "UITS-CONTRACT-00000048",
+          "element_type": "LIST_ITEM",
+          "source_line": 107,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000049",
+          "uits_id": "UITS-CONTRACT-00000049",
+          "element_type": "LIST_ITEM",
+          "source_line": 108,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000050",
+          "uits_id": "UITS-CONTRACT-00000050",
+          "element_type": "HEADING",
+          "source_line": 110,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B003",
+      "sequence": 3,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000051",
+      "last_element_id": "NCVES-CEL-000075",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000051",
+          "uits_id": "UITS-CONTRACT-00000051",
+          "element_type": "LIST_ITEM",
+          "source_line": 113,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000052",
+          "uits_id": "UITS-CONTRACT-00000052",
+          "element_type": "LIST_ITEM",
+          "source_line": 114,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000053",
+          "uits_id": "UITS-CONTRACT-00000053",
+          "element_type": "LIST_ITEM",
+          "source_line": 115,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000054",
+          "uits_id": "UITS-CONTRACT-00000054",
+          "element_type": "LIST_ITEM",
+          "source_line": 116,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000055",
+          "uits_id": "UITS-CONTRACT-00000055",
+          "element_type": "LIST_ITEM",
+          "source_line": 117,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000056",
+          "uits_id": "UITS-CONTRACT-00000056",
+          "element_type": "LIST_ITEM",
+          "source_line": 118,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000057",
+          "uits_id": "UITS-CONTRACT-00000057",
+          "element_type": "LIST_ITEM",
+          "source_line": 119,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000058",
+          "uits_id": "UITS-CONTRACT-00000058",
+          "element_type": "LIST_ITEM",
+          "source_line": 120,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000059",
+          "uits_id": "UITS-CONTRACT-00000059",
+          "element_type": "LIST_ITEM",
+          "source_line": 121,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000060",
+          "uits_id": "UITS-CONTRACT-00000060",
+          "element_type": "LIST_ITEM",
+          "source_line": 122,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000061",
+          "uits_id": "UITS-CONTRACT-00000061",
+          "element_type": "LIST_ITEM",
+          "source_line": 123,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000062",
+          "uits_id": "UITS-CONTRACT-00000062",
+          "element_type": "LIST_ITEM",
+          "source_line": 124,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000063",
+          "uits_id": "UITS-CONTRACT-00000063",
+          "element_type": "HEADING",
+          "source_line": 128,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000064",
+          "uits_id": "UITS-CONTRACT-00000064",
+          "element_type": "LIST_ITEM",
+          "source_line": 131,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000065",
+          "uits_id": "UITS-CONTRACT-00000065",
+          "element_type": "LIST_ITEM",
+          "source_line": 132,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000066",
+          "uits_id": "UITS-CONTRACT-00000066",
+          "element_type": "LIST_ITEM",
+          "source_line": 133,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000067",
+          "uits_id": "UITS-CONTRACT-00000067",
+          "element_type": "LIST_ITEM",
+          "source_line": 134,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000068",
+          "uits_id": "UITS-CONTRACT-00000068",
+          "element_type": "LIST_ITEM",
+          "source_line": 135,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000069",
+          "uits_id": "UITS-CONTRACT-00000069",
+          "element_type": "LIST_ITEM",
+          "source_line": 136,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000070",
+          "uits_id": "UITS-CONTRACT-00000070",
+          "element_type": "LIST_ITEM",
+          "source_line": 137,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000071",
+          "uits_id": "UITS-CONTRACT-00000071",
+          "element_type": "LIST_ITEM",
+          "source_line": 138,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000072",
+          "uits_id": "UITS-CONTRACT-00000072",
+          "element_type": "LIST_ITEM",
+          "source_line": 139,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000073",
+          "uits_id": "UITS-CONTRACT-00000073",
+          "element_type": "HEADING",
+          "source_line": 143,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000074",
+          "uits_id": "UITS-CONTRACT-00000074",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 145,
+          "native_requirement_id": "NCVES-SYS-001"
+        },
+        {
+          "element_id": "NCVES-CEL-000075",
+          "uits_id": "UITS-CONTRACT-00000075",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 150,
+          "native_requirement_id": "NCVES-SYS-002"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B004",
+      "sequence": 4,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000076",
+      "last_element_id": "NCVES-CEL-000100",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000076",
+          "uits_id": "UITS-CONTRACT-00000076",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 153,
+          "native_requirement_id": "NCVES-SYS-003"
+        },
+        {
+          "element_id": "NCVES-CEL-000077",
+          "uits_id": "UITS-CONTRACT-00000077",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 156,
+          "native_requirement_id": "NCVES-SYS-004"
+        },
+        {
+          "element_id": "NCVES-CEL-000078",
+          "uits_id": "UITS-CONTRACT-00000078",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 159,
+          "native_requirement_id": "NCVES-SYS-005"
+        },
+        {
+          "element_id": "NCVES-CEL-000079",
+          "uits_id": "UITS-CONTRACT-00000079",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 162,
+          "native_requirement_id": "NCVES-SYS-006"
+        },
+        {
+          "element_id": "NCVES-CEL-000080",
+          "uits_id": "UITS-CONTRACT-00000080",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 165,
+          "native_requirement_id": "NCVES-SYS-007"
+        },
+        {
+          "element_id": "NCVES-CEL-000081",
+          "uits_id": "UITS-CONTRACT-00000081",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 168,
+          "native_requirement_id": "NCVES-SYS-008"
+        },
+        {
+          "element_id": "NCVES-CEL-000082",
+          "uits_id": "UITS-CONTRACT-00000082",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 171,
+          "native_requirement_id": "NCVES-SYS-009"
+        },
+        {
+          "element_id": "NCVES-CEL-000083",
+          "uits_id": "UITS-CONTRACT-00000083",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 174,
+          "native_requirement_id": "NCVES-SYS-010"
+        },
+        {
+          "element_id": "NCVES-CEL-000084",
+          "uits_id": "UITS-CONTRACT-00000084",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 177,
+          "native_requirement_id": "NCVES-SYS-011"
+        },
+        {
+          "element_id": "NCVES-CEL-000085",
+          "uits_id": "UITS-CONTRACT-00000085",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 180,
+          "native_requirement_id": "NCVES-SYS-012"
+        },
+        {
+          "element_id": "NCVES-CEL-000086",
+          "uits_id": "UITS-CONTRACT-00000086",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 183,
+          "native_requirement_id": "NCVES-SYS-013"
+        },
+        {
+          "element_id": "NCVES-CEL-000087",
+          "uits_id": "UITS-CONTRACT-00000087",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 186,
+          "native_requirement_id": "NCVES-SYS-014"
+        },
+        {
+          "element_id": "NCVES-CEL-000088",
+          "uits_id": "UITS-CONTRACT-00000088",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 189,
+          "native_requirement_id": "NCVES-SYS-015"
+        },
+        {
+          "element_id": "NCVES-CEL-000089",
+          "uits_id": "UITS-CONTRACT-00000089",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 192,
+          "native_requirement_id": "NCVES-SYS-016"
+        },
+        {
+          "element_id": "NCVES-CEL-000090",
+          "uits_id": "UITS-CONTRACT-00000090",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 195,
+          "native_requirement_id": "NCVES-SYS-017"
+        },
+        {
+          "element_id": "NCVES-CEL-000091",
+          "uits_id": "UITS-CONTRACT-00000091",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 198,
+          "native_requirement_id": "NCVES-SYS-018"
+        },
+        {
+          "element_id": "NCVES-CEL-000092",
+          "uits_id": "UITS-CONTRACT-00000092",
+          "element_type": "HEADING",
+          "source_line": 203,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000093",
+          "uits_id": "UITS-CONTRACT-00000093",
+          "element_type": "HEADING",
+          "source_line": 205,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000094",
+          "uits_id": "UITS-CONTRACT-00000094",
+          "element_type": "LIST_ITEM",
+          "source_line": 208,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000095",
+          "uits_id": "UITS-CONTRACT-00000095",
+          "element_type": "LIST_ITEM",
+          "source_line": 209,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000096",
+          "uits_id": "UITS-CONTRACT-00000096",
+          "element_type": "LIST_ITEM",
+          "source_line": 210,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000097",
+          "uits_id": "UITS-CONTRACT-00000097",
+          "element_type": "LIST_ITEM",
+          "source_line": 211,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000098",
+          "uits_id": "UITS-CONTRACT-00000098",
+          "element_type": "LIST_ITEM",
+          "source_line": 212,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000099",
+          "uits_id": "UITS-CONTRACT-00000099",
+          "element_type": "LIST_ITEM",
+          "source_line": 213,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000100",
+          "uits_id": "UITS-CONTRACT-00000100",
+          "element_type": "LIST_ITEM",
+          "source_line": 214,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B005",
+      "sequence": 5,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000101",
+      "last_element_id": "NCVES-CEL-000125",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000101",
+          "uits_id": "UITS-CONTRACT-00000101",
+          "element_type": "LIST_ITEM",
+          "source_line": 215,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000102",
+          "uits_id": "UITS-CONTRACT-00000102",
+          "element_type": "HEADING",
+          "source_line": 227,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000103",
+          "uits_id": "UITS-CONTRACT-00000103",
+          "element_type": "LIST_ITEM",
+          "source_line": 230,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000104",
+          "uits_id": "UITS-CONTRACT-00000104",
+          "element_type": "LIST_ITEM",
+          "source_line": 231,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000105",
+          "uits_id": "UITS-CONTRACT-00000105",
+          "element_type": "LIST_ITEM",
+          "source_line": 232,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000106",
+          "uits_id": "UITS-CONTRACT-00000106",
+          "element_type": "LIST_ITEM",
+          "source_line": 233,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000107",
+          "uits_id": "UITS-CONTRACT-00000107",
+          "element_type": "LIST_ITEM",
+          "source_line": 234,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000108",
+          "uits_id": "UITS-CONTRACT-00000108",
+          "element_type": "LIST_ITEM",
+          "source_line": 235,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000109",
+          "uits_id": "UITS-CONTRACT-00000109",
+          "element_type": "LIST_ITEM",
+          "source_line": 236,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000110",
+          "uits_id": "UITS-CONTRACT-00000110",
+          "element_type": "LIST_ITEM",
+          "source_line": 237,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000111",
+          "uits_id": "UITS-CONTRACT-00000111",
+          "element_type": "LIST_ITEM",
+          "source_line": 238,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000112",
+          "uits_id": "UITS-CONTRACT-00000112",
+          "element_type": "HEADING",
+          "source_line": 244,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000113",
+          "uits_id": "UITS-CONTRACT-00000113",
+          "element_type": "HEADING",
+          "source_line": 256,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000114",
+          "uits_id": "UITS-CONTRACT-00000114",
+          "element_type": "LIST_ITEM",
+          "source_line": 259,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000115",
+          "uits_id": "UITS-CONTRACT-00000115",
+          "element_type": "LIST_ITEM",
+          "source_line": 260,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000116",
+          "uits_id": "UITS-CONTRACT-00000116",
+          "element_type": "LIST_ITEM",
+          "source_line": 261,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000117",
+          "uits_id": "UITS-CONTRACT-00000117",
+          "element_type": "LIST_ITEM",
+          "source_line": 262,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000118",
+          "uits_id": "UITS-CONTRACT-00000118",
+          "element_type": "LIST_ITEM",
+          "source_line": 263,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000119",
+          "uits_id": "UITS-CONTRACT-00000119",
+          "element_type": "LIST_ITEM",
+          "source_line": 264,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000120",
+          "uits_id": "UITS-CONTRACT-00000120",
+          "element_type": "LIST_ITEM",
+          "source_line": 265,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000121",
+          "uits_id": "UITS-CONTRACT-00000121",
+          "element_type": "LIST_ITEM",
+          "source_line": 266,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000122",
+          "uits_id": "UITS-CONTRACT-00000122",
+          "element_type": "LIST_ITEM",
+          "source_line": 267,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000123",
+          "uits_id": "UITS-CONTRACT-00000123",
+          "element_type": "LIST_ITEM",
+          "source_line": 268,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000124",
+          "uits_id": "UITS-CONTRACT-00000124",
+          "element_type": "HEADING",
+          "source_line": 274,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000125",
+          "uits_id": "UITS-CONTRACT-00000125",
+          "element_type": "HEADING",
+          "source_line": 291,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B006",
+      "sequence": 6,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000126",
+      "last_element_id": "NCVES-CEL-000150",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000126",
+          "uits_id": "UITS-CONTRACT-00000126",
+          "element_type": "LIST_ITEM",
+          "source_line": 294,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000127",
+          "uits_id": "UITS-CONTRACT-00000127",
+          "element_type": "LIST_ITEM",
+          "source_line": 295,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000128",
+          "uits_id": "UITS-CONTRACT-00000128",
+          "element_type": "LIST_ITEM",
+          "source_line": 296,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000129",
+          "uits_id": "UITS-CONTRACT-00000129",
+          "element_type": "LIST_ITEM",
+          "source_line": 297,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000130",
+          "uits_id": "UITS-CONTRACT-00000130",
+          "element_type": "LIST_ITEM",
+          "source_line": 298,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000131",
+          "uits_id": "UITS-CONTRACT-00000131",
+          "element_type": "LIST_ITEM",
+          "source_line": 299,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000132",
+          "uits_id": "UITS-CONTRACT-00000132",
+          "element_type": "LIST_ITEM",
+          "source_line": 300,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000133",
+          "uits_id": "UITS-CONTRACT-00000133",
+          "element_type": "HEADING",
+          "source_line": 306,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000134",
+          "uits_id": "UITS-CONTRACT-00000134",
+          "element_type": "HEADING",
+          "source_line": 308,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000135",
+          "uits_id": "UITS-CONTRACT-00000135",
+          "element_type": "HEADING",
+          "source_line": 322,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000136",
+          "uits_id": "UITS-CONTRACT-00000136",
+          "element_type": "HEADING",
+          "source_line": 333,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000137",
+          "uits_id": "UITS-CONTRACT-00000137",
+          "element_type": "HEADING",
+          "source_line": 335,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000138",
+          "uits_id": "UITS-CONTRACT-00000138",
+          "element_type": "LIST_ITEM",
+          "source_line": 340,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000139",
+          "uits_id": "UITS-CONTRACT-00000139",
+          "element_type": "LIST_ITEM",
+          "source_line": 341,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000140",
+          "uits_id": "UITS-CONTRACT-00000140",
+          "element_type": "LIST_ITEM",
+          "source_line": 342,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000141",
+          "uits_id": "UITS-CONTRACT-00000141",
+          "element_type": "LIST_ITEM",
+          "source_line": 343,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000142",
+          "uits_id": "UITS-CONTRACT-00000142",
+          "element_type": "LIST_ITEM",
+          "source_line": 344,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000143",
+          "uits_id": "UITS-CONTRACT-00000143",
+          "element_type": "LIST_ITEM",
+          "source_line": 345,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000144",
+          "uits_id": "UITS-CONTRACT-00000144",
+          "element_type": "LIST_ITEM",
+          "source_line": 346,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000145",
+          "uits_id": "UITS-CONTRACT-00000145",
+          "element_type": "LIST_ITEM",
+          "source_line": 347,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000146",
+          "uits_id": "UITS-CONTRACT-00000146",
+          "element_type": "LIST_ITEM",
+          "source_line": 348,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000147",
+          "uits_id": "UITS-CONTRACT-00000147",
+          "element_type": "LIST_ITEM",
+          "source_line": 349,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000148",
+          "uits_id": "UITS-CONTRACT-00000148",
+          "element_type": "LIST_ITEM",
+          "source_line": 350,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000149",
+          "uits_id": "UITS-CONTRACT-00000149",
+          "element_type": "LIST_ITEM",
+          "source_line": 351,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000150",
+          "uits_id": "UITS-CONTRACT-00000150",
+          "element_type": "LIST_ITEM",
+          "source_line": 352,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B007",
+      "sequence": 7,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000151",
+      "last_element_id": "NCVES-CEL-000175",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000151",
+          "uits_id": "UITS-CONTRACT-00000151",
+          "element_type": "LIST_ITEM",
+          "source_line": 353,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000152",
+          "uits_id": "UITS-CONTRACT-00000152",
+          "element_type": "LIST_ITEM",
+          "source_line": 354,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000153",
+          "uits_id": "UITS-CONTRACT-00000153",
+          "element_type": "LIST_ITEM",
+          "source_line": 355,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000154",
+          "uits_id": "UITS-CONTRACT-00000154",
+          "element_type": "LIST_ITEM",
+          "source_line": 356,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000155",
+          "uits_id": "UITS-CONTRACT-00000155",
+          "element_type": "LIST_ITEM",
+          "source_line": 357,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000156",
+          "uits_id": "UITS-CONTRACT-00000156",
+          "element_type": "LIST_ITEM",
+          "source_line": 358,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000157",
+          "uits_id": "UITS-CONTRACT-00000157",
+          "element_type": "LIST_ITEM",
+          "source_line": 359,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000158",
+          "uits_id": "UITS-CONTRACT-00000158",
+          "element_type": "LIST_ITEM",
+          "source_line": 360,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000159",
+          "uits_id": "UITS-CONTRACT-00000159",
+          "element_type": "LIST_ITEM",
+          "source_line": 361,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000160",
+          "uits_id": "UITS-CONTRACT-00000160",
+          "element_type": "HEADING",
+          "source_line": 377,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000161",
+          "uits_id": "UITS-CONTRACT-00000161",
+          "element_type": "LIST_ITEM",
+          "source_line": 381,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000162",
+          "uits_id": "UITS-CONTRACT-00000162",
+          "element_type": "LIST_ITEM",
+          "source_line": 382,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000163",
+          "uits_id": "UITS-CONTRACT-00000163",
+          "element_type": "LIST_ITEM",
+          "source_line": 383,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000164",
+          "uits_id": "UITS-CONTRACT-00000164",
+          "element_type": "LIST_ITEM",
+          "source_line": 384,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000165",
+          "uits_id": "UITS-CONTRACT-00000165",
+          "element_type": "LIST_ITEM",
+          "source_line": 385,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000166",
+          "uits_id": "UITS-CONTRACT-00000166",
+          "element_type": "LIST_ITEM",
+          "source_line": 386,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000167",
+          "uits_id": "UITS-CONTRACT-00000167",
+          "element_type": "LIST_ITEM",
+          "source_line": 387,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000168",
+          "uits_id": "UITS-CONTRACT-00000168",
+          "element_type": "LIST_ITEM",
+          "source_line": 388,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000169",
+          "uits_id": "UITS-CONTRACT-00000169",
+          "element_type": "LIST_ITEM",
+          "source_line": 389,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000170",
+          "uits_id": "UITS-CONTRACT-00000170",
+          "element_type": "LIST_ITEM",
+          "source_line": 390,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000171",
+          "uits_id": "UITS-CONTRACT-00000171",
+          "element_type": "LIST_ITEM",
+          "source_line": 391,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000172",
+          "uits_id": "UITS-CONTRACT-00000172",
+          "element_type": "LIST_ITEM",
+          "source_line": 392,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000173",
+          "uits_id": "UITS-CONTRACT-00000173",
+          "element_type": "LIST_ITEM",
+          "source_line": 393,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000174",
+          "uits_id": "UITS-CONTRACT-00000174",
+          "element_type": "LIST_ITEM",
+          "source_line": 394,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000175",
+          "uits_id": "UITS-CONTRACT-00000175",
+          "element_type": "HEADING",
+          "source_line": 407,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B008",
+      "sequence": 8,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000176",
+      "last_element_id": "NCVES-CEL-000200",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000176",
+          "uits_id": "UITS-CONTRACT-00000176",
+          "element_type": "HEADING",
+          "source_line": 413,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000177",
+          "uits_id": "UITS-CONTRACT-00000177",
+          "element_type": "HEADING",
+          "source_line": 415,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000178",
+          "uits_id": "UITS-CONTRACT-00000178",
+          "element_type": "HEADING",
+          "source_line": 432,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000179",
+          "uits_id": "UITS-CONTRACT-00000179",
+          "element_type": "HEADING",
+          "source_line": 444,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000180",
+          "uits_id": "UITS-CONTRACT-00000180",
+          "element_type": "HEADING",
+          "source_line": 446,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000181",
+          "uits_id": "UITS-CONTRACT-00000181",
+          "element_type": "HEADING",
+          "source_line": 456,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000182",
+          "uits_id": "UITS-CONTRACT-00000182",
+          "element_type": "HEADING",
+          "source_line": 470,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000183",
+          "uits_id": "UITS-CONTRACT-00000183",
+          "element_type": "HEADING",
+          "source_line": 481,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000184",
+          "uits_id": "UITS-CONTRACT-00000184",
+          "element_type": "HEADING",
+          "source_line": 483,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000185",
+          "uits_id": "UITS-CONTRACT-00000185",
+          "element_type": "LIST_ITEM",
+          "source_line": 486,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000186",
+          "uits_id": "UITS-CONTRACT-00000186",
+          "element_type": "LIST_ITEM",
+          "source_line": 487,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000187",
+          "uits_id": "UITS-CONTRACT-00000187",
+          "element_type": "LIST_ITEM",
+          "source_line": 488,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000188",
+          "uits_id": "UITS-CONTRACT-00000188",
+          "element_type": "LIST_ITEM",
+          "source_line": 489,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000189",
+          "uits_id": "UITS-CONTRACT-00000189",
+          "element_type": "LIST_ITEM",
+          "source_line": 490,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000190",
+          "uits_id": "UITS-CONTRACT-00000190",
+          "element_type": "LIST_ITEM",
+          "source_line": 491,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000191",
+          "uits_id": "UITS-CONTRACT-00000191",
+          "element_type": "LIST_ITEM",
+          "source_line": 492,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000192",
+          "uits_id": "UITS-CONTRACT-00000192",
+          "element_type": "LIST_ITEM",
+          "source_line": 493,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000193",
+          "uits_id": "UITS-CONTRACT-00000193",
+          "element_type": "LIST_ITEM",
+          "source_line": 494,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000194",
+          "uits_id": "UITS-CONTRACT-00000194",
+          "element_type": "LIST_ITEM",
+          "source_line": 495,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000195",
+          "uits_id": "UITS-CONTRACT-00000195",
+          "element_type": "HEADING",
+          "source_line": 511,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000196",
+          "uits_id": "UITS-CONTRACT-00000196",
+          "element_type": "HEADING",
+          "source_line": 522,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000197",
+          "uits_id": "UITS-CONTRACT-00000197",
+          "element_type": "HEADING",
+          "source_line": 524,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000198",
+          "uits_id": "UITS-CONTRACT-00000198",
+          "element_type": "LIST_ITEM",
+          "source_line": 527,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000199",
+          "uits_id": "UITS-CONTRACT-00000199",
+          "element_type": "LIST_ITEM",
+          "source_line": 528,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000200",
+          "uits_id": "UITS-CONTRACT-00000200",
+          "element_type": "LIST_ITEM",
+          "source_line": 529,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B009",
+      "sequence": 9,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000201",
+      "last_element_id": "NCVES-CEL-000225",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000201",
+          "uits_id": "UITS-CONTRACT-00000201",
+          "element_type": "LIST_ITEM",
+          "source_line": 530,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000202",
+          "uits_id": "UITS-CONTRACT-00000202",
+          "element_type": "LIST_ITEM",
+          "source_line": 531,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000203",
+          "uits_id": "UITS-CONTRACT-00000203",
+          "element_type": "LIST_ITEM",
+          "source_line": 532,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000204",
+          "uits_id": "UITS-CONTRACT-00000204",
+          "element_type": "LIST_ITEM",
+          "source_line": 533,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000205",
+          "uits_id": "UITS-CONTRACT-00000205",
+          "element_type": "LIST_ITEM",
+          "source_line": 534,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000206",
+          "uits_id": "UITS-CONTRACT-00000206",
+          "element_type": "LIST_ITEM",
+          "source_line": 535,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000207",
+          "uits_id": "UITS-CONTRACT-00000207",
+          "element_type": "LIST_ITEM",
+          "source_line": 536,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000208",
+          "uits_id": "UITS-CONTRACT-00000208",
+          "element_type": "LIST_ITEM",
+          "source_line": 537,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000209",
+          "uits_id": "UITS-CONTRACT-00000209",
+          "element_type": "LIST_ITEM",
+          "source_line": 538,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000210",
+          "uits_id": "UITS-CONTRACT-00000210",
+          "element_type": "LIST_ITEM",
+          "source_line": 539,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000211",
+          "uits_id": "UITS-CONTRACT-00000211",
+          "element_type": "HEADING",
+          "source_line": 553,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000212",
+          "uits_id": "UITS-CONTRACT-00000212",
+          "element_type": "HEADING",
+          "source_line": 559,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000213",
+          "uits_id": "UITS-CONTRACT-00000213",
+          "element_type": "HEADING",
+          "source_line": 561,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000214",
+          "uits_id": "UITS-CONTRACT-00000214",
+          "element_type": "HEADING",
+          "source_line": 569,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000215",
+          "uits_id": "UITS-CONTRACT-00000215",
+          "element_type": "HEADING",
+          "source_line": 582,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000216",
+          "uits_id": "UITS-CONTRACT-00000216",
+          "element_type": "HEADING",
+          "source_line": 598,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000217",
+          "uits_id": "UITS-CONTRACT-00000217",
+          "element_type": "HEADING",
+          "source_line": 600,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000218",
+          "uits_id": "UITS-CONTRACT-00000218",
+          "element_type": "LIST_ITEM",
+          "source_line": 603,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000219",
+          "uits_id": "UITS-CONTRACT-00000219",
+          "element_type": "LIST_ITEM",
+          "source_line": 604,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000220",
+          "uits_id": "UITS-CONTRACT-00000220",
+          "element_type": "LIST_ITEM",
+          "source_line": 605,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000221",
+          "uits_id": "UITS-CONTRACT-00000221",
+          "element_type": "LIST_ITEM",
+          "source_line": 606,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000222",
+          "uits_id": "UITS-CONTRACT-00000222",
+          "element_type": "LIST_ITEM",
+          "source_line": 607,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000223",
+          "uits_id": "UITS-CONTRACT-00000223",
+          "element_type": "LIST_ITEM",
+          "source_line": 608,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000224",
+          "uits_id": "UITS-CONTRACT-00000224",
+          "element_type": "LIST_ITEM",
+          "source_line": 609,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000225",
+          "uits_id": "UITS-CONTRACT-00000225",
+          "element_type": "LIST_ITEM",
+          "source_line": 610,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B010",
+      "sequence": 10,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000226",
+      "last_element_id": "NCVES-CEL-000250",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000226",
+          "uits_id": "UITS-CONTRACT-00000226",
+          "element_type": "LIST_ITEM",
+          "source_line": 611,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000227",
+          "uits_id": "UITS-CONTRACT-00000227",
+          "element_type": "LIST_ITEM",
+          "source_line": 612,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000228",
+          "uits_id": "UITS-CONTRACT-00000228",
+          "element_type": "LIST_ITEM",
+          "source_line": 613,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000229",
+          "uits_id": "UITS-CONTRACT-00000229",
+          "element_type": "LIST_ITEM",
+          "source_line": 614,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000230",
+          "uits_id": "UITS-CONTRACT-00000230",
+          "element_type": "LIST_ITEM",
+          "source_line": 615,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000231",
+          "uits_id": "UITS-CONTRACT-00000231",
+          "element_type": "HEADING",
+          "source_line": 629,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000232",
+          "uits_id": "UITS-CONTRACT-00000232",
+          "element_type": "HEADING",
+          "source_line": 641,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000233",
+          "uits_id": "UITS-CONTRACT-00000233",
+          "element_type": "HEADING",
+          "source_line": 658,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000234",
+          "uits_id": "UITS-CONTRACT-00000234",
+          "element_type": "HEADING",
+          "source_line": 660,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000235",
+          "uits_id": "UITS-CONTRACT-00000235",
+          "element_type": "LIST_ITEM",
+          "source_line": 663,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000236",
+          "uits_id": "UITS-CONTRACT-00000236",
+          "element_type": "LIST_ITEM",
+          "source_line": 664,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000237",
+          "uits_id": "UITS-CONTRACT-00000237",
+          "element_type": "LIST_ITEM",
+          "source_line": 665,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000238",
+          "uits_id": "UITS-CONTRACT-00000238",
+          "element_type": "LIST_ITEM",
+          "source_line": 666,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000239",
+          "uits_id": "UITS-CONTRACT-00000239",
+          "element_type": "LIST_ITEM",
+          "source_line": 667,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000240",
+          "uits_id": "UITS-CONTRACT-00000240",
+          "element_type": "LIST_ITEM",
+          "source_line": 668,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000241",
+          "uits_id": "UITS-CONTRACT-00000241",
+          "element_type": "LIST_ITEM",
+          "source_line": 669,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000242",
+          "uits_id": "UITS-CONTRACT-00000242",
+          "element_type": "LIST_ITEM",
+          "source_line": 670,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000243",
+          "uits_id": "UITS-CONTRACT-00000243",
+          "element_type": "LIST_ITEM",
+          "source_line": 671,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000244",
+          "uits_id": "UITS-CONTRACT-00000244",
+          "element_type": "LIST_ITEM",
+          "source_line": 672,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000245",
+          "uits_id": "UITS-CONTRACT-00000245",
+          "element_type": "LIST_ITEM",
+          "source_line": 673,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000246",
+          "uits_id": "UITS-CONTRACT-00000246",
+          "element_type": "HEADING",
+          "source_line": 687,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000247",
+          "uits_id": "UITS-CONTRACT-00000247",
+          "element_type": "LIST_ITEM",
+          "source_line": 690,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000248",
+          "uits_id": "UITS-CONTRACT-00000248",
+          "element_type": "LIST_ITEM",
+          "source_line": 691,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000249",
+          "uits_id": "UITS-CONTRACT-00000249",
+          "element_type": "LIST_ITEM",
+          "source_line": 692,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000250",
+          "uits_id": "UITS-CONTRACT-00000250",
+          "element_type": "LIST_ITEM",
+          "source_line": 693,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B011",
+      "sequence": 11,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000251",
+      "last_element_id": "NCVES-CEL-000275",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000251",
+          "uits_id": "UITS-CONTRACT-00000251",
+          "element_type": "LIST_ITEM",
+          "source_line": 694,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000252",
+          "uits_id": "UITS-CONTRACT-00000252",
+          "element_type": "LIST_ITEM",
+          "source_line": 695,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000253",
+          "uits_id": "UITS-CONTRACT-00000253",
+          "element_type": "LIST_ITEM",
+          "source_line": 696,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000254",
+          "uits_id": "UITS-CONTRACT-00000254",
+          "element_type": "LIST_ITEM",
+          "source_line": 697,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000255",
+          "uits_id": "UITS-CONTRACT-00000255",
+          "element_type": "LIST_ITEM",
+          "source_line": 698,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000256",
+          "uits_id": "UITS-CONTRACT-00000256",
+          "element_type": "HEADING",
+          "source_line": 704,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000257",
+          "uits_id": "UITS-CONTRACT-00000257",
+          "element_type": "HEADING",
+          "source_line": 719,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000258",
+          "uits_id": "UITS-CONTRACT-00000258",
+          "element_type": "LIST_ITEM",
+          "source_line": 722,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000259",
+          "uits_id": "UITS-CONTRACT-00000259",
+          "element_type": "LIST_ITEM",
+          "source_line": 723,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000260",
+          "uits_id": "UITS-CONTRACT-00000260",
+          "element_type": "LIST_ITEM",
+          "source_line": 724,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000261",
+          "uits_id": "UITS-CONTRACT-00000261",
+          "element_type": "LIST_ITEM",
+          "source_line": 725,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000262",
+          "uits_id": "UITS-CONTRACT-00000262",
+          "element_type": "LIST_ITEM",
+          "source_line": 726,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000263",
+          "uits_id": "UITS-CONTRACT-00000263",
+          "element_type": "LIST_ITEM",
+          "source_line": 727,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000264",
+          "uits_id": "UITS-CONTRACT-00000264",
+          "element_type": "LIST_ITEM",
+          "source_line": 728,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000265",
+          "uits_id": "UITS-CONTRACT-00000265",
+          "element_type": "LIST_ITEM",
+          "source_line": 729,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000266",
+          "uits_id": "UITS-CONTRACT-00000266",
+          "element_type": "LIST_ITEM",
+          "source_line": 730,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000267",
+          "uits_id": "UITS-CONTRACT-00000267",
+          "element_type": "LIST_ITEM",
+          "source_line": 731,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000268",
+          "uits_id": "UITS-CONTRACT-00000268",
+          "element_type": "LIST_ITEM",
+          "source_line": 732,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000269",
+          "uits_id": "UITS-CONTRACT-00000269",
+          "element_type": "LIST_ITEM",
+          "source_line": 733,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000270",
+          "uits_id": "UITS-CONTRACT-00000270",
+          "element_type": "LIST_ITEM",
+          "source_line": 734,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000271",
+          "uits_id": "UITS-CONTRACT-00000271",
+          "element_type": "LIST_ITEM",
+          "source_line": 735,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000272",
+          "uits_id": "UITS-CONTRACT-00000272",
+          "element_type": "LIST_ITEM",
+          "source_line": 736,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000273",
+          "uits_id": "UITS-CONTRACT-00000273",
+          "element_type": "HEADING",
+          "source_line": 747,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000274",
+          "uits_id": "UITS-CONTRACT-00000274",
+          "element_type": "TABLE_ROW",
+          "source_line": 751,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000275",
+          "uits_id": "UITS-CONTRACT-00000275",
+          "element_type": "TABLE_ROW",
+          "source_line": 753,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B012",
+      "sequence": 12,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000276",
+      "last_element_id": "NCVES-CEL-000300",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000276",
+          "uits_id": "UITS-CONTRACT-00000276",
+          "element_type": "TABLE_ROW",
+          "source_line": 754,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000277",
+          "uits_id": "UITS-CONTRACT-00000277",
+          "element_type": "TABLE_ROW",
+          "source_line": 755,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000278",
+          "uits_id": "UITS-CONTRACT-00000278",
+          "element_type": "TABLE_ROW",
+          "source_line": 756,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000279",
+          "uits_id": "UITS-CONTRACT-00000279",
+          "element_type": "TABLE_ROW",
+          "source_line": 757,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000280",
+          "uits_id": "UITS-CONTRACT-00000280",
+          "element_type": "TABLE_ROW",
+          "source_line": 758,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000281",
+          "uits_id": "UITS-CONTRACT-00000281",
+          "element_type": "TABLE_ROW",
+          "source_line": 759,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000282",
+          "uits_id": "UITS-CONTRACT-00000282",
+          "element_type": "TABLE_ROW",
+          "source_line": 760,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000283",
+          "uits_id": "UITS-CONTRACT-00000283",
+          "element_type": "TABLE_ROW",
+          "source_line": 761,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000284",
+          "uits_id": "UITS-CONTRACT-00000284",
+          "element_type": "TABLE_ROW",
+          "source_line": 762,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000285",
+          "uits_id": "UITS-CONTRACT-00000285",
+          "element_type": "TABLE_ROW",
+          "source_line": 763,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000286",
+          "uits_id": "UITS-CONTRACT-00000286",
+          "element_type": "TABLE_ROW",
+          "source_line": 764,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000287",
+          "uits_id": "UITS-CONTRACT-00000287",
+          "element_type": "TABLE_ROW",
+          "source_line": 765,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000288",
+          "uits_id": "UITS-CONTRACT-00000288",
+          "element_type": "TABLE_ROW",
+          "source_line": 766,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000289",
+          "uits_id": "UITS-CONTRACT-00000289",
+          "element_type": "TABLE_ROW",
+          "source_line": 767,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000290",
+          "uits_id": "UITS-CONTRACT-00000290",
+          "element_type": "HEADING",
+          "source_line": 775,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000291",
+          "uits_id": "UITS-CONTRACT-00000291",
+          "element_type": "LIST_ITEM",
+          "source_line": 780,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000292",
+          "uits_id": "UITS-CONTRACT-00000292",
+          "element_type": "LIST_ITEM",
+          "source_line": 781,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000293",
+          "uits_id": "UITS-CONTRACT-00000293",
+          "element_type": "LIST_ITEM",
+          "source_line": 782,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000294",
+          "uits_id": "UITS-CONTRACT-00000294",
+          "element_type": "LIST_ITEM",
+          "source_line": 783,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000295",
+          "uits_id": "UITS-CONTRACT-00000295",
+          "element_type": "LIST_ITEM",
+          "source_line": 784,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000296",
+          "uits_id": "UITS-CONTRACT-00000296",
+          "element_type": "LIST_ITEM",
+          "source_line": 785,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000297",
+          "uits_id": "UITS-CONTRACT-00000297",
+          "element_type": "LIST_ITEM",
+          "source_line": 786,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000298",
+          "uits_id": "UITS-CONTRACT-00000298",
+          "element_type": "LIST_ITEM",
+          "source_line": 787,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000299",
+          "uits_id": "UITS-CONTRACT-00000299",
+          "element_type": "LIST_ITEM",
+          "source_line": 788,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000300",
+          "uits_id": "UITS-CONTRACT-00000300",
+          "element_type": "LIST_ITEM",
+          "source_line": 789,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B013",
+      "sequence": 13,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000301",
+      "last_element_id": "NCVES-CEL-000325",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000301",
+          "uits_id": "UITS-CONTRACT-00000301",
+          "element_type": "LIST_ITEM",
+          "source_line": 790,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000302",
+          "uits_id": "UITS-CONTRACT-00000302",
+          "element_type": "LIST_ITEM",
+          "source_line": 791,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000303",
+          "uits_id": "UITS-CONTRACT-00000303",
+          "element_type": "LIST_ITEM",
+          "source_line": 792,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000304",
+          "uits_id": "UITS-CONTRACT-00000304",
+          "element_type": "LIST_ITEM",
+          "source_line": 793,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000305",
+          "uits_id": "UITS-CONTRACT-00000305",
+          "element_type": "HEADING",
+          "source_line": 799,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000306",
+          "uits_id": "UITS-CONTRACT-00000306",
+          "element_type": "HEADING",
+          "source_line": 811,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000307",
+          "uits_id": "UITS-CONTRACT-00000307",
+          "element_type": "HEADING",
+          "source_line": 824,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000308",
+          "uits_id": "UITS-CONTRACT-00000308",
+          "element_type": "HEADING",
+          "source_line": 837,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000309",
+          "uits_id": "UITS-CONTRACT-00000309",
+          "element_type": "HEADING",
+          "source_line": 839,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000310",
+          "uits_id": "UITS-CONTRACT-00000310",
+          "element_type": "HEADING",
+          "source_line": 845,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000311",
+          "uits_id": "UITS-CONTRACT-00000311",
+          "element_type": "LIST_ITEM",
+          "source_line": 849,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000312",
+          "uits_id": "UITS-CONTRACT-00000312",
+          "element_type": "LIST_ITEM",
+          "source_line": 853,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000313",
+          "uits_id": "UITS-CONTRACT-00000313",
+          "element_type": "LIST_ITEM",
+          "source_line": 857,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000314",
+          "uits_id": "UITS-CONTRACT-00000314",
+          "element_type": "LIST_ITEM",
+          "source_line": 860,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000315",
+          "uits_id": "UITS-CONTRACT-00000315",
+          "element_type": "LIST_ITEM",
+          "source_line": 864,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000316",
+          "uits_id": "UITS-CONTRACT-00000316",
+          "element_type": "LIST_ITEM",
+          "source_line": 867,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000317",
+          "uits_id": "UITS-CONTRACT-00000317",
+          "element_type": "LIST_ITEM",
+          "source_line": 870,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000318",
+          "uits_id": "UITS-CONTRACT-00000318",
+          "element_type": "LIST_ITEM",
+          "source_line": 873,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000319",
+          "uits_id": "UITS-CONTRACT-00000319",
+          "element_type": "LIST_ITEM",
+          "source_line": 876,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000320",
+          "uits_id": "UITS-CONTRACT-00000320",
+          "element_type": "LIST_ITEM",
+          "source_line": 879,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000321",
+          "uits_id": "UITS-CONTRACT-00000321",
+          "element_type": "LIST_ITEM",
+          "source_line": 882,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000322",
+          "uits_id": "UITS-CONTRACT-00000322",
+          "element_type": "LIST_ITEM",
+          "source_line": 885,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000323",
+          "uits_id": "UITS-CONTRACT-00000323",
+          "element_type": "HEADING",
+          "source_line": 892,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000324",
+          "uits_id": "UITS-CONTRACT-00000324",
+          "element_type": "LIST_ITEM",
+          "source_line": 895,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000325",
+          "uits_id": "UITS-CONTRACT-00000325",
+          "element_type": "LIST_ITEM",
+          "source_line": 896,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B014",
+      "sequence": 14,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000326",
+      "last_element_id": "NCVES-CEL-000350",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000326",
+          "uits_id": "UITS-CONTRACT-00000326",
+          "element_type": "LIST_ITEM",
+          "source_line": 897,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000327",
+          "uits_id": "UITS-CONTRACT-00000327",
+          "element_type": "LIST_ITEM",
+          "source_line": 898,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000328",
+          "uits_id": "UITS-CONTRACT-00000328",
+          "element_type": "LIST_ITEM",
+          "source_line": 899,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000329",
+          "uits_id": "UITS-CONTRACT-00000329",
+          "element_type": "LIST_ITEM",
+          "source_line": 900,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000330",
+          "uits_id": "UITS-CONTRACT-00000330",
+          "element_type": "LIST_ITEM",
+          "source_line": 901,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000331",
+          "uits_id": "UITS-CONTRACT-00000331",
+          "element_type": "LIST_ITEM",
+          "source_line": 902,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000332",
+          "uits_id": "UITS-CONTRACT-00000332",
+          "element_type": "LIST_ITEM",
+          "source_line": 903,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000333",
+          "uits_id": "UITS-CONTRACT-00000333",
+          "element_type": "LIST_ITEM",
+          "source_line": 904,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000334",
+          "uits_id": "UITS-CONTRACT-00000334",
+          "element_type": "LIST_ITEM",
+          "source_line": 905,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000335",
+          "uits_id": "UITS-CONTRACT-00000335",
+          "element_type": "LIST_ITEM",
+          "source_line": 906,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000336",
+          "uits_id": "UITS-CONTRACT-00000336",
+          "element_type": "LIST_ITEM",
+          "source_line": 907,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000337",
+          "uits_id": "UITS-CONTRACT-00000337",
+          "element_type": "LIST_ITEM",
+          "source_line": 910,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000338",
+          "uits_id": "UITS-CONTRACT-00000338",
+          "element_type": "LIST_ITEM",
+          "source_line": 911,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000339",
+          "uits_id": "UITS-CONTRACT-00000339",
+          "element_type": "LIST_ITEM",
+          "source_line": 912,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000340",
+          "uits_id": "UITS-CONTRACT-00000340",
+          "element_type": "LIST_ITEM",
+          "source_line": 913,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000341",
+          "uits_id": "UITS-CONTRACT-00000341",
+          "element_type": "LIST_ITEM",
+          "source_line": 914,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000342",
+          "uits_id": "UITS-CONTRACT-00000342",
+          "element_type": "LIST_ITEM",
+          "source_line": 915,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000343",
+          "uits_id": "UITS-CONTRACT-00000343",
+          "element_type": "LIST_ITEM",
+          "source_line": 916,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000344",
+          "uits_id": "UITS-CONTRACT-00000344",
+          "element_type": "LIST_ITEM",
+          "source_line": 917,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000345",
+          "uits_id": "UITS-CONTRACT-00000345",
+          "element_type": "LIST_ITEM",
+          "source_line": 918,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000346",
+          "uits_id": "UITS-CONTRACT-00000346",
+          "element_type": "LIST_ITEM",
+          "source_line": 919,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000347",
+          "uits_id": "UITS-CONTRACT-00000347",
+          "element_type": "HEADING",
+          "source_line": 923,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000348",
+          "uits_id": "UITS-CONTRACT-00000348",
+          "element_type": "LIST_ITEM",
+          "source_line": 927,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000349",
+          "uits_id": "UITS-CONTRACT-00000349",
+          "element_type": "LIST_ITEM",
+          "source_line": 928,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000350",
+          "uits_id": "UITS-CONTRACT-00000350",
+          "element_type": "LIST_ITEM",
+          "source_line": 929,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B015",
+      "sequence": 15,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000351",
+      "last_element_id": "NCVES-CEL-000375",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000351",
+          "uits_id": "UITS-CONTRACT-00000351",
+          "element_type": "LIST_ITEM",
+          "source_line": 930,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000352",
+          "uits_id": "UITS-CONTRACT-00000352",
+          "element_type": "LIST_ITEM",
+          "source_line": 931,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000353",
+          "uits_id": "UITS-CONTRACT-00000353",
+          "element_type": "LIST_ITEM",
+          "source_line": 932,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000354",
+          "uits_id": "UITS-CONTRACT-00000354",
+          "element_type": "LIST_ITEM",
+          "source_line": 935,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000355",
+          "uits_id": "UITS-CONTRACT-00000355",
+          "element_type": "LIST_ITEM",
+          "source_line": 936,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000356",
+          "uits_id": "UITS-CONTRACT-00000356",
+          "element_type": "LIST_ITEM",
+          "source_line": 937,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000357",
+          "uits_id": "UITS-CONTRACT-00000357",
+          "element_type": "LIST_ITEM",
+          "source_line": 938,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000358",
+          "uits_id": "UITS-CONTRACT-00000358",
+          "element_type": "LIST_ITEM",
+          "source_line": 939,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000359",
+          "uits_id": "UITS-CONTRACT-00000359",
+          "element_type": "HEADING",
+          "source_line": 941,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000360",
+          "uits_id": "UITS-CONTRACT-00000360",
+          "element_type": "TABLE_ROW",
+          "source_line": 943,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000361",
+          "uits_id": "UITS-CONTRACT-00000361",
+          "element_type": "TABLE_ROW",
+          "source_line": 945,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000362",
+          "uits_id": "UITS-CONTRACT-00000362",
+          "element_type": "TABLE_ROW",
+          "source_line": 946,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000363",
+          "uits_id": "UITS-CONTRACT-00000363",
+          "element_type": "TABLE_ROW",
+          "source_line": 947,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000364",
+          "uits_id": "UITS-CONTRACT-00000364",
+          "element_type": "HEADING",
+          "source_line": 951,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000365",
+          "uits_id": "UITS-CONTRACT-00000365",
+          "element_type": "LIST_ITEM",
+          "source_line": 954,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000366",
+          "uits_id": "UITS-CONTRACT-00000366",
+          "element_type": "LIST_ITEM",
+          "source_line": 955,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000367",
+          "uits_id": "UITS-CONTRACT-00000367",
+          "element_type": "LIST_ITEM",
+          "source_line": 956,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000368",
+          "uits_id": "UITS-CONTRACT-00000368",
+          "element_type": "LIST_ITEM",
+          "source_line": 957,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000369",
+          "uits_id": "UITS-CONTRACT-00000369",
+          "element_type": "LIST_ITEM",
+          "source_line": 958,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000370",
+          "uits_id": "UITS-CONTRACT-00000370",
+          "element_type": "LIST_ITEM",
+          "source_line": 959,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000371",
+          "uits_id": "UITS-CONTRACT-00000371",
+          "element_type": "LIST_ITEM",
+          "source_line": 960,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000372",
+          "uits_id": "UITS-CONTRACT-00000372",
+          "element_type": "LIST_ITEM",
+          "source_line": 961,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000373",
+          "uits_id": "UITS-CONTRACT-00000373",
+          "element_type": "LIST_ITEM",
+          "source_line": 962,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000374",
+          "uits_id": "UITS-CONTRACT-00000374",
+          "element_type": "LIST_ITEM",
+          "source_line": 963,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000375",
+          "uits_id": "UITS-CONTRACT-00000375",
+          "element_type": "LIST_ITEM",
+          "source_line": 964,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B016",
+      "sequence": 16,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000376",
+      "last_element_id": "NCVES-CEL-000400",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000376",
+          "uits_id": "UITS-CONTRACT-00000376",
+          "element_type": "LIST_ITEM",
+          "source_line": 965,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000377",
+          "uits_id": "UITS-CONTRACT-00000377",
+          "element_type": "LIST_ITEM",
+          "source_line": 966,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000378",
+          "uits_id": "UITS-CONTRACT-00000378",
+          "element_type": "LIST_ITEM",
+          "source_line": 967,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000379",
+          "uits_id": "UITS-CONTRACT-00000379",
+          "element_type": "HEADING",
+          "source_line": 971,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000380",
+          "uits_id": "UITS-CONTRACT-00000380",
+          "element_type": "LIST_ITEM",
+          "source_line": 974,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000381",
+          "uits_id": "UITS-CONTRACT-00000381",
+          "element_type": "LIST_ITEM",
+          "source_line": 975,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000382",
+          "uits_id": "UITS-CONTRACT-00000382",
+          "element_type": "LIST_ITEM",
+          "source_line": 976,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000383",
+          "uits_id": "UITS-CONTRACT-00000383",
+          "element_type": "LIST_ITEM",
+          "source_line": 977,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000384",
+          "uits_id": "UITS-CONTRACT-00000384",
+          "element_type": "LIST_ITEM",
+          "source_line": 978,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000385",
+          "uits_id": "UITS-CONTRACT-00000385",
+          "element_type": "LIST_ITEM",
+          "source_line": 979,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000386",
+          "uits_id": "UITS-CONTRACT-00000386",
+          "element_type": "LIST_ITEM",
+          "source_line": 980,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000387",
+          "uits_id": "UITS-CONTRACT-00000387",
+          "element_type": "LIST_ITEM",
+          "source_line": 981,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000388",
+          "uits_id": "UITS-CONTRACT-00000388",
+          "element_type": "LIST_ITEM",
+          "source_line": 982,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000389",
+          "uits_id": "UITS-CONTRACT-00000389",
+          "element_type": "LIST_ITEM",
+          "source_line": 983,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000390",
+          "uits_id": "UITS-CONTRACT-00000390",
+          "element_type": "LIST_ITEM",
+          "source_line": 984,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000391",
+          "uits_id": "UITS-CONTRACT-00000391",
+          "element_type": "LIST_ITEM",
+          "source_line": 985,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000392",
+          "uits_id": "UITS-CONTRACT-00000392",
+          "element_type": "HEADING",
+          "source_line": 987,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000393",
+          "uits_id": "UITS-CONTRACT-00000393",
+          "element_type": "LIST_ITEM",
+          "source_line": 990,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000394",
+          "uits_id": "UITS-CONTRACT-00000394",
+          "element_type": "LIST_ITEM",
+          "source_line": 991,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000395",
+          "uits_id": "UITS-CONTRACT-00000395",
+          "element_type": "LIST_ITEM",
+          "source_line": 992,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000396",
+          "uits_id": "UITS-CONTRACT-00000396",
+          "element_type": "LIST_ITEM",
+          "source_line": 993,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000397",
+          "uits_id": "UITS-CONTRACT-00000397",
+          "element_type": "LIST_ITEM",
+          "source_line": 994,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000398",
+          "uits_id": "UITS-CONTRACT-00000398",
+          "element_type": "LIST_ITEM",
+          "source_line": 995,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000399",
+          "uits_id": "UITS-CONTRACT-00000399",
+          "element_type": "LIST_ITEM",
+          "source_line": 996,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000400",
+          "uits_id": "UITS-CONTRACT-00000400",
+          "element_type": "LIST_ITEM",
+          "source_line": 997,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B017",
+      "sequence": 17,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000401",
+      "last_element_id": "NCVES-CEL-000425",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000401",
+          "uits_id": "UITS-CONTRACT-00000401",
+          "element_type": "LIST_ITEM",
+          "source_line": 998,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000402",
+          "uits_id": "UITS-CONTRACT-00000402",
+          "element_type": "LIST_ITEM",
+          "source_line": 999,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000403",
+          "uits_id": "UITS-CONTRACT-00000403",
+          "element_type": "LIST_ITEM",
+          "source_line": 1000,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000404",
+          "uits_id": "UITS-CONTRACT-00000404",
+          "element_type": "LIST_ITEM",
+          "source_line": 1001,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000405",
+          "uits_id": "UITS-CONTRACT-00000405",
+          "element_type": "HEADING",
+          "source_line": 1005,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000406",
+          "uits_id": "UITS-CONTRACT-00000406",
+          "element_type": "TABLE_ROW",
+          "source_line": 1007,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000407",
+          "uits_id": "UITS-CONTRACT-00000407",
+          "element_type": "TABLE_ROW",
+          "source_line": 1009,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000408",
+          "uits_id": "UITS-CONTRACT-00000408",
+          "element_type": "HEADING",
+          "source_line": 1014,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000409",
+          "uits_id": "UITS-CONTRACT-00000409",
+          "element_type": "TABLE_ROW",
+          "source_line": 1018,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000410",
+          "uits_id": "UITS-CONTRACT-00000410",
+          "element_type": "TABLE_ROW",
+          "source_line": 1020,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000411",
+          "uits_id": "UITS-CONTRACT-00000411",
+          "element_type": "TABLE_ROW",
+          "source_line": 1021,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000412",
+          "uits_id": "UITS-CONTRACT-00000412",
+          "element_type": "TABLE_ROW",
+          "source_line": 1022,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000413",
+          "uits_id": "UITS-CONTRACT-00000413",
+          "element_type": "TABLE_ROW",
+          "source_line": 1023,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000414",
+          "uits_id": "UITS-CONTRACT-00000414",
+          "element_type": "TABLE_ROW",
+          "source_line": 1024,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000415",
+          "uits_id": "UITS-CONTRACT-00000415",
+          "element_type": "TABLE_ROW",
+          "source_line": 1025,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000416",
+          "uits_id": "UITS-CONTRACT-00000416",
+          "element_type": "TABLE_ROW",
+          "source_line": 1026,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000417",
+          "uits_id": "UITS-CONTRACT-00000417",
+          "element_type": "TABLE_ROW",
+          "source_line": 1027,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000418",
+          "uits_id": "UITS-CONTRACT-00000418",
+          "element_type": "TABLE_ROW",
+          "source_line": 1028,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000419",
+          "uits_id": "UITS-CONTRACT-00000419",
+          "element_type": "TABLE_ROW",
+          "source_line": 1029,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000420",
+          "uits_id": "UITS-CONTRACT-00000420",
+          "element_type": "TABLE_ROW",
+          "source_line": 1030,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000421",
+          "uits_id": "UITS-CONTRACT-00000421",
+          "element_type": "TABLE_ROW",
+          "source_line": 1031,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000422",
+          "uits_id": "UITS-CONTRACT-00000422",
+          "element_type": "TABLE_ROW",
+          "source_line": 1032,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000423",
+          "uits_id": "UITS-CONTRACT-00000423",
+          "element_type": "TABLE_ROW",
+          "source_line": 1033,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000424",
+          "uits_id": "UITS-CONTRACT-00000424",
+          "element_type": "TABLE_ROW",
+          "source_line": 1034,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000425",
+          "uits_id": "UITS-CONTRACT-00000425",
+          "element_type": "TABLE_ROW",
+          "source_line": 1035,
+          "native_requirement_id": null
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B018",
+      "sequence": 18,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000426",
+      "last_element_id": "NCVES-CEL-000450",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000426",
+          "uits_id": "UITS-CONTRACT-00000426",
+          "element_type": "TABLE_ROW",
+          "source_line": 1036,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000427",
+          "uits_id": "UITS-CONTRACT-00000427",
+          "element_type": "TABLE_ROW",
+          "source_line": 1037,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000428",
+          "uits_id": "UITS-CONTRACT-00000428",
+          "element_type": "TABLE_ROW",
+          "source_line": 1038,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000429",
+          "uits_id": "UITS-CONTRACT-00000429",
+          "element_type": "TABLE_ROW",
+          "source_line": 1039,
+          "native_requirement_id": null
+        },
+        {
+          "element_id": "NCVES-CEL-000430",
+          "uits_id": "UITS-CONTRACT-00000430",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 219,
+          "native_requirement_id": "NCVES-SYS-019"
+        },
+        {
+          "element_id": "NCVES-CEL-000431",
+          "uits_id": "UITS-CONTRACT-00000431",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 220,
+          "native_requirement_id": "NCVES-SYS-020"
+        },
+        {
+          "element_id": "NCVES-CEL-000432",
+          "uits_id": "UITS-CONTRACT-00000432",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 221,
+          "native_requirement_id": "NCVES-SYS-021"
+        },
+        {
+          "element_id": "NCVES-CEL-000433",
+          "uits_id": "UITS-CONTRACT-00000433",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 222,
+          "native_requirement_id": "NCVES-SYS-022"
+        },
+        {
+          "element_id": "NCVES-CEL-000434",
+          "uits_id": "UITS-CONTRACT-00000434",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 223,
+          "native_requirement_id": "NCVES-SYS-023"
+        },
+        {
+          "element_id": "NCVES-CEL-000435",
+          "uits_id": "UITS-CONTRACT-00000435",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 224,
+          "native_requirement_id": "NCVES-SYS-024"
+        },
+        {
+          "element_id": "NCVES-CEL-000436",
+          "uits_id": "UITS-CONTRACT-00000436",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 225,
+          "native_requirement_id": "NCVES-SYS-025"
+        },
+        {
+          "element_id": "NCVES-CEL-000437",
+          "uits_id": "UITS-CONTRACT-00000437",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 246,
+          "native_requirement_id": "NCVES-SYS-026"
+        },
+        {
+          "element_id": "NCVES-CEL-000438",
+          "uits_id": "UITS-CONTRACT-00000438",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 247,
+          "native_requirement_id": "NCVES-SYS-027"
+        },
+        {
+          "element_id": "NCVES-CEL-000439",
+          "uits_id": "UITS-CONTRACT-00000439",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 248,
+          "native_requirement_id": "NCVES-SYS-028"
+        },
+        {
+          "element_id": "NCVES-CEL-000440",
+          "uits_id": "UITS-CONTRACT-00000440",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 249,
+          "native_requirement_id": "NCVES-SYS-029"
+        },
+        {
+          "element_id": "NCVES-CEL-000441",
+          "uits_id": "UITS-CONTRACT-00000441",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 250,
+          "native_requirement_id": "NCVES-SYS-030"
+        },
+        {
+          "element_id": "NCVES-CEL-000442",
+          "uits_id": "UITS-CONTRACT-00000442",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 251,
+          "native_requirement_id": "NCVES-SYS-031"
+        },
+        {
+          "element_id": "NCVES-CEL-000443",
+          "uits_id": "UITS-CONTRACT-00000443",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 252,
+          "native_requirement_id": "NCVES-SYS-032"
+        },
+        {
+          "element_id": "NCVES-CEL-000444",
+          "uits_id": "UITS-CONTRACT-00000444",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 253,
+          "native_requirement_id": "NCVES-SYS-033"
+        },
+        {
+          "element_id": "NCVES-CEL-000445",
+          "uits_id": "UITS-CONTRACT-00000445",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 254,
+          "native_requirement_id": "NCVES-SYS-034"
+        },
+        {
+          "element_id": "NCVES-CEL-000446",
+          "uits_id": "UITS-CONTRACT-00000446",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 276,
+          "native_requirement_id": "NCVES-SYS-035"
+        },
+        {
+          "element_id": "NCVES-CEL-000447",
+          "uits_id": "UITS-CONTRACT-00000447",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 277,
+          "native_requirement_id": "NCVES-SYS-036"
+        },
+        {
+          "element_id": "NCVES-CEL-000448",
+          "uits_id": "UITS-CONTRACT-00000448",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 278,
+          "native_requirement_id": "NCVES-SYS-037"
+        },
+        {
+          "element_id": "NCVES-CEL-000449",
+          "uits_id": "UITS-CONTRACT-00000449",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 279,
+          "native_requirement_id": "NCVES-SYS-038"
+        },
+        {
+          "element_id": "NCVES-CEL-000450",
+          "uits_id": "UITS-CONTRACT-00000450",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 280,
+          "native_requirement_id": "NCVES-SYS-039"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B019",
+      "sequence": 19,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000451",
+      "last_element_id": "NCVES-CEL-000475",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000451",
+          "uits_id": "UITS-CONTRACT-00000451",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 281,
+          "native_requirement_id": "NCVES-SYS-040"
+        },
+        {
+          "element_id": "NCVES-CEL-000452",
+          "uits_id": "UITS-CONTRACT-00000452",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 282,
+          "native_requirement_id": "NCVES-SYS-041"
+        },
+        {
+          "element_id": "NCVES-CEL-000453",
+          "uits_id": "UITS-CONTRACT-00000453",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 283,
+          "native_requirement_id": "NCVES-SYS-042"
+        },
+        {
+          "element_id": "NCVES-CEL-000454",
+          "uits_id": "UITS-CONTRACT-00000454",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 284,
+          "native_requirement_id": "NCVES-SYS-043"
+        },
+        {
+          "element_id": "NCVES-CEL-000455",
+          "uits_id": "UITS-CONTRACT-00000455",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 285,
+          "native_requirement_id": "NCVES-SYS-044"
+        },
+        {
+          "element_id": "NCVES-CEL-000456",
+          "uits_id": "UITS-CONTRACT-00000456",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 286,
+          "native_requirement_id": "NCVES-SYS-045"
+        },
+        {
+          "element_id": "NCVES-CEL-000457",
+          "uits_id": "UITS-CONTRACT-00000457",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 287,
+          "native_requirement_id": "NCVES-SYS-046"
+        },
+        {
+          "element_id": "NCVES-CEL-000458",
+          "uits_id": "UITS-CONTRACT-00000458",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 288,
+          "native_requirement_id": "NCVES-SYS-047"
+        },
+        {
+          "element_id": "NCVES-CEL-000459",
+          "uits_id": "UITS-CONTRACT-00000459",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 289,
+          "native_requirement_id": "NCVES-SYS-048"
+        },
+        {
+          "element_id": "NCVES-CEL-000460",
+          "uits_id": "UITS-CONTRACT-00000460",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 313,
+          "native_requirement_id": "NCVES-SYS-049"
+        },
+        {
+          "element_id": "NCVES-CEL-000461",
+          "uits_id": "UITS-CONTRACT-00000461",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 314,
+          "native_requirement_id": "NCVES-SYS-050"
+        },
+        {
+          "element_id": "NCVES-CEL-000462",
+          "uits_id": "UITS-CONTRACT-00000462",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 315,
+          "native_requirement_id": "NCVES-SYS-051"
+        },
+        {
+          "element_id": "NCVES-CEL-000463",
+          "uits_id": "UITS-CONTRACT-00000463",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 316,
+          "native_requirement_id": "NCVES-SYS-052"
+        },
+        {
+          "element_id": "NCVES-CEL-000464",
+          "uits_id": "UITS-CONTRACT-00000464",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 317,
+          "native_requirement_id": "NCVES-SYS-053"
+        },
+        {
+          "element_id": "NCVES-CEL-000465",
+          "uits_id": "UITS-CONTRACT-00000465",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 318,
+          "native_requirement_id": "NCVES-SYS-054"
+        },
+        {
+          "element_id": "NCVES-CEL-000466",
+          "uits_id": "UITS-CONTRACT-00000466",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 319,
+          "native_requirement_id": "NCVES-SYS-055"
+        },
+        {
+          "element_id": "NCVES-CEL-000467",
+          "uits_id": "UITS-CONTRACT-00000467",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 320,
+          "native_requirement_id": "NCVES-SYS-056"
+        },
+        {
+          "element_id": "NCVES-CEL-000468",
+          "uits_id": "UITS-CONTRACT-00000468",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 324,
+          "native_requirement_id": "NCVES-SYS-057"
+        },
+        {
+          "element_id": "NCVES-CEL-000469",
+          "uits_id": "UITS-CONTRACT-00000469",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 325,
+          "native_requirement_id": "NCVES-SYS-058"
+        },
+        {
+          "element_id": "NCVES-CEL-000470",
+          "uits_id": "UITS-CONTRACT-00000470",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 326,
+          "native_requirement_id": "NCVES-SYS-059"
+        },
+        {
+          "element_id": "NCVES-CEL-000471",
+          "uits_id": "UITS-CONTRACT-00000471",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 327,
+          "native_requirement_id": "NCVES-SYS-060"
+        },
+        {
+          "element_id": "NCVES-CEL-000472",
+          "uits_id": "UITS-CONTRACT-00000472",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 328,
+          "native_requirement_id": "NCVES-SYS-061"
+        },
+        {
+          "element_id": "NCVES-CEL-000473",
+          "uits_id": "UITS-CONTRACT-00000473",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 329,
+          "native_requirement_id": "NCVES-SYS-062"
+        },
+        {
+          "element_id": "NCVES-CEL-000474",
+          "uits_id": "UITS-CONTRACT-00000474",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 365,
+          "native_requirement_id": "NCVES-SYS-063"
+        },
+        {
+          "element_id": "NCVES-CEL-000475",
+          "uits_id": "UITS-CONTRACT-00000475",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 366,
+          "native_requirement_id": "NCVES-SYS-064"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B020",
+      "sequence": 20,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000476",
+      "last_element_id": "NCVES-CEL-000500",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000476",
+          "uits_id": "UITS-CONTRACT-00000476",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 367,
+          "native_requirement_id": "NCVES-SYS-065"
+        },
+        {
+          "element_id": "NCVES-CEL-000477",
+          "uits_id": "UITS-CONTRACT-00000477",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 368,
+          "native_requirement_id": "NCVES-SYS-066"
+        },
+        {
+          "element_id": "NCVES-CEL-000478",
+          "uits_id": "UITS-CONTRACT-00000478",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 369,
+          "native_requirement_id": "NCVES-SYS-067"
+        },
+        {
+          "element_id": "NCVES-CEL-000479",
+          "uits_id": "UITS-CONTRACT-00000479",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 370,
+          "native_requirement_id": "NCVES-SYS-068"
+        },
+        {
+          "element_id": "NCVES-CEL-000480",
+          "uits_id": "UITS-CONTRACT-00000480",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 371,
+          "native_requirement_id": "NCVES-SYS-069"
+        },
+        {
+          "element_id": "NCVES-CEL-000481",
+          "uits_id": "UITS-CONTRACT-00000481",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 372,
+          "native_requirement_id": "NCVES-SYS-070"
+        },
+        {
+          "element_id": "NCVES-CEL-000482",
+          "uits_id": "UITS-CONTRACT-00000482",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 373,
+          "native_requirement_id": "NCVES-SYS-071"
+        },
+        {
+          "element_id": "NCVES-CEL-000483",
+          "uits_id": "UITS-CONTRACT-00000483",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 396,
+          "native_requirement_id": "NCVES-SYS-072"
+        },
+        {
+          "element_id": "NCVES-CEL-000484",
+          "uits_id": "UITS-CONTRACT-00000484",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 397,
+          "native_requirement_id": "NCVES-SYS-073"
+        },
+        {
+          "element_id": "NCVES-CEL-000485",
+          "uits_id": "UITS-CONTRACT-00000485",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 398,
+          "native_requirement_id": "NCVES-SYS-074"
+        },
+        {
+          "element_id": "NCVES-CEL-000486",
+          "uits_id": "UITS-CONTRACT-00000486",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 399,
+          "native_requirement_id": "NCVES-SYS-075"
+        },
+        {
+          "element_id": "NCVES-CEL-000487",
+          "uits_id": "UITS-CONTRACT-00000487",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 400,
+          "native_requirement_id": "NCVES-SYS-076"
+        },
+        {
+          "element_id": "NCVES-CEL-000488",
+          "uits_id": "UITS-CONTRACT-00000488",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 401,
+          "native_requirement_id": "NCVES-SYS-077"
+        },
+        {
+          "element_id": "NCVES-CEL-000489",
+          "uits_id": "UITS-CONTRACT-00000489",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 402,
+          "native_requirement_id": "NCVES-SYS-078"
+        },
+        {
+          "element_id": "NCVES-CEL-000490",
+          "uits_id": "UITS-CONTRACT-00000490",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 403,
+          "native_requirement_id": "NCVES-SYS-079"
+        },
+        {
+          "element_id": "NCVES-CEL-000491",
+          "uits_id": "UITS-CONTRACT-00000491",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 404,
+          "native_requirement_id": "NCVES-SYS-080"
+        },
+        {
+          "element_id": "NCVES-CEL-000492",
+          "uits_id": "UITS-CONTRACT-00000492",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 405,
+          "native_requirement_id": "NCVES-SYS-081"
+        },
+        {
+          "element_id": "NCVES-CEL-000493",
+          "uits_id": "UITS-CONTRACT-00000493",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 422,
+          "native_requirement_id": "NCVES-SYS-082"
+        },
+        {
+          "element_id": "NCVES-CEL-000494",
+          "uits_id": "UITS-CONTRACT-00000494",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 423,
+          "native_requirement_id": "NCVES-SYS-083"
+        },
+        {
+          "element_id": "NCVES-CEL-000495",
+          "uits_id": "UITS-CONTRACT-00000495",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 424,
+          "native_requirement_id": "NCVES-SYS-084"
+        },
+        {
+          "element_id": "NCVES-CEL-000496",
+          "uits_id": "UITS-CONTRACT-00000496",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 425,
+          "native_requirement_id": "NCVES-SYS-085"
+        },
+        {
+          "element_id": "NCVES-CEL-000497",
+          "uits_id": "UITS-CONTRACT-00000497",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 426,
+          "native_requirement_id": "NCVES-SYS-086"
+        },
+        {
+          "element_id": "NCVES-CEL-000498",
+          "uits_id": "UITS-CONTRACT-00000498",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 427,
+          "native_requirement_id": "NCVES-SYS-087"
+        },
+        {
+          "element_id": "NCVES-CEL-000499",
+          "uits_id": "UITS-CONTRACT-00000499",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 428,
+          "native_requirement_id": "NCVES-SYS-088"
+        },
+        {
+          "element_id": "NCVES-CEL-000500",
+          "uits_id": "UITS-CONTRACT-00000500",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 429,
+          "native_requirement_id": "NCVES-SYS-089"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B021",
+      "sequence": 21,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000501",
+      "last_element_id": "NCVES-CEL-000525",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000501",
+          "uits_id": "UITS-CONTRACT-00000501",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 430,
+          "native_requirement_id": "NCVES-SYS-090"
+        },
+        {
+          "element_id": "NCVES-CEL-000502",
+          "uits_id": "UITS-CONTRACT-00000502",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 434,
+          "native_requirement_id": "NCVES-SYS-091"
+        },
+        {
+          "element_id": "NCVES-CEL-000503",
+          "uits_id": "UITS-CONTRACT-00000503",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 435,
+          "native_requirement_id": "NCVES-SYS-092"
+        },
+        {
+          "element_id": "NCVES-CEL-000504",
+          "uits_id": "UITS-CONTRACT-00000504",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 436,
+          "native_requirement_id": "NCVES-SYS-093"
+        },
+        {
+          "element_id": "NCVES-CEL-000505",
+          "uits_id": "UITS-CONTRACT-00000505",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 437,
+          "native_requirement_id": "NCVES-SYS-094"
+        },
+        {
+          "element_id": "NCVES-CEL-000506",
+          "uits_id": "UITS-CONTRACT-00000506",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 438,
+          "native_requirement_id": "NCVES-SYS-095"
+        },
+        {
+          "element_id": "NCVES-CEL-000507",
+          "uits_id": "UITS-CONTRACT-00000507",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 439,
+          "native_requirement_id": "NCVES-SYS-096"
+        },
+        {
+          "element_id": "NCVES-CEL-000508",
+          "uits_id": "UITS-CONTRACT-00000508",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 440,
+          "native_requirement_id": "NCVES-SYS-097"
+        },
+        {
+          "element_id": "NCVES-CEL-000509",
+          "uits_id": "UITS-CONTRACT-00000509",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 450,
+          "native_requirement_id": "NCVES-SYS-098"
+        },
+        {
+          "element_id": "NCVES-CEL-000510",
+          "uits_id": "UITS-CONTRACT-00000510",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 451,
+          "native_requirement_id": "NCVES-SYS-099"
+        },
+        {
+          "element_id": "NCVES-CEL-000511",
+          "uits_id": "UITS-CONTRACT-00000511",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 452,
+          "native_requirement_id": "NCVES-SYS-100"
+        },
+        {
+          "element_id": "NCVES-CEL-000512",
+          "uits_id": "UITS-CONTRACT-00000512",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 453,
+          "native_requirement_id": "NCVES-SYS-101"
+        },
+        {
+          "element_id": "NCVES-CEL-000513",
+          "uits_id": "UITS-CONTRACT-00000513",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 454,
+          "native_requirement_id": "NCVES-SYS-102"
+        },
+        {
+          "element_id": "NCVES-CEL-000514",
+          "uits_id": "UITS-CONTRACT-00000514",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 458,
+          "native_requirement_id": "NCVES-SYS-103"
+        },
+        {
+          "element_id": "NCVES-CEL-000515",
+          "uits_id": "UITS-CONTRACT-00000515",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 459,
+          "native_requirement_id": "NCVES-SYS-104"
+        },
+        {
+          "element_id": "NCVES-CEL-000516",
+          "uits_id": "UITS-CONTRACT-00000516",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 460,
+          "native_requirement_id": "NCVES-SYS-105"
+        },
+        {
+          "element_id": "NCVES-CEL-000517",
+          "uits_id": "UITS-CONTRACT-00000517",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 461,
+          "native_requirement_id": "NCVES-SYS-106"
+        },
+        {
+          "element_id": "NCVES-CEL-000518",
+          "uits_id": "UITS-CONTRACT-00000518",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 462,
+          "native_requirement_id": "NCVES-SYS-107"
+        },
+        {
+          "element_id": "NCVES-CEL-000519",
+          "uits_id": "UITS-CONTRACT-00000519",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 463,
+          "native_requirement_id": "NCVES-SYS-108"
+        },
+        {
+          "element_id": "NCVES-CEL-000520",
+          "uits_id": "UITS-CONTRACT-00000520",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 464,
+          "native_requirement_id": "NCVES-SYS-109"
+        },
+        {
+          "element_id": "NCVES-CEL-000521",
+          "uits_id": "UITS-CONTRACT-00000521",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 465,
+          "native_requirement_id": "NCVES-SYS-110"
+        },
+        {
+          "element_id": "NCVES-CEL-000522",
+          "uits_id": "UITS-CONTRACT-00000522",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 466,
+          "native_requirement_id": "NCVES-SYS-111"
+        },
+        {
+          "element_id": "NCVES-CEL-000523",
+          "uits_id": "UITS-CONTRACT-00000523",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 467,
+          "native_requirement_id": "NCVES-SYS-112"
+        },
+        {
+          "element_id": "NCVES-CEL-000524",
+          "uits_id": "UITS-CONTRACT-00000524",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 468,
+          "native_requirement_id": "NCVES-SYS-113"
+        },
+        {
+          "element_id": "NCVES-CEL-000525",
+          "uits_id": "UITS-CONTRACT-00000525",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 472,
+          "native_requirement_id": "NCVES-SYS-114"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B022",
+      "sequence": 22,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000526",
+      "last_element_id": "NCVES-CEL-000550",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000526",
+          "uits_id": "UITS-CONTRACT-00000526",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 473,
+          "native_requirement_id": "NCVES-SYS-115"
+        },
+        {
+          "element_id": "NCVES-CEL-000527",
+          "uits_id": "UITS-CONTRACT-00000527",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 474,
+          "native_requirement_id": "NCVES-SYS-116"
+        },
+        {
+          "element_id": "NCVES-CEL-000528",
+          "uits_id": "UITS-CONTRACT-00000528",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 475,
+          "native_requirement_id": "NCVES-SYS-117"
+        },
+        {
+          "element_id": "NCVES-CEL-000529",
+          "uits_id": "UITS-CONTRACT-00000529",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 476,
+          "native_requirement_id": "NCVES-SYS-118"
+        },
+        {
+          "element_id": "NCVES-CEL-000530",
+          "uits_id": "UITS-CONTRACT-00000530",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 477,
+          "native_requirement_id": "NCVES-SYS-119"
+        },
+        {
+          "element_id": "NCVES-CEL-000531",
+          "uits_id": "UITS-CONTRACT-00000531",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 497,
+          "native_requirement_id": "NCVES-SYS-120"
+        },
+        {
+          "element_id": "NCVES-CEL-000532",
+          "uits_id": "UITS-CONTRACT-00000532",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 498,
+          "native_requirement_id": "NCVES-SYS-121"
+        },
+        {
+          "element_id": "NCVES-CEL-000533",
+          "uits_id": "UITS-CONTRACT-00000533",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 499,
+          "native_requirement_id": "NCVES-SYS-122"
+        },
+        {
+          "element_id": "NCVES-CEL-000534",
+          "uits_id": "UITS-CONTRACT-00000534",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 500,
+          "native_requirement_id": "NCVES-SYS-123"
+        },
+        {
+          "element_id": "NCVES-CEL-000535",
+          "uits_id": "UITS-CONTRACT-00000535",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 501,
+          "native_requirement_id": "NCVES-SYS-124"
+        },
+        {
+          "element_id": "NCVES-CEL-000536",
+          "uits_id": "UITS-CONTRACT-00000536",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 502,
+          "native_requirement_id": "NCVES-SYS-125"
+        },
+        {
+          "element_id": "NCVES-CEL-000537",
+          "uits_id": "UITS-CONTRACT-00000537",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 503,
+          "native_requirement_id": "NCVES-SYS-126"
+        },
+        {
+          "element_id": "NCVES-CEL-000538",
+          "uits_id": "UITS-CONTRACT-00000538",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 504,
+          "native_requirement_id": "NCVES-SYS-127"
+        },
+        {
+          "element_id": "NCVES-CEL-000539",
+          "uits_id": "UITS-CONTRACT-00000539",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 505,
+          "native_requirement_id": "NCVES-SYS-128"
+        },
+        {
+          "element_id": "NCVES-CEL-000540",
+          "uits_id": "UITS-CONTRACT-00000540",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 506,
+          "native_requirement_id": "NCVES-SYS-129"
+        },
+        {
+          "element_id": "NCVES-CEL-000541",
+          "uits_id": "UITS-CONTRACT-00000541",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 507,
+          "native_requirement_id": "NCVES-SYS-130"
+        },
+        {
+          "element_id": "NCVES-CEL-000542",
+          "uits_id": "UITS-CONTRACT-00000542",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 508,
+          "native_requirement_id": "NCVES-SYS-131"
+        },
+        {
+          "element_id": "NCVES-CEL-000543",
+          "uits_id": "UITS-CONTRACT-00000543",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 509,
+          "native_requirement_id": "NCVES-SYS-132"
+        },
+        {
+          "element_id": "NCVES-CEL-000544",
+          "uits_id": "UITS-CONTRACT-00000544",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 515,
+          "native_requirement_id": "NCVES-SYS-133"
+        },
+        {
+          "element_id": "NCVES-CEL-000545",
+          "uits_id": "UITS-CONTRACT-00000545",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 516,
+          "native_requirement_id": "NCVES-SYS-134"
+        },
+        {
+          "element_id": "NCVES-CEL-000546",
+          "uits_id": "UITS-CONTRACT-00000546",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 517,
+          "native_requirement_id": "NCVES-SYS-135"
+        },
+        {
+          "element_id": "NCVES-CEL-000547",
+          "uits_id": "UITS-CONTRACT-00000547",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 518,
+          "native_requirement_id": "NCVES-SYS-136"
+        },
+        {
+          "element_id": "NCVES-CEL-000548",
+          "uits_id": "UITS-CONTRACT-00000548",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 541,
+          "native_requirement_id": "NCVES-SYS-137"
+        },
+        {
+          "element_id": "NCVES-CEL-000549",
+          "uits_id": "UITS-CONTRACT-00000549",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 542,
+          "native_requirement_id": "NCVES-SYS-138"
+        },
+        {
+          "element_id": "NCVES-CEL-000550",
+          "uits_id": "UITS-CONTRACT-00000550",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 543,
+          "native_requirement_id": "NCVES-SYS-139"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B023",
+      "sequence": 23,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000551",
+      "last_element_id": "NCVES-CEL-000575",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000551",
+          "uits_id": "UITS-CONTRACT-00000551",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 544,
+          "native_requirement_id": "NCVES-SYS-140"
+        },
+        {
+          "element_id": "NCVES-CEL-000552",
+          "uits_id": "UITS-CONTRACT-00000552",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 545,
+          "native_requirement_id": "NCVES-SYS-141"
+        },
+        {
+          "element_id": "NCVES-CEL-000553",
+          "uits_id": "UITS-CONTRACT-00000553",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 546,
+          "native_requirement_id": "NCVES-SYS-142"
+        },
+        {
+          "element_id": "NCVES-CEL-000554",
+          "uits_id": "UITS-CONTRACT-00000554",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 547,
+          "native_requirement_id": "NCVES-SYS-143"
+        },
+        {
+          "element_id": "NCVES-CEL-000555",
+          "uits_id": "UITS-CONTRACT-00000555",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 548,
+          "native_requirement_id": "NCVES-SYS-144"
+        },
+        {
+          "element_id": "NCVES-CEL-000556",
+          "uits_id": "UITS-CONTRACT-00000556",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 549,
+          "native_requirement_id": "NCVES-SYS-145"
+        },
+        {
+          "element_id": "NCVES-CEL-000557",
+          "uits_id": "UITS-CONTRACT-00000557",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 550,
+          "native_requirement_id": "NCVES-SYS-146"
+        },
+        {
+          "element_id": "NCVES-CEL-000558",
+          "uits_id": "UITS-CONTRACT-00000558",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 551,
+          "native_requirement_id": "NCVES-SYS-147"
+        },
+        {
+          "element_id": "NCVES-CEL-000559",
+          "uits_id": "UITS-CONTRACT-00000559",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 563,
+          "native_requirement_id": "NCVES-SYS-148"
+        },
+        {
+          "element_id": "NCVES-CEL-000560",
+          "uits_id": "UITS-CONTRACT-00000560",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 564,
+          "native_requirement_id": "NCVES-SYS-149"
+        },
+        {
+          "element_id": "NCVES-CEL-000561",
+          "uits_id": "UITS-CONTRACT-00000561",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 565,
+          "native_requirement_id": "NCVES-SYS-150"
+        },
+        {
+          "element_id": "NCVES-CEL-000562",
+          "uits_id": "UITS-CONTRACT-00000562",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 566,
+          "native_requirement_id": "NCVES-SYS-151"
+        },
+        {
+          "element_id": "NCVES-CEL-000563",
+          "uits_id": "UITS-CONTRACT-00000563",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 567,
+          "native_requirement_id": "NCVES-SYS-152"
+        },
+        {
+          "element_id": "NCVES-CEL-000564",
+          "uits_id": "UITS-CONTRACT-00000564",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 571,
+          "native_requirement_id": "NCVES-SYS-153"
+        },
+        {
+          "element_id": "NCVES-CEL-000565",
+          "uits_id": "UITS-CONTRACT-00000565",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 572,
+          "native_requirement_id": "NCVES-SYS-154"
+        },
+        {
+          "element_id": "NCVES-CEL-000566",
+          "uits_id": "UITS-CONTRACT-00000566",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 573,
+          "native_requirement_id": "NCVES-SYS-155"
+        },
+        {
+          "element_id": "NCVES-CEL-000567",
+          "uits_id": "UITS-CONTRACT-00000567",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 574,
+          "native_requirement_id": "NCVES-SYS-156"
+        },
+        {
+          "element_id": "NCVES-CEL-000568",
+          "uits_id": "UITS-CONTRACT-00000568",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 575,
+          "native_requirement_id": "NCVES-SYS-157"
+        },
+        {
+          "element_id": "NCVES-CEL-000569",
+          "uits_id": "UITS-CONTRACT-00000569",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 576,
+          "native_requirement_id": "NCVES-SYS-158"
+        },
+        {
+          "element_id": "NCVES-CEL-000570",
+          "uits_id": "UITS-CONTRACT-00000570",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 577,
+          "native_requirement_id": "NCVES-SYS-159"
+        },
+        {
+          "element_id": "NCVES-CEL-000571",
+          "uits_id": "UITS-CONTRACT-00000571",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 578,
+          "native_requirement_id": "NCVES-SYS-160"
+        },
+        {
+          "element_id": "NCVES-CEL-000572",
+          "uits_id": "UITS-CONTRACT-00000572",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 579,
+          "native_requirement_id": "NCVES-SYS-161"
+        },
+        {
+          "element_id": "NCVES-CEL-000573",
+          "uits_id": "UITS-CONTRACT-00000573",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 580,
+          "native_requirement_id": "NCVES-SYS-162"
+        },
+        {
+          "element_id": "NCVES-CEL-000574",
+          "uits_id": "UITS-CONTRACT-00000574",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 584,
+          "native_requirement_id": "NCVES-SYS-163"
+        },
+        {
+          "element_id": "NCVES-CEL-000575",
+          "uits_id": "UITS-CONTRACT-00000575",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 585,
+          "native_requirement_id": "NCVES-SYS-164"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B024",
+      "sequence": 24,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000576",
+      "last_element_id": "NCVES-CEL-000600",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000576",
+          "uits_id": "UITS-CONTRACT-00000576",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 588,
+          "native_requirement_id": "NCVES-SYS-165"
+        },
+        {
+          "element_id": "NCVES-CEL-000577",
+          "uits_id": "UITS-CONTRACT-00000577",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 589,
+          "native_requirement_id": "NCVES-SYS-166"
+        },
+        {
+          "element_id": "NCVES-CEL-000578",
+          "uits_id": "UITS-CONTRACT-00000578",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 590,
+          "native_requirement_id": "NCVES-SYS-167"
+        },
+        {
+          "element_id": "NCVES-CEL-000579",
+          "uits_id": "UITS-CONTRACT-00000579",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 591,
+          "native_requirement_id": "NCVES-SYS-168"
+        },
+        {
+          "element_id": "NCVES-CEL-000580",
+          "uits_id": "UITS-CONTRACT-00000580",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 592,
+          "native_requirement_id": "NCVES-SYS-169"
+        },
+        {
+          "element_id": "NCVES-CEL-000581",
+          "uits_id": "UITS-CONTRACT-00000581",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 593,
+          "native_requirement_id": "NCVES-SYS-170"
+        },
+        {
+          "element_id": "NCVES-CEL-000582",
+          "uits_id": "UITS-CONTRACT-00000582",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 594,
+          "native_requirement_id": "NCVES-SYS-171"
+        },
+        {
+          "element_id": "NCVES-CEL-000583",
+          "uits_id": "UITS-CONTRACT-00000583",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 619,
+          "native_requirement_id": "NCVES-SYS-172"
+        },
+        {
+          "element_id": "NCVES-CEL-000584",
+          "uits_id": "UITS-CONTRACT-00000584",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 620,
+          "native_requirement_id": "NCVES-SYS-173"
+        },
+        {
+          "element_id": "NCVES-CEL-000585",
+          "uits_id": "UITS-CONTRACT-00000585",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 621,
+          "native_requirement_id": "NCVES-SYS-174"
+        },
+        {
+          "element_id": "NCVES-CEL-000586",
+          "uits_id": "UITS-CONTRACT-00000586",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 622,
+          "native_requirement_id": "NCVES-SYS-175"
+        },
+        {
+          "element_id": "NCVES-CEL-000587",
+          "uits_id": "UITS-CONTRACT-00000587",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 623,
+          "native_requirement_id": "NCVES-SYS-176"
+        },
+        {
+          "element_id": "NCVES-CEL-000588",
+          "uits_id": "UITS-CONTRACT-00000588",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 624,
+          "native_requirement_id": "NCVES-SYS-177"
+        },
+        {
+          "element_id": "NCVES-CEL-000589",
+          "uits_id": "UITS-CONTRACT-00000589",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 625,
+          "native_requirement_id": "NCVES-SYS-178"
+        },
+        {
+          "element_id": "NCVES-CEL-000590",
+          "uits_id": "UITS-CONTRACT-00000590",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 626,
+          "native_requirement_id": "NCVES-SYS-179"
+        },
+        {
+          "element_id": "NCVES-CEL-000591",
+          "uits_id": "UITS-CONTRACT-00000591",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 627,
+          "native_requirement_id": "NCVES-SYS-180"
+        },
+        {
+          "element_id": "NCVES-CEL-000592",
+          "uits_id": "UITS-CONTRACT-00000592",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 631,
+          "native_requirement_id": "NCVES-SYS-181"
+        },
+        {
+          "element_id": "NCVES-CEL-000593",
+          "uits_id": "UITS-CONTRACT-00000593",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 632,
+          "native_requirement_id": "NCVES-SYS-182"
+        },
+        {
+          "element_id": "NCVES-CEL-000594",
+          "uits_id": "UITS-CONTRACT-00000594",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 633,
+          "native_requirement_id": "NCVES-SYS-183"
+        },
+        {
+          "element_id": "NCVES-CEL-000595",
+          "uits_id": "UITS-CONTRACT-00000595",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 634,
+          "native_requirement_id": "NCVES-SYS-184"
+        },
+        {
+          "element_id": "NCVES-CEL-000596",
+          "uits_id": "UITS-CONTRACT-00000596",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 635,
+          "native_requirement_id": "NCVES-SYS-185"
+        },
+        {
+          "element_id": "NCVES-CEL-000597",
+          "uits_id": "UITS-CONTRACT-00000597",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 636,
+          "native_requirement_id": "NCVES-SYS-186"
+        },
+        {
+          "element_id": "NCVES-CEL-000598",
+          "uits_id": "UITS-CONTRACT-00000598",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 637,
+          "native_requirement_id": "NCVES-SYS-187"
+        },
+        {
+          "element_id": "NCVES-CEL-000599",
+          "uits_id": "UITS-CONTRACT-00000599",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 643,
+          "native_requirement_id": "NCVES-SYS-188"
+        },
+        {
+          "element_id": "NCVES-CEL-000600",
+          "uits_id": "UITS-CONTRACT-00000600",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 644,
+          "native_requirement_id": "NCVES-SYS-189"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B025",
+      "sequence": 25,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000601",
+      "last_element_id": "NCVES-CEL-000625",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000601",
+          "uits_id": "UITS-CONTRACT-00000601",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 645,
+          "native_requirement_id": "NCVES-SYS-190"
+        },
+        {
+          "element_id": "NCVES-CEL-000602",
+          "uits_id": "UITS-CONTRACT-00000602",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 646,
+          "native_requirement_id": "NCVES-SYS-191"
+        },
+        {
+          "element_id": "NCVES-CEL-000603",
+          "uits_id": "UITS-CONTRACT-00000603",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 647,
+          "native_requirement_id": "NCVES-SYS-192"
+        },
+        {
+          "element_id": "NCVES-CEL-000604",
+          "uits_id": "UITS-CONTRACT-00000604",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 648,
+          "native_requirement_id": "NCVES-SYS-193"
+        },
+        {
+          "element_id": "NCVES-CEL-000605",
+          "uits_id": "UITS-CONTRACT-00000605",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 649,
+          "native_requirement_id": "NCVES-SYS-194"
+        },
+        {
+          "element_id": "NCVES-CEL-000606",
+          "uits_id": "UITS-CONTRACT-00000606",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 650,
+          "native_requirement_id": "NCVES-SYS-195"
+        },
+        {
+          "element_id": "NCVES-CEL-000607",
+          "uits_id": "UITS-CONTRACT-00000607",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 651,
+          "native_requirement_id": "NCVES-SYS-196"
+        },
+        {
+          "element_id": "NCVES-CEL-000608",
+          "uits_id": "UITS-CONTRACT-00000608",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 652,
+          "native_requirement_id": "NCVES-SYS-197"
+        },
+        {
+          "element_id": "NCVES-CEL-000609",
+          "uits_id": "UITS-CONTRACT-00000609",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 653,
+          "native_requirement_id": "NCVES-SYS-198"
+        },
+        {
+          "element_id": "NCVES-CEL-000610",
+          "uits_id": "UITS-CONTRACT-00000610",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 654,
+          "native_requirement_id": "NCVES-SYS-199"
+        },
+        {
+          "element_id": "NCVES-CEL-000611",
+          "uits_id": "UITS-CONTRACT-00000611",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 675,
+          "native_requirement_id": "NCVES-SYS-200"
+        },
+        {
+          "element_id": "NCVES-CEL-000612",
+          "uits_id": "UITS-CONTRACT-00000612",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 676,
+          "native_requirement_id": "NCVES-SYS-201"
+        },
+        {
+          "element_id": "NCVES-CEL-000613",
+          "uits_id": "UITS-CONTRACT-00000613",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 677,
+          "native_requirement_id": "NCVES-SYS-202"
+        },
+        {
+          "element_id": "NCVES-CEL-000614",
+          "uits_id": "UITS-CONTRACT-00000614",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 678,
+          "native_requirement_id": "NCVES-SYS-203"
+        },
+        {
+          "element_id": "NCVES-CEL-000615",
+          "uits_id": "UITS-CONTRACT-00000615",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 679,
+          "native_requirement_id": "NCVES-SYS-204"
+        },
+        {
+          "element_id": "NCVES-CEL-000616",
+          "uits_id": "UITS-CONTRACT-00000616",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 680,
+          "native_requirement_id": "NCVES-SYS-205"
+        },
+        {
+          "element_id": "NCVES-CEL-000617",
+          "uits_id": "UITS-CONTRACT-00000617",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 681,
+          "native_requirement_id": "NCVES-SYS-206"
+        },
+        {
+          "element_id": "NCVES-CEL-000618",
+          "uits_id": "UITS-CONTRACT-00000618",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 682,
+          "native_requirement_id": "NCVES-SYS-207"
+        },
+        {
+          "element_id": "NCVES-CEL-000619",
+          "uits_id": "UITS-CONTRACT-00000619",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 683,
+          "native_requirement_id": "NCVES-SYS-208"
+        },
+        {
+          "element_id": "NCVES-CEL-000620",
+          "uits_id": "UITS-CONTRACT-00000620",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 684,
+          "native_requirement_id": "NCVES-SYS-209"
+        },
+        {
+          "element_id": "NCVES-CEL-000621",
+          "uits_id": "UITS-CONTRACT-00000621",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 685,
+          "native_requirement_id": "NCVES-SYS-210"
+        },
+        {
+          "element_id": "NCVES-CEL-000622",
+          "uits_id": "UITS-CONTRACT-00000622",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 706,
+          "native_requirement_id": "NCVES-SYS-211"
+        },
+        {
+          "element_id": "NCVES-CEL-000623",
+          "uits_id": "UITS-CONTRACT-00000623",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 707,
+          "native_requirement_id": "NCVES-SYS-212"
+        },
+        {
+          "element_id": "NCVES-CEL-000624",
+          "uits_id": "UITS-CONTRACT-00000624",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 708,
+          "native_requirement_id": "NCVES-SYS-213"
+        },
+        {
+          "element_id": "NCVES-CEL-000625",
+          "uits_id": "UITS-CONTRACT-00000625",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 709,
+          "native_requirement_id": "NCVES-SYS-214"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B026",
+      "sequence": 26,
+      "element_count": 25,
+      "first_element_id": "NCVES-CEL-000626",
+      "last_element_id": "NCVES-CEL-000650",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000626",
+          "uits_id": "UITS-CONTRACT-00000626",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 710,
+          "native_requirement_id": "NCVES-SYS-215"
+        },
+        {
+          "element_id": "NCVES-CEL-000627",
+          "uits_id": "UITS-CONTRACT-00000627",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 711,
+          "native_requirement_id": "NCVES-SYS-216"
+        },
+        {
+          "element_id": "NCVES-CEL-000628",
+          "uits_id": "UITS-CONTRACT-00000628",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 712,
+          "native_requirement_id": "NCVES-SYS-217"
+        },
+        {
+          "element_id": "NCVES-CEL-000629",
+          "uits_id": "UITS-CONTRACT-00000629",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 713,
+          "native_requirement_id": "NCVES-SYS-218"
+        },
+        {
+          "element_id": "NCVES-CEL-000630",
+          "uits_id": "UITS-CONTRACT-00000630",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 714,
+          "native_requirement_id": "NCVES-SYS-219"
+        },
+        {
+          "element_id": "NCVES-CEL-000631",
+          "uits_id": "UITS-CONTRACT-00000631",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 715,
+          "native_requirement_id": "NCVES-SYS-220"
+        },
+        {
+          "element_id": "NCVES-CEL-000632",
+          "uits_id": "UITS-CONTRACT-00000632",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 738,
+          "native_requirement_id": "NCVES-SYS-221"
+        },
+        {
+          "element_id": "NCVES-CEL-000633",
+          "uits_id": "UITS-CONTRACT-00000633",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 739,
+          "native_requirement_id": "NCVES-SYS-222"
+        },
+        {
+          "element_id": "NCVES-CEL-000634",
+          "uits_id": "UITS-CONTRACT-00000634",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 740,
+          "native_requirement_id": "NCVES-SYS-223"
+        },
+        {
+          "element_id": "NCVES-CEL-000635",
+          "uits_id": "UITS-CONTRACT-00000635",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 741,
+          "native_requirement_id": "NCVES-SYS-224"
+        },
+        {
+          "element_id": "NCVES-CEL-000636",
+          "uits_id": "UITS-CONTRACT-00000636",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 742,
+          "native_requirement_id": "NCVES-SYS-225"
+        },
+        {
+          "element_id": "NCVES-CEL-000637",
+          "uits_id": "UITS-CONTRACT-00000637",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 743,
+          "native_requirement_id": "NCVES-SYS-226"
+        },
+        {
+          "element_id": "NCVES-CEL-000638",
+          "uits_id": "UITS-CONTRACT-00000638",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 801,
+          "native_requirement_id": "NCVES-SYS-227"
+        },
+        {
+          "element_id": "NCVES-CEL-000639",
+          "uits_id": "UITS-CONTRACT-00000639",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 802,
+          "native_requirement_id": "NCVES-SYS-228"
+        },
+        {
+          "element_id": "NCVES-CEL-000640",
+          "uits_id": "UITS-CONTRACT-00000640",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 803,
+          "native_requirement_id": "NCVES-SYS-229"
+        },
+        {
+          "element_id": "NCVES-CEL-000641",
+          "uits_id": "UITS-CONTRACT-00000641",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 804,
+          "native_requirement_id": "NCVES-SYS-230"
+        },
+        {
+          "element_id": "NCVES-CEL-000642",
+          "uits_id": "UITS-CONTRACT-00000642",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 805,
+          "native_requirement_id": "NCVES-SYS-231"
+        },
+        {
+          "element_id": "NCVES-CEL-000643",
+          "uits_id": "UITS-CONTRACT-00000643",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 806,
+          "native_requirement_id": "NCVES-SYS-232"
+        },
+        {
+          "element_id": "NCVES-CEL-000644",
+          "uits_id": "UITS-CONTRACT-00000644",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 807,
+          "native_requirement_id": "NCVES-SYS-233"
+        },
+        {
+          "element_id": "NCVES-CEL-000645",
+          "uits_id": "UITS-CONTRACT-00000645",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 815,
+          "native_requirement_id": "NCVES-SYS-234"
+        },
+        {
+          "element_id": "NCVES-CEL-000646",
+          "uits_id": "UITS-CONTRACT-00000646",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 816,
+          "native_requirement_id": "NCVES-SYS-235"
+        },
+        {
+          "element_id": "NCVES-CEL-000647",
+          "uits_id": "UITS-CONTRACT-00000647",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 817,
+          "native_requirement_id": "NCVES-SYS-236"
+        },
+        {
+          "element_id": "NCVES-CEL-000648",
+          "uits_id": "UITS-CONTRACT-00000648",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 818,
+          "native_requirement_id": "NCVES-SYS-237"
+        },
+        {
+          "element_id": "NCVES-CEL-000649",
+          "uits_id": "UITS-CONTRACT-00000649",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 819,
+          "native_requirement_id": "NCVES-SYS-238"
+        },
+        {
+          "element_id": "NCVES-CEL-000650",
+          "uits_id": "UITS-CONTRACT-00000650",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 820,
+          "native_requirement_id": "NCVES-SYS-239"
+        }
+      ]
+    },
+    {
+      "batch_id": "NCVES-CEL-B027",
+      "sequence": 27,
+      "element_count": 6,
+      "first_element_id": "NCVES-CEL-000651",
+      "last_element_id": "NCVES-CEL-000656",
+      "items": [
+        {
+          "element_id": "NCVES-CEL-000651",
+          "uits_id": "UITS-CONTRACT-00000651",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 828,
+          "native_requirement_id": "NCVES-SYS-240"
+        },
+        {
+          "element_id": "NCVES-CEL-000652",
+          "uits_id": "UITS-CONTRACT-00000652",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 829,
+          "native_requirement_id": "NCVES-SYS-241"
+        },
+        {
+          "element_id": "NCVES-CEL-000653",
+          "uits_id": "UITS-CONTRACT-00000653",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 830,
+          "native_requirement_id": "NCVES-SYS-242"
+        },
+        {
+          "element_id": "NCVES-CEL-000654",
+          "uits_id": "UITS-CONTRACT-00000654",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 831,
+          "native_requirement_id": "NCVES-SYS-243"
+        },
+        {
+          "element_id": "NCVES-CEL-000655",
+          "uits_id": "UITS-CONTRACT-00000655",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 832,
+          "native_requirement_id": "NCVES-SYS-244"
+        },
+        {
+          "element_id": "NCVES-CEL-000656",
+          "uits_id": "UITS-CONTRACT-00000656",
+          "element_type": "SYSTEM_REQUIREMENT",
+          "source_line": 833,
+          "native_requirement_id": "NCVES-SYS-245"
+        }
+      ]
+    }
+  ]
+}

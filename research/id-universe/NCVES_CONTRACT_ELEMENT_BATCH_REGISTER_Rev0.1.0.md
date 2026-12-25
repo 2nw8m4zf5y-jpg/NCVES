@@ -1,0 +1,46 @@
+# NCVES Contract Element ID Batch Register — Rev0.1.0
+
+Status: ENGINEERING BATCH PLAN / NOT AUDITED.
+
+Source contract blob: 120407d9cd749348f0de242bd045beba831f4d7b
+Total structural elements: 656
+Batch maximum: 25
+Total batches: 27
+Full batches: 26
+Final batch size: 6
+
+Ordering is deterministic by namespace, native ID, repository, path and source location. All batches are prepared for the Layer 1 Engineer pass. This register does not claim that batch processing, independent audit, retest or layer closure has occurred.
+
+| Batch | Count | First ID | Last ID |
+|---|---:|---|---|
+| NCVES-CEL-B001 | 25 | NCVES-CEL-000001 | NCVES-CEL-000025 |
+| NCVES-CEL-B002 | 25 | NCVES-CEL-000026 | NCVES-CEL-000050 |
+| NCVES-CEL-B003 | 25 | NCVES-CEL-000051 | NCVES-CEL-000075 |
+| NCVES-CEL-B004 | 25 | NCVES-CEL-000076 | NCVES-CEL-000100 |
+| NCVES-CEL-B005 | 25 | NCVES-CEL-000101 | NCVES-CEL-000125 |
+| NCVES-CEL-B006 | 25 | NCVES-CEL-000126 | NCVES-CEL-000150 |
+| NCVES-CEL-B007 | 25 | NCVES-CEL-000151 | NCVES-CEL-000175 |
+| NCVES-CEL-B008 | 25 | NCVES-CEL-000176 | NCVES-CEL-000200 |
+| NCVES-CEL-B009 | 25 | NCVES-CEL-000201 | NCVES-CEL-000225 |
+| NCVES-CEL-B010 | 25 | NCVES-CEL-000226 | NCVES-CEL-000250 |
+| NCVES-CEL-B011 | 25 | NCVES-CEL-000251 | NCVES-CEL-000275 |
+| NCVES-CEL-B012 | 25 | NCVES-CEL-000276 | NCVES-CEL-000300 |
+| NCVES-CEL-B013 | 25 | NCVES-CEL-000301 | NCVES-CEL-000325 |
+| NCVES-CEL-B014 | 25 | NCVES-CEL-000326 | NCVES-CEL-000350 |
+| NCVES-CEL-B015 | 25 | NCVES-CEL-000351 | NCVES-CEL-000375 |
+| NCVES-CEL-B016 | 25 | NCVES-CEL-000376 | NCVES-CEL-000400 |
+| NCVES-CEL-B017 | 25 | NCVES-CEL-000401 | NCVES-CEL-000425 |
+| NCVES-CEL-B018 | 25 | NCVES-CEL-000426 | NCVES-CEL-000450 |
+| NCVES-CEL-B019 | 25 | NCVES-CEL-000451 | NCVES-CEL-000475 |
+| NCVES-CEL-B020 | 25 | NCVES-CEL-000476 | NCVES-CEL-000500 |
+| NCVES-CEL-B021 | 25 | NCVES-CEL-000501 | NCVES-CEL-000525 |
+| NCVES-CEL-B022 | 25 | NCVES-CEL-000526 | NCVES-CEL-000550 |
+| NCVES-CEL-B023 | 25 | NCVES-CEL-000551 | NCVES-CEL-000575 |
+| NCVES-CEL-B024 | 25 | NCVES-CEL-000576 | NCVES-CEL-000600 |
+| NCVES-CEL-B025 | 25 | NCVES-CEL-000601 | NCVES-CEL-000625 |
+| NCVES-CEL-B026 | 25 | NCVES-CEL-000626 | NCVES-CEL-000650 |
+| NCVES-CEL-B027 | 6 | NCVES-CEL-000651 | NCVES-CEL-000656 |
+
+## Mandatory sequence
+
+For each layer: Engineer completes every batch; Auditor performs full-layer READ-ONLY review; Engineer fixes findings; Auditor retests; layer is frozen only after evidence-backed closure. No next layer before closure.

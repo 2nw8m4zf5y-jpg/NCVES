@@ -1,0 +1,11 @@
+prefix,count,subfamily,first_id,last_id,source_path,source_commit,source_blob_sha
+"DM","5","DOMAIN_MODEL","DM-001","DM-005","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"
+"EVD","4","EVIDENCE","EVD-001","EVD-004","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"
+"EXT","2","EXTENSION","EXT-001","EXT-002","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"
+"FND","21","FOUNDATION","FND-001","FND-021","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"
+"ID","4","IDENTITY","ID-001","ID-004","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"
+"ORC","6","ORACLE_EVALUATION","ORC-001","ORC-006","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"
+"SRC","6","SOURCE_PROVENANCE","SRC-001","SRC-006","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"
+"ST","3","STATUS","ST-001","ST-003","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"
+"WP","4","WORK_PACKAGE","WP-001","WP-004","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"
+"TOTAL","55","HETEROGENEOUS_TEST_REGISTER","","","specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv","85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb","ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075"

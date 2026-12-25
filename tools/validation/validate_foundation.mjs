@@ -155,6 +155,7 @@ assert.deepEqual(traceability.slice(1).map((row) => row[0]), sourceIds, "Traceab
 assert.ok(traceability.slice(1).every((row) => row[7] === "PROPOSED_CANDIDATE"), "Candidate mappings must remain explicitly proposed");
 
 const register = parseCsv(await read(registerPath));
+const acceptanceRequirementIds = new Set(register.slice(1).map((row) => row[0]));
 assert.equal(register.length, 311, "Requirement register must contain 310 data rows");
 assert.equal(register[0].length, 24, "Requirement register must contain 24 columns");
 assert.ok(register.slice(1).every((row) => row.length === 24), "Requirement register rows must have consistent columns");
@@ -213,19 +214,57 @@ function splitIds(value, label, allowed) {
   return ids;
 }
 
-assert.throws(() => splitIds("NCVES-SYS-999", "mutation unknown requirement", acceptanceRequirementIds));
-assert.throws(() => splitIds("SN-999", "mutation unknown need", validNeedIds));
-assert.throws(() => splitIds("SN-001;SN-001", "mutation duplicate need", validNeedIds));
-assert.throws(() => splitIds("SN-001;;SN-002", "mutation empty reference", validNeedIds));
-assert.throws(() => splitIds("PH-99", "mutation unknown phase", validPhaseIds));
-assert.throws(() => splitIds("RM-NCVES-PH-00-WI-999", "mutation unknown work item", validWorkItemIds));
-assert.throws(() => splitIds("NCVES-GATE-99", "mutation unknown gate", validGateIds));
+function expectAssertionFailure(run, expectedMessage, label) {
+  assert.throws(run, (error) => error?.name === "AssertionError" && expectedMessage.test(error.message), label + " must fail through the intended assertion");
+}
+
+function assertRequirementDeclarationMatch(registerDeclaration, traceDeclaration, requirementId) {
+  assert.equal(registerDeclaration, traceDeclaration, "Requirement declaration mismatch between register and traceability for " + requirementId);
+}
+
+function assertExactInventory(actualIds, expectedIds, label) {
+  assert.deepEqual(actualIds, expectedIds, label + " must match its exact reviewed inventory");
+}
+
+function assertAllCandidatesCovered(candidateIds, testedIds, label) {
+  for (const id of candidateIds) assert.ok(testedIds.has(id), label + " contains uncovered candidate " + id);
+}
+
+expectAssertionFailure(() => splitIds("NCVES-SYS-999", "mutation unknown requirement", acceptanceRequirementIds), /unknown identifier NCVES-SYS-999/, "Unknown requirement reference mutation");
+expectAssertionFailure(() => splitIds("SN-999", "mutation unknown need", validNeedIds), /unknown identifier SN-999/, "Unknown stakeholder need mutation");
+expectAssertionFailure(() => splitIds("SN-001;SN-001", "mutation duplicate need", validNeedIds), /duplicate identifiers/, "Duplicate stakeholder need mutation");
+expectAssertionFailure(() => splitIds("SN-001;;SN-002", "mutation empty reference", validNeedIds), /empty or whitespace-padded identifier/, "Empty reference mutation");
+expectAssertionFailure(() => splitIds("PH-99", "mutation unknown phase", validPhaseIds), /unknown identifier PH-99/, "Unknown phase mutation");
+expectAssertionFailure(() => splitIds("RM-NCVES-PH-00-WI-999", "mutation unknown work item", validWorkItemIds), /unknown identifier RM-NCVES-PH-00-WI-999/, "Unknown work-item mutation");
+expectAssertionFailure(() => splitIds("NCVES-GATE-99", "mutation unknown gate", validGateIds), /unknown identifier NCVES-GATE-99/, "Unknown gate mutation");
+expectAssertionFailure(() => splitIds("RM-NCVES-PH-00-WI-001;RM-NCVES-PH-00-WI-001", "mutation duplicate work item", validWorkItemIds), /duplicate identifiers/, "Duplicate work-item mutation");
+expectAssertionFailure(() => splitIds("NCVES-GATE-00;NCVES-GATE-00", "mutation duplicate gate", validGateIds), /duplicate identifiers/, "Duplicate gate mutation");
+expectAssertionFailure(() => splitIds(" SN-001", "mutation padded reference", validNeedIds), /empty or whitespace-padded identifier/, "Whitespace-padded reference mutation");
+expectAssertionFailure(() => assertRequirementDeclarationMatch("declared text A", "declared text B", "NCVES-SYS-001"), /Requirement declaration mismatch/, "Requirement declaration mismatch mutation");
+expectAssertionFailure(() => assertExactInventory(["FND-001"], ["FND-001", "FND-002"], "PH-00 inventory mutation"), /exact reviewed inventory/, "PH-00 inventory mutation");
+expectAssertionFailure(() => assertAllCandidatesCovered(["NCVES-SYS-001", "NCVES-SYS-002"], new Set(["NCVES-SYS-001"]), "PH-00 coverage mutation"), /uncovered candidate NCVES-SYS-002/, "PH-00 coverage mutation");
+
+const reconciliationMatrixPath = "research/non-PH00/NCVES_NONPH00_SYS172_187_TRACEABILITY_RECONCILIATION_MATRIX_Rev0.1.1_DRAFT.csv";
+const reconciliationMatrix = parseCsv(await read(reconciliationMatrixPath));
+assert.equal(reconciliationMatrix.length, 17, "SYS-172–SYS-187 reconciliation matrix must contain 16 data rows");
+assert.equal(reconciliationMatrix[0].length, 16, "SYS-172–SYS-187 reconciliation matrix must contain 16 columns");
+assert.ok(reconciliationMatrix.slice(1).every((row) => row.length === 16), "Reconciliation matrix rows must have consistent columns");
+const expectedReconciliationIds = Array.from({ length: 16 }, (_, index) => "NCVES-SYS-" + String(index + 172).padStart(3, "0"));
+assert.deepEqual(reconciliationMatrix.slice(1).map((row) => row[0]), expectedReconciliationIds, "Reconciliation matrix must cover SYS-172 through SYS-187 exactly once");
+for (const row of reconciliationMatrix.slice(1)) {
+  for (const index of [3, 7, 8, 9]) splitIds(row[index], "canonical Roadmap work-item references " + row[0] + " column " + (index + 1), validWorkItemIds);
+  splitIds(row[4], "register candidate gates " + row[0], validGateIds);
+  splitIds(row[10], "proposed candidate phases " + row[0], validPhaseIds);
+  splitIds(row[11], "proposed candidate gates " + row[0], validGateIds);
+  assert.equal(row[13], "PROPOSED_ONLY_NOT_OWNER_APPROVED", "Reconciliation disposition must remain proposed for " + row[0]);
+  assert.equal(row[15], "PENDING_OWNER_DECISION", "Owner approval must remain pending for " + row[0]);
+}
 
 const traceById = new Map(traceability.slice(1).map((row) => [row[0], row]));
 for (const row of register.slice(1)) {
   const trace = traceById.get(row[0]);
   assert.ok(trace, `Missing contract traceability row for ${row[0]}`);
-  assert.equal(row[2], trace[2], `Requirement declaration mismatch between register and traceability for ${row[0]}`);
+  assertRequirementDeclarationMatch(row[2], trace[2], row[0]);
   for (const [index, label, allowed] of [
     [4, "requirement candidate phase IDs", validPhaseIds],
     [5, "requirement candidate work-item IDs", validWorkItemIds],
@@ -244,7 +283,6 @@ for (const row of traceability.slice(1)) {
   splitIds(row[6], `traceability gate IDs ${row[0]}`, validGateIds);
 }
 
-const acceptanceRequirementIds = new Set(register.slice(1).map((row) => row[0]));
 const testWorkItems = new Set(validWorkItemIds);
 const testPhases = new Set(validPhaseIds);
 for (const row of acceptance.slice(1)) {
@@ -258,10 +296,10 @@ const charterReviewMatrix = parseCsv(await read("specifications/architecture/NCV
 const charterReviewIds = charterReviewMatrix.slice(1).map((row) => row[0]);
 const expectedPh00TestIds = Array.from({ length: 21 }, (_, index) => `FND-${String(index + 1).padStart(3, "0")}`);
 const actualPh00TestIds = acceptance.slice(1).filter((row) => row[1] === "PH-00").map((row) => row[0]);
-assert.deepEqual(actualPh00TestIds, expectedPh00TestIds, "PH-00 acceptance test inventory must match the reviewed 21-case baseline");
+assertExactInventory(actualPh00TestIds, expectedPh00TestIds, "PH-00 acceptance test inventory");
 const ph00CandidateRequirementIds = register.slice(1).filter((row) => row[4].split(";").includes("PH-00")).map((row) => row[0]);
 const testedPh00RequirementIds = new Set(acceptance.slice(1).filter((row) => row[1] === "PH-00").flatMap((row) => splitIds(row[3], "PH-00 test requirement IDs", acceptanceRequirementIds)));
-assert.ok(ph00CandidateRequirementIds.every((id) => testedPh00RequirementIds.has(id)), "PH-00 tests must cover every current PH-00 candidate requirement; additional cross-phase references are permitted");
+assertAllCandidatesCovered(ph00CandidateRequirementIds, testedPh00RequirementIds, "PH-00 candidate requirements");
 
 for (const row of stakeholderTraceability.slice(1)) {
   splitIds(row[3], `stakeholder candidate requirement IDs ${row[0]}`, acceptanceRequirementIds);

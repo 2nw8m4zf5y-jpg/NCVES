@@ -3,7 +3,7 @@
 **Date:** 2026-12-25  
 **Work package:** NCVES-NONPH00-ARCH-EXT-B001  
 **Branch:** `engineering/ncves-ph00-audit029-remediation-20261224`  
-**Status:** PUBLICATION CREATED / READ-BACK PENDING
+**Status:** CROSS-REPOSITORY READ-BACK VERIFIED
 
 ## Inputs
 - Register blob: `48ba9c818ce27ba001fef303e790782f726b39fe`.

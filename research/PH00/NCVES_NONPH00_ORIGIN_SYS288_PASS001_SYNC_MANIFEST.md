@@ -3,7 +3,7 @@
 **Date:** 2026-12-25  
 **Work package:** NCVES-NONPH00-CONT-001  
 **Branch:** `engineering/ncves-ph00-audit029-remediation-20261224`  
-**Status:** PUBLICATION MANIFEST — READ-BACK PENDING
+**Status:** PUBLICATION MANIFEST — CROSS-REPOSITORY READ-BACK VERIFIED
 
 ## Inputs
 - Register blob: `48ba9c818ce27ba001fef303e790782f726b39fe`.

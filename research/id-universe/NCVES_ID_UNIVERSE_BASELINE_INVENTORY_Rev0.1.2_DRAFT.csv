@@ -1,0 +1,11 @@
+object_family,native_id_pattern,count,source_path,source_revision,source_blob_sha,source_status,notes
+SYSTEM_REQUIREMENT,NCVES-SYS-*,310,specifications/requirements/NCVES_SYSTEM_REQUIREMENTS_REGISTER_Rev0.1.0_DRAFT.csv,0.3.0,48ba9c818ce27ba001fef303e790782f726b39fe,OBSERVED,"310 rows; register status draft; not owner-approved"
+ROADMAP_PHASE,PH-*,15,specifications/traceability/NCVES_ROADMAP_REFERENCE_CATALOG_Rev1.2.0_DRAFT.csv,1.2.0,fca850ea86d2925b52462286c36350ec3cd8db66,OBSERVED,"Roadmap.md on same ref says Rev1.0.0; authority conflict open"
+ROADMAP_WORK_ITEM,RM-NCVES-PH-*-WI-*,94,specifications/traceability/NCVES_ROADMAP_REFERENCE_CATALOG_Rev1.2.0_DRAFT.csv,1.2.0,fca850ea86d2925b52462286c36350ec3cd8db66,OBSERVED,"Roadmap.md on same ref says Rev1.0.0; authority conflict open"
+ROADMAP_GATE,NCVES-GATE-*,11,specifications/traceability/NCVES_ROADMAP_REFERENCE_CATALOG_Rev1.2.0_DRAFT.csv,1.2.0,fca850ea86d2925b52462286c36350ec3cd8db66,OBSERVED,"Catalog records; no assertion of gate acceptance"
+FOUNDATION_TEST_REGISTER,FND-001..021;SRC-001..006;DM-001..005;ID-001..004;WP-001..004;ST-001..003;EVD-001..004;EXT-001..002;ORC-001..006,55,specifications/verification/NCVES_FOUNDATION_ACCEPTANCE_TESTS_Rev0.1.0_DRAFT.csv,0.1.0,ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075,OBSERVED,"55 test definitions across nine prefixes; FND prefix contains 21 IDs; execution status NOT_EXECUTED in source register"
+OWNER_DECISION,ODR-PH00-*,15,specifications/governance/NCVES_PH00_OWNER_DECISION_REGISTER_Rev0.1.0_DRAFT.csv,0.1.0,62b984a8d950c4e67fbe8ae4ff39af6be4614fda,OBSERVED,"Decision records are pending/owner-controlled"
+STAKEHOLDER_NEED,SN-*,12,specifications/requirements/NCVES_STAKEHOLDER_NEEDS_Rev0.1.0_DRAFT.md,0.1.0,18757f851eeac672415671c5b7dcf812e1007eca,OBSERVED,"12 named stakeholder needs"
+TOTAL_KNOWN_REGISTERED_RECORDS,NOT_APPLICABLE,512,,,,DERIVED,"Subtotal across seven object types; not the complete NCVES ID universe; repeated references excluded"
+PROPOSED_UITS_PREFIXES,31 distinct prefix tokens,,,,,DRAFT_ONLY,"From NCVES Identity and Traceability Standard Rev0.1.0; not approved or populated"
+HISTORICAL_UITS_PROTOTYPE_NAMESPACES,13,,,,,REPORTED,"NCVES-AUDIT-021 historical report; current prototype source/head must be recovered and reconciled"

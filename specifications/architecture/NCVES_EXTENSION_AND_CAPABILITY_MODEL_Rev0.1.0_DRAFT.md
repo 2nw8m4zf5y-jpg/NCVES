@@ -52,6 +52,7 @@ Each extension declares:
 - requested permissions and data classes;
 - network/filesystem/secret access requirements;
 - isolation model and resource limits;
+- method-pack competence assumptions, intended applicability and excluded claims;
 - compatibility tests and conformance suite;
 - update, revocation and deprecation policy.
 
@@ -63,8 +64,11 @@ The first runtime architecture is not selected here. The logical decomposition m
 
 ## 7. Requirement and roadmap trace
 
-Primary requirements: NCVES-SYS-172–185 and NCVES-SYS-266–270.  
-Primary work items: PH-03-WI-007 and PH-07-WI-001 through PH-07-WI-005; PH-09-WI-008.  
-Related gates: NCVES-GATE-03 and NCVES-GATE-06.
+Primary requirements: NCVES-SYS-172–187 and NCVES-SYS-266–270.  
+Primary work items: RM-NCVES-PH-03-WI-007 and RM-NCVES-PH-07-WI-001 through RM-NCVES-PH-07-WI-005; RM-NCVES-PH-09-WI-008.  
+Related work items: RM-NCVES-PH-08-WI-001 and RM-NCVES-PH-08-WI-006 for competence/claim criteria and qualified-human calibration.  
+Related gates: NCVES-GATE-03, NCVES-GATE-06, NCVES-GATE-07 and NCVES-GATE-08.
+
+SYS-186 and SYS-187 are included in this model's primary requirement scope because §5 already defines default-deny extension trust and the method-pack boundary; competence assumptions and applicability limits are now explicit extension metadata. PH-08 work items and GATE-08 are related review/calibration candidates, not an approved transfer of implementation ownership. All phase/work-item/gate relationships remain draft candidates pending Owner review.
 
 **Status:** DRAFT / NOT VERIFIED / OWNER REVIEW REQUIRED.

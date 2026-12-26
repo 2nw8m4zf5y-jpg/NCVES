@@ -110,3 +110,11 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Supplemental Batch 001 two-level provenance/quality matrix and addendum were created to distinguish the verified immediate contract declaration source from still-unknown root origin. Matrix blob `7e98628d661dd5e8f6e1834b13dce7b12f583472`; addendum blob `b815fd2cbb95bdd0321310a33f463ef74ccd4453`. Both mirrored and read back exactly. Batch 001 is not closed; root-origin and Owner-controlled attributes remain unresolved.
 - Not performed: Owner assignments/decisions, stakeholder validation, acceptance-test execution, independent audit/retest, CI, merge, release or deployment. No contract, roadmap, mandate, source register, worksheet or traceability source was modified.
 - Current state: Batch 007 partial engineering review only; SYS-288 7/13 batch artifacts recorded (not 175/310 complete); PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; independent audit NOT STARTED; PH-01 NOT AUTHORIZED. Continue within Batch 007 until its substantive evidence and required dispositions are sufficiently complete.
+
+
+## Session 010 — PH-00 tracker successor and evidence index update (2026-12-26)
+
+- Created tracker successor Rev0.3.0 without overwriting Rev0.2.0. It records seven of thirteen SYS-288 batch artifacts and explicitly states that 175/310 is not a completion or acceptance count; Batch 007 remains partial.
+- NCVES tracker path: `reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.3.0_DRAFT.md`; Documents mirror: `ncves отчеты/исследования/PH00/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.3.0_DRAFT.md`.
+- Common Git blob SHA: `bd6b66533ffd673279be100035544fea0c77aa8d`. Exact read-back verified from both repositories.
+- No source contract, roadmap, mandate, requirements register, worksheet or traceability source changed. No audit, test execution, Owner acceptance, merge, release or deployment performed.

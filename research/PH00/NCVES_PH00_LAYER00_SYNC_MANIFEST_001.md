@@ -793,3 +793,20 @@ Both artifacts were fetched from NCVES and Documents; full content and blob SHA 
 - All 25 validation methods remain proposed workflow-validation candidates; no stakeholder validation, system verification, test execution or independent Oracle acceptance is claimed.
 - This section supersedes the earlier "manifest closure read-back is pending" note for Session 027; Session 028 now binds the latest artifacts and Session Log. The manifest is read back independently after this update; its resulting blob SHA is reported in the session handoff rather than self-referenced here.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED. Batch008 sequencing deviation remains unresolved.
+
+
+### 23.19 Owner approval and SYS-151–175 source-origin recovery
+
+| Artifact | NCVES path | Documents path | Common blob SHA |
+|---|---|---|---|
+| Approved engineering mandate Rev0.6.1 | `specifications/NCVES_ENGINEERING_MANDATE_Rev0.6.1.md` | `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.6.1.md` | `b85f43ef4b7309ddee9ceac15febebb325727b12` |
+| Owner approval event | `specifications/NCVES_OWNER_APPROVAL_ENG_MANDATE_20261227_001.md` | `мандаты/NCVES_OWNER_APPROVAL_ENG_MANDATE_20261227_001.md` | `16fc24c8c3216c5786ac7d4b211cc2d250ea7184` |
+| Source-origin recovery matrix | `research/PH00/NCVES_SYS288_BATCH007_SOURCE_ORIGIN_RECOVERY_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SOURCE_ORIGIN_RECOVERY_MATRIX_Rev0.1.0_DRAFT.csv` | `8e3bc9ebf19164645cf03fa25b282b73b038c9a9` |
+| Source-origin recovery review | `research/PH00/NCVES_SYS288_BATCH007_SOURCE_ORIGIN_RECOVERY_REVIEW_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SOURCE_ORIGIN_RECOVERY_REVIEW_Rev0.1.0_DRAFT.md` | `e3b81434667cf1cfaf061ffe34ba20a9261b733d` |
+
+- The exact owner-approved source is Rev0.6.0, blob `97164e63c4e3da160e917a7ad3d03955699b2489`; Rev0.6.1 is a status-only successor with unchanged normative body.
+- Owner approval event scope excludes System Contract Rev0.3.0, Roadmap Rev1.2.0, implementation acceptance, independent audit, release and production authorization.
+- Source-origin matrix contains 25 data rows for SYS-151–175. Direct declaration source is the selected System Contract Rev0.3.0. Historical stakeholder origin remains NOT ESTABLISHED for 25/25.
+- NCGS, SEC-001 and AI-INTEROP are marked as corroborative/analogical references only; no `DERIVES_FROM` lineage is asserted.
+- Session Log appended with Session 029. Both session log and manifest are mirrored byte-for-byte; final read-back and common blob SHA are to be recorded in the handoff.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.

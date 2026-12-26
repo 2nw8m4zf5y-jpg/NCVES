@@ -486,3 +486,17 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Verdict: INSUFFICIENT EVIDENCE for accepted rationale, stakeholder-origin mapping or completed validation. 25/25 rationale candidates are inferences only; 25/25 validation candidates remain PROPOSED ONLY / NOT EXECUTED.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT. FND-008 NOT EXECUTED. PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED. GATE-00 OPEN. Independent Audit NOT STARTED. PH-01 NOT AUTHORIZED. Batch008 sequence deviation remains unresolved.
 - Sync Manifest update and final read-back are the next evidence-custody step for this session.
+
+
+## Session 029 — Owner approval activation and Batch007 source-origin recovery
+
+- Owner explicitly approved NCVES Engineering Mandate Rev0.6.0 on 2026-12-27. The exact approved source blob remains immutable: `97164e63c4e3da160e917a7ad3d03955699b2489`.
+- Published status-only successor Rev0.6.1 as `APPROVED / ACTIVE (OWNER APPROVAL RECORDED)`; normative body unchanged. Mandate blob SHA in both repositories: `b85f43ef4b7309ddee9ceac15febebb325727b12`.
+- Immutable owner approval event: `NCVES-OWNER-APPROVAL-ENG-MANDATE-20261227-001`; blob SHA in both repositories: `16fc24c8c3216c5786ac7d4b211cc2d250ea7184`.
+- Approval is limited to the engineering operating mandate. System Contract Rev0.3.0 and Roadmap Rev1.2.0 remain DRAFT; no implementation, audit, release or production acceptance is implied.
+- Continued Batch007 work with a bounded source-origin recovery pass for SYS-151–175. Direct declarations were verified against System Contract Rev0.3.0 (blob `e6a0bf2f11ac32467db93595202566b9e96cc575`). The 25 Register and Worksheet rows were read and matched.
+- Reviewed canonical related references: NCGS Rev0.3.2 (`2eab2b84e087d60aba96e736aa000d7ae119d95d`), SEC-001 Rev0.5 (`78f3e9fa431518e325eee61635ffa729f47b60b5`), and AI Copilot/C++20 Core Interop Protocol v1.2.0 (`0be8213fca3199f8e8efb743a64565b49f851e68`). These are corroborative/analogical references only, not proof of original requirement lineage.
+- Historical stakeholder/source origin remains NOT ESTABLISHED for 25/25; no stakeholder IDs or Owner-controlled fields were populated. No tests or stakeholder validation were executed.
+- New artifacts: Source-Origin Recovery Matrix Rev0.1.0 (25 rows), blob SHA `8e3bc9ebf19164645cf03fa25b282b73b038c9a9`; Source-Origin Recovery Review Rev0.1.0, blob SHA `e3b81434667cf1cfaf061ffe34ba20a9261b733d`.
+- Findings F-SR-001 through F-SR-005 recorded. Legal applicability remains unresolved and deployment-specific; SYS-172–175 require NCVES-specific module/data ownership and measurable architecture evidence.
+- Status unchanged: Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 sequence deviation unresolved.

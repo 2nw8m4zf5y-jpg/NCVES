@@ -327,3 +327,17 @@ The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains
 - Roadmap security prerequisites before real-source intake remain a PH-00 cross-cutting dependency; no implementation/test status is inferred.
 - No source requirement/register/traceability/roadmap/mandate/Owner Decision changed.
 - Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.
+
+
+## 19. Append-only continuation — SYS-172–175 typed traceability refinement / Session 016
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| NCVES_SYS288_BATCH007_SYS172_SYS175_TYPED_TRACEABILITY_MATRIX_Rev0.1.0_DRAFT.csv | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TYPED_TRACEABILITY_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TYPED_TRACEABILITY_MATRIX_Rev0.1.0_DRAFT.csv` | `ecf58c95c0e581481d930409e49b49b43c20eada` |
+| NCVES_SYS288_BATCH007_SYS172_SYS175_TRACEABILITY_REFINEMENT_Rev0.1.0_DRAFT.md | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TRACEABILITY_REFINEMENT_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TRACEABILITY_REFINEMENT_Rev0.1.0_DRAFT.md` | `a4ec291848681c0fc62c3a55731b5117568562ff` |
+| NCVES_PH00_LAYER00_SESSION_LOG_001.md | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `6098e238dfd31c7d23965561104fa8e81ea00fd9` |
+
+- Recovered prior non-PH00 SYS-172–187 traceability reconciliation: report `0e175306f976de0a31e9d2736c2c72092e6ad592`, matrix `b638a1d0ff91ef910956308b7dca7a06c9b51f61`.
+- Typed relation proposals for SYS-172–175 refine and supersede Session015's preliminary suggestions only; all remain unapproved.
+- No controlled source documents or Owner Decisions changed. No audit/test/CI/merge/release/deployment.
+- Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.

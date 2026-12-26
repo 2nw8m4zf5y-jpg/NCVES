@@ -176,3 +176,13 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Root origin before contract Rev0.1.0 remains UNKNOWN / NOT ESTABLISHED. Earlier research reports are analysis, not original provenance.
 - No acceptance test, CI, SBOM, vulnerability scan, privacy assessment, legal review, independent audit, retest, Owner acceptance, merge, release or deployment performed.
 - Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED. Continue Batch007; do not start Batch008.
+
+
+## Session 016 — SYS-172–175 prior traceability reconciliation recovered (2026-12-26)
+
+- Recovered and inspected the earlier non-PH00 SYS-172–187 traceability desk reconciliation and row matrix from the current branch.
+- Prior report blob `0e175306f976de0a31e9d2736c2c72092e6ad592`; matrix Rev0.1.1 blob `b638a1d0ff91ef910956308b7dca7a06c9b51f61`; handoff blob `25115aaeccf45b33fb72945c89dd5ec5a0b3b401`; session log blob `0adfb638b1239eb8b87b713662393324c3efefa0`.
+- The prior work distinguished DESIGN_COVERAGE, IMPLEMENTATION_OWNER, SUPPORTING_DEPENDENCY, VERIFICATION_OWNER and GATE_COVERAGE; its candidate row mappings for SYS-172–175 are more complete than the preliminary mapping in Session 015.
+- Created an append-only correction/addendum and a 4-row typed mapping matrix. Session015 artifacts remain unchanged; addendum identifies superseded preliminary suggestions for SYS-172–175.
+- All mappings remain PROPOSED_ONLY_NOT_OWNER_APPROVED. No Register, Contract Traceability, architecture model, Roadmap or Owner Decision edited.
+- FND-008 NOT EXECUTED; independent audit NOT STARTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.

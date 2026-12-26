@@ -135,3 +135,30 @@ No source contract, requirements register, worksheet, traceability register or o
 - Documents tracker commit: `84890d7ab54edff5b7c73c29207227f60506c22d`.
 - Tracker copies read back exactly; blob SHAs match.
 - The update records 3/13 batch artifacts, not 75/310 complete. PH-00 remains in progress and not accepted.
+
+
+## 9. Append-only continuation — SYS-288 quality batch 004 and tracker
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-288 batch 004, SYS-076–SYS-100 (25 rows) | `research/PH00/NCVES_SYS288_RECONCILIATION_BATCH004_SYS076_SYS100.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_RECONCILIATION_BATCH004_SYS076_SYS100.csv` | `177e813066c553b5dfdc7ad53482dbd45b2a1feb` |
+| PH-00 Layer 00 session log after Session 006 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `df78aa0146e08e0c427f382985fa613d613e4d40` |
+| PH-00 phase status tracker after Batch 004 | `reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.2.0_DRAFT.md` | `d0897545e6cc3cc57b7c43f6e556955dfdac46ec` |
+
+### Commit/read-back provenance
+- NCVES batch artifact commit: `0be313138d3182cdaefb634bfa70b2782758b741`; Documents batch artifact commit: `8a6241e188957ec1ac91762a26d4966ef00c0355`.
+- NCVES Session 006 and tracker commit: `d1fcbe885d18de0c8106875a47dc8bd932718b82`; Documents mirror commit: `af39f5d41eb94ab88e35a09cdb04d56a50bd754d`.
+- Batch, session log and tracker were fetched back from both branches. Their full contents and Git blob SHAs match exactly.
+
+### Source pins and scope
+- Contract Rev0.3.0: `e6a0bf2f11ac32467db93595202566b9e96cc575`.
+- Requirements register (310 rows): `48ba9c818ce27ba001fef303e790782f726b39fe`.
+- SYS-288 worksheet (310 rows): `f65bf6a862276eeeee594095f145db82c3320009`.
+- Contract traceability (310 rows): `05ba18d3297d5ca7704c451868cb8a361de22b81`.
+- Non-PH-00 origin matrix (272 rows): `79dced9261e27ae4f46bc991e0e1c59877aa1eea`.
+- SYS-288 completion method: `a21db54b580039f13c160c0711aae112a9fc6058`.
+- Batch 004: 25/25 IDs present; 25/25 exact declarations match and appear in the pinned contract; 25/25 source-section, phase, WI and GATE mappings match traceability.
+- All 25 remain `NOT_ESTABLISHED` for origin evidence and `INCOMPLETE_DRAFT` overall. This is source identity and traceability reconciliation only; it does not complete SYS-288, validate stakeholder needs, close GATE-00 or accept PH-00.
+
+### Status boundary
+Four of thirteen SYS-288 quality-batch artifacts are now recorded (SYS-001–100). This is not a claim that 100/310 requirements are complete or accepted. PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit not started; PH-01 NOT AUTHORIZED. No acceptance tests, CI, independent audit, Owner decision, merge, release or deployment were performed.

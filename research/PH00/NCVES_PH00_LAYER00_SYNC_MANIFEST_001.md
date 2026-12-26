@@ -216,3 +216,25 @@ Five of thirteen SYS-288 quality-batch artifacts are now recorded (SYS-001–125
 
 ### Status boundary
 Six of thirteen SYS-288 quality-batch artifacts are now recorded (SYS-001–150). This is not a claim that 150/310 requirements are complete or accepted. PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit not started; PH-01 NOT AUTHORIZED. No acceptance tests, CI, independent audit, Owner decision, merge, release or deployment were performed.
+
+
+## 12. Append-only continuation — SYS-288 Batch 007 partial review and Batch 001 provenance supplement
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| Batch 007 reconciliation, SYS-151–SYS-175 | `research/PH00/NCVES_SYS288_RECONCILIATION_BATCH007_SYS151_SYS175.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_RECONCILIATION_BATCH007_SYS151_SYS175.csv` | `82eef08a460aa9d52f07ad5d9493a624b92d5156` |
+| Batch 007 review note | `research/PH00/NCVES_SYS288_RECONCILIATION_BATCH007_REVIEW_NOTE.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_RECONCILIATION_BATCH007_REVIEW_NOTE.md` | `d04f50c7a6cdbd8613bfd166039e35252a288d66` |
+| Batch 007 preliminary semantic review | `research/PH00/NCVES_SYS288_BATCH007_SEMANTIC_REVIEW_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SEMANTIC_REVIEW_Rev0.1.0_DRAFT.md` | `09451a2f8916fa294ab0b9257d1efc90829c044c` |
+| Batch 001 two-level provenance matrix | `research/PH00/NCVES_PH00_SYS288_BATCH001_TWO_LEVEL_PROVENANCE_QUALITY_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/NCVES_PH00_SYS288_BATCH001_TWO_LEVEL_PROVENANCE_QUALITY_MATRIX_Rev0.1.0_DRAFT.csv` | `7e98628d661dd5e8f6e1834b13dce7b12f583472` |
+| Batch 001 provenance/quality addendum 002 | `research/PH00/NCVES_PH00_SYS288_BATCH001_PROVENANCE_QUALITY_ADDENDUM_002.md` | `ncves отчеты/исследования/NCVES_PH00_SYS288_BATCH001_PROVENANCE_QUALITY_ADDENDUM_002.md` | `b815fd2cbb95bdd0321310a33f463ef74ccd4453` |
+| Session log after Session 009 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `0b9004033b93a7210db5b7ab7a8a22eb16955c0f` |
+
+### Read-back and commit provenance
+- Batch 007 artifacts were fetched back from both repositories; content and Git blob SHAs match.
+- Batch 001 supplement artifacts were fetched back from both repositories; content and Git blob SHAs match.
+- Session 009 log was appended and fetched back from both repositories; exact content and blob SHA match.
+- NCVES session log commit: `c7635b2efc3d574195ce86c46fea0e4ab4cd8f8e`; Documents session log commit: `1aef47e484861aac4c0badcac217e0a47dc6db9a`.
+- Batch 007 remains partial; the 310-row SYS-288 review is not complete. Seven of thirteen batch artifacts are now recorded, but no claim of 175/310 completed or accepted requirements is made.
+
+### Status boundary
+PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent audit NOT STARTED; PH-01 NOT AUTHORIZED. No Owner decision, acceptance-test execution, CI, merge, release or deployment is claimed.

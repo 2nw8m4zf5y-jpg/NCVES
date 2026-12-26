@@ -810,3 +810,23 @@ Both artifacts were fetched from NCVES and Documents; full content and blob SHA 
 - NCGS, SEC-001 and AI-INTEROP are marked as corroborative/analogical references only; no `DERIVES_FROM` lineage is asserted.
 - Session Log appended with Session 029. Both session log and manifest are mirrored byte-for-byte; final read-back and common blob SHA are to be recorded in the handoff.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.
+
+
+### 23.20. Batch007 SYS-151–SYS-175 source-origin and stakeholder-need reassessment — Session 030
+
+| Artifact | NCVES path | Documents path | Common Git blob SHA |
+|---|---|---|---|
+| Source-Origin / Stakeholder-Need Reassessment Matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SOURCE_STAKEHOLDER_REASSESSMENT_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SOURCE_STAKEHOLDER_REASSESSMENT_MATRIX_Rev0.1.0_DRAFT.csv` | `2a89886ff5f41160560ea7d14d14d23bacf50175` |
+| Source-Origin / Stakeholder-Need Reassessment Review Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SOURCE_STAKEHOLDER_REASSESSMENT_REVIEW_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SOURCE_STAKEHOLDER_REASSESSMENT_REVIEW_Rev0.1.0_DRAFT.md` | `4bf7b47e8e3f5944575c357f8ce443e2cbd05c94` |
+| Session Log after Session 030 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `f487bc16b397d3f7412b2d94202b0225ba90db3d` |
+
+#### Read-back and provenance controls
+- Artifact creation commits: NCVES matrix `62986dca3118097adaa79ce2955f936f27cad6b0`; NCVES review `8296465a4c334001fa405c25b9ccde6251f23253`; Documents matrix `082e4c61d975f2845bac41041f4acc6bffd51a98`; Documents review `534ae18c3e14169f61aecea70f863936da0c17d2`.
+- Session Log append commits: NCVES `30c55f3d830ad071e1bb3d7d63d577f2a7dfccb9`; Documents `03ea602319126e6da9c86eaf935a187061b4d16a`. Session Log blob SHA is identical across both repositories.
+- Reassessment matrix structural check: 25 data rows, 14 columns, IDs SYS-151–SYS-175 exactly once and in order.
+- New artifacts fetched independently from NCVES and Documents; exact UTF-8 content and Git blob SHA match.
+- Documentary predecessor reassessment: SYS-172 direct textual/chronological Roadmap Rev1.0.0 predecessor; SYS-173 and SYS-174 partial Roadmap predecessors; SYS-175 conceptual ownership analogue only. This is not proof of original authorial intent or Owner approval. SYS-151–171 retain thematic antecedents only and root origin remains NOT ESTABLISHED.
+- Stakeholder semantic challenge: 12 partial candidate links, 13 no-direct-need dispositions, 0 accepted mappings. All SN-001–SN-012 remain PROPOSED / NOT VALIDATED; lexical candidates remain UNREVIEWED; no controlled Register/Worksheet/Traceability/ODR fields changed.
+- Primary verdict INSUFFICIENT EVIDENCE for accepted stakeholder mappings and complete root-origin attribution. FND-008 execution NOT EXECUTED; stakeholder validation NOT EXECUTED; independent audit NOT STARTED.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED. Batch008 sequencing deviation remains unresolved; Batch009 not started.
+- The final Sync Manifest blob SHA is established only by independent Git read-back after this append; it is not self-referenced here.

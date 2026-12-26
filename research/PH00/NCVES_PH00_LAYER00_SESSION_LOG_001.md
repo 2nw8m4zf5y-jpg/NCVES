@@ -405,3 +405,14 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
   - sync manifest: `cc3f0fcd2394eb640d82def981f95f6f10b5ed05`.
 - CSV validation passed: acceptance 25×16, quality 25×17, origin 25×10, source ledger 22×7; IDs SYS-176–SYS-200 are unique and ordered in the three requirement matrices.
 - All six substantive artifacts remain DRAFT / PROPOSED ONLY. FND-008 execution remains NOT EXECUTED; Batch008 remains OPEN / INCOMPLETE_DRAFT; no independent audit or Owner acceptance is claimed.
+
+
+## Session 025 — Batch007 SYS-172–SYS-175 adversarial Oracle-independence addendum
+
+- Added `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_ADDENDUM_Rev0.1.0_DRAFT.md` and `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_MATRIX_Rev0.1.0_DRAFT.csv`.
+- Completed the missing adversarial challenge design for SYS-172–SYS-175, including expected-result provenance, Oracle independence conditions and common-mode limitations.
+- Oracle independence remains NOT ESTABLISHED for all four rows. Criteria and mappings remain DRAFT / PROPOSED ONLY.
+- SYS-175 proposal distinguishes canonical data authority from code-level command handlers: multiple authorized handlers may exist only under one explicit authority/transaction/conflict model. This is a proposed clarification, not a normative contract change.
+- Sequence deviation recorded: Batch008 artifacts were created while Batch007 remained OPEN / INCOMPLETE_DRAFT, despite the mandate's ordered 13-group sequence. Batch008 artifacts are preserved as DRAFT historical work; no retroactive approval is inferred. Resume Batch007; do not progress to Batch009 or PH-01.
+- No Contract, Register, Traceability, Roadmap, architecture model, Mandate or Owner Decision changed. No FND-008 execution, tests, CI, implementation, legal/security review, independent audit, retest or Owner acceptance occurred.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.

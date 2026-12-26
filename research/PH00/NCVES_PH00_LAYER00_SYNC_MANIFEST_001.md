@@ -406,3 +406,18 @@ The PENDING_READBACK entries in §21 are superseded by these verified values. Ex
 - Documents branch head after mirrored Session 018 artifacts: `ab8685f3d9891fb64ed5a762948063c1c36b6d36`.
 - Four artifact pairs were fetched from both repositories. For every pair, full content equality and identical Git blob SHA were verified.
 - This closure append updates only this manifest; its resulting blob SHA and final branch heads are recorded after the closure commit and read-back.
+
+
+## 22. Append-only continuation — SYS-151–171 historical origin search / Session 019
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-151–171 historical origin and predecessor-lineage report Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ORIGIN_LINEAGE_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ORIGIN_LINEAGE_Rev0.1.0_DRAFT.md` | PENDING_READBACK |
+| SYS-151–171 candidate predecessor-lineage matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ORIGIN_LINEAGE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ORIGIN_LINEAGE_MATRIX_Rev0.1.0_DRAFT.csv` | PENDING_READBACK |
+| PH-00 Layer 00 session log after Session 019 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | PENDING_READBACK |
+| PH-00 Layer 00 sync manifest after Session 019 | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | PENDING_READBACK |
+
+- Earlier NAGAPLAS SEC-001/NCGS and NCVES bootstrap artifacts are recorded as thematic/partial antecedents only. Direct derivation, original author, stakeholder origin and Owner approval are not established.
+- The NCVES Contract Rev0.1.0 creation commit's parent snapshot contained only the universal Roadmap; this proves earliest preserved NCVES repository occurrence, not global authorship or authority.
+- Root origin remains UNKNOWN / NOT ESTABLISHED; all Owner-controlled origin/acceptance attributes remain unresolved.
+- Blob SHAs and branch heads are to be filled only after exact read-back from both repositories.

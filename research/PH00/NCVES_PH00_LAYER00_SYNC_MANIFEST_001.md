@@ -774,3 +774,22 @@ Both artifacts were fetched from NCVES and Documents; full content and blob SHA 
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; audit NOT STARTED; Owner acceptance NOT RECORDED.
 - The sequencing deviation involving pre-existing Batch008 remains unresolved; no Batch009 or PH-01 work is authorized.
 - Manifest closure read-back is pending; this section does not claim its own final blob SHA.
+
+
+## 23.18. Batch007 rationale and validation evidence readiness — Session 028
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| Rationale/Validation Evidence Matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_EVIDENCE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_EVIDENCE_MATRIX_Rev0.1.0_DRAFT.csv` | `93335fa1704a72950943afba77727d3ba8d04e09` |
+| Rationale/Validation Review Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_REVIEW_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_REVIEW_Rev0.1.0_DRAFT.md` | `3d56f8180b2dc64cb47bc6b8ebd0957a5966eb2d` |
+| Session Log after Session 028 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `82c4a937b17645b2ff99e7f8873ed6178bc13ecf` |
+
+### Reconciliation controls
+- NCVES package artifact commits: matrix `78cb32b9812163199c2edf877722c6b08623f093`; review `77fdbbc50eca53e74a8e8ba2b6ff04a63ebc20a2`.
+- Documents package artifact commits: matrix `108bb8fa606afd536b48ac16040b746ed4af7112`; review `20383c688e0ee5c0b5db8b374f068d0bd4189405`.
+- NCVES Session Log commit: `466b166173185538cc00f2a6c151d75b4755b7b0`; Documents Session Log commit: `fce76466967554eb836ee92eeac566a6b3fabfa6`.
+- Session Log blob SHA is identical across both repositories; both artifacts are read-back verified with matching full content and blob SHA.
+- Rationale candidates are declaration-derived inferences only; no source rationale or Owner-controlled field was modified.
+- All 25 validation methods remain proposed workflow-validation candidates; no stakeholder validation, system verification, test execution or independent Oracle acceptance is claimed.
+- This section supersedes the earlier "manifest closure read-back is pending" note for Session 027; Session 028 now binds the latest artifacts and Session Log. The manifest is read back independently after this update; its resulting blob SHA is reported in the session handoff rather than self-referenced here.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED. Batch008 sequencing deviation remains unresolved.

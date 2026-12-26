@@ -140,3 +140,14 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Correction to Session 011: the external standards applicability report exists in NCVES only (blob `69c41fd6a82226df97f9b6e19b50c258bdbeacdc`); the Documents mirror was missing. The prior claim that the mirror was created/read back was inaccurate; this is being corrected.
 - No contract, roadmap, register, FND-008 definition, traceability or Owner Decision was modified. No acceptance test executed; no independent audit or Owner acceptance performed.
 - Continue FND-008 Batch 007 (SYS-151–175) as a global requirement-quality review package. PH-00 remains IN PROGRESS / NOT ACCEPTED.
+
+
+## Session 013 — Batch 007 historical declaration lineage (2026-12-26)
+
+- Compared SYS-151–SYS-175 against preserved System Contract Rev0.1.0 (blob `120407d9cd749348f0de242bd045beba831f4d7b`), Rev0.2.0 (blob `8ad3d83dea15ead366177ce516c861ca3ce90764`) and Rev0.3.0 (blob `e6a0bf2f11ac32467db93595202566b9e96cc575`).
+- Verified all 25 declarations exist in all three revisions, are byte-identical line-for-line across revisions, and retain the same containing section heading. Per-ID line locators and declarations are in `research/PH00/NCVES_SYS288_BATCH007_HISTORICAL_DECLARATION_LINEAGE_Rev0.1.0_DRAFT.csv` (blob `eeb0a0260be76a7b4d0ddc6da8ba5a966b59b533`).
+- Created `research/PH00/NCVES_SYS288_BATCH007_HISTORICAL_DECLARATION_LINEAGE_ADDENDUM_001.md` (blob `c3431c8ebda17c257e00cc0f0b95fca5d3ca2657`). It identifies Rev0.1.0 as the earliest preserved canonical declaration source while keeping root origin before Rev0.1.0 UNKNOWN / NOT ESTABLISHED. Repeated contract text is one lineage, not independent provenance.
+- Worksheet and method still show origin UNASSESSED / NOT_RECORDED / NOT_ESTABLISHED; Owner, priority, risk, applicability, acceptance, validation, change history and atomicity unresolved. No value was inferred.
+- SYS-151–171 map to PH-11/GATE-10; SYS-172–175 map to PH-07/PH-09 and GATE-06/07. These are outside the 38 phase-mapped PH-00 set but inside FND-008's global 310-record review.
+- No acceptance test, CI, independent audit, retest or Owner acceptance occurred. No contract, register, worksheet, traceability, roadmap or Owner Decision changed.
+- Batch 007 remains OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.

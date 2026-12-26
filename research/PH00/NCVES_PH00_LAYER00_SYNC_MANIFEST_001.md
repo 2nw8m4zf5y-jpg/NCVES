@@ -282,3 +282,17 @@ The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains
 - Session 011 report is confirmed in NCVES (blob `69c41fd6a82226df97f9b6e19b50c258bdbeacdc`); its Documents mirror is now copied from the exact source blob and read-back verification is recorded in this manifest.
 - Rev0.5.0 and all source contract/roadmap/register/FND/traceability files remain unchanged.
 - PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.
+
+
+## 16. Append-only continuation — Batch 007 historical declaration lineage / Session 013
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| Batch 007 historical declaration lineage matrix (25 rows) | `research/PH00/NCVES_SYS288_BATCH007_HISTORICAL_DECLARATION_LINEAGE_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_HISTORICAL_DECLARATION_LINEAGE_Rev0.1.0_DRAFT.csv` | `eeb0a0260be76a7b4d0ddc6da8ba5a966b59b533` |
+| Batch 007 historical declaration lineage addendum | `research/PH00/NCVES_SYS288_BATCH007_HISTORICAL_DECLARATION_LINEAGE_ADDENDUM_001.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_HISTORICAL_DECLARATION_LINEAGE_ADDENDUM_001.md` | `c3431c8ebda17c257e00cc0f0b95fca5d3ca2657` |
+| Session log after Session 013 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `9e9686953c95ee59d64d47bf111c3094d6f2965d` |
+
+- 25/25 declarations occur unchanged in contract Rev0.1.0, Rev0.2.0 and Rev0.3.0; Rev0.1.0 is the earliest preserved canonical contract occurrence.
+- Root origin before Rev0.1.0 remains UNKNOWN / NOT ESTABLISHED. No Owner-controlled field was populated by inference.
+- Batch 007 remains partial; FND-008 test execution remains NOT EXECUTED; no PH-11/PH-07/PH-09 closure is claimed.
+- PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.

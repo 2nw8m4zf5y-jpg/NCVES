@@ -703,8 +703,8 @@ The adversarial challenge package was committed and fetched back from both worki
 
 | Artifact | NCVES path | Documents mirror path | Git blob SHA |
 |---|---|---|---|
-| Adversarial Oracle-independence addendum Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_ADDENDUM_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_ADDENDUM_Rev0.1.0_DRAFT.md` | PENDING_READBACK |
-| Adversarial Oracle-independence matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_MATRIX_Rev0.1.0_DRAFT.csv` | PENDING_READBACK |
+| Adversarial Oracle-independence addendum Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_ADDENDUM_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_ADDENDUM_Rev0.1.0_DRAFT.md` | `7954260016672b317dbbb2bb9098deb58ef7c7df` |
+| Adversarial Oracle-independence matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_MATRIX_Rev0.1.0_DRAFT.csv` | `72574d924afd54a749aeea256b22833535446922` |
 
 - Coverage contribution: SYS-172–SYS-175, 4/4. Together with the existing SYS-151–SYS-171 challenge package, adversarial design coverage is represented for SYS-151–SYS-175. This is not test execution or Oracle verification.
 - Oracle independence for SYS-172–SYS-175: NOT ESTABLISHED.

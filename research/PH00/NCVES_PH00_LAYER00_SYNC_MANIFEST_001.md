@@ -123,3 +123,15 @@ This is document identity, declaration and candidate-phase reconciliation only. 
 
 ### Scope boundary
 No source contract, requirements register, worksheet, traceability register or origin matrix was modified. No requirement was approved or reclassified. No Owner-controlled attribute was assigned. No acceptance test or independent audit was run. No merge, release or deployment was performed.
+
+
+## 8. Append-only tracker synchronization — SYS-288 batch 003
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| PH-00 phase status tracker after Batch 003 update | `reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.2.0_DRAFT.md` | `a9321e031fa3432e103ac15164bea7439bc7a066` |
+
+- NCVES tracker commit: `4ae1c51953181d4292d988267013fa5f0fcd3f2a`.
+- Documents tracker commit: `84890d7ab54edff5b7c73c29207227f60506c22d`.
+- Tracker copies read back exactly; blob SHAs match.
+- The update records 3/13 batch artifacts, not 75/310 complete. PH-00 remains in progress and not accepted.

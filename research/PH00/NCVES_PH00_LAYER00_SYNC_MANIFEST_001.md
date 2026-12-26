@@ -697,3 +697,17 @@ The adversarial challenge package was committed and fetched back from both worki
 - Structural validation: acceptance 25×16; quality 25×17; origin 25×10; source ledger 22×7. All requirement matrices contain SYS-176–SYS-200 exactly once and in order.
 - FND-008 execution NOT EXECUTED; Batch008 OPEN / INCOMPLETE_DRAFT; independent audit NOT STARTED; Owner acceptance NOT RECORDED.
 - The final manifest blob SHA is established by its Git object and read-back; it is not embedded in itself.
+
+
+## 23.13. Batch007 SYS-172–SYS-175 adversarial Oracle-independence addendum
+
+| Artifact | NCVES path | Documents mirror path | Git blob SHA |
+|---|---|---|---|
+| Adversarial Oracle-independence addendum Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_ADDENDUM_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_ADDENDUM_Rev0.1.0_DRAFT.md` | PENDING_READBACK |
+| Adversarial Oracle-independence matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ADVERSARIAL_ORACLE_INDEPENDENCE_MATRIX_Rev0.1.0_DRAFT.csv` | PENDING_READBACK |
+
+- Coverage contribution: SYS-172–SYS-175, 4/4. Together with the existing SYS-151–SYS-171 challenge package, adversarial design coverage is represented for SYS-151–SYS-175. This is not test execution or Oracle verification.
+- Oracle independence for SYS-172–SYS-175: NOT ESTABLISHED.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT. Batch008 remains preserved DRAFT work and does not close or supersede Batch007.
+- Sequencing deviation: Batch008 research was recorded while Batch007 remained open. The deviation is disclosed and unresolved; no retroactive Owner approval is inferred.
+- FND-008 execution NOT EXECUTED; independent audit NOT STARTED; PH-01 NOT AUTHORIZED.

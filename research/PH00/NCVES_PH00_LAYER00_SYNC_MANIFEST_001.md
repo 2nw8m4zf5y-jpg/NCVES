@@ -357,3 +357,20 @@ The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains
 - No primary origin source before Contract Rev0.1.0 or Owner decision was established. Root origin remains UNKNOWN / NOT ESTABLISHED.
 - The report and matrix are engineering proposals only. Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; independent audit NOT STARTED; PH-00 NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
 - Blob SHAs and repository heads are to be filled only after exact read-back from both repositories.
+
+
+## 20.1. Read-back closure — Session 017 manifest placeholders resolved
+
+The PENDING_READBACK entries in §20 are superseded by the verified values below. Exact full-content read-back was performed from both repositories after their branch updates.
+
+| Artifact | Common Git blob SHA |
+|---|---|
+| SYS-172–175 traceability reassessment Rev0.2.0 DRAFT | `fa9c8bcb8141b835f78e92c58657c51bd550a6e0` |
+| SYS-172–175 typed traceability matrix Rev0.2.0 DRAFT | `77576986900f49e1f163c75309053a6b273ef844` |
+| PH-00 Layer 00 session log after Session 017 | `ef97974817822f92f14181ce9067755713824331` |
+| PH-00 Layer 00 sync manifest after Session 017, before this closure append | `95fa0dd7831ba5dbaee5affb7734b18e4627b5e4` |
+
+- NCVES branch head after Session 017 artifacts: `5646b5fb6763d5c8f8b52cc8703ac9516764d2c2`.
+- Documents branch head after mirrored Session 017 artifacts: `fa8f32b2487b1cfa46f7ec8679c55e4d27f3ee60`.
+- Four artifact pairs were fetched from both repositories. For every pair, full content equality and identical Git blob SHA were verified.
+- This closure append updates only this manifest; its resulting blob SHA and final branch heads are recorded in the next read-back event after commit.

@@ -589,3 +589,19 @@ The adversarial challenge package was committed and fetched back from both worki
 - Rev0.1.3 incorporates the adversarial challenge and is the current proposed design; earlier revisions remain preserved.
 - FND-008 execution remains NOT EXECUTED; Batch007 remains OPEN / INCOMPLETE_DRAFT; SYS-172–SYS-175 remain outstanding.
 - The final manifest blob SHA is established by its Git object and final read-back; it is not embedded in itself.
+
+
+## 23.9. SYS-172–SYS-175 acceptance/oracle design and integrated Batch007 matrix — Session 023
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-172–SYS-175 acceptance/oracle matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `f2b2d0adf54dd5da0c86387771cc54b264ae14ad` |
+| SYS-172–SYS-175 acceptance/oracle design report Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.0_DRAFT.md` | `7cf85ba9424e33daea02c8b9d2255b918455101c` |
+| Integrated SYS-151–SYS-175 acceptance/oracle matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `097aab20cb2ab75884ed4d08f94602842611c520` |
+| PH-00 Layer 00 session log after Session 023 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `15aa69b2e03989a709de8dc3c478c915b67b7141` |
+
+- Integrated matrix includes all 25 unique Batch007 IDs SYS-151–SYS-175, with 16 columns per row.
+- SYS-172 SHOULD semantics preserved; distribution remains conditional on measured requirements and Owner-approved thresholds.
+- Typed traceability relationships and gate applicability remain proposals, not Owner-approved mappings.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; SYS-172–SYS-175 acceptance/oracle design DRAFT / PROPOSED ONLY.
+- Synchronization and exact read-back are pending closure.

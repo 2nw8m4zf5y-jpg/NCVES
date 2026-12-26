@@ -310,3 +310,20 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Matrix read-back validation passed: 21 rows; 16 columns; 21 unique ordered canonical IDs SYS-151 through SYS-171.
 - Rev0.1.3 supersedes Rev0.1.2 as the current proposed draft; previous revisions remain preserved unchanged.
 - No tests or FND-008 execution occurred. All Owner/legal inputs remain proposals or unresolved dependencies; Batch007 remains OPEN / INCOMPLETE_DRAFT.
+
+
+## Session 023 — SYS-172–SYS-175 acceptance/oracle design and Batch007 25-row integration (2026-12-26)
+
+- Recovered and inspected the exact SYS-172–SYS-175 declarations, Register/Traceability candidates, Roadmap Rev1.2.0, Conceptual Data Model, Extension and Capability Model, Oracle and Evaluation Model, and prior typed traceability reassessment.
+- Created a four-row acceptance/oracle matrix and design report for SYS-172–SYS-175.
+- Preserved the SYS-172 modal verb SHOULD: modular monolith is the default starting hypothesis, not an unconditional MUST or permanent ban on distribution. Distribution requires measured evidence against Owner-approved requirements.
+- Refined SYS-173 module descriptor completeness, SYS-174 generic cross-module contract coverage versus executable function registration, and SYS-175 authoritative data ownership versus projection reconciliation.
+- Corrected the broad PH-07/PH-09 candidate mapping into separate design coverage, implementation owner, supporting dependency, verification owner and conditional gate applicability. All relationships remain proposals; no Owner approval inferred.
+- Created an integrated Batch007 matrix covering all 25 IDs SYS-151–SYS-175. It incorporates the current SYS-151–SYS-171 matrix Rev0.1.3 and the new SYS-172–SYS-175 rows.
+- Four-row matrix path: `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv`; blob SHA `f2b2d0adf54dd5da0c86387771cc54b264ae14ad`.
+- Four-row report path: `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.0_DRAFT.md`; blob SHA `7cf85ba9424e33daea02c8b9d2255b918455101c`.
+- Integrated 25-row matrix path: `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv`; blob SHA `097aab20cb2ab75884ed4d08f94602842611c520`.
+- Live Register inspection for SYS-172–SYS-175: owner pending; priority/risk/applicability unassessed; acceptance pending decomposition; validation pending; change-history pending; attribute assessment INCOMPLETE_DRAFT.
+- This is design research only. FND-008 remains NOT EXECUTED; Batch007 remains OPEN / INCOMPLETE_DRAFT until all required quality dimensions and source dispositions are complete. No PH-07/PH-09 implementation or gate closure is claimed.
+- No source Contract, Register, Traceability, Roadmap, architecture model, Mandate or Owner Decision was modified. No tests, CI, independent audit, legal review or acceptance is claimed.
+- Synchronization/read-back closure is pending.

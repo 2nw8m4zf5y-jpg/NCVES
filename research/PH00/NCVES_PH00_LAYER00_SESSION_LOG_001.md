@@ -220,3 +220,17 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Prepared an origin-lineage report and 21-row candidate-predecessor matrix. All earlier sources are classified as thematic/partial antecedents only. No row is marked direct derivation.
 - Root origin remains UNKNOWN / NOT ESTABLISHED. No source contract, register, traceability, roadmap, SEC-001, NCGS, Owner Decision or mandate changed. No legal opinion, stakeholder validation, test, CI, independent audit, retest, merge, release or deployment.
 - Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; independent audit NOT STARTED; PH-00 NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+
+
+## Session 020 — SYS-151–SYS-171 row-level acceptance and oracle design (2026-12-26)
+
+- Recovered EAX stream `conv-20261222-uits-integration-001`; EAX-NCVES-156–158 were read back with intact predecessor links. Latest verified prior record is EAX-NCVES-158; current EAX branch head was `ca01c003937846697c93f1e3a5dbc8d674d1b4f9` before this turn.
+- Re-read current branch heads: NCVES `cb2d9d2ec946650ed5727dfe93ca3f972bc79337`; Documents `1a8e2843e855b7f8a1b3d135ab3198032f9af025`.
+- Re-read Engineering Mandate Rev0.6.0 DRAFT, Contract Rev0.3.0, Requirements Register Rev0.1.0, Contract Traceability Rev0.3.0, Roadmap Rev1.2.0, Batch13/14, and the Session018/019 typed traceability and lineage packages.
+- Reconfirmed the exact declarations and current Register status for SYS-151–171. The six-WI uniform mapping and GATE-10 are provisional candidates, not verified semantic coverage. All 21 Register rows remain PROPOSED / DRAFT_INPUT_ONLY, owner approval NOT_RECORDED, owner assignment PENDING, attributes UNASSESSED and INCOMPLETE_DRAFT.
+- Created a 21-row acceptance/oracle matrix with obligation decomposition, measurable criteria, positive/negative scenarios, oracle independence, evidence artifacts, prerequisites, typed WI relationships, gate relations and dedicated gaps.
+- Created a companion design report covering findings, cross-requirement dependencies, external standards applicability, unresolved Owner decisions and status boundaries.
+- External sources reviewed: NIST SP 800-53 Rev5 update 5.2.0; NIST SP 800-61 Rev3; NIST Privacy Framework 1.1 (2026-12-08); OWASP ASVS 5.0.0; OWASP LLM01:2025/LLM Top 10; SPDX 3.0; CycloneDX SBOM; SLSA Provenance v1.2. These are informative references only, not automatically incorporated normative requirements or legal opinions.
+- Matrix Git blob SHA: `933b3481201ec97b51f31a90c45533a134f59903`; report Git blob SHA: `ae7fe2b472a4e937cb1f40d584d5a1154b0c700c`.
+- No Contract, Register, Contract Traceability, Roadmap, Owner Decision or mandate was modified. No implementation, test, CI, SBOM, security scan, legal review, independent audit, merge, release or deployment was performed.
+- FND-008 remains NOT EXECUTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; independent audit NOT STARTED; PH-01 NOT AUTHORIZED; PH-11/GATE-10 NOT IMPLEMENTED / NOT VERIFIED / NOT ACCEPTED.

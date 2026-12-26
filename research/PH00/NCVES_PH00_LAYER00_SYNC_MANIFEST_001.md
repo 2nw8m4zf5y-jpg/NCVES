@@ -438,3 +438,19 @@ The PENDING_READBACK entries in §22 are superseded by these verified values. Ex
 - Documents branch head after mirrored Session 019 artifacts: `d58e8e8290e38bb94039809930c4fe255ef88736`.
 - Four artifact pairs were fetched from both repositories. For every pair, full content equality and identical Git blob SHA were verified.
 - This closure append updates only this manifest; its resulting blob SHA and final branch heads are recorded after the closure commit and read-back.
+
+
+## 23. Append-only continuation — SYS-151–SYS-171 acceptance/oracle design / Session 020
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-151–SYS-171 row-level acceptance/oracle matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `933b3481201ec97b51f31a90c45533a134f59903` |
+| SYS-151–SYS-171 acceptance/oracle design report Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.0_DRAFT.md` | `ae7fe2b472a4e937cb1f40d584d5a1154b0c700c` |
+| PH-00 Layer 00 session log after Session 020 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `d8e8ace5305c11e4ac5dfd8c604a01625c65b446` |
+| PH-00 Layer 00 sync manifest after Session 020, before this closure append | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | PENDING_READBACK |
+
+- Matrix and report contain 21/21 proposed rows; each row includes acceptance criteria, positive/negative scenarios, oracle-independence requirements, evidence, dependencies and typed work-item/gate relations.
+- All criteria and mappings remain DRAFT / PROPOSED ONLY. No test execution, Owner approval, independent audit, legal opinion, or acceptance is claimed.
+- The 38 direct PH-00 requirements remain distinct from the 310-record FND-008 global review. SYS-151–171 remain within the latter only.
+- Source Contract, Register, Contract Traceability, Roadmap, Owner Decisions and Mandate were not changed.
+- Final blob SHA and branch heads for this manifest closure will be recorded after exact read-back from both repositories.

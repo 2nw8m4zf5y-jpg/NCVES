@@ -389,3 +389,20 @@ The PENDING_READBACK entries in §20 are superseded by the verified values below
 - Roadmap §19 PH-00 security prerequisites are cross-cutting conditions; they do not reclassify these 21 requirements into the 38 direct PH-00 phase-mapped set.
 - PH-11/GATE-10 remains an aggregate future assurance gate. No row-specific acceptance, human owner, test execution or independent review is established by this research.
 - Blob SHAs and branch heads are to be filled only after exact read-back from both repositories.
+
+
+## 21.1. Read-back closure — Session 018 manifest placeholders resolved
+
+The PENDING_READBACK entries in §21 are superseded by these verified values. Exact full-content read-back was performed from both repositories after branch updates.
+
+| Artifact | Common Git blob SHA |
+|---|---|
+| SYS-151–171 typed traceability reassessment Rev0.2.0 DRAFT | `90ac1b6ee531c21f8a44d4ddfa12e7f6dfd8eb10` |
+| SYS-151–171 typed traceability matrix Rev0.2.0 DRAFT | `d05f19b239ec1a6451c4163dac6d7f31c96af689` |
+| PH-00 Layer 00 session log after Session 018 | `a3f64e8960d8f031c215612e8e00ca3752690838` |
+| PH-00 Layer 00 sync manifest after Session 018, before this closure append | `62438616b3a920886e66325556aa3f7d274c8cdb` |
+
+- NCVES branch head after Session 018 artifacts: `8af1038f9b4c67b690838f7c6bc8b07cde899fbf`.
+- Documents branch head after mirrored Session 018 artifacts: `ab8685f3d9891fb64ed5a762948063c1c36b6d36`.
+- Four artifact pairs were fetched from both repositories. For every pair, full content equality and identical Git blob SHA were verified.
+- This closure append updates only this manifest; its resulting blob SHA and final branch heads are recorded after the closure commit and read-back.

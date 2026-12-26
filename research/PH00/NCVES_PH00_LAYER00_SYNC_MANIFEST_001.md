@@ -503,3 +503,21 @@ Rev0.1.2 supersedes Rev0.1.1 as the current proposed matrix/report. It replaces 
 - All relationship mappings remain proposed and unapproved. No requirement or Owner-controlled attribute was changed.
 - Corrected matrix validation: 21 rows; 16 columns each; canonical SYS IDs 151–171 in order.
 - Synchronization and exact read-back are pending; final closure follows.
+
+
+## 23.4. Read-back closure — Session 020.2 verification mapping verified
+
+The Rev0.1.2 row-specific verification mapping package was committed and read back from both repositories. Exact full-content equality and Git blob SHA equality were verified for every pair.
+
+| Artifact | Common Git blob SHA |
+|---|---|
+| SYS-151–SYS-171 acceptance/oracle matrix Rev0.1.2 DRAFT | `21fcea5913081ab96b8acf05cfac19e62c5ecfbd` |
+| SYS-151–SYS-171 acceptance/oracle design report Rev0.1.2 DRAFT | `2749c425993baf70a01b9a381fbc379147b217e1` |
+| PH-00 Layer 00 session log after Session 020.2 | `150e35c3a72f9a52aa7b25ada98fa475f13a4d72` |
+| PH-00 Layer 00 sync manifest before this closure append | `551e0a1ca9cafcda308d59d38d235138f6c5fa2f` |
+
+- NCVES commit containing Rev0.1.2: `2659eda72f4915a6d69b1cf14a0194ccf2031b8c`.
+- Documents commit containing mirrored Rev0.1.2: `ab301cfdfc9e2bfa4515cd15f1fa0f099e47a239`.
+- Matrix validation passed: 21 rows; 16 columns per row; 21 unique ordered canonical IDs NCVES-SYS-151 through NCVES-SYS-171. The verification-WI column now contains row-specific partial candidates or explicit gaps.
+- Original Rev0.1.0 and Rev0.1.1 remain preserved as historical drafts; Rev0.1.2 is the current proposed draft. No source Contract, Register, Contract Traceability, Roadmap, Mandate or Owner Decision changed.
+- This closure append updates only the synchronization manifest. The resulting manifest blob SHA and final branch heads are recorded after its own read-back.

@@ -327,3 +327,18 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - This is design research only. FND-008 remains NOT EXECUTED; Batch007 remains OPEN / INCOMPLETE_DRAFT until all required quality dimensions and source dispositions are complete. No PH-07/PH-09 implementation or gate closure is claimed.
 - No source Contract, Register, Traceability, Roadmap, architecture model, Mandate or Owner Decision was modified. No tests, CI, independent audit, legal review or acceptance is claimed.
 - Synchronization/read-back closure is pending.
+
+
+## Session 023.1 — SYS-172–SYS-175 and integrated Batch007 matrix read-back closure
+
+- NCVES package commit: `3baddf2b11e4204548b051748606deef011adece`.
+- Documents mirror package commit: `b3f52d34efa2c2d0fb6dabc8d70908bdf84a0262`.
+- Exact full-content and blob SHA equality verified from both repositories:
+  - SYS-172–SYS-175 acceptance/oracle matrix: `f2b2d0adf54dd5da0c86387771cc54b264ae14ad`;
+  - SYS-172–SYS-175 design report: `7cf85ba9424e33daea02c8b9d2255b918455101c`;
+  - integrated SYS-151–SYS-175 matrix: `097aab20cb2ab75884ed4d08f94602842611c520`;
+  - session log before this closure update: `15aa69b2e03989a709de8dc3c478c915b67b7141`;
+  - sync manifest before this closure update: `e88736a61cdf2d5ce40137101a52b07fdec7ac33`.
+- Integrated matrix validation passed: 25 rows, 16 columns per row, 25 unique canonical IDs SYS-151 through SYS-175 in exact order.
+- SYS-172 SHOULD semantics preserved; typed traceability and gate relationships remain unapproved proposals.
+- FND-008 execution remains NOT EXECUTED. Batch007 research artifacts are not acceptance evidence. Batch007 remains OPEN / INCOMPLETE_DRAFT pending complete quality dimensions and dispositions.

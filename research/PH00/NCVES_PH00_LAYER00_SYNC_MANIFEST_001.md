@@ -605,3 +605,21 @@ The adversarial challenge package was committed and fetched back from both worki
 - Typed traceability relationships and gate applicability remain proposals, not Owner-approved mappings.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; SYS-172–SYS-175 acceptance/oracle design DRAFT / PROPOSED ONLY.
 - Synchronization and exact read-back are pending closure.
+
+
+## 23.10. Read-back closure — SYS-172–SYS-175 and integrated Batch007 matrix
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-172–SYS-175 acceptance/oracle matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `f2b2d0adf54dd5da0c86387771cc54b264ae14ad` |
+| SYS-172–SYS-175 acceptance/oracle design report Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.0_DRAFT.md` | `7cf85ba9424e33daea02c8b9d2255b918455101c` |
+| Integrated SYS-151–SYS-175 acceptance/oracle matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `097aab20cb2ab75884ed4d08f94602842611c520` |
+| PH-00 Layer 00 session log after Session 023.1 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `f7d95264f7a7aa9754045470680b99f4611ae834` |
+| Sync manifest before this closure append | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `e88736a61cdf2d5ce40137101a52b07fdec7ac33` |
+
+- NCVES package commit: `3baddf2b11e4204548b051748606deef011adece`.
+- Documents package commit: `b3f52d34efa2c2d0fb6dabc8d70908bdf84a0262`.
+- Integrated matrix read-back validation passed: 25 rows, 16 columns, SYS-151–SYS-175 exactly once and in order.
+- All acceptance/oracle artifacts remain DRAFT / PROPOSED ONLY / NOT EXECUTED.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 execution remains NOT EXECUTED.
+- The final manifest blob SHA is established by its Git object and read-back; it is not embedded in itself.

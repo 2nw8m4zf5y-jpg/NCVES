@@ -421,3 +421,20 @@ The PENDING_READBACK entries in §21 are superseded by these verified values. Ex
 - The NCVES Contract Rev0.1.0 creation commit's parent snapshot contained only the universal Roadmap; this proves earliest preserved NCVES repository occurrence, not global authorship or authority.
 - Root origin remains UNKNOWN / NOT ESTABLISHED; all Owner-controlled origin/acceptance attributes remain unresolved.
 - Blob SHAs and branch heads are to be filled only after exact read-back from both repositories.
+
+
+## 22.1. Read-back closure — Session 019 manifest placeholders resolved
+
+The PENDING_READBACK entries in §22 are superseded by these verified values. Exact full-content read-back was performed from both repositories after branch updates.
+
+| Artifact | Common Git blob SHA |
+|---|---|
+| SYS-151–171 historical origin and predecessor-lineage report Rev0.1.0 DRAFT | `8e9f59cbcddedb61710e6d790132d5cc91aa6c68` |
+| SYS-151–171 candidate predecessor-lineage matrix Rev0.1.0 DRAFT | `9b23f241fd20e1983f742413e997dc078afa1f40` |
+| PH-00 Layer 00 session log after Session 019 | `5b53d8b30b30e80a8037ac71518fc5761eb64308` |
+| PH-00 Layer 00 sync manifest after Session 019, before this closure append | `9be10f66cce22950e4fd8cb4dcda40c48370e02d` |
+
+- NCVES branch head after Session 019 artifacts: `80beb9f479b6cfebb7425dcbfb55c440106de7f6`.
+- Documents branch head after mirrored Session 019 artifacts: `d58e8e8290e38bb94039809930c4fe255ef88736`.
+- Four artifact pairs were fetched from both repositories. For every pair, full content equality and identical Git blob SHA were verified.
+- This closure append updates only this manifest; its resulting blob SHA and final branch heads are recorded after the closure commit and read-back.

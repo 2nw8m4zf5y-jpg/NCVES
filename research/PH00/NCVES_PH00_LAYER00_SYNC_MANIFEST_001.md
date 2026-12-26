@@ -50,3 +50,31 @@ Each entry records the canonical NCVES path, the Documents mirror path and the c
 No CI was run in this synchronization operation. No acceptance test was executed. No independent Auditor review or retest was performed. No Owner Decision, stakeholder validation, risk acceptance, gate closure or product acceptance is claimed. No protected branch, main branch, release, deployment or production allocator was changed.
 
 **Disposition:** repository synchronization for this initial PH-00 engineering package is verified. Layer 00 remains IN_PROGRESS.
+
+
+## 5. Append-only continuation — SYS-288 batch 002
+
+**Recorded:** 2026-12-26T07:18Z. Existing sections and initial manifest records remain unchanged.
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-288 reconciliation batch 002, SYS-026–SYS-050 (25 rows) | `research/PH00/NCVES_SYS288_RECONCILIATION_BATCH002_SYS026_SYS050.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_RECONCILIATION_BATCH002_SYS026_SYS050.csv` | `d3a978537d952f247f337d0343a0a484b669311e` |
+| PH-00 Layer 00 session log 001, appended Session 002 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `a8e52e582e5afefd673780845d33655f11f3d0a7` |
+
+### Exact source reconciliation
+- Requirements register: 310 rows, blob `48ba9c818ce27ba001fef303e790782f726b39fe`.
+- Origin/SYS-288 worksheet: 310 rows, blob `f65bf6a862276eeeee594095f145db82c3320009`.
+- PH-00 origin matrix: 38 rows, blob `f4009f37203241d41e892347ca88093f76d06453`.
+- Non-PH-00 origin matrix: 272 rows, blob `79dced9261e27ae4f46bc991e0e1c59877aa1eea`.
+- The two matrices provide a disjoint, complete 310-ID cover: 310 unique IDs, no missing IDs, no extra IDs, no duplicates.
+- Batch 002: 25/25 IDs present across the register, worksheet and applicable matrix; 25/25 declarations match exactly; 25/25 candidate phase mappings match the register.
+
+### Commit/read-back provenance
+- NCVES batch artifact commit: `f1246cd74d0aec271d024f4811955377d6477a6a`.
+- Documents batch artifact commit: `ae39fd92d6fa33e9f036deebfc93b2057808e69a`.
+- NCVES session-log append commit: `67201cfee965374b8ea350c67d0fe152d2b0c7c6`.
+- Documents session-log append commit: `abef0e1b4c86dab724646546b57c372b366ef425`.
+- Batch CSV and session log were fetched back from both branches; content and Git blob SHAs match exactly.
+
+### Scope and limitations
+This is document identity, declaration and candidate-phase reconciliation only. It does not prove actual requirement origin, stakeholder validation, Owner-controlled attributes, SYS-288 completion, independent review or PH-00 acceptance. Existing draft/proposal/unknown statuses remain unchanged. No CI or acceptance test was executed; no Owner decision, Auditor review, protected-branch change, merge, release or deployment is claimed.

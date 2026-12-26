@@ -312,3 +312,18 @@ The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains
 - Artifact blobs were created in both repositories with identical Git blob SHAs. Exact read-back is required before synchronization is reported VERIFIED.
 - No test, CI, independent audit, retest, Owner acceptance, merge, release or deployment performed.
 - Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.
+
+
+## 18. Append-only continuation — Batch007 traceability/atomicity/prior-research reassessment / Session 015
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| NCVES_SYS288_BATCH007_TRACEABILITY_ATOMICITY_MATRIX_Rev0.1.0_DRAFT.csv | `research/PH00/NCVES_SYS288_BATCH007_TRACEABILITY_ATOMICITY_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_TRACEABILITY_ATOMICITY_MATRIX_Rev0.1.0_DRAFT.csv` | `f6eeaa6c9e1208d4b982f6e6e1c912a278f61684` |
+| NCVES_SYS288_BATCH007_TRACEABILITY_ATOMICITY_REASSESSMENT_Rev0.1.0_DRAFT.md | `research/PH00/NCVES_SYS288_BATCH007_TRACEABILITY_ATOMICITY_REASSESSMENT_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_TRACEABILITY_ATOMICITY_REASSESSMENT_Rev0.1.0_DRAFT.md` | `b3ac7255cfbfc31276c248843e1bcc6990e1bedf` |
+| NCVES_PH00_LAYER00_SESSION_LOG_001.md | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `2f9a98921a8d8002d120c4c065645c384c1a25df` |
+
+- Reused earlier PH-00 Research Batch13 (SYS-148–159) and Batch14 (SYS-160–171) reports as prior research only; neither is FND-008 execution, independent audit or Owner acceptance.
+- Corrected claim precision: current phase/WI/GATE mappings are PROPOSED_CANDIDATE; semantic applicability is NOT VERIFIED.
+- Roadmap security prerequisites before real-source intake remain a PH-00 cross-cutting dependency; no implementation/test status is inferred.
+- No source requirement/register/traceability/roadmap/mandate/Owner Decision changed.
+- Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.

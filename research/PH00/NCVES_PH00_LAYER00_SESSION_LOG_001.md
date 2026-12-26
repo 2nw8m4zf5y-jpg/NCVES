@@ -162,3 +162,17 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - External applicability is not historical origin. No Owner-controlled value inferred.
 - No contract, roadmap, mandate, register, worksheet, traceability or Owner Decision changed. No acceptance test, CI, independent audit, retest, merge, release or deployment performed.
 - Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; independent oracle NOT ESTABLISHED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED. Continue Batch007; do not start Batch008.
+
+
+## Session 015 — Batch007 prior-research / traceability / atomicity reassessment (2026-12-26)
+
+- Recovered EAX stream `conv-20261222-uits-integration-001` through EAX-NCVES-149; sequence continuity and prior assistant/user records verified.
+- Re-read Mandate Rev0.6.0 DRAFT, System Contract Rev0.3.0, requirements register, origin worksheet/method, traceability Rev0.3.0 and roadmap Rev1.2.0 on the current working branch.
+- Recovered prior PH-00 Research Batch 13 report/matrix for SYS-148–159 from branch `research/ncves-ph00-group13-sys148-sys159-20261224` (report blob `0ea1f12f92574b941a9fd2c14eae57a5480e0ce1`; matrix blob `f9211ae4ca1657877daf4f2de473dde1737c193a`).
+- Recovered prior PH-00 Research Batch 14 report/matrix for SYS-160–171 from branch `research/ncves-ph00-group14-sys160-sys171-20261224` (report blob `ccc790e93a679e544a8890d57d20c67fba056afd`; matrix blob `87af23cd8970343a665cd4e24cd61fa3dcfb6d53`). These are earlier PH-00 research batches, not FND-008 Batch007 and not tests/audit/acceptance.
+- Corrected claim precision: phase/WI/GATE link values were internally reconciled, but current register/traceability mark them PROPOSED_CANDIDATE and say they were derived from section scope/WI titles pending semantic owner/auditor review. Semantic applicability is NOT VERIFIED.
+- Observed broad uniform WI mapping across SYS-151–171 and SYS-172–175. Created row-level candidate narrower mapping and atomicity reassessment; no source register/traceability/roadmap edits.
+- Roadmap Rev1.2.0 explicitly makes security cross-cutting from PH-00 and lists controls required before real-source connector/ingestion. This does not change the separate 38-item PH-00 phase-mapped denominator or reclassify all 25 IDs as PH-00 direct requirements.
+- Root origin before contract Rev0.1.0 remains UNKNOWN / NOT ESTABLISHED. Earlier research reports are analysis, not original provenance.
+- No acceptance test, CI, SBOM, vulnerability scan, privacy assessment, legal review, independent audit, retest, Owner acceptance, merge, release or deployment performed.
+- Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED. Continue Batch007; do not start Batch008.

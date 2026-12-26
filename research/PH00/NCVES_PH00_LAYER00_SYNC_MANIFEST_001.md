@@ -469,3 +469,21 @@ The Rev0.1.0 acceptance/oracle matrix and report listed in §23 are retained as 
 - Corrected matrix validation: 21 rows; 16 columns per row; primary IDs NCVES-SYS-151 through NCVES-SYS-171 exactly once and in order.
 - Original Rev0.1.0 artifacts remain preserved; Rev0.1.1 is the corrected current draft.
 - Corrected artifacts and log are pending synchronized branch commit and exact read-back. Final manifest closure follows verification.
+
+
+## 23.2. Read-back closure — Session 020.1 correction verified
+
+The corrected Rev0.1.1 artifacts listed in §23.1 were committed to both working branches and fetched back from each repository. Exact full-content equality and Git blob SHA equality were verified for every pair.
+
+| Artifact | Common Git blob SHA |
+|---|---|
+| Corrected SYS-151–SYS-171 acceptance/oracle matrix Rev0.1.1 DRAFT | `8406a3e83a6299c001f45ba3f2f52f8358f74b1e` |
+| Corrected SYS-151–SYS-171 acceptance/oracle design report Rev0.1.1 DRAFT | `1bd69925eda168cbacaa6f28f8fe3080127a39da` |
+| PH-00 Layer 00 session log after correction | `fc854316fa1166af9559f6c340908391c05fbe08` |
+| PH-00 Layer 00 sync manifest before this closure append | `4fee9548e5681499f35ae49a494b49bdd7d0cf70` |
+
+- NCVES commit containing corrected artifacts: `1a215e00e8c690a55d518a4ba6977b7725b9c9bd`.
+- Documents commit containing mirrored corrected artifacts: `1dd7c905b696ed05f617d647f1beb9d23c85ff91`.
+- CSV read-back validation passed: 21 rows; 16 columns in every row; 21 unique ordered canonical IDs NCVES-SYS-151 through NCVES-SYS-171.
+- Original Rev0.1.0 matrix/report remain preserved as historical drafts and are explicitly superseded. No source contract, register, traceability, roadmap, mandate or Owner Decision changed.
+- This closure append updates only the synchronization manifest. The resulting manifest blob SHA and final branch heads are recorded after its own read-back.

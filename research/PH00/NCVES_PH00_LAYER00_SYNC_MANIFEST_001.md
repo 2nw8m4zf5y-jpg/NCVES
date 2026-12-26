@@ -78,3 +78,21 @@ No CI was run in this synchronization operation. No acceptance test was executed
 
 ### Scope and limitations
 This is document identity, declaration and candidate-phase reconciliation only. It does not prove actual requirement origin, stakeholder validation, Owner-controlled attributes, SYS-288 completion, independent review or PH-00 acceptance. Existing draft/proposal/unknown statuses remain unchanged. No CI or acceptance test was executed; no Owner decision, Auditor review, protected-branch change, merge, release or deployment is claimed.
+
+
+## 6. Append-only repository read-back reconciliation — Batch 001 addendum
+
+**Recorded:** 2026-12-26T07:21Z. Prior manifest sections remain unchanged.
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-288 Batch 001 reconciliation addendum | `research/PH00/NCVES_PH00_SYS288_BATCH001_RECONCILIATION_ADDENDUM_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_SYS288_BATCH001_RECONCILIATION_ADDENDUM_001.md` | `becab0ae39cc9d1045654ceaaf10ee49a8a94f05` |
+| PH-00 Layer 00 session log after Session 003 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `4f47cd7aa429a33e1746b567d88daa6914112114` |
+
+- NCVES addendum commit: `0fdabd920ed8bc86305667dc4f03deed69d4514d`.
+- Documents addendum mirror commit: `77c8f1531bcbb35a4d9fafe5a749d6ba34ed5c81`.
+- NCVES session-log Session 003 commit: `2ae76eabc12ea96f5bf2feb733ce00ff59f0a59c`.
+- Documents session-log Session 003 commit: `e4f8427493b0ae8964cd5007f223730bc8ff25db`.
+- The addendum and session log were fetched back from both branches; contents and Git blob SHAs match exactly.
+
+**Disposition:** the additional repository artifact discovered on the active feature branch is now synchronized. This does not change any SYS-288, PH-00, gate, audit or Owner-acceptance status.

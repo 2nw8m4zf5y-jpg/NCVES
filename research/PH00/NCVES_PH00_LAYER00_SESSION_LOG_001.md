@@ -186,3 +186,14 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Created an append-only correction/addendum and a 4-row typed mapping matrix. Session015 artifacts remain unchanged; addendum identifies superseded preliminary suggestions for SYS-172–175.
 - All mappings remain PROPOSED_ONLY_NOT_OWNER_APPROVED. No Register, Contract Traceability, architecture model, Roadmap or Owner Decision edited.
 - FND-008 NOT EXECUTED; independent audit NOT STARTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+
+
+## Session 017 — SYS-172–175 typed traceability reassessment / gate applicability correction (2026-12-26)
+
+- Re-fetched Contract Rev0.3.0 (blob `e6a0bf2f11ac32467db93595202566b9e96cc575`), Roadmap Rev1.2.0 (blob `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`), and prior SYS-172–187 typed row matrix (blob `b638a1d0ff91ef910956308b7dca7a06c9b51f61`).
+- Inspected exact roadmap definitions for PH-02, PH-03, PH-05, PH-07, PH-08, PH-09, GATE-02, GATE-03, GATE-06, GATE-07 and phase predecessor/security conditions.
+- Corrected Session016 proposal: PH-07/GATE-06 are conditional on extension-pack scope; PH-09-WI-001 is a design/boundary definition WI, not a dedicated implementation owner for SYS-172; PH-05-WI-005 checks dashboard projections and does not prove authoritative data ownership.
+- Prepared an updated 4-row typed matrix and report. SYS-172 and SYS-175 lack an identified complete implementation/verification owner; SYS-173 and SYS-174 have only partial ownership coverage. Generic cross-module contract coverage remains distinct from extension interface and executable-function contracts.
+- Root origin before Contract Rev0.1.0 remains UNKNOWN / NOT ESTABLISHED; no primary origin record or Owner decision was established in this pass.
+- Artifacts remain DRAFT / PROPOSED ONLY. No source contract, register, traceability, roadmap, architecture model, Owner Decision or mandate changed. No tests, CI, audit, retest, merge, release or deployment.
+- Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; independent audit NOT STARTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.

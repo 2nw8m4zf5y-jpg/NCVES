@@ -341,3 +341,19 @@ The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains
 - Typed relation proposals for SYS-172–175 refine and supersede Session015's preliminary suggestions only; all remain unapproved.
 - No controlled source documents or Owner Decisions changed. No audit/test/CI/merge/release/deployment.
 - Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+
+
+## 20. Append-only continuation — SYS-172–175 typed traceability reassessment / Session 017
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-172–175 traceability reassessment Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TRACEABILITY_REASSESSMENT_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TRACEABILITY_REASSESSMENT_Rev0.2.0_DRAFT.md` | PENDING_READBACK |
+| SYS-172–175 typed traceability matrix Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TYPED_TRACEABILITY_MATRIX_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TYPED_TRACEABILITY_MATRIX_Rev0.2.0_DRAFT.csv` | PENDING_READBACK |
+| PH-00 Layer 00 session log after Session 017 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | PENDING_READBACK |
+| PH-00 Layer 00 sync manifest after Session 017 | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | PENDING_READBACK |
+
+- Roadmap review distinguishes design coverage, implementation ownership, supporting dependencies, verification ownership and gate applicability. The prior broad mapping was narrowed where a work-item definition did not cover the full requirement.
+- PH-07/GATE-06 are conditional on extension-pack scope; GATE-07 is an end-to-end vertical-slice proof, not a document-only architecture gate.
+- No primary origin source before Contract Rev0.1.0 or Owner decision was established. Root origin remains UNKNOWN / NOT ESTABLISHED.
+- The report and matrix are engineering proposals only. Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; independent audit NOT STARTED; PH-00 NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+- Blob SHAs and repository heads are to be filled only after exact read-back from both repositories.

@@ -432,3 +432,14 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Owner-controlled fields and missing worksheet rationale/verification/evidence fields remain unresolved. No source normative files changed.
 - Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.
 - Cross-repository read-back closure pending.
+
+
+## Session 026.1 — Batch007 reconciliation cross-repository read-back closure
+
+- NCVES package commit: `b5d7c2ad6acf766e6396fa5d031d02396d706384`.
+- Documents mirror package commit: `fc2643181707f6ace81ac2e06d9bb29fd9d48488`.
+- Five substantive artifacts were fetched independently from both repositories; complete UTF-8 content and Git blob SHA matched for all five.
+- Integrated acceptance matrix 25×16; deep-quality matrix 25×14; master quality ledger 25×40. All contain SYS-151–SYS-175 exactly once and in order.
+- Reconciliation verdict: RECONCILED FOR ENGINEERING RESEARCH / NOT ACCEPTED. Batch007 remains OPEN / INCOMPLETE_DRAFT.
+- SYS-172–SYS-175 Oracle independence remains NOT ESTABLISHED; SYS-151–SYS-171 Oracle independence remains NOT VERIFIED; no Oracle execution, FND-008 test execution, independent audit or Owner acceptance.
+- PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED. Batch008 remains preserved out-of-sequence DRAFT; Batch009 not started.

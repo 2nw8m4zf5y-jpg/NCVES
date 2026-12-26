@@ -730,3 +730,23 @@ Both artifacts were fetched from NCVES and Documents; full content and blob SHA 
 | NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.2.0_DRAFT.md | `research/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.2.0_DRAFT.md` | PENDING_READBACK |
 - Structural checks: acceptance 25×16; deep quality 25×14; master ledger 25×40; IDs SYS-151–SYS-175 ordered/unique.
 - All derived statuses are draft/proposed; Owner decisions and execution not inferred.
+
+
+## 23.16. Final read-back closure — Batch007 reconciliation Session026
+
+| Artifact | Common Git blob SHA | Cross-repository result |
+|---|---|---|
+| Integrated acceptance/oracle matrix Rev0.2.0 | `ef189dcefb6dd9da0361852a9761da7fefa3d659` | IDENTICAL |
+| Deep-quality matrix Rev0.2.0 | `4007a2218f8da3ab1308d363c834be1602841f42` | IDENTICAL |
+| Master quality ledger Rev0.2.0 | `56e8f762878f477c820d71d86ea211ec03c1eae1` | IDENTICAL |
+| Current-package reconciliation report Rev0.1.0 | `2bf44e2fd7d4679901c85f7732fca3cb4b61ca3d` | IDENTICAL |
+| Master quality status report Rev0.2.0 | `70c104afd393662a54015769aebdd840fad83679` | IDENTICAL |
+| Session Log after Session026 | `b1b5c2fd33cfe1712435c757b7098d1a2298acc9` | IDENTICAL |
+| Sync Manifest before closure append | `20984a9773cc18928ad53384438689931a67776f` | IDENTICAL |
+
+- NCVES package commit: `b5d7c2ad6acf766e6396fa5d031d02396d706384`.
+- Documents mirror package commit: `fc2643181707f6ace81ac2e06d9bb29fd9d48488`.
+- Full content and Git blob SHA read-back confirmed independently from both repositories for all five substantive artifacts, Session Log and pre-closure Manifest.
+- Structural checks: acceptance 25×16; deep quality 25×14; master quality ledger 25×40; SYS-151–SYS-175 ordered and unique.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; audit NOT STARTED; Owner acceptance NOT RECORDED.
+- The final manifest blob SHA is established by Git read-back and is not self-referenced.

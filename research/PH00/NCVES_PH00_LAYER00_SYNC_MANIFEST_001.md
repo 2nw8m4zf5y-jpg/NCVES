@@ -260,8 +260,8 @@ The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains
 
 | Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
 |---|---|---|---|
-| Batch 007 external standards applicability review Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md` | PENDING READ-BACK |
-| Session log after Session 011 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | PENDING READ-BACK |
+| Batch 007 external standards applicability review Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md` | `97164e63c4e3da160e917a7ad3d03955699b2489` |
+| Session log after Session 011 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `db73e1479228f298e14d38839177820138099456` |
 
 - The review maps candidate applicability for SYS-151–175 to official NIST/OWASP sources; it is not historical-origin proof, legal assessment, conformance, test execution or independent audit.
 - Existing tracker still records seven of thirteen SYS-288 batch artifacts. Batch 007 remains partial; no 175/310 completion claim is made.
@@ -272,13 +272,13 @@ The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains
 
 | Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
 |---|---|---|---|
-| Engineering Mandate Rev0.6.0 DRAFT | `specifications/NCVES_ENGINEERING_MANDATE_Rev0.6.0.md` | `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.6.0.md` | PENDING READ-BACK |
+| Engineering Mandate Rev0.6.0 DRAFT | `specifications/NCVES_ENGINEERING_MANDATE_Rev0.6.0.md` | `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.6.0.md` | `b06905dac3f27b6dbbdfe0d29ae92524d5840226` |
 | PH-00 Scope Reconciliation Addendum 003 | `research/PH00/NCVES_PH00_SCOPE_RECONCILIATION_ADDENDUM_003_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_SCOPE_RECONCILIATION_ADDENDUM_003_Rev0.1.0_DRAFT.md` | PENDING READ-BACK |
 | Batch 007 external standards applicability review Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md` | `69c41fd6a82226df97f9b6e19b50c258bdbeacdc` |
 | Session log after Session 012 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | PENDING READ-BACK |
 
 - 38 PH-00 phase-mapped requirements and 310 FND-008 review records are separate denominators.
 - FND-008 remains NOT EXECUTED. Batch 007 remains partial; no requirement/downstream phase is accepted.
-- Session 011 report mirror discrepancy is corrected by copying the exact NCVES artifact to Documents and verifying both copies.
+- Session 011 report is confirmed in NCVES (blob `69c41fd6a82226df97f9b6e19b50c258bdbeacdc`); its Documents mirror is being synchronized in this continuation.
 - Rev0.5.0 and all source contract/roadmap/register/FND/traceability files remain unchanged.
 - PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.

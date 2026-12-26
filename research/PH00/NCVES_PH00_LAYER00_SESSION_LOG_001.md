@@ -254,3 +254,18 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Rev0.1.2 matrix blob SHA: `21fcea5913081ab96b8acf05cfac19e62c5ecfbd`; report blob SHA: `2749c425993baf70a01b9a381fbc379147b217e1`.
 - Structural validation passed: 21 rows; 16 columns per row; 21 canonical IDs in exact order.
 - Rev0.1.0 and Rev0.1.1 remain preserved historical drafts. No source Contract, Register, Contract Traceability, Roadmap, Owner Decision or Mandate changed. No tests, CI, legal review, independent audit or acceptance is claimed.
+
+
+## Session 021 — SYS-151–SYS-171 adversarial acceptance and Oracle challenge (2026-12-26)
+
+- Recovered EAX conversation chain through EAX-NCVES-160 and verified its exact predecessor links before continuing.
+- Re-read live mandate Rev0.6.0, working contract Rev0.3.0, System Requirements Register Rev0.1.0, Contract Traceability Rev0.3.0, FND-008 source acceptance test, ROADMAP.md and the current SYS-151–SYS-171 acceptance/oracle design.
+- Completed a source-based adversarial design challenge for all 21 records SYS-151–SYS-171. The challenge matrix and report are separate DRAFT research artifacts; Rev0.1.2 acceptance/oracle artifacts remain preserved unchanged.
+- Identified per-row bypass, stale approval, lifecycle, coverage, Oracle common-mode, authority and applicability challenges. Required refinements are recorded without converting Owner/legal inputs into invented defaults.
+- Live Register inspection confirms 21/21 have accountable owner PENDING_OWNER_ASSIGNMENT; priority UNASSESSED; risk/criticality UNASSESSED; applicability UNASSESSED; acceptance criterion PENDING_DECOMPOSITION; validation method PENDING_VALIDATION_PLAN; change-history reference PENDING_CHANGE_CONTROL_RECORD; attribute assessment INCOMPLETE_DRAFT. The separate origin-lineage work remains UNKNOWN / NOT ESTABLISHED for the group.
+- Confirmed that the FND-008 source acceptance test defines the 310-record quality review dimensions and remains NOT_EXECUTED. This challenge is research only, not FND-008 execution.
+- Confirmed scope: SYS-151–SYS-171 are within the 310 global FND-008 denominator but outside the 38 direct PH-00 phase-mapped candidate requirements. Batch007 also still includes SYS-172–SYS-175, not covered by this package.
+- Challenge matrix path: `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_CHALLENGE_MATRIX_Rev0.1.0_DRAFT.csv`; blob SHA `1e58f9874ceb87a45765efad68d2850b1e21511f`.
+- Challenge report path: `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_ORACLE_CHALLENGE_Rev0.1.0_DRAFT.md`; blob SHA `376ddd603b896cc8bc9bfee1c966fb6e70c34d97`.
+- No Contract, Register, Traceability, Roadmap, Mandate, Owner Decision or application code was changed. No tests, CI, security scan, SBOM, legal review, independent audit or acceptance is claimed.
+- Status: Batch007 OPEN / INCOMPLETE_DRAFT; SYS-151–SYS-171 adversarial design challenge completed as research; acceptance/oracle criteria still need revision and Owner inputs; FND-008 NOT EXECUTED.

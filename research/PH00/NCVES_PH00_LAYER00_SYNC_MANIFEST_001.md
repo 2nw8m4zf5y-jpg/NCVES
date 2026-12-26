@@ -521,3 +521,20 @@ The Rev0.1.2 row-specific verification mapping package was committed and read ba
 - Matrix validation passed: 21 rows; 16 columns per row; 21 unique ordered canonical IDs NCVES-SYS-151 through NCVES-SYS-171. The verification-WI column now contains row-specific partial candidates or explicit gaps.
 - Original Rev0.1.0 and Rev0.1.1 remain preserved as historical drafts; Rev0.1.2 is the current proposed draft. No source Contract, Register, Contract Traceability, Roadmap, Mandate or Owner Decision changed.
 - This closure append updates only the synchronization manifest. The resulting manifest blob SHA and final branch heads are recorded after its own read-back.
+
+
+## 23.5. SYS-151–SYS-171 adversarial challenge — Session 021
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-151–SYS-171 adversarial challenge matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_CHALLENGE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_CHALLENGE_MATRIX_Rev0.1.0_DRAFT.csv` | `1e58f9874ceb87a45765efad68d2850b1e21511f` |
+| SYS-151–SYS-171 adversarial Oracle challenge report Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_ORACLE_CHALLENGE_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_ORACLE_CHALLENGE_Rev0.1.0_DRAFT.md` | `376ddd603b896cc8bc9bfee1c966fb6e70c34d97` |
+| PH-00 Layer 00 session log after Session 021 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `b72e25ec43b536cd6171a4e6784e172493d07d50` |
+
+### Scope and status
+
+- 21/21 SYS rows SYS-151–SYS-171 received a row-specific adversarial challenge.
+- The challenge is design research only. It is not test execution, FND-008 PASS/FAIL, PH-11 implementation, GATE-10 acceptance or independent audit.
+- FND-008 required attributes remain incomplete in the source Register for all 21 rows; origin remains UNKNOWN / NOT ESTABLISHED.
+- SYS-172–SYS-175 remain outstanding in Batch007.
+- Challenge matrix/report and session log synchronization/read-back are pending closure.

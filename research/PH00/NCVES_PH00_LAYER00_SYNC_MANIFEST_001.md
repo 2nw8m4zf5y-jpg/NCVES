@@ -655,3 +655,25 @@ The adversarial challenge package was committed and fetched back from both worki
 - Source worksheet and Register were not modified. Proposed engineering values remain distinct from Owner-approved source values.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; audit NOT STARTED.
 - The final manifest blob SHA is established by its Git object and read-back; it is not embedded in itself.
+
+
+## 23.11. FND-008 Batch 008 SYS-176–SYS-200 — Session 024
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| Research and Oracle design report Rev0.1.0 DRAFT | `research/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_RESEARCH_AND_ORACLE_DESIGN_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_RESEARCH_AND_ORACLE_DESIGN_Rev0.1.0_DRAFT.md` | `5e30bae35a91a21d76740571aab9d05513fbce93` |
+| Acceptance/Oracle matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv` | `89e84ec7a7bf3db86347f1d865b092e06e5fc251` |
+| Quality disposition matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_QUALITY_DISPOSITION_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_QUALITY_DISPOSITION_MATRIX_Rev0.1.0_DRAFT.csv` | `8cc846d1f6ee10023d05675fcb9993df166d7d55` |
+| Origin lineage matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_ORIGIN_LINEAGE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_ORIGIN_LINEAGE_MATRIX_Rev0.1.0_DRAFT.csv` | `7570b4fe3723e83f41b6adbece008ee7d8fdd171` |
+| Source evidence ledger Rev0.1.0 DRAFT | `research/PH00/NCVES_FND008_BATCH008_SOURCE_EVIDENCE_LEDGER_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_FND008_BATCH008_SOURCE_EVIDENCE_LEDGER_Rev0.1.0_DRAFT.csv` | `2c4dd525ea9c505f10c72e60b04ddca7094e0d10` |
+| Evidence and traceability clarifications 001 | `research/PH00/NCVES_FND008_BATCH008_EVIDENCE_AND_TRACEABILITY_CLARIFICATIONS_001.md` | `ncves отчеты/исследования/PH00/NCVES_FND008_BATCH008_EVIDENCE_AND_TRACEABILITY_CLARIFICATIONS_001.md` | `9e3973472fc06aad196b8d55ad02e45abf0ba62a` |
+| Layer 00 session log after Session 024 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | PENDING_READBACK |
+| Layer 00 sync manifest before final closure | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | PENDING_READBACK |
+
+### Scope and quality controls
+- FND-008 Batch 008 denominator: exactly 25 unique IDs, SYS-176–SYS-200.
+- The old research Batch 08 family covering SYS-072–SYS-081 remains unchanged.
+- Structural checks: acceptance matrix 25×16; quality matrix 25×17; origin matrix 25×10; source ledger 22×7.
+- All source/Register/Traceability relationships remain proposals; no Owner approval inferred.
+- Batch 008 remains OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED.
+- Cross-repository exact read-back pending.

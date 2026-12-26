@@ -368,3 +368,22 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Ledger read-back validation passed: 25 rows; 40 columns; unique ordered IDs SYS-151–SYS-175.
 - This is a derived status ledger; it does not alter the source worksheet or Register and does not approve any Owner-controlled value.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; independent audit NOT STARTED.
+
+
+## Session 024 — FND-008 Batch 008 SYS-176–SYS-200 (2026-12-26)
+
+- Continued PH-00 / Layer 00 according to Engineering Mandate Rev0.6.0 §45.2.
+- Explicitly resolved a naming collision: historical `NCVES_PH00_RESEARCH_BATCH_08_*` artifacts cover SYS-072–SYS-081 and are not FND-008 group 8. This package uses the unique `NCVES_FND008_BATCH008_*` prefix and covers SYS-176–SYS-200.
+- Recovered exact Contract Rev0.3.0 declarations, Register and Traceability rows, selected Roadmap Rev1.2.0, Conceptual Data Model, Extension and Capability Model, Oracle and Evaluation Model, and Owner Decision Register.
+- Compared all 25 declarations across Contract Rev0.1.0, Rev0.2.0 and Rev0.3.0: all present and byte-identical. Earliest preserved NCVES repository occurrence is Contract Rev0.1.0 blob `120407d9cd749348f0de242bd045beba831f4d7b`; direct authorship/derivation remains UNKNOWN / NOT ESTABLISHED.
+- Created five artifacts:
+  - Research/Oracle design report: `research/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_RESEARCH_AND_ORACLE_DESIGN_Rev0.1.0_DRAFT.md`, blob `5e30bae35a91a21d76740571aab9d05513fbce93`.
+  - Acceptance/Oracle matrix: `research/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.0_DRAFT.csv`, blob `89e84ec7a7bf3db86347f1d865b092e06e5fc251`.
+  - Quality disposition matrix: `research/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_QUALITY_DISPOSITION_MATRIX_Rev0.1.0_DRAFT.csv`, blob `8cc846d1f6ee10023d05675fcb9993df166d7d55`.
+  - Origin lineage matrix: `research/PH00/NCVES_FND008_BATCH008_SYS176_SYS200_ORIGIN_LINEAGE_MATRIX_Rev0.1.0_DRAFT.csv`, blob `7570b4fe3723e83f41b6adbece008ee7d8fdd171`.
+  - Source evidence ledger: `research/PH00/NCVES_FND008_BATCH008_SOURCE_EVIDENCE_LEDGER_Rev0.1.0_DRAFT.csv`, blob `2c4dd525ea9c505f10c72e60b04ddca7094e0d10`.
+- Added evidence/traceability clarification 001: `research/PH00/NCVES_FND008_BATCH008_EVIDENCE_AND_TRACEABILITY_CLARIFICATIONS_001.md`, blob `9e3973472fc06aad196b8d55ad02e45abf0ba62a`. ODR-PH00-010 is thematic only, not a direct SYS-196 mapping; a Microsoft add-in page was only a search-result lead and is not direct inspected origin evidence.
+- Structural validation before publication: acceptance matrix 25 rows × 16 columns; quality matrix 25 × 17; origin matrix 25 × 10; source ledger 22 × 7; requirement IDs SYS-176–SYS-200 exactly once and in order.
+- Register inspection: all 25 rows remain PROPOSED_CANDIDATE / INCOMPLETE_DRAFT; owner pending; priority/risk/applicability unassessed; acceptance pending decomposition; verification_method blank; validation pending; rationale blank; change history pending.
+- No Contract, Register, Traceability, Roadmap, Owner Decision, architecture model or Mandate changed. No FND-008 tests, implementation, CI, backup/restore drill, migration test, performance benchmark, security scan, legal review, independent audit or Owner acceptance occurred.
+- Cross-repository publication and exact read-back are pending closure.

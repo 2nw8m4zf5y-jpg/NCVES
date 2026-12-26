@@ -374,3 +374,18 @@ The PENDING_READBACK entries in §20 are superseded by the verified values below
 - Documents branch head after mirrored Session 017 artifacts: `fa8f32b2487b1cfa46f7ec8679c55e4d27f3ee60`.
 - Four artifact pairs were fetched from both repositories. For every pair, full content equality and identical Git blob SHA were verified.
 - This closure append updates only this manifest; its resulting blob SHA and final branch heads are recorded in the next read-back event after commit.
+
+
+## 21. Append-only continuation — SYS-151–171 typed traceability reassessment / Session 018
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-151–171 typed traceability reassessment Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_TRACEABILITY_REASSESSMENT_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_TRACEABILITY_REASSESSMENT_Rev0.2.0_DRAFT.md` | PENDING_READBACK |
+| SYS-151–171 typed traceability matrix Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_TYPED_TRACEABILITY_MATRIX_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_TYPED_TRACEABILITY_MATRIX_Rev0.2.0_DRAFT.csv` | PENDING_READBACK |
+| PH-00 Layer 00 session log after Session 018 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | PENDING_READBACK |
+| PH-00 Layer 00 sync manifest after Session 018 | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | PENDING_READBACK |
+
+- The existing all-six-WI mapping for every SYS-151–171 row is confirmed as PROPOSED_CANDIDATE only; semantic applicability is not verified.
+- Roadmap §19 PH-00 security prerequisites are cross-cutting conditions; they do not reclassify these 21 requirements into the 38 direct PH-00 phase-mapped set.
+- PH-11/GATE-10 remains an aggregate future assurance gate. No row-specific acceptance, human owner, test execution or independent review is established by this research.
+- Blob SHAs and branch heads are to be filled only after exact read-back from both repositories.

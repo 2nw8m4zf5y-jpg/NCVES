@@ -197,3 +197,14 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Root origin before Contract Rev0.1.0 remains UNKNOWN / NOT ESTABLISHED; no primary origin record or Owner decision was established in this pass.
 - Artifacts remain DRAFT / PROPOSED ONLY. No source contract, register, traceability, roadmap, architecture model, Owner Decision or mandate changed. No tests, CI, audit, retest, merge, release or deployment.
 - Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; independent audit NOT STARTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+
+
+## Session 018 — SYS-151–171 typed traceability and PH-00 prerequisite reassessment (2026-12-26)
+
+- Recovered EAX stream `conv-20261222-uits-integration-001`; records EAX-NCVES-153–155 verified in sequence, with predecessor blob links intact.
+- Re-read Contract Rev0.3.0 (`e6a0bf2f11ac32467db93595202566b9e96cc575`), Requirements Register Rev0.1.0 (`48ba9c818ce27ba001fef303e790782f726b39fe`), Contract Traceability Rev0.3.0 (`05ba18d3297d5ca7704c451868cb8a361de22b81`), Roadmap Rev1.2.0 (`dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`), PH-00 Research Batch13/14 and their evidence matrices, Batch007 deep quality/semantic reviews and prior traceability/atomicity reassessment.
+- Confirmed all SYS-151–171 register rows carry the same six PH-11 candidate WI IDs and GATE-10; the register rationale explicitly says mapping was derived from section-level scope and WI titles and requires semantic Owner/Auditor review. All rows remain PROPOSED_CANDIDATE / INCOMPLETE_DRAFT with Owner assignment pending.
+- Refined 21 rows into separate design, implementation-WI, supporting-dependency, verification-WI, Gate10, and PH-00 pre-intake relationships. Identified gaps for risk acceptance, incident/CAPA lifecycle, secret scanning/rotation, authentication/session testing, untrusted-content controls, SBOM/dependency inventory, complete risk-based security tests, incident response, public disclosure, approved-service egress, purpose/minimization, deletion propagation, license/provenance, redistribution and processor/residency review.
+- Roadmap §19 establishes security as cross-cutting from PH-00. Direct/partial/conditional prerequisite relations are recorded without moving SYS-151–171 into the 38 direct PH-00 phase-mapped requirements.
+- New report and 21-row matrix are DRAFT / PROPOSED ONLY. No source contract, register, traceability, roadmap, Owner Decision or mandate changed. No tests, CI, SBOM, security scan, legal review, independent audit, retest, merge, release or deployment.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; independent audit NOT STARTED; PH-00 NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED; PH-11/GATE-10 NOT IMPLEMENTED / NOT VERIFIED / NOT ACCEPTED.

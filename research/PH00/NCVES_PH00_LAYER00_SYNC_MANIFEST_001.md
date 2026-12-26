@@ -487,3 +487,19 @@ The corrected Rev0.1.1 artifacts listed in §23.1 were committed to both working
 - CSV read-back validation passed: 21 rows; 16 columns in every row; 21 unique ordered canonical IDs NCVES-SYS-151 through NCVES-SYS-171.
 - Original Rev0.1.0 matrix/report remain preserved as historical drafts and are explicitly superseded. No source contract, register, traceability, roadmap, mandate or Owner Decision changed.
 - This closure append updates only the synchronization manifest. The resulting manifest blob SHA and final branch heads are recorded after its own read-back.
+
+
+## 23.3. Row-specific verification relationship refinement — Session 020.2
+
+Rev0.1.2 supersedes Rev0.1.1 as the current proposed matrix/report. It replaces generic verification placeholders with row-specific partial WI candidates or explicit verification gaps, and separates supporting dependencies from verification ownership.
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-151–SYS-171 acceptance/oracle matrix Rev0.1.2 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.2_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.2_DRAFT.csv` | `21fcea5913081ab96b8acf05cfac19e62c5ecfbd` |
+| SYS-151–SYS-171 acceptance/oracle design report Rev0.1.2 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.2_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.2_DRAFT.md` | `2749c425993baf70a01b9a381fbc379147b217e1` |
+| PH-00 Layer 00 session log after Session 020.2 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `150e35c3a72f9a52aa7b25ada98fa475f13a4d72` |
+
+- WI-006 is only a partial verification candidate for directly related unauthorized-change, role-escalation and evidence-substitution cases; it is not a universal verification owner.
+- All relationship mappings remain proposed and unapproved. No requirement or Owner-controlled attribute was changed.
+- Corrected matrix validation: 21 rows; 16 columns each; canonical SYS IDs 151–171 in order.
+- Synchronization and exact read-back are pending; final closure follows.

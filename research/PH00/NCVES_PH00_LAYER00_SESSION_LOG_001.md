@@ -244,3 +244,13 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Corrected matrix blob SHA: `8406a3e83a6299c001f45ba3f2f52f8358f74b1e`; corrected report blob SHA: `1bd69925eda168cbacaa6f28f8fe3080127a39da`.
 - Superseded Rev0.1.0 matrix SHA: `933b3481201ec97b51f31a90c45533a134f59903`; historical report SHA: `ae7fe2b472a4e937cb1f40d584d5a1154b0c700c`.
 - No Contract, Register, Contract Traceability, Roadmap, Owner Decision or Mandate was changed. No tests, CI, legal review, independent audit, or acceptance is claimed.
+
+
+## Session 020.2 — Row-specific verification-WI relationship refinement (2026-12-26)
+
+- A semantic review of Rev0.1.1 found that its structural placeholder column `verification_work_item_candidate` was too generic and that several WI-006 test relationships were left in the supporting-dependency column.
+- Created Rev0.1.2 to separate implementation ownership, supporting dependencies and verification-WI candidates row by row. WI-006 is marked partial only for unauthorized-change, role-escalation and evidence-substitution scenarios where its stated scope supports that relationship; it is not generalized to all security/privacy testing.
+- Explicit verification gaps remain for risk acceptance, incident/CAPA lifecycle, pre-ingestion gate, secret leakage/rotation, comprehensive auth/session testing, untrusted-content isolation, SBOM reconciliation, risk-based security test programme, incident response exercises, source classification enforcement, public disclosure, approved-service egress, minimization, retention expiry, deletion propagation, license/provenance, license compatibility and residency/processor review.
+- Rev0.1.2 matrix blob SHA: `21fcea5913081ab96b8acf05cfac19e62c5ecfbd`; report blob SHA: `2749c425993baf70a01b9a381fbc379147b217e1`.
+- Structural validation passed: 21 rows; 16 columns per row; 21 canonical IDs in exact order.
+- Rev0.1.0 and Rev0.1.1 remain preserved historical drafts. No source Contract, Register, Contract Traceability, Roadmap, Owner Decision or Mandate changed. No tests, CI, legal review, independent audit or acceptance is claimed.

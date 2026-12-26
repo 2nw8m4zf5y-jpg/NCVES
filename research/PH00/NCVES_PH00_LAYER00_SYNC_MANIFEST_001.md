@@ -238,3 +238,19 @@ Six of thirteen SYS-288 quality-batch artifacts are now recorded (SYS-001–150)
 
 ### Status boundary
 PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent audit NOT STARTED; PH-01 NOT AUTHORIZED. No Owner decision, acceptance-test execution, CI, merge, release or deployment is claimed.
+
+
+## 13. Append-only continuation — tracker Rev0.3.0 and Session 010
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| PH-00 Phase Status Tracker Rev0.3.0 | `reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.3.0_DRAFT.md` | `ncves отчеты/исследования/PH00/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.3.0_DRAFT.md` | `bd6b66533ffd673279be100035544fea0c77aa8d` |
+| Session log after Session 010 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `c5ccaf40d02bcbcf2e3e9f2b3d60b8fe12b6c1e4` |
+
+### Read-back and commit provenance
+- Tracker Rev0.3.0 was fetched from both repositories; exact contents and Git blob SHA match.
+- Session 010 was appended to both copies of the session log; exact content and Git blob SHA match.
+- NCVES session log commit: `6606a5f991e3e2c7cc5ad1127103fef4e804ae28`; Documents session log commit: `58f68d22de1b357c1491c660592dd9be02195f48`.
+
+### Status boundary
+The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains partial and open; 175/310 is not a completion or acceptance count. PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.

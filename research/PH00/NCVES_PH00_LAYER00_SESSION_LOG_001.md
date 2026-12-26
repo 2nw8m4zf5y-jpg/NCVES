@@ -118,3 +118,13 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - NCVES tracker path: `reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.3.0_DRAFT.md`; Documents mirror: `ncves отчеты/исследования/PH00/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.3.0_DRAFT.md`.
 - Common Git blob SHA: `bd6b66533ffd673279be100035544fea0c77aa8d`. Exact read-back verified from both repositories.
 - No source contract, roadmap, mandate, requirements register, worksheet or traceability source changed. No audit, test execution, Owner acceptance, merge, release or deployment performed.
+
+
+## Session 011 — Batch 007 external standards applicability research (2026-12-26)
+
+- Re-read Engineering Mandate Rev0.5.0 (blob `7a527a148b8a02b9c9875147b27c76a1476dab83`) and verified the canonical Documents mirror has the same blob.
+- Applied §44.3–44.6: PH layers remain sequential; groups <=25; no next layer before full engineering pass, READ-ONLY audit, remediation/retest, freeze and Owner/gate decision. Batch 007 remains the current open batch.
+- Inspected official NIST publication pages/abstracts and selected excerpts for SP 800-30 Rev.1, SP 800-53 Release 5.2.0, SP 800-218 SSDF v1.1 and v1.2 draft status, NIST Privacy Framework v1.0, and OWASP ASVS 5.0.0.
+- Created `research/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md` / Documents mirror `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md`, mapping candidate applicability to SYS-151–175. It explicitly distinguishes external applicability from historical origin, conformance and legal applicability; full clause-level inspection remains incomplete.
+- No source contract, roadmap, mandate, register, worksheet or traceability source changed. No tests/CI, Auditor review/retest, Owner decision, merge, release or deployment occurred.
+- Batch 007 remains OPEN / INCOMPLETE_DRAFT; SYS-288 review not complete; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.

@@ -1,0 +1,52 @@
+# PH-00 Layer 00 Synchronization Manifest 001
+
+**Manifest ID:** NCVES-PH00-L00-SYNC-001  
+**Revision:** 0.1.0  
+**Status:** SYNC VERIFIED / ENGINEERING IN PROGRESS  
+**Date:** 2026-12-26
+
+## 1. Repository pins
+
+- NCVES repository: `2nw8m4zf5y-jpg/NCVES`
+- NCVES branch: `engineering/ncves-ph00-layer00-rev050-20261226`
+- NCVES content commit: `e807ea0d1dbcdd52cef660ed98e4c9d180061a95`
+- Documents repository: `2nw8m4zf5y-jpg/Documents`
+- Documents branch: `engineering/ncves-ph00-layer00-rev050-20261226`
+- Documents content commit: `4949d273e1b8e0b4b1399efbbc779aa8b07f8d0a`
+- NCVES source baseline before this layer: `85883a9d79e9cb0f62354aae2eba9a64f1d6ddcb`
+- Documents source baseline before this layer: `6e447a08a9ea2c4ef19d9964a2a385812e0a5be8`
+
+## 2. Mirrored artifacts
+
+Each entry records the canonical NCVES path, the Documents mirror path and the common Git blob SHA. Both repositories were read back; the returned blob SHAs and file contents matched.
+
+| # | NCVES path | Documents mirror path | Blob SHA |
+|---:|---|---|---|
+| 1 | `specifications/NCVES_ENGINEERING_MANDATE_Rev0.5.0.md` | `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.5.0.md` | `7a527a148b8a02b9c9875147b27c76a1476dab83` |
+| 2 | `research/PH00/NCVES_PH00_LAYER00_EXECUTION_PACKAGE_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_EXECUTION_PACKAGE_Rev0.1.0_DRAFT.md` | `54e39bce24942995a06a78b2214ec280d714ffd9` |
+| 3 | `specifications/security/NCVES_INITIAL_THREAT_MODEL_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_INITIAL_THREAT_MODEL_Rev0.2.0_DRAFT.md` | `ecdb1b1ce8832273929b1711b37aa9486cb73c68` |
+| 4 | `specifications/security/NCVES_THREAT_AND_DATA_FLOW_ASSESSMENT_WORKSHEET_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_THREAT_AND_DATA_FLOW_ASSESSMENT_WORKSHEET_Rev0.2.0_DRAFT.csv` | `f654cf4ff77e33990b6f802689930eae94c7e91d` |
+| 5 | `specifications/verification/NCVES_PH00_ACCEPTANCE_TEST_PROTOCOL_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_PH00_ACCEPTANCE_TEST_PROTOCOL_Rev0.1.0_DRAFT.csv` | `9fa27f7bc195454c697bb77c35f79d6491cf551e` |
+| 6 | `specifications/fixtures/synthetic/NCVES_PH00_SYNTHETIC_ACCEPTANCE_FIXTURES_Rev0.1.0_DRAFT.json` | `ncves отчеты/исследования/PH00/NCVES_PH00_SYNTHETIC_ACCEPTANCE_FIXTURES_Rev0.1.0_DRAFT.json` | `5d0ad94a2dba7a489bc8d5ddbe6b90846a29a366` |
+| 7 | `specifications/governance/NCVES_PH00_OWNER_DECISION_RECONCILIATION_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_PH00_OWNER_DECISION_RECONCILIATION_Rev0.2.0_DRAFT.csv` | `ff69069ec67f8850df6bf90cbdee3ef09c22923e` |
+| 8 | `specifications/architecture/NCVES_PH00_METRICS_AND_STOP_RULES_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_METRICS_AND_STOP_RULES_Rev0.1.0_DRAFT.md` | `ed0c1ba2c7d37c6c43f8bb32b3f5a6a071d9be3c` |
+| 9 | `research/PH00/NCVES_PH00_GATE_RECONCILIATION_ADDENDUM_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_GATE_RECONCILIATION_ADDENDUM_001.md` | `dae22ed10347a39611d6eec30f467a29e0d15ad9` |
+| 10 | `research/PH00/NCVES_SYS288_RECONCILIATION_BATCH001_SYS001_SYS025.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_RECONCILIATION_BATCH001_SYS001_SYS025.csv` | `3f5efd5c858f7ef74d49f7a9584b63480fb44caa` |
+| 11 | `reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.2.0_DRAFT.md` | `367a0e14287576fa2ee4da329918e096202d0289` |
+| 12 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `5cb30aa765473f0df4c905583401fa7e5b50ee36` |
+
+## 3. Structural checks
+
+- Mirrored artifacts: 12/12; exact blob equality and content read-back confirmed.
+- Threat worksheet: 15 data rows; 19 columns; uniform rows; all cells populated.
+- PH-00 acceptance protocol: 21 data rows; 18 columns; uniform rows; execution status remains NOT_EXECUTED.
+- Synthetic fixture: valid JSON; synthetic-only; no execution claimed.
+- Owner Decision reconciliation: 15 existing rows plus 4 proposed rows; proposals are not controlled Owner decisions.
+- SYS-288 reconciliation batch 001: 25 rows, SYS-001–025; all remain INCOMPLETE_DRAFT.
+- Current phase tracker: PH-00 IN_PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT STARTED.
+
+## 4. Explicit non-claims
+
+No CI was run in this synchronization operation. No acceptance test was executed. No independent Auditor review or retest was performed. No Owner Decision, stakeholder validation, risk acceptance, gate closure or product acceptance is claimed. No protected branch, main branch, release, deployment or production allocator was changed.
+
+**Disposition:** repository synchronization for this initial PH-00 engineering package is verified. Layer 00 remains IN_PROGRESS.

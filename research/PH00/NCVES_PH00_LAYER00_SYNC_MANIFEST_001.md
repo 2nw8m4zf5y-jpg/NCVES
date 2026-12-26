@@ -557,3 +557,18 @@ The adversarial challenge package was committed and fetched back from both worki
 - Original Rev0.1.2 acceptance/oracle design artifacts remain unchanged.
 - The package is research-only. FND-008 execution remains NOT EXECUTED; Batch007 remains OPEN / INCOMPLETE_DRAFT; SYS-172–SYS-175 remain outstanding.
 - The final manifest blob SHA and post-closure branch heads are verified by the final read-back record in the session log/repository history; this manifest does not attempt to embed its own hash.
+
+
+## 23.7. Adversarially refined acceptance/oracle design — Session 022
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-151–SYS-171 acceptance/oracle matrix Rev0.1.3 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.3_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.3_DRAFT.csv` | `b8f7c30561f317528d42035455e34d0a9ab1ae38` |
+| SYS-151–SYS-171 acceptance/oracle design report Rev0.1.3 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.3_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.3_DRAFT.md` | `714d7c79e3188c84ff706d6917359a29817790d7` |
+| PH-00 Layer 00 session log after Session 022 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `506f7184eaa03d5a9a727924cc701d8c0e4e4109` |
+
+- Rev0.1.3 incorporates the SYS-151–SYS-171 adversarial challenge and keeps all Owner/legal inputs unresolved where authority is absent.
+- Rev0.1.2 and earlier acceptance/oracle versions remain preserved unchanged.
+- Structural validation: 21 rows; 16 columns; canonical SYS IDs 151–171 in order.
+- Challenge and refinement are research only; no FND-008 execution or downstream PH-11 implementation is claimed.
+- Synchronization and exact read-back are pending closure.

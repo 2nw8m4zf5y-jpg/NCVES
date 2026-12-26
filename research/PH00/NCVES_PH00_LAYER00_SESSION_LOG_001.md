@@ -283,3 +283,16 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Challenge matrix read-back validation: 21 data rows, 8 columns, 21 unique ordered canonical IDs SYS-151 through SYS-171.
 - Report read-back verified in full. This package remains research-only; no tests, FND-008 execution, security scans, legal review, independent audit or acceptance were performed.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT. SYS-172–SYS-175 remain outstanding.
+
+
+## Session 022 — SYS-151–SYS-171 adversarial refinement of acceptance/oracle design (2026-12-26)
+
+- Incorporated the 21-row adversarial challenge into a new acceptance/oracle matrix and report Rev0.1.3. Rev0.1.2 remains preserved unchanged as the preceding draft.
+- Refined each row's proposed measurable criteria, positive verification scenario, negative/adversarial scenario, Oracle independence/common-mode analysis, prerequisites and Owner/external dependencies.
+- Added explicit bounded-claim treatment: finite fixture/scanner results do not prove universal absence or resistance; missing approved policy values and legal applicability decisions remain blockers rather than invented defaults.
+- Matrix structural validation: 21 data rows; 16 columns; canonical SYS-151–SYS-171 identifiers exactly once and in order.
+- Matrix path: `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.3_DRAFT.csv`; blob SHA `b8f7c30561f317528d42035455e34d0a9ab1ae38`.
+- Report path: `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.3_DRAFT.md`; blob SHA `714d7c79e3188c84ff706d6917359a29817790d7`.
+- The new design remains DRAFT / PROPOSED ONLY / NOT EXECUTED. FND-008 source Register fields remain incomplete; Batch007 remains OPEN; SYS-172–SYS-175 remain outstanding.
+- No source Contract, Register, Traceability, Roadmap, Mandate or Owner Decision changed. No tests, CI, security scan, SBOM, legal review, independent audit or acceptance is claimed.
+- Synchronization/read-back closure is pending.

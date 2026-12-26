@@ -269,3 +269,17 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Challenge report path: `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_ORACLE_CHALLENGE_Rev0.1.0_DRAFT.md`; blob SHA `376ddd603b896cc8bc9bfee1c966fb6e70c34d97`.
 - No Contract, Register, Traceability, Roadmap, Mandate, Owner Decision or application code was changed. No tests, CI, security scan, SBOM, legal review, independent audit or acceptance is claimed.
 - Status: Batch007 OPEN / INCOMPLETE_DRAFT; SYS-151–SYS-171 adversarial design challenge completed as research; acceptance/oracle criteria still need revision and Owner inputs; FND-008 NOT EXECUTED.
+
+
+## Session 021.1 — Adversarial challenge synchronization closure
+
+- NCVES package commit: `6bd578d167d92f7fd3c4718a1fcf5471a35d774a`.
+- Documents mirror package commit: `65fa7847493f0f1347b2e9de2aca1ae2eb0f1a1b`.
+- Read-back from both repositories verified exact content and identical Git blob SHAs:
+  - challenge matrix: `1e58f9874ceb87a45765efad68d2850b1e21511f`;
+  - challenge report: `376ddd603b896cc8bc9bfee1c966fb6e70c34d97`;
+  - session log before this closure update: `b72e25ec43b536cd6171a4e6784e172493d07d50`;
+  - sync manifest before this closure update: `f70524bd59a27748b80cae3d1e92e892a8ddd398`.
+- Challenge matrix read-back validation: 21 data rows, 8 columns, 21 unique ordered canonical IDs SYS-151 through SYS-171.
+- Report read-back verified in full. This package remains research-only; no tests, FND-008 execution, security scans, legal review, independent audit or acceptance were performed.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT. SYS-172–SYS-175 remain outstanding.

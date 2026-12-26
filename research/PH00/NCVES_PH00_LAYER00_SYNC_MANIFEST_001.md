@@ -538,3 +538,22 @@ The Rev0.1.2 row-specific verification mapping package was committed and read ba
 - FND-008 required attributes remain incomplete in the source Register for all 21 rows; origin remains UNKNOWN / NOT ESTABLISHED.
 - SYS-172–SYS-175 remain outstanding in Batch007.
 - Challenge matrix/report and session log synchronization/read-back are pending closure.
+
+
+## 23.6. Read-back closure — Session 021 adversarial challenge
+
+The adversarial challenge package was committed and fetched back from both working repositories. Exact full-content equality and Git blob SHA equality were verified.
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-151–SYS-171 adversarial challenge matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_CHALLENGE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_CHALLENGE_MATRIX_Rev0.1.0_DRAFT.csv` | `1e58f9874ceb87a45765efad68d2850b1e21511f` |
+| SYS-151–SYS-171 adversarial Oracle challenge report Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_ORACLE_CHALLENGE_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ADVERSARIAL_ORACLE_CHALLENGE_Rev0.1.0_DRAFT.md` | `376ddd603b896cc8bc9bfee1c966fb6e70c34d97` |
+| PH-00 Layer 00 session log after Session 021.1 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `c170570a2ee970af2de89a6485e789f1bd679a6c` |
+| Sync manifest before this closure append | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `f70524bd59a27748b80cae3d1e92e892a8ddd398` |
+
+- NCVES package commit: `6bd578d167d92f7fd3c4718a1fcf5471a35d774a`.
+- Documents package commit: `65fa7847493f0f1347b2e9de2aca1ae2eb0f1a1b`.
+- Matrix validation passed: 21 rows; 8 columns; canonical SYS IDs 151–171 exactly once and in order.
+- Original Rev0.1.2 acceptance/oracle design artifacts remain unchanged.
+- The package is research-only. FND-008 execution remains NOT EXECUTED; Batch007 remains OPEN / INCOMPLETE_DRAFT; SYS-172–SYS-175 remain outstanding.
+- The final manifest blob SHA and post-closure branch heads are verified by the final read-back record in the session log/repository history; this manifest does not attempt to embed its own hash.

@@ -69,3 +69,16 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Batch artifact was read back from NCVES and Documents; exact content and Git blob SHA match.
 - Not performed: Owner assignment/approval, stakeholder validation, acceptance-test execution, independent audit/retest, CI, merge, release or deployment. No source contract, register, worksheet, traceability CSV or origin matrix was changed.
 - Next bounded quality batch: SYS-101–SYS-125. PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+
+
+## Session 007 — SYS-288 reconciliation batch 005 (SYS-101–SYS-125) (2026-12-26)
+
+- Work package: PH-00 / Layer 00 engineering continuation; bounded 25-row quality batch 005 under FND-008. This is the fifth of thirteen SYS-288 quality batches, not a new PH phase or an independent audit.
+- Pinned source blobs remain unchanged: contract `e6a0bf2f11ac32467db93595202566b9e96cc575`; register `48ba9c818ce27ba001fef303e790782f726b39fe`; worksheet `f65bf6a862276eeeee594095f145db82c3320009`; traceability `05ba18d3297d5ca7704c451868cb8a361de22b81`; non-PH-00 origin matrix `79dced9261e27ae4f46bc991e0e1c59877aa1eea`; SYS-288 method `a21db54b580039f13c160c0711aae112a9fc6058`.
+- Batch 005 identity checks: all 25 IDs are present in register, worksheet, traceability and non-PH-00 origin matrix; exact declarations match across all four row-level records and appear in the pinned contract; source-section, candidate-phase, candidate-WI and candidate-GATE mappings match traceability for 25/25.
+- Scope spans contract sections §10.1 Method selection, §10.2 AI-generated analysis, §10.3 Adversarial reasoning and §11.1 Evaluation model. These rows remain outside the 38-row PH-00 phase mapping and are reviewed solely under the all-310 SYS-288 / FND-008 prerequisite.
+- All 25 remain `UNASSESSED` / `NOT_RECORDED` / `NOT_ESTABLISHED` for origin and `INCOMPLETE_DRAFT` overall. Stakeholder mappings are candidate-only; unresolved attributes remain unresolved. No origin or Owner-controlled value was inferred.
+- New artifact: `research/PH00/NCVES_SYS288_RECONCILIATION_BATCH005_SYS101_SYS125.csv` (25 rows; 45,477 characters); common blob SHA `c49e0ebd0b16ce5c598954e994b14a8c1e8e01b4`.
+- NCVES artifact commit: `9f793c42b23b50bcb98272349abfc30755f05ebd`; Documents artifact commit: `f3244136169d6e9c32cda8e2983f77ffa7474c0a`.
+- Not performed: Owner approval, stakeholder validation, acceptance tests, CI, independent audit/retest, merge, release or deployment. Controlled source files were not modified.
+- Next bounded quality batch: SYS-126–SYS-150. PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.

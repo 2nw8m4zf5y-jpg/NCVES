@@ -279,6 +279,6 @@ The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains
 
 - 38 PH-00 phase-mapped requirements and 310 FND-008 review records are separate denominators.
 - FND-008 remains NOT EXECUTED. Batch 007 remains partial; no requirement/downstream phase is accepted.
-- Session 011 report is confirmed in NCVES (blob `69c41fd6a82226df97f9b6e19b50c258bdbeacdc`); its Documents mirror is being synchronized in this continuation.
+- Session 011 report is confirmed in NCVES (blob `69c41fd6a82226df97f9b6e19b50c258bdbeacdc`); its Documents mirror is now copied from the exact source blob and read-back verification is recorded in this manifest.
 - Rev0.5.0 and all source contract/roadmap/register/FND/traceability files remain unchanged.
 - PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.

@@ -454,3 +454,18 @@ The PENDING_READBACK entries in §22 are superseded by these verified values. Ex
 - The 38 direct PH-00 requirements remain distinct from the 310-record FND-008 global review. SYS-151–171 remain within the latter only.
 - Source Contract, Register, Contract Traceability, Roadmap, Owner Decisions and Mandate were not changed.
 - Final blob SHA and branch heads for this manifest closure will be recorded after exact read-back from both repositories.
+
+
+## 23.1. Correction note — Session 020.1
+
+The Rev0.1.0 acceptance/oracle matrix and report listed in §23 are retained as historical drafts and superseded by Rev0.1.1. Structural validation of Rev0.1.0 detected numeric primary IDs, a duplicated numeric field, a missing verification-WI column, and incomplete implementation/verification placeholders for SYS-164, SYS-169 and SYS-170.
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| Corrected SYS-151–SYS-171 acceptance/oracle matrix Rev0.1.1 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.1_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.1_DRAFT.csv` | `8406a3e83a6299c001f45ba3f2f52f8358f74b1e` |
+| Corrected SYS-151–SYS-171 acceptance/oracle design report Rev0.1.1 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.1_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.1_DRAFT.md` | `1bd69925eda168cbacaa6f28f8fe3080127a39da` |
+| PH-00 Layer 00 session log after correction | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `fc854316fa1166af9559f6c340908391c05fbe08` |
+
+- Corrected matrix validation: 21 rows; 16 columns per row; primary IDs NCVES-SYS-151 through NCVES-SYS-171 exactly once and in order.
+- Original Rev0.1.0 artifacts remain preserved; Rev0.1.1 is the corrected current draft.
+- Corrected artifacts and log are pending synchronized branch commit and exact read-back. Final manifest closure follows verification.

@@ -234,3 +234,13 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Matrix Git blob SHA: `933b3481201ec97b51f31a90c45533a134f59903`; report Git blob SHA: `ae7fe2b472a4e937cb1f40d584d5a1154b0c700c`.
 - No Contract, Register, Contract Traceability, Roadmap, Owner Decision or mandate was modified. No implementation, test, CI, SBOM, security scan, legal review, independent audit, merge, release or deployment was performed.
 - FND-008 remains NOT EXECUTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; independent audit NOT STARTED; PH-01 NOT AUTHORIZED; PH-11/GATE-10 NOT IMPLEMENTED / NOT VERIFIED / NOT ACCEPTED.
+
+
+## Session 020.1 — Acceptance/oracle matrix structural correction (2026-12-26)
+
+- Post-commit structural validation found that the first Session020 matrix had a duplicated numeric field, numeric primary IDs rather than canonical SYS identifiers, and an omitted verification-WI column; SYS-164, SYS-169 and SYS-170 also lacked explicit implementation/verification placeholders. This was an artifact defect, not a source-contract defect.
+- Preserved the original Rev0.1.0 matrix/report blobs as historical drafts. Created corrected Rev0.1.1 artifacts rather than silently rewriting the prior version.
+- Corrected matrix Rev0.1.1 was parsed and verified: 16 header columns; 21 data rows; every data row has exactly 16 columns; primary IDs exactly NCVES-SYS-151 through NCVES-SYS-171 in order; missing WI relationships are explicitly marked.
+- Corrected matrix blob SHA: `8406a3e83a6299c001f45ba3f2f52f8358f74b1e`; corrected report blob SHA: `1bd69925eda168cbacaa6f28f8fe3080127a39da`.
+- Superseded Rev0.1.0 matrix SHA: `933b3481201ec97b51f31a90c45533a134f59903`; historical report SHA: `ae7fe2b472a4e937cb1f40d584d5a1154b0c700c`.
+- No Contract, Register, Contract Traceability, Roadmap, Owner Decision or Mandate was changed. No tests, CI, legal review, independent audit, or acceptance is claimed.

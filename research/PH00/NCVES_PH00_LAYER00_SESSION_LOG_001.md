@@ -466,3 +466,23 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - FND-008 execution NOT EXECUTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.
 - Batch008 sequencing deviation remains unresolved; Batch008 preserved as DRAFT historical work. Batch009 and PH-01 not started.
 - Cross-repository session/manifest closure is pending.
+
+
+## Session 028 — Batch007 rationale and validation evidence readiness review
+
+- Work package: review rationale and validation readiness for NCVES-SYS-151–NCVES-SYS-175 using the exact contract declarations, source Register/Worksheet, current Master Quality Ledger and Acceptance/Oracle Matrix. No source or Owner-controlled field modified.
+- EAX recovery: branch `conversation-archive/bootstrap`, conversation `conv-20261224-ncves-ph00-research-002`, records 004–011 read and predecessor chain checked; latest record before this turn was sequence 11, blob `49f41405ced6779ca5e8bca0bf8e910a81c2bd54`.
+- Current NCVES/Documents branch: `engineering/ncves-ph00-layer00-rev050-20261226`; baseline HEADs at start: NCVES `64ab6f0267f77ddb538471ff152c675471ee3ef5`, Documents `eaa709e3cb7c3e76b0b0732ff52f1497e8c9568f`.
+- Re-read mandate Rev0.6.0; blob `97164e63c4e3da160e917a7ad3d03955699b2489`. §§45.2 and 45.3 confirm 13 ordered groups of at most 25, SYS-151–175 belongs to FND-008 global review (not downstream implementation), and research is not FND-008 test execution.
+- Pinned inputs: Register `48ba9c818ce27ba001fef303e790782f726b39fe`; Worksheet `f65bf6a862276eeeee594095f145db82c3320009`; Master Quality Ledger `56e8f762878f477c820d71d86ea211ec03c1eae1`; Acceptance/Oracle Matrix `ef189dcefb6dd9da0361852a9761da7fefa3d659`.
+- Observation: for all 25 rows, source Register rationale/verification/evidence fields are empty; corresponding Worksheet rationale/verification_method/evidence_expectation fields are empty. Worksheet origin is UNASSESSED / NOT_RECORDED / NOT_ESTABLISHED; stakeholder mapping remains UNMAPPED_PENDING_REVIEW; CANDIDATE_ONLY_NOT_ACCEPTED; owner remains PENDING_OWNER_ASSIGNMENT.
+- Created 25 rationale candidates, each explicitly labelled INFERENCE_FROM_REQUIREMENT_DECLARATION_ONLY; these are not recovered source history, accepted stakeholder need, approved rationale or Owner decision.
+- Reviewed all 25 existing Ledger validation-method candidates. They remain proposed stakeholder/operator workflow validation activities, not executed validation and not system verification. No participant, protocol, owner, gate, WI or acceptance threshold assigned.
+- Recorded five findings: F-RV-001 missing source rationale; F-RV-002 no accepted stakeholder need mapping; F-RV-003 proposed validation methods are not validation evidence; F-RV-004 validation/verification boundary; F-RV-005 missing/partial verification ownership.
+- New artifacts, cross-repository common blob SHAs:
+  - Rationale/Validation Evidence Matrix Rev0.1.0: `93335fa1704a72950943afba77727d3ba8d04e09` (25 data rows).
+  - Rationale/Validation Review Rev0.1.0: `3d56f8180b2dc64cb47bc6b8ebd0957a5966eb2d`.
+- Both new artifacts were fetched from NCVES and Documents; exact contents and blob SHAs matched. Matrix row count was verified as 25.
+- Verdict: INSUFFICIENT EVIDENCE for accepted rationale, stakeholder-origin mapping or completed validation. 25/25 rationale candidates are inferences only; 25/25 validation candidates remain PROPOSED ONLY / NOT EXECUTED.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT. FND-008 NOT EXECUTED. PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED. GATE-00 OPEN. Independent Audit NOT STARTED. PH-01 NOT AUTHORIZED. Batch008 sequence deviation remains unresolved.
+- Sync Manifest update and final read-back are the next evidence-custody step for this session.

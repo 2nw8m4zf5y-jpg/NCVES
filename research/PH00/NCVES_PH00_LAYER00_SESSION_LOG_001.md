@@ -23,3 +23,11 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - NCVES artifact commit: `f1246cd74d0aec271d024f4811955377d6477a6a`; Documents artifact commit: `ae39fd92d6fa33e9f036deebfc93b2057808e69a`.
 - Not performed: Auditor review, Owner decisions, stakeholder interviews/validation, risk acceptance, acceptance-test execution, runtime, connector enablement, production allocation, release, deployment, merge or protected-branch change.
 - Next bounded batch: SYS-051–SYS-075, subject to the same source and evidence gates. PH-00 remains IN_PROGRESS / NOT ACCEPTED; GATE-00 remains OPEN.
+
+
+## Session 003 — repository read-back reconciliation (2026-12-26T07:21Z)
+
+- During final branch read-back, a subsequent NCVES feature-branch commit `0fdabd920ed8bc86305667dc4f03deed69d4514d` was observed. It adds `research/PH00/NCVES_PH00_SYS288_BATCH001_RECONCILIATION_ADDENDUM_001.md` (blob `becab0ae39cc9d1045654ceaaf10ee49a8a94f05`). This commit is a child of the Batch 002 manifest commit and does not replace or alter Batch 002.
+- The new Batch 001 addendum was read back from NCVES and mirrored byte-for-byte to Documents at `ncves отчеты/исследования/PH00/NCVES_PH00_SYS288_BATCH001_RECONCILIATION_ADDENDUM_001.md`; common Git blob SHA verified as `becab0ae39cc9d1045654ceaaf10ee49a8a94f05`.
+- Documents mirror commit: `77c8f1531bcbb35a4d9fafe5a749d6ba34ed5c81`.
+- This is repository synchronization only. No change to requirement status, SYS-288 origin evidence, gate state, Owner decision or acceptance status is implied.

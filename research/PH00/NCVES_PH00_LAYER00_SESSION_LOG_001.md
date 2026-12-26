@@ -443,3 +443,26 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Reconciliation verdict: RECONCILED FOR ENGINEERING RESEARCH / NOT ACCEPTED. Batch007 remains OPEN / INCOMPLETE_DRAFT.
 - SYS-172–SYS-175 Oracle independence remains NOT ESTABLISHED; SYS-151–SYS-171 Oracle independence remains NOT VERIFIED; no Oracle execution, FND-008 test execution, independent audit or Owner acceptance.
 - PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED. Batch008 remains preserved out-of-sequence DRAFT; Batch009 not started.
+
+
+## Session 027 — Batch007 current-package reconciliation and identifier remediation
+
+- Work package: reconcile the current SYS-151–SYS-175 Batch007 package, record package-level findings, and preserve all Owner-controlled and normative source fields.
+- Recovered EAX stream `conv-20261224-ncves-ph00-research-002`; previous records 006 and 007 were fetched and checked. Current working branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Re-read Mandate Rev0.6.0; common blob SHA `97164e63c4e3da160e917a7ad3d03955699b2489`. Reconfirmed mandate requires native IDs and groups of no more than 25, and prohibits promoting DRAFT/proposed materials to normative status.
+- Pinned source identities: Register `48ba9c818ce27ba001fef303e790782f726b39fe`; Worksheet `f65bf6a862276eeeee594095f145db82c3320009`; Contract Traceability `05ba18d3297d5ca7704c451868cb8a361de22b81`.
+- Exact requirement declaration comparison: Register/Worksheet/Traceability/Acceptance/Ledger match for 25/25 SYS-151–SYS-175.
+- Structural checks on current package: integrated Acceptance 25×16; Deep-quality 25×14; Master Ledger 25×40; Historical Lineage 25×15; Atomicity matrix successor 25×7. All target IDs are unique and ordered in these matrices.
+- Finding NCVES-B007-REC-F001: earlier navigation snapshots refer to deep-quality Rev0.1.0 and split predecessor acceptance inputs rather than current integrated Rev0.2.0 package. Corrected by creating current-package reconciliation Rev0.2.0 and quality status Rev0.3.0; prior snapshots retained unchanged.
+- Finding NCVES-B007-REC-F002: Atomicity matrix Rev0.1.0 used numeric-only IDs 151–175. Created Rev0.2.0 successor normalizing only the first-column IDs to NCVES-SYS-151–NCVES-SYS-175; all other cell values preserved. Rev0.1.0 retained unchanged.
+- New artifacts and common blob SHA:
+  - Atomicity/Traceability Matrix Rev0.2.0: `0f52a2bfe83748bb45f288f32eed21d0a937b7b5`.
+  - Reconciliation Findings Matrix Rev0.1.0: `654cf0a9ad2446fa27c5e8b619c52e7c7220f2ea`.
+  - Current-Package Reconciliation Report Rev0.2.0: `9ea7ddce2d3665ff5c36404d34355fff2cd9cb83`.
+  - Master Quality Status Rev0.3.0: `20e7c7c9d5b56ef3380fe97fe2cf2ab9c843906f`.
+- All four new artifacts were fetched independently from NCVES and Documents; exact UTF-8 content and Git blob SHA matched.
+- Oracle status remains: SYS-151–SYS-171 independence NOT VERIFIED / NOT EXECUTED (21); SYS-172–SYS-175 independence NOT ESTABLISHED / NOT EXECUTED (4).
+- Source origin, Owner, priority, risk, applicability, rationale, verification, evidence, acceptance/atomicity, validation and change-history fields remain unresolved exactly as recorded. No normative source or Owner Decision was modified.
+- FND-008 execution NOT EXECUTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.
+- Batch008 sequencing deviation remains unresolved; Batch008 preserved as DRAFT historical work. Batch009 and PH-01 not started.
+- Cross-repository session/manifest closure is pending.

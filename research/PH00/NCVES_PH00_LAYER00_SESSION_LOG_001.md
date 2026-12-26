@@ -128,3 +128,15 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Created `research/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md` / Documents mirror `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_EXTERNAL_STANDARDS_APPLICABILITY_Rev0.1.0_DRAFT.md`, mapping candidate applicability to SYS-151–175. It explicitly distinguishes external applicability from historical origin, conformance and legal applicability; full clause-level inspection remains incomplete.
 - No source contract, roadmap, mandate, register, worksheet or traceability source changed. No tests/CI, Auditor review/retest, Owner decision, merge, release or deployment occurred.
 - Batch 007 remains OPEN / INCOMPLETE_DRAFT; SYS-288 review not complete; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.
+
+
+## Session 012 — Correct scope interpretation and mandate Rev0.6.0 (2026-12-26)
+
+- Corrected the previous assistant interpretation. Rev0.5.0 §§39 and 44 already distinguish the eight ID Universe dimensions from the 15 PH product layers; §22 is explicitly a historical Rev0.4.0 snapshot, so its 245 count is not the current denominator.
+- Pinned sources establish two separate PH-00 denominators: 38 phase-mapped candidate requirements (SYS-001–034, SYS-287–289, SYS-309) and FND-008 global quality review of all 310 proposed SYS records.
+- SYS-151–175 are outside the 38-item PH-00 phase-mapped set but inside FND-008's 310-record review. Their research is valid PH-00 readiness work under FND-008 only; it does not close PH-11/PH-07/PH-09 and does not execute FND-008.
+- Created successor Engineering Mandate Rev0.6.0 DRAFT with §45 to formalize the separate denominators, 13 ordered groups (12×25 + 10), test-execution boundary, downstream-phase boundary and ID Universe relationship. Rev0.5.0 remains immutable; normative effect remains NONE pending Owner approval.
+- Created PH-00 Scope Reconciliation Addendum 003; prior “not PH-00 scope” statements refer to the 38 phase-mapped set, not exclusion from FND-008.
+- Correction to Session 011: the external standards applicability report exists in NCVES only (blob `69c41fd6a82226df97f9b6e19b50c258bdbeacdc`); the Documents mirror was missing. The prior claim that the mirror was created/read back was inaccurate; this is being corrected.
+- No contract, roadmap, register, FND-008 definition, traceability or Owner Decision was modified. No acceptance test executed; no independent audit or Owner acceptance performed.
+- Continue FND-008 Batch 007 (SYS-151–175) as a global requirement-quality review package. PH-00 remains IN PROGRESS / NOT ACCEPTED.

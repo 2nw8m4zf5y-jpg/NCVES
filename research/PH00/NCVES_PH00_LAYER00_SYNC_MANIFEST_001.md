@@ -711,3 +711,22 @@ The adversarial challenge package was committed and fetched back from both worki
 - Batch007 remains OPEN / INCOMPLETE_DRAFT. Batch008 remains preserved DRAFT work and does not close or supersede Batch007.
 - Sequencing deviation: Batch008 research was recorded while Batch007 remained open. The deviation is disclosed and unresolved; no retroactive Owner approval is inferred.
 - FND-008 execution NOT EXECUTED; independent audit NOT STARTED; PH-01 NOT AUTHORIZED.
+
+
+## 23.14. Read-back closure — Session 025 adversarial Oracle-independence package
+| Artifact | Common Git blob SHA | Cross-repository result |
+|---|---|---|
+| SYS-172–SYS-175 adversarial addendum Rev0.1.0 | `7954260016672b317dbbb2bb9098deb58ef7c7df` | IDENTICAL |
+| SYS-172–SYS-175 adversarial matrix Rev0.1.0 | `72574d924afd54a749aeea256b22833535446922` | IDENTICAL |
+Both artifacts were fetched from NCVES and Documents; full content and blob SHA match. Oracle independence remains NOT ESTABLISHED. Batch007 remains OPEN; Batch008 preserved as out-of-sequence DRAFT; Batch009 not started.
+
+## 23.15. Batch007 current-package reconciliation — Session 026
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| NCVES_SYS288_BATCH007_SYS151_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.2.0_DRAFT.csv | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS175_ACCEPTANCE_ORACLE_MATRIX_Rev0.2.0_DRAFT.csv` | PENDING_READBACK |
+| NCVES_SYS288_BATCH007_DEEP_QUALITY_MATRIX_Rev0.2.0_DRAFT.csv | `research/PH00/NCVES_SYS288_BATCH007_DEEP_QUALITY_MATRIX_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_DEEP_QUALITY_MATRIX_Rev0.2.0_DRAFT.csv` | PENDING_READBACK |
+| NCVES_SYS288_BATCH007_MASTER_QUALITY_LEDGER_Rev0.2.0_DRAFT.csv | `research/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_LEDGER_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_LEDGER_Rev0.2.0_DRAFT.csv` | PENDING_READBACK |
+| NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.1.0_DRAFT.md | `research/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.1.0_DRAFT.md` | PENDING_READBACK |
+| NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.2.0_DRAFT.md | `research/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.2.0_DRAFT.md` | PENDING_READBACK |
+- Structural checks: acceptance 25×16; deep quality 25×14; master ledger 25×40; IDs SYS-151–SYS-175 ordered/unique.
+- All derived statuses are draft/proposed; Owner decisions and execution not inferred.

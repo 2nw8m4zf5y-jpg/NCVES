@@ -416,3 +416,19 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Sequence deviation recorded: Batch008 artifacts were created while Batch007 remained OPEN / INCOMPLETE_DRAFT, despite the mandate's ordered 13-group sequence. Batch008 artifacts are preserved as DRAFT historical work; no retroactive approval is inferred. Resume Batch007; do not progress to Batch009 or PH-01.
 - No Contract, Register, Traceability, Roadmap, architecture model, Mandate or Owner Decision changed. No FND-008 execution, tests, CI, implementation, legal/security review, independent audit, retest or Owner acceptance occurred.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+
+
+## Session 025.1 — SYS-172–SYS-175 adversarial package read-back closure
+- Addendum blob: `7954260016672b317dbbb2bb9098deb58ef7c7df`; matrix blob: `72574d924afd54a749aeea256b22833535446922`.
+- Both artifacts fetched independently from NCVES and Documents; exact content and blob SHA match.
+- Oracle independence remains NOT ESTABLISHED for SYS-172–SYS-175; no execution or independent audit.
+- Batch007 OPEN / INCOMPLETE_DRAFT; Batch008 preserved out-of-sequence DRAFT; Batch009 not started.
+
+## Session 026 — Batch007 integrated quality and traceability reconciliation
+- Reconciled current acceptance/oracle sources (21 + 4 rows), adversarial challenge packages (21 + 4 rows) and typed traceability matrices by exact SYS ID.
+- Created integrated 25-row acceptance/oracle successor, 25-row deep-quality successor, 25-row master quality ledger successor, reconciliation report and master quality status report.
+- Structural checks: acceptance 25×16; deep quality 25×14; master ledger 25×40; SYS-151–SYS-175 ordered and unique.
+- SYS-172–SYS-175 Oracle independence remains NOT ESTABLISHED (4/4); SYS-151–SYS-171 Oracle designs remain proposed, not independently executed or validated.
+- Owner-controlled fields and missing worksheet rationale/verification/evidence fields remain unresolved. No source normative files changed.
+- Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; PH-00 NOT ACCEPTED; GATE-00 OPEN; audit NOT STARTED; PH-01 NOT AUTHORIZED.
+- Cross-repository read-back closure pending.

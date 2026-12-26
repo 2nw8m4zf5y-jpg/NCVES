@@ -572,3 +572,20 @@ The adversarial challenge package was committed and fetched back from both worki
 - Structural validation: 21 rows; 16 columns; canonical SYS IDs 151–171 in order.
 - Challenge and refinement are research only; no FND-008 execution or downstream PH-11 implementation is claimed.
 - Synchronization and exact read-back are pending closure.
+
+
+## 23.8. Read-back closure — Session 022 adversarially refined acceptance/oracle design
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| SYS-151–SYS-171 acceptance/oracle matrix Rev0.1.3 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.3_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_MATRIX_Rev0.1.3_DRAFT.csv` | `b8f7c30561f317528d42035455e34d0a9ab1ae38` |
+| SYS-151–SYS-171 acceptance/oracle design report Rev0.1.3 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.3_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.3_DRAFT.md` | `714d7c79e3188c84ff706d6917359a29817790d7` |
+| PH-00 Layer 00 session log after Session 022.1 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `dcc1128fbc89204ca30cad3b0cc22b9380356181` |
+| Sync manifest before this closure append | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `81b8efed3f19982d2c53afa6eda5366b549b9e26` |
+
+- NCVES package commit: `e19f95de34bcadcac775207b1b92798f1e50268d`.
+- Documents package commit: `1461d3ea52ec38c09f700c992238d3c7e1670ad3`.
+- Read-back and CSV structural validation passed: 21 rows, 16 columns, canonical SYS-151–SYS-171 IDs exactly once and in order.
+- Rev0.1.3 incorporates the adversarial challenge and is the current proposed design; earlier revisions remain preserved.
+- FND-008 execution remains NOT EXECUTED; Batch007 remains OPEN / INCOMPLETE_DRAFT; SYS-172–SYS-175 remain outstanding.
+- The final manifest blob SHA is established by its Git object and final read-back; it is not embedded in itself.

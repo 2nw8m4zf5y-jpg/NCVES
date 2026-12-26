@@ -296,3 +296,17 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - The new design remains DRAFT / PROPOSED ONLY / NOT EXECUTED. FND-008 source Register fields remain incomplete; Batch007 remains OPEN; SYS-172–SYS-175 remain outstanding.
 - No source Contract, Register, Traceability, Roadmap, Mandate or Owner Decision changed. No tests, CI, security scan, SBOM, legal review, independent audit or acceptance is claimed.
 - Synchronization/read-back closure is pending.
+
+
+## Session 022.1 — Rev0.1.3 acceptance/oracle design read-back closure
+
+- NCVES package commit: `e19f95de34bcadcac775207b1b92798f1e50268d`.
+- Documents mirror package commit: `1461d3ea52ec38c09f700c992238d3c7e1670ad3`.
+- Exact content and blob SHA equality verified by fetching both repository paths:
+  - acceptance/oracle matrix Rev0.1.3: `b8f7c30561f317528d42035455e34d0a9ab1ae38`;
+  - acceptance/oracle report Rev0.1.3: `714d7c79e3188c84ff706d6917359a29817790d7`;
+  - session log before this closure update: `506f7184eaa03d5a9a727924cc701d8c0e4e4109`;
+  - sync manifest before this closure update: `81b8efed3f19982d2c53afa6eda5366b549b9e26`.
+- Matrix read-back validation passed: 21 rows; 16 columns; 21 unique ordered canonical IDs SYS-151 through SYS-171.
+- Rev0.1.3 supersedes Rev0.1.2 as the current proposed draft; previous revisions remain preserved unchanged.
+- No tests or FND-008 execution occurred. All Owner/legal inputs remain proposals or unresolved dependencies; Batch007 remains OPEN / INCOMPLETE_DRAFT.

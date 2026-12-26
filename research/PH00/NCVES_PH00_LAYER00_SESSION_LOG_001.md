@@ -387,3 +387,21 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Register inspection: all 25 rows remain PROPOSED_CANDIDATE / INCOMPLETE_DRAFT; owner pending; priority/risk/applicability unassessed; acceptance pending decomposition; verification_method blank; validation pending; rationale blank; change history pending.
 - No Contract, Register, Traceability, Roadmap, Owner Decision, architecture model or Mandate changed. No FND-008 tests, implementation, CI, backup/restore drill, migration test, performance benchmark, security scan, legal review, independent audit or Owner acceptance occurred.
 - Cross-repository publication and exact read-back are pending closure.
+
+
+## Session 024.1 — FND-008 Batch 008 cross-repository read-back closure
+
+- NCVES package commit: `7f36a7e148050e518595e07f6df155bbda2d38f0`.
+- Documents mirror package commit: `74ad2c73de093985a8970347c4ae16ef80051bce`.
+- Six substantive artifacts were fetched independently from both repositories; complete UTF-8 content and Git blob SHA matched for all six:
+  - report: `5e30bae35a91a21d76740571aab9d05513fbce93`;
+  - acceptance/oracle matrix: `89e84ec7a7bf3db86347f1d865b092e06e5fc251`;
+  - quality disposition matrix: `8cc846d1f6ee10023d05675fcb9993df166d7d55`;
+  - origin lineage matrix: `7570b4fe3723e83f41b6adbece008ee7d8fdd171`;
+  - source evidence ledger: `2c4dd525ea9c505f10c72e60b04ddca7094e0d10`;
+  - clarification addendum: `9e3973472fc06aad196b8d55ad02e45abf0ba62a`.
+- Layer 00 session log and sync manifest before this closure update were also read back identically from both repositories:
+  - session log: `f733f3f41849d6468a62e859eb93ed075d7600be`;
+  - sync manifest: `cc3f0fcd2394eb640d82def981f95f6f10b5ed05`.
+- CSV validation passed: acceptance 25×16, quality 25×17, origin 25×10, source ledger 22×7; IDs SYS-176–SYS-200 are unique and ordered in the three requirement matrices.
+- All six substantive artifacts remain DRAFT / PROPOSED ONLY. FND-008 execution remains NOT EXECUTED; Batch008 remains OPEN / INCOMPLETE_DRAFT; no independent audit or Owner acceptance is claimed.

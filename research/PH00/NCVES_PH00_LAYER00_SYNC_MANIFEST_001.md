@@ -677,3 +677,23 @@ The adversarial challenge package was committed and fetched back from both worki
 - All source/Register/Traceability relationships remain proposals; no Owner approval inferred.
 - Batch 008 remains OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED.
 - Cross-repository exact read-back pending.
+
+
+## 23.12. Final read-back closure — FND-008 Batch 008 SYS-176–SYS-200
+
+| Artifact | Common Git blob SHA | Cross-repository result |
+|---|---|---|
+| Research and Oracle design report Rev0.1.0 DRAFT | `5e30bae35a91a21d76740571aab9d05513fbce93` | IDENTICAL |
+| Acceptance/Oracle matrix Rev0.1.0 DRAFT | `89e84ec7a7bf3db86347f1d865b092e06e5fc251` | IDENTICAL |
+| Quality disposition matrix Rev0.1.0 DRAFT | `8cc846d1f6ee10023d05675fcb9993df166d7d55` | IDENTICAL |
+| Origin lineage matrix Rev0.1.0 DRAFT | `7570b4fe3723e83f41b6adbece008ee7d8fdd171` | IDENTICAL |
+| Source evidence ledger Rev0.1.0 DRAFT | `2c4dd525ea9c505f10c72e60b04ddca7094e0d10` | IDENTICAL |
+| Evidence and traceability clarifications 001 | `9e3973472fc06aad196b8d55ad02e45abf0ba62a` | IDENTICAL |
+| Session Log before closure append | `f733f3f41849d6468a62e859eb93ed075d7600be` | IDENTICAL |
+| Sync Manifest before closure append | `cc3f0fcd2394eb640d82def981f95f6f10b5ed05` | IDENTICAL |
+
+- NCVES package commit: `7f36a7e148050e518595e07f6df155bbda2d38f0`.
+- Documents package commit: `74ad2c73de093985a8970347c4ae16ef80051bce`.
+- Structural validation: acceptance 25×16; quality 25×17; origin 25×10; source ledger 22×7. All requirement matrices contain SYS-176–SYS-200 exactly once and in order.
+- FND-008 execution NOT EXECUTED; Batch008 OPEN / INCOMPLETE_DRAFT; independent audit NOT STARTED; Owner acceptance NOT RECORDED.
+- The final manifest blob SHA is established by its Git object and read-back; it is not embedded in itself.

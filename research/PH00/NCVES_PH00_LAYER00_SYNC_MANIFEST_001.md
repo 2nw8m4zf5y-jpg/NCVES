@@ -750,3 +750,27 @@ Both artifacts were fetched from NCVES and Documents; full content and blob SHA 
 - Structural checks: acceptance 25×16; deep quality 25×14; master quality ledger 25×40; SYS-151–SYS-175 ordered and unique.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; audit NOT STARTED; Owner acceptance NOT RECORDED.
 - The final manifest blob SHA is established by Git read-back and is not self-referenced.
+
+
+## 23.17. Batch007 current-package reconciliation and identifier remediation — Session 027
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| Atomicity/Traceability Matrix Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_TRACEABILITY_ATOMICITY_MATRIX_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_TRACEABILITY_ATOMICITY_MATRIX_Rev0.2.0_DRAFT.csv` | `0f52a2bfe83748bb45f288f32eed21d0a937b7b5` |
+| Reconciliation Findings Matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.1.0_DRAFT.csv` | `654cf0a9ad2446fa27c5e8b619c52e7c7220f2ea` |
+| Current-Package Reconciliation Report Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.2.0_DRAFT.md` | `9ea7ddce2d3665ff5c36404d34355fff2cd9cb83` |
+| Master Quality Status Rev0.3.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.3.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.3.0_DRAFT.md` | `20e7c7c9d5b56ef3380fe97fe2cf2ab9c843906f` |
+| Session Log after Session 027 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `c2f23fba94fe98889e0d81dcc0ae380c323ad85a` |
+
+### Reconciliation controls
+- NCVES package write commit before session-log append: `f7cc43d971583c556edc81028364632954a17e84`.
+- Documents package write commit before session-log append: `deb12e610efab35ffcd9ceb85c4a63cb9146bc41`.
+- NCVES session-log append commit: `cd5a776807f1b97bb502cd2b9a92894bde4e7bbe`.
+- Documents session-log append commit: `286db20831f940124c2462a1f23a7e916231b7fc`.
+- Session Log blob SHA is identical across both repositories.
+- All four substantive artifacts were fetched independently from both repositories; full content and blob SHA match.
+- The Rev0.2.0 Atomicity Matrix normalizes the first-column IDs only; all 25 native IDs are unique and ordered. Rev0.1.0 remains preserved.
+- F001 and F002 are recorded in the findings matrix and remediated by successor artifacts; historical source reports remain unchanged.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; audit NOT STARTED; Owner acceptance NOT RECORDED.
+- The sequencing deviation involving pre-existing Batch008 remains unresolved; no Batch009 or PH-01 work is authorized.
+- Manifest closure read-back is pending; this section does not claim its own final blob SHA.

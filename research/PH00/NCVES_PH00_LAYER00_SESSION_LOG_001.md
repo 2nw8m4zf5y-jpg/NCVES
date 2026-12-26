@@ -354,3 +354,17 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Candidate acceptance, verification, evidence, validation and typed traceability data are explicitly distinguished from source worksheet status and Owner approval. No source worksheet or Register was changed.
 - FND-008 remains NOT EXECUTED; Batch007 remains OPEN / INCOMPLETE_DRAFT; no audit or acceptance is claimed.
 - Synchronization/read-back closure is pending.
+
+
+## Session 024.1 — Master quality ledger read-back closure
+
+- NCVES package commit: `36c2241bb8980a8ae400521a33682f0631cc4a41`.
+- Documents mirror package commit: `97ba48c8a97cd186f6b5fac648470c57a8b14cab`.
+- Exact full-content and blob SHA equality verified from both repositories:
+  - master quality ledger Rev0.1.0: `7282fe6922b27bb1ce5e795aced378a8111e9d0c`;
+  - master quality status report Rev0.1.0: `2c22287f499596b5aedb1aa000060b49ea24660e`;
+  - session log before this closure update: `1cbb6797d7bc09ccba6f399e580730b20c3ca50b`;
+  - sync manifest before this closure update: `e14f1f7c146a6a15398cffb891c5447f4280ff6c`.
+- Ledger read-back validation passed: 25 rows; 40 columns; unique ordered IDs SYS-151–SYS-175.
+- This is a derived status ledger; it does not alter the source worksheet or Register and does not approve any Owner-controlled value.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; independent audit NOT STARTED.

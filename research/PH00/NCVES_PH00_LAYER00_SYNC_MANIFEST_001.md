@@ -638,3 +638,20 @@ The adversarial challenge package was committed and fetched back from both worki
 - The master ledger is derived research, not a replacement for the source worksheet; no source worksheet/register values were altered.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; independent audit NOT STARTED.
 - Synchronization and exact read-back are pending closure.
+
+
+## 23.12. Read-back closure — Batch007 master quality ledger
+
+| Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
+|---|---|---|---|
+| Batch007 master quality ledger Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_LEDGER_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_LEDGER_Rev0.1.0_DRAFT.csv` | `7282fe6922b27bb1ce5e795aced378a8111e9d0c` |
+| Batch007 master quality status report Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.1.0_DRAFT.md` | `2c22287f499596b5aedb1aa000060b49ea24660e` |
+| PH-00 Layer 00 session log after Session 024.1 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `000a55323afe1da2785cdf26cf194c29b2e3aa1b` |
+| Sync manifest before this closure append | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `e14f1f7c146a6a15398cffb891c5447f4280ff6c` |
+
+- NCVES package commit: `36c2241bb8980a8ae400521a33682f0631cc4a41`.
+- Documents package commit: `97ba48c8a97cd186f6b5fac648470c57a8b14cab`.
+- Ledger validation passed: 25 rows, 40 columns, SYS-151–SYS-175 exactly once and in order.
+- Source worksheet and Register were not modified. Proposed engineering values remain distinct from Owner-approved source values.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 NOT EXECUTED; audit NOT STARTED.
+- The final manifest blob SHA is established by its Git object and read-back; it is not embedded in itself.

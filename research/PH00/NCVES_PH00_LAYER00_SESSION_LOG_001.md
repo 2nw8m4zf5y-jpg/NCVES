@@ -10,3 +10,16 @@ Confirmed: PH-00 scope is 38 candidate requirements; FND-008 additionally makes 
 Not performed: tests/CI, Auditor review/retest, Owner decisions, stakeholder validation, risk acceptance, connectors, runtime, production allocator, release, deployment, merge or main change.
 
 Next: finish 310-row review in groups <=25, all five PH-00 work items, complete evidence/read-back manifest, then prepare Auditor handoff.
+
+
+## Session 002 — SYS-288 reconciliation batch 002 (2026-12-26T07:18Z)
+
+- Work package: continue PH-00 / Layer 00, bounded batch SYS-026–SYS-050 (25 rows).
+- Pinned source blobs: system requirements register `48ba9c818ce27ba001fef303e790782f726b39fe`; origin/SYS-288 worksheet `f65bf6a862276eeeee594095f145db82c3320009`; PH-00 origin matrix `f4009f37203241d41e892347ca88093f76d06453`; non-PH-00 origin matrix `79dced9261e27ae4f46bc991e0e1c59877aa1eea`; method `a21db54b580039f13c160c0711aae112a9fc6058`.
+- Structural reconciliation: register 310 rows; worksheet 310 rows; PH-00 matrix 38 rows; non-PH-00 matrix 272 rows. The two origin matrices form a disjoint 310-ID cover of the register: zero missing IDs, zero extra IDs, zero duplicates.
+- Batch 002 result: 25/25 IDs present in register, worksheet and exactly one applicable origin matrix; 25/25 exact requirement declarations match; 25/25 candidate phase mappings match the register. SYS-026–034 were checked against the PH-00 matrix; SYS-035–050 against the non-PH-00 matrix.
+- Important limitation: this is structural/source-document reconciliation only. It does NOT establish actual requirement origin, validate stakeholder needs, assign Owner/priority/risk/applicability, establish atomicity, or complete SYS-288. Existing unknown/unassessed and proposal-only states were preserved. SYS-030–033 proposal links were not promoted into the controlled register.
+- New artifact: `research/PH00/NCVES_SYS288_RECONCILIATION_BATCH002_SYS026_SYS050.csv`; 25 data rows; blob `d3a978537d952f247f337d0343a0a484b669311e`. Exact content and blob SHA were read back in both NCVES and Documents mirrors.
+- NCVES artifact commit: `f1246cd74d0aec271d024f4811955377d6477a6a`; Documents artifact commit: `ae39fd92d6fa33e9f036deebfc93b2057808e69a`.
+- Not performed: Auditor review, Owner decisions, stakeholder interviews/validation, risk acceptance, acceptance-test execution, runtime, connector enablement, production allocation, release, deployment, merge or protected-branch change.
+- Next bounded batch: SYS-051–SYS-075, subject to the same source and evidence gates. PH-00 remains IN_PROGRESS / NOT ACCEPTED; GATE-00 remains OPEN.

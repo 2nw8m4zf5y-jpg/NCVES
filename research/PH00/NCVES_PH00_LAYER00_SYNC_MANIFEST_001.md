@@ -883,3 +883,22 @@ Both artifacts were fetched from NCVES and Documents; full content and blob SHA 
 #### Read-back controls
 - The three successor artifacts and updated Session Log must be fetched independently from both repositories after publication. Exact content and common Git blob SHAs are required for each pair.
 - This manifest section is not self-referential. The final manifest blob SHA and resulting branch heads are established only by post-commit read-back.
+
+
+### 23.23. Prompt 002 exact-source identity and bounded lexical probe — Session 033
+
+| Artifact | NCVES path | Documents path | Common Git blob SHA | Disposition |
+|---|---|---|---|---|
+| Historical Source Recovery Addendum Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_HISTORICAL_SOURCE_RECOVERY_ADDENDUM_001_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_HISTORICAL_SOURCE_RECOVERY_ADDENDUM_001_Rev0.1.0_DRAFT.md` | `38b9c536034c17e9e29f24a39378f9dec8b05b3d` | Exact Prompt 002 identity and bounded lexical probe; root origin remains NOT ESTABLISHED. |
+| Session Log after Session 033 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `3373f60459bca12d7ca2209725173180838798e0` | Session 033 appended; exact mirror read-back pending. |
+
+#### Search result and evidence limits
+- Documents `Prompts/002_NCVES.md` at commit `ecbdbd8784aa63882b3ae900c39596fce8a330b3`, blob `cdd575404e3501025fb6ebb32f206177e1c6e140`, and EAX Owner record 115 blob `f730206d27893c4e765ff4326b9ecffd4bc65957` have exact full-text equality (40,168 characters / 1,444 lines).
+- Prompt 002 explicitly declares `NORMATIVE STATUS: NOT APPROVED`.
+- Nineteen bounded phrase probes were run. Requirement-specific phrases produced no literal matches; the only `secrets` match is a generic repository-settings restriction, and `conflicting` matches are generic architecture/verification contexts. This does not prove semantic absence or absence of other sources.
+- Root origin remains NOT ESTABLISHED for 25/25; no `DERIVES_FROM` accepted; stakeholder mappings remain 12 PARTIAL / 13 NO DIRECT NEED IDENTIFIED / 0 accepted.
+- No source or Owner-controlled record changed. No FND-008 execution, stakeholder validation, system verification, implementation, CI, Independent Audit, Owner acceptance or release action occurred.
+
+#### Read-back controls
+- The addendum and updated Session Log must be fetched independently from both repositories after publication. Exact content and common Git blob SHAs are required.
+- This manifest section is not self-referential. The final manifest blob SHA and resulting branch heads are established only by post-commit read-back.

@@ -1053,3 +1053,27 @@ The four new research outputs plus updated Session Log must be independently fet
 
 #### Read-back controls
 All six artifact pairs listed above must be independently fetched from both working branches after publication. Exact content equality and common Git blob SHA are required. The manifest's own blob SHA and final branch heads are verified separately after its commit.
+
+
+### 23.29. Cross-repository mirror inventory and current status-path correction — Session 039
+
+| Artifact | NCVES path | Documents path | Common Git blob SHA | Disposition |
+|---|---|---|---|---|
+| Reconciliation Findings Rev0.4.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.4.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.4.0_DRAFT.csv` | `e1814ec107acc502eca6f3777adca695a60c94de` | Adds F006 for stale status mirror path; prior findings preserved. |
+| Cross-Repository Mirror Inventory Rev0.1.0 DRAFT | `research/PH00/NCVES_PH00_CROSS_REPOSITORY_MIRROR_INVENTORY_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_CROSS_REPOSITORY_MIRROR_INVENTORY_Rev0.1.0_DRAFT.md` | `6404751b660d95b1827cb6797d51d955b135303b` | 261-file bounded tree comparison; four absent exact blobs and two content divergences remain. |
+| Current Package Reconciliation Rev0.7.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.7.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.7.0_DRAFT.md` | `b41f54d49b264afbf2efaf5c076e41b55d1e53f6` | Corrects F006 and records current/historical mirror status. |
+| Master Quality Status Rev0.6.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.6.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.6.0_DRAFT.md` | `871c01c977a75e5074cbf039753c695f230da6ea` | Corrects Documents package path to Rev0.7.0. |
+| PH-00 Layer00 Session Log after Session 039 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `021c330ecd1f157ed43002b4c35e8591b2d728f3` | Appends exact source scope, inventory, exceptions and non-claims. |
+| PH-00 Layer00 Sync Manifest after Session 039 | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | PENDING_SELF_READBACK | This manifest successor records the five preceding deliverables; its own blob and branch heads are checked after publication. |
+
+#### Source and mirror inventory conclusion
+- Current Session 038 Batch007 outputs: 7/7 exact NCVES/Documents matches verified by independent file fetch and content equality.
+- Bounded source set: 261 NCVES blobs across PH-00 research, related non-PH-00 research and PH-00 governance proposal paths.
+- Exact blob counterparts in Documents: 255/261 (246 expected paths plus 9 alternate paths).
+- Historical exceptions: four absent exact blobs and two divergent same-basename Batch 02 files. Both divergent variants are preserved; no Owner-controlled destination path was invented.
+- Non-PH-00 SYS-172–187 proposal artifacts are exact-blob mirrored and remain proposal-only.
+- F006: prior Master Quality Status Rev0.5.0 had a stale Documents path to package Rev0.5.0. Status Rev0.6.0 corrects it to Current Package Rev0.7.0. Historical status remains immutable.
+- No source Contract, Roadmap, Register, Worksheet, Traceability, ODR, Mandate, protected branch or Owner-controlled field changed.
+
+#### Status
+Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED.

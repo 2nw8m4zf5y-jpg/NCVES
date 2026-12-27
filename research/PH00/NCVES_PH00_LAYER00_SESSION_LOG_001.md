@@ -703,3 +703,47 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Search was bounded to the pinned current branch artifacts, the cited initial Contract commit/parent, the cited Prompt 002 historical commit, the located ODR files, and recovered EAX records. Not every historical branch, EAX stream or external/off-repository draft was exhaustively searched.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; FND-008 execution NOT EXECUTED; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED. Batch008 sequence deviation remains unresolved.
 - No tests, CI, SUT verification, Oracle execution, security scan, independent audit, Owner acceptance, implementation, merge or release occurred.
+
+
+## Session 039 — Deep cross-repository mirror inventory and status-path correction
+
+**Date:** 2026-12-27  
+**Mode:** DEEP ENGINEERING RESEARCH / EVIDENCE RECONCILIATION; PH-00 / FND-008 Group 07 / Batch007 remains primary scope. No implementation and no independent audit.
+
+### Live recovery and baseline
+- Recovered EAX stream `conv-20261224-ncves-ph00-research-002`; records OWNER-030 and ENGINEER-031 were read back with exact sequence and predecessor continuity. Latest EAX record before this turn: ENGINEER-031, blob `6801e0ec8d26ce8f85d494be9741aa267b9713de`.
+- NCVES working HEAD before publication: `aeb49a38be465cbc7b1d5485d903339c34f1f941`.
+- Documents working HEAD before publication: `b53608c0938260bea5452028c7be7813590d5c9f`.
+- EAX branch HEAD before publication: `74fff45dfccc823e9e4e1082b593934dfa79e8c4`.
+- Re-read Mandate Rev0.6.1, Contract Rev0.3.0 and Roadmap Rev1.2.0. Mandate remains APPROVED / ACTIVE; Contract and Roadmap remain DRAFT and were not changed.
+
+### Batch007 package and mirror verification
+- Independently fetched all seven Session 038 deliverables from both current working branches: Historical Source Recovery Addendum Rev0.2.0; Roadmap Precursor Crosswalk Rev0.1.0; Reconciliation Findings Rev0.3.0; Current Package Reconciliation Rev0.6.0; Master Quality Status Rev0.5.0; Session Log; Sync Manifest.
+- All seven matched exact expected Git blob SHA and complete content in NCVES and Documents: 7/7 VERIFIED.
+- Found F006: Master Quality Status Rev0.5.0 pointed to the Documents mirror filename for Current Package Reconciliation Rev0.5.0 while the current source package was Rev0.6.0. The correct Documents Rev0.6.0 file exists and matches the source package blob. Added F006 and corrected the reference in the Rev0.6.0 status successor. Rev0.5.0 remains immutable.
+
+### Bounded recursive-tree inventory
+- Compared recursive trees for 261 NCVES blobs under `research/PH00/`, `research/non-PH00/` and `specifications/governance/` against the full Documents working-branch tree.
+- 246 exact blob matches at expected transformed paths.
+- 9 exact blob matches found at alternate Documents paths.
+- 4 exact source blobs not found in Documents: Batch 02 sync manifest; PH-00 research session log; Owner Decision Reconciliation proposal; Owner Decision Register.
+- 2 same-basename files have different blob SHAs and different content:
+  - Batch 02 evidence matrix: NCVES blob `244b7de1d116a8ba222995dcfdc8d54e51c0e830`, 4,430 chars, 12 data rows / 11 columns; Documents blob `7b0a84aa2b31bbd43188d5924237954bd7824561`, 7,762 chars, 16 data rows / 10 columns.
+  - Batch 02 SYS-008–018 research report: NCVES blob `bdf9a6a200de9741df29c7b25e1d6893c9c8dccb`, 35,486 chars / 399 lines; Documents blob `063dcc7cfe3a6c771583388f5e40207aca37677d`, 45,637 chars / 503 lines, with a different section structure.
+- Thus 255/261 source entries have an exact blob counterpart somewhere in Documents; six exceptions remain (four absent, two divergent).
+- The 9 alternate-path exact matches and all 4 absent blobs are enumerated in Cross-Repository Mirror Inventory Rev0.1.0 DRAFT.
+- The recursive tree results were not truncated. This is a comparison of the two pinned working branches only; no all-branch/all-history absence claim is made.
+
+### Disposition
+- Preserve both divergent Batch 02 variants; do not overwrite or merge without established source authority.
+- Do not invent a Documents destination for the Owner Decision proposal/register. No Owner-controlled value was changed.
+- No historical artifact was deleted, renamed or rewritten.
+- Current Session 038 Batch007 deliverables remain fully mirrored. Broader historical mirror inventory is NOT FULLY RECONCILED.
+- Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED.
+- No implementation, tests, CI, SUT/Oracle execution, stakeholder validation, independent audit, Owner acceptance, merge or release occurred.
+
+### Published successors
+- Reconciliation Findings Rev0.4.0 DRAFT — blob `e1814ec107acc502eca6f3777adca695a60c94de`.
+- Cross-Repository Mirror Inventory Rev0.1.0 DRAFT — blob `6404751b660d95b1827cb6797d51d955b135303b`.
+- Current Package Reconciliation Rev0.7.0 DRAFT — blob `b41f54d49b264afbf2efaf5c076e41b55d1e53f6`.
+- Master Quality Status Rev0.6.0 DRAFT — blob `871c01c977a75e5074cbf039753c695f230da6ea`.

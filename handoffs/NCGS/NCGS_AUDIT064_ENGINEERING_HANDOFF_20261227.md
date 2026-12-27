@@ -157,3 +157,12 @@ CI run 52154790553 failed before steps; all new tests are NOT EXECUTED. F-013, F
 Documents implementation commit: 5a2d38d80d64223c3d0b6bdc3d1e230372f2f491. Tracking update commit: 1514fa7b87407cd0d47d9c867034332db1a349e4.
 
 Created a machine-readable immutable source-locator manifest for exact Researcher candidate commit 90f59b5c32bd91c0be9d9affc705083af056160e and tree 2da40b162456e81f3e7d347d2a0d88c44abb917a. It records all 101 blob paths/SHAs, capture time, tree search scope and absence-claim limitations, test baseline and separate Engineering workflow evidence. Git blob SHA is not conflated with SHA-256. No content SHA-256 digests were computed. F-019 remains OPEN pending Auditor review of completeness and any additional digest/custody requirements.
+
+
+## NCGS-ENG-PKG-009 — F-021 AI/automation delegation guard
+
+Documents implementation commit: 327c72333d6b5af0a4e3f534e5c7ed76ed4ea473. Tracking update commit: ea6ae0501c7945a47d8d3308c6de1f20d8bc1bc2.
+
+Delegation schema now requires delegate_type HUMAN/AI/AUTOMATION. Semantic validator rejects the explicit AI/automation prohibited capabilities from NCGS-000514/000518 and reversed validity intervals. Added positive/negative policy tests. NCGS-000390 still contains the broader “unless separately delegated” exception; normative edit is blocked pending Owner decision ODR-002. Cryptographic signature verification and trusted key registry are not established. CI run 52155335880 was queued at last observation; no step results were available. F-021 remains CRITICAL / OPEN.
+
+Consolidated Owner decision register: evidence/NCGS/NCGS_OWNER_DECISION_REGISTER_20261227.md.

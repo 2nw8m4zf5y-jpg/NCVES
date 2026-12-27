@@ -1178,3 +1178,19 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
   - Session Log through Session045 — `f05dc62e9fdaf92422d7f55ca02dac95be9decce`.
 - Ten grouped Owner questions cover SYS-151–171. Direct controlled ODR links remain 0/21; all 15 controlled decisions remain pending. No ODR change or Owner decision made.
 - The Sync Manifest itself is updated in this commit; its own SHA is established by post-commit read-back and Git tree, not embedded in its content.
+
+ 
+### 23.36 Session 046 — Contract population lineage re-performance for SYS-151–SYS-171 (2026-12-27)
+
+- Baseline branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Baseline NCVES HEAD: `33fbee41c02612616b3e1155abd3aa4540b11556`.
+- Baseline Documents HEAD: `52e324f3e965115ea7a5226b42ef378dc52ba377`.
+- Session046 artifacts expected in both repositories with identical Git blob SHA:
+  - Source Coverage Reperformance Matrix Rev0.3.0 — `7a438370d3673bb2dbbac76bfa176a76199c73e8`.
+  - Origin Lineage Supplement Rev0.3.0 — `b8818946cbe254ab72f341e06998c5d1c1160cde`.
+  - Current Package Reconciliation Rev0.14.0 — `7047945d801c68ec10696b05621cacf9ddd8112c`.
+  - Master Quality Status Rev0.13.0 — `537be031d567505f9b5bd27c3d9da4fbc25a9dc9`.
+  - Session Log through Session046 — `3acef0ac605f644350e049a02e36de2187e63392`.
+- Verified requirement populations: 245 / 286 / 310; additions 41 / 24; zero deletions; SYS-151–SYS-171 present in initial 245 (21/21), exact text parity 21/21.
+- Original authoring/source-selection event for initial 245 remains unrecovered. No Owner-controlled source or decision changed.
+- The Sync Manifest itself is updated in this commit; its own SHA is established by post-commit read-back and Git tree, not embedded in its content.

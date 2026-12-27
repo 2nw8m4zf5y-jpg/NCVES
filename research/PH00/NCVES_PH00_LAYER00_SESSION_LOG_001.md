@@ -838,3 +838,18 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No controlled ODR, Contract, Register, Roadmap, Mandate, Oracle Registry Schema, test register, Owner Decision or application code changed.
 - Not performed: Owner decision, FND-008 execution, Oracle execution, stakeholder validation, independent audit, CI, security scan, implementation, merge, release, deployment or Owner acceptance.
 - Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.
+
+ 
+## Session 046 — Contract population lineage re-performance for SYS-151–SYS-171 (2026-12-27)
+
+- Work package: PH-00 / Layer 00 / FND-008 Batch007; historical contract population and source-origin research only.
+- Live baseline before publication: NCVES HEAD `33fbee41c02612616b3e1155abd3aa4540b11556`; Documents HEAD `52e324f3e965115ea7a5226b42ef378dc52ba377`; branch `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Re-extracted unique SYS identifiers from exact Contract blobs: Rev0.1.0 = 245 IDs (001–245); Rev0.2.0 = 286 IDs (001–286); Rev0.3.0 = 310 IDs (001–310).
+- Set comparison verified 41 additive IDs in Rev0.2.0 (246–286), 24 additive IDs in Rev0.3.0 (287–310), and zero deletions between revisions. All SYS-151–SYS-171 IDs are present in the initial Rev0.1.0 245-ID population.
+- Exact text parity for SYS-151–SYS-171 across all three revisions remains 21/21.
+- Retrieved Owner EAX sequence 471, blob `6b86791c02c9df3a38ca536030d2b43f7b3c3bc8`; it corroborates 245/286/310 counts but postdates the Rev0.3.0 contract and is not the authoring prompt for SYS-151–171.
+- Created Source Coverage Reperformance Matrix Rev0.3.0 DRAFT, Origin Lineage Supplement Rev0.3.0 DRAFT, Current Package Reconciliation Rev0.14.0 DRAFT and Master Quality Status Rev0.13.0 DRAFT.
+- Initial 245-ID authoring/source-selection event remains unrecovered. No new finding ID created; F-B007-ORIGIN-001/002/003 refined; F-B007-ORIGIN-001 through 005 remain OPEN.
+- No source Contract, Register, Roadmap, Mandate, ODR, Oracle Registry Schema, test register, Owner Decision or application code changed. No Owner-controlled field was populated.
+- Not performed: FND-008 execution, Oracle execution, stakeholder validation, independent audit, CI, security scan, implementation, merge, release, deployment or Owner acceptance.
+- Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.

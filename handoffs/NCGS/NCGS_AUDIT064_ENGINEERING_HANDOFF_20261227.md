@@ -123,3 +123,12 @@ Implemented strict Draft 2020-12 entry and top-level index schemas requiring the
 CI run 52153521054 completed FAILURE before test steps; steps list empty. Tests and schema validation remain NOT EXECUTED in CI. F-011 remains OPEN pending full authoritative index generation, full graph/cycle validation, exact-SHA test execution and Independent Auditor retest.
 
 Evidence report: evidence/NCGS/NCGS_ENG_PKG_004_F011_CONTRACT_INDEX_MODEL_20261227.md. Engineering matrix copy updated; F-011 engineering status IMPLEMENTED / RETEST_PENDING. PR #40 remains DRAFT / OPEN / NOT MERGED.
+
+
+## NCGS-ENG-PKG-005 — F-022 mandatory record schemas
+
+Documents implementation commit: 3f759a497e8d7c0b32f1f4924788a0367c65e01c. Documents tracking update commit: b9a1b35cfa394227c0832b41831ea433098b0858.
+
+Added six Draft 2020-12 schema files: contract-record, evidence-bundle, revocation-record, human-review-attestation, delegation-record and transition-event. Added positive/negative synthetic fixtures and test_record_schemas.py. Schemas encode the explicit minimums in NCGS §§24.3–24.8, including automated-test evidence requirements, retroactive revocation rationale, human-only reviewer field, delegation signature envelope and legal lifecycle event tuples.
+
+These schemas do not establish trusted keys, cryptographic verification, actor authority, event-chain integrity, immutable custody, artifact byte hashes or human identity. Semantic validators and trust/identity infrastructure remain outstanding. CI run 52153971720 failed before steps; all tests and schema checks are NOT EXECUTED. F-022 remains OPEN.

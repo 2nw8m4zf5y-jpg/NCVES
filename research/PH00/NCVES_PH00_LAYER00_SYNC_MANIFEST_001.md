@@ -962,3 +962,34 @@ This Manifest section is appended after those read-backs. The final Manifest blo
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED. Batch008 deviation remains unresolved.
 
 The Session Log and all three artifact pairs must be fetched independently from both repositories after publication. The final Sync Manifest blob and branch heads are established separately after its own commit; this section is not self-referential.
+
+
+### 23.26. Contract §14.1 lineage correction and architecture descriptor coverage — Session 036
+
+| Artifact | NCVES path | Documents path | Common Git blob SHA | Disposition |
+|---|---|---|---|---|
+| Architecture Module Descriptor Coverage Matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_MODULE_DESCRIPTOR_COVERAGE_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_MODULE_DESCRIPTOR_COVERAGE_MATRIX_Rev0.1.0_DRAFT.csv` | `f0efd3a2dc746950cdbcf165a1f1d9a2f6631f8b` | 18 responsibility rows; no module IDs or parent mappings invented. |
+| Architecture Design Coverage Review Rev0.3.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_DESIGN_COVERAGE_REVIEW_Rev0.3.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_DESIGN_COVERAGE_REVIEW_Rev0.3.0_DRAFT.md` | `52920c395cc1be7809da93120784295b53461f99` | Adds revision-lineage root cause F-B007-ARC-009; F-B007-ARC-008 remains open. |
+| Current Package Reconciliation Rev0.4.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.4.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.4.0_DRAFT.md` | `2955f19ec00b8adfb75df90d5bce89d50a9e5b84` | Adds current architecture and parallel SYS-175 rationale correction pointers. |
+| PH-00 Layer00 Session Log after Session 036 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `1d83168a9619250498af483048652c8157334966` | Session 036 appended after the independently synchronized Session 035. |
+
+#### Verified source-lineage finding
+- Contract Rev0.1.0 §14.1: 13 responsibilities; blob `120407d9cd749348f0de242bd045beba831f4d7b`.
+- Contract Rev0.2.0 §14.1: 18 responsibilities; blob `8ad3d83dea15ead366177ce516c861ca3ce90764`.
+- Contract Rev0.3.0 §14.1: 18 responsibilities; blob `e6a0bf2f11ac32467db93595202566b9e96cc575`.
+- The thirteen-service sentence was retained unchanged through the 13-to-18 expansion. F-B007-ARC-009 records the stale wording; the source Contract remains untouched.
+
+#### Architecture and rationale status
+- Roadmap Rev1.2.0 §7 defines 13 initial logical boundaries; the five additional Contract responsibilities remain unclassified as peer modules, submodules or cross-cutting responsibilities.
+- SYS-173 descriptors remain incomplete; SYS-174 generic module contracts remain NOT ESTABLISHED; SYS-175 module-level data/write/transaction/conflict semantics remain INCOMPLETE.
+- Parallel Rationale/Validation Review Rev0.3.0 (blob `9315d37e4a3ba3a4552306e39d788519b556ba96`) corrects SYS-175 candidate wording (F-RV-006) without imposing one code-level writer.
+- No normative source, Owner Decision, protected branch or downstream phase implementation changed.
+
+#### Sequence and authority
+- FND-008 Group 07 / Batch007 = SYS-151–SYS-175 under Mandate §45.2.
+- Historical PH-00 Research Batch 07 = SYS-063–SYS-071; distinct artifact family.
+- Batch008 (SYS-176–SYS-200) remains out-of-sequence DRAFT; deviation unresolved. No Batch008 or Batch009 work performed.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED; FND-008 execution NOT EXECUTED; Independent Audit NOT STARTED.
+
+#### Read-back controls
+All five Session 036 artifact pairs must be independently fetched from both repositories after publication. Exact content equality and common Git blob SHA are required. The manifest's own blob and final branch heads are verified separately after its commit.

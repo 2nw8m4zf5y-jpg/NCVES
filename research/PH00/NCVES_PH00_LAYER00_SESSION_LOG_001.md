@@ -601,3 +601,27 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - No source Contract, Register, Worksheet, Traceability, Roadmap, architecture model, Owner Decision, mandate, source rationale or Owner-controlled field was changed. No stakeholder validation, FND-008 test execution, system verification, code implementation, CI, security scan, independent audit, Owner acceptance, release or deployment occurred.
 - Status remains: Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED. Batch008 sequencing deviation remains unresolved; Batch009 not started.
 - Required next work remains within Batch007: continue primary-source/Owner-decision recovery for SYS-151–175 and resolve remaining row-level quality gaps without promoting candidate fields or changing owner-controlled baselines.
+
+
+## Session 036 — Contract §14.1 lineage correction and architecture descriptor coverage
+
+**Date:** 2026-12-27  
+**Mode:** PH-00 / FND-008 Group 07 engineering research; no implementation, no independent audit.  
+**Live baseline after parallel Session 035:** NCVES HEAD `bafa1bf4f2df7f411f1165853bfdd844e70f05cb`; Documents HEAD `68cb99550248a78dc62f0e59b8c5ec25f3504914`.
+
+### Additional source investigation
+- Compared Contract Rev0.1.0 §14.1 (13 responsibilities; blob `120407d9cd749348f0de242bd045beba831f4d7b`), Rev0.2.0 §14.1 (18 responsibilities; blob `8ad3d83dea15ead366177ce516c861ca3ce90764`) and Rev0.3.0 §14.1 (18 responsibilities; blob `e6a0bf2f11ac32467db93595202566b9e96cc575`).
+- Confirmed the sentence referring to thirteen deployable services was retained unchanged when the list grew from 13 to 18. Recorded F-B007-ARC-009 as an open document-consistency root-cause finding linked to F-B007-ARC-008.
+- Reconciled Roadmap Rev1.2.0 §7 (13 logical boundaries) and §34 (capability/function/dispatch distinctions) with Conceptual Data Model, Extension/Capability Model, Work-Package Model and Oracle/Evaluation Model.
+- Created 18-row Architecture Module Descriptor Coverage Matrix Rev0.1.0 DRAFT, blob `f0efd3a2dc746950cdbcf165a1f1d9a2f6631f8b`.
+- Created Architecture Design Coverage Review Rev0.3.0 DRAFT, blob `86f50f7a1a6fd5cdf9398d33b06813d303e38f77` before parallel Session 035 synchronization; this Session 036 successor includes the SYS-175 clarification from the concurrent Rationale/Validation review.
+- Confirmed parallel Batch007 Rationale/Validation Matrix Rev0.2.0 and Review Rev0.3.0 are synchronized; F-RV-006 corrects wording that could imply one code-level writer. Multiple handlers remain permissible where authoritative data, authorization, transaction and conflict semantics prevent competing truth.
+
+### Conclusions
+- SYS-172 measured architecture decision: NOT RECORDED.
+- SYS-173: five-field module descriptors incomplete.
+- SYS-174: generic module-to-module contracts and undocumented-state prohibition NOT ESTABLISHED.
+- SYS-175: aggregate ownership exists in the conceptual model; module-level ownership, write authority, transaction boundaries and conflict semantics remain incomplete.
+- Working recommendation only: use Roadmap §7's 13 boundaries as provisional top-level vocabulary; keep five added Contract responsibilities unallocated pending explicit crosswalk. No parent-child mapping or module ID is inferred.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED; FND-008 execution NOT EXECUTED; Independent Audit NOT STARTED.
+- No normative source, Owner Decision, protected branch or downstream phase implementation changed.

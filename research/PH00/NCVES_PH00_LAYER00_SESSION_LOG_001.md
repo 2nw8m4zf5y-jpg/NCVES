@@ -883,3 +883,13 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Created Requirement Traceability Re-performance Matrix Rev0.1.0 DRAFT, Review Rev0.1.0 DRAFT, Current Package Reconciliation Rev0.16.0 DRAFT and Master Quality Status Rev0.15.0 DRAFT.
 - No canonical traceability, Roadmap WI, contract requirement, Owner decision or normative artifact changed. No WI was created or activated.
 - Existing Batch007 findings remain open; FND-008 execution NOT EXECUTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.
+
+
+## Session 049 — Correction of Session048 traceability disposition counts (2026-12-27)
+
+- Correction: Session048 Review Rev0.1.0 incorrectly transposed DIRECT_CANDIDATE and PARTIAL_CANDIDATE counts in its summary table.
+- Recount of the 25-row Session048 companion matrix confirms: 7 DIRECT_CANDIDATE; 6 PARTIAL_CANDIDATE; 7 PARTIAL_CROSS_PHASE_CANDIDATE; 5 NO_DIRECT_WI; total 25.
+- Per-requirement matrix content and mappings were not changed. Rev0.1.0 report preserved as historical snapshot; corrected successor Review Rev0.1.1 created.
+- Created Current Package Reconciliation Rev0.17.0 and Master Quality Status Rev0.16.0 to point to corrected report.
+- No normative source, Owner decision, WI, requirement or canonical traceability row changed.
+- Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.

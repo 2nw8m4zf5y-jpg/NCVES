@@ -1224,3 +1224,14 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
   - Session Log through Session048 — `1f483b5861b084ed552762306ef8a97a25a8a5c8`.
 - Candidate dispositions: 6 direct; 7 partial; 7 partial cross-phase; 5 no direct WI. No canonical mapping or WI changed.
 - FND-008 execution remains NOT EXECUTED. Manifest self-SHA is established by post-commit read-back.
+
+
+### 23.39 Session 049 — Correction of Session048 traceability disposition counts
+
+- Baseline NCVES HEAD `15877dee3611e419e03d4ff43e8693d98d24a5d0`.
+- Corrected distribution for the 25-row mapping matrix: 7 direct; 6 partial; 7 partial cross-phase; 5 no direct WI.
+- Session048 Rev0.1.0 report count transposition preserved; corrected Review Rev0.1.1 blob `9806fc460ca08f2a9b13d14dfa5f63c176235323`.
+- Current Package Rev0.17.0 blob `55793746c2a992c2683e4cdceb963cd570766928`.
+- Master Quality Status Rev0.16.0 blob `e4774ec003fdfd3c2c1214b8c33760fcddad8c8c`.
+- Session Log through Session049 blob `3c129171a417c3ad0db106bd55a0eba7b1388bfe`.
+- Sync Manifest self-SHA is established by post-commit read-back.

@@ -938,3 +938,27 @@ All seven artifact pairs in the table above were independently fetched from both
 - Documents content commit after Session 034 artifact publication: `450074d5cd951b0cc13cbe93f483d719bf264c5e`.
 
 This Manifest section is appended after those read-backs. The final Manifest blob and the branch heads after the Manifest-only commit are verified separately; they are not self-referenced here.
+
+
+### 23.25. Batch007 rationale/validation consistency and SYS-175 wording correction — Session 035
+
+| Artifact | NCVES path | Documents path | Common Git blob SHA | Read-back disposition |
+|---|---|---|---|---|
+| Rationale/Validation Evidence Matrix Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_EVIDENCE_MATRIX_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_EVIDENCE_MATRIX_Rev0.2.0_DRAFT.csv` | `8a9f2ead8b50fdf98646b82e7cfc62da4b40040c` | Corrects SYS-175 candidate wording; source Rev0.1.0 remains immutable. |
+| Rationale/Validation Readiness Review Rev0.3.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_REVIEW_Rev0.3.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_REVIEW_Rev0.3.0_DRAFT.md` | `9315d37e4a3ba3a4552306e39d788519b556ba96` | Records 25-row structural/source-fidelity checks and F-RV-006. |
+| PH-00 Layer 00 Session Log after Session 035 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `79a7f914d249a482997bf0a5a7e396e8349be01e` | Session 035 appended; exact mirror to be verified after publication. |
+
+#### Verification scope and result
+
+- Rechecked the current mandate, selected Roadmap pointer and exact Roadmap Rev1.2.0 mirrors. The root pointer is identical in both working branches (blob `0599c8fa2918f1edd9588670aba4a84be10d9d16`); the Roadmap Rev1.2.0 mirrors are identical (blob `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`). No further navigation correction was required.
+- Register and Worksheet each contain 310 rows. Batch007 rationale, deep-quality and ledger matrices each contain 25 rows, with SYS-151–175 unique and ordered. Exact requirement declarations match across Register, Worksheet, rationale matrix and Master Quality Ledger for 25/25.
+- All 25 rationale candidates remain inference-only; all 25 origin records remain unestablished; all 25 validation methods remain proposed workflow validation, not system verification; all 25 validation evidence states remain NOT EXECUTED; Owner-controlled fields remain pending.
+- SYS-175 candidate wording now explicitly distinguishes authoritative data ownership from code-level writer count. Multiple handlers remain permissible when authoritative source-of-truth, authorization, transaction and conflict semantics prevent competing truth. No architecture decision was made.
+
+#### Authority and status
+
+- No source Contract, Register, Worksheet, Traceability, Roadmap, architecture baseline, Owner Decision, mandate or owner-controlled field was changed.
+- No stakeholder validation, FND-008 execution, system verification, implementation, CI, security scan, Independent Audit, Owner acceptance, release or deployment occurred.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 remains ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED. Batch008 deviation remains unresolved.
+
+The Session Log and all three artifact pairs must be fetched independently from both repositories after publication. The final Sync Manifest blob and branch heads are established separately after its own commit; this section is not self-referential.

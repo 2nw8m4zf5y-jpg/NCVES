@@ -132,3 +132,12 @@ Documents implementation commit: 3f759a497e8d7c0b32f1f4924788a0367c65e01c. Docum
 Added six Draft 2020-12 schema files: contract-record, evidence-bundle, revocation-record, human-review-attestation, delegation-record and transition-event. Added positive/negative synthetic fixtures and test_record_schemas.py. Schemas encode the explicit minimums in NCGS §§24.3–24.8, including automated-test evidence requirements, retroactive revocation rationale, human-only reviewer field, delegation signature envelope and legal lifecycle event tuples.
 
 These schemas do not establish trusted keys, cryptographic verification, actor authority, event-chain integrity, immutable custody, artifact byte hashes or human identity. Semantic validators and trust/identity infrastructure remain outstanding. CI run 52153971720 failed before steps; all tests and schema checks are NOT EXECUTED. F-022 remains OPEN.
+
+
+## NCGS-ENG-PKG-006 — F-018 / F-025 / F-032; F-014 Owner boundary
+
+Documents implementation commit: d81282ce022f05b9c32f2c50398728685dc48b87. Documents tracking update commit: 3277c08d1917d3747c959d1c3d00ddc63e3a4d8f.
+
+F-025: created contracts/NCGS/templates/CONTRACT_TEMPLATE_Rev0.1.md with all 16 §9 sections, requirement metadata and explicit N/A rationale process; added synthetic sample and structural tests. F-018: added contracts/NCGS/README.md and a mode-120000 symlink to the existing canonical NCGS Rev0.4.0 file. Canonical Markdown bytes and location remain unchanged; Auditor must decide whether symlink satisfies §15. F-032: added validate_schema_set.py and a CI step to meta-validate every NCGS schema. Run 52154324464 failed before steps; all new tests and schema checks are NOT EXECUTED.
+
+F-014: normative edit remains blocked. No contract text changed. Owner proposal evidence/NCGS/NCGS_F014_OWNER_DECISION_PROPOSAL_20261227.md presents options A/B/C for a controlled candidate-only amendment. The engineering matrix records F-014 BLOCKED — OWNER NORMATIVE DECISION REQUIRED.

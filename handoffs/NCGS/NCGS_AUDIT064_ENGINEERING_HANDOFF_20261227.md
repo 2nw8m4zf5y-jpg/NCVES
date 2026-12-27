@@ -150,3 +150,10 @@ Documents implementation commit: 3310a749ca8850c889b85dc8ff707d2237944d22. Docum
 F-013: added requirement-record schema for seven exact §10.3 states plus separate implementation/verification states and traceability fields. The normative source does not define requirement-status transitions; no transition matrix was invented. Owner proposal is included. F-015: added strict traceability-edge schema for adjacent node pairs in §11.1. F-036: registry schema now requires a single DOCUMENT root with null parent and non-root NCGS parent IDs; added graph validator and SPLIT/MERGE lineage event schema with semantic checks. Baseline inspection observed 757 records, one DOCUMENT root and no unresolved parent refs; this was not a committed validator run.
 
 CI run 52154790553 failed before steps; all new tests are NOT EXECUTED. F-013, F-015 and F-036 remain OPEN pending exact-SHA execution and Independent Auditor retest. F-013 additionally requires Owner decision on lifecycle transition semantics.
+
+
+## NCGS-ENG-PKG-008 — F-019 source snapshot
+
+Documents implementation commit: 5a2d38d80d64223c3d0b6bdc3d1e230372f2f491. Tracking update commit: 1514fa7b87407cd0d47d9c867034332db1a349e4.
+
+Created a machine-readable immutable source-locator manifest for exact Researcher candidate commit 90f59b5c32bd91c0be9d9affc705083af056160e and tree 2da40b162456e81f3e7d347d2a0d88c44abb917a. It records all 101 blob paths/SHAs, capture time, tree search scope and absence-claim limitations, test baseline and separate Engineering workflow evidence. Git blob SHA is not conflated with SHA-256. No content SHA-256 digests were computed. F-019 remains OPEN pending Auditor review of completeness and any additional digest/custody requirements.

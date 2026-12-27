@@ -1,0 +1,693 @@
+{
+  "snapshot_id": "NCGS-REV040-SNAPSHOT-20261227-001",
+  "snapshot_type": "ENGINEERING_SOURCE_LOCATOR_SNAPSHOT",
+  "captured_at": "2026-12-27T18:48:52.156Z",
+  "source": {
+    "repository": "2nw8m4zf5y-jpg/Documents",
+    "branch": "research/ncgs-id-normalization-rev040-20261224",
+    "commit_sha": "90f59b5c32bd91c0be9d9affc705083af056160e",
+    "tree_sha": "2da40b162456e81f3e7d347d2a0d88c44abb917a",
+    "candidate_role": "Historical immutable candidate baseline; not assumed to be current engineering HEAD"
+  },
+  "tree_inventory": {
+    "recursive": true,
+    "truncated": false,
+    "entry_count": 115,
+    "blob_count": 101,
+    "entries": [
+      {
+        "path": "Prompts/001_engineering_ncgs_promt.md",
+        "mode": "100644",
+        "blob_sha": "aa0c398496508b1f2a5d2d2001ebdb6609cff9bd",
+        "size_bytes": 51163
+      },
+      {
+        "path": "Prompts/002_NCVES.md",
+        "mode": "100644",
+        "blob_sha": "cdd575404e3501025fb6ebb32f206177e1c6e140",
+        "size_bytes": 40256
+      },
+      {
+        "path": "Prompts/README.md",
+        "mode": "100644",
+        "blob_sha": "e327a6b90396168121e8bcb2bb135ab3a4aaad2d",
+        "size_bytes": 567
+      },
+      {
+        "path": "contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json",
+        "mode": "100644",
+        "blob_sha": "5e25f7b774d7ae68e5522a0fa1c7cbaa2a6d6c1b",
+        "size_bytes": 989089
+      },
+      {
+        "path": "contracts/NCGS/schemas/contract-index-entry.schema.json",
+        "mode": "100644",
+        "blob_sha": "9fc40171387162f20a94cbc92e6f22dba6a8ed83",
+        "size_bytes": 2707
+      },
+      {
+        "path": "contracts/NCGS/schemas/ncgs-id-registry.schema.json",
+        "mode": "100644",
+        "blob_sha": "76f4c5f2b7dfb00890c42808f730d2f520fbce2f",
+        "size_bytes": 9505
+      },
+      {
+        "path": "contracts/canonical/ADR-006_Rev3.1_Candidate.md",
+        "mode": "100644",
+        "blob_sha": "9c8b842ff9e9335c4973ceee867eb83ca0f3bfb5",
+        "size_bytes": 94759
+      },
+      {
+        "path": "contracts/canonical/AI_Copilot_CPP20_Interop_Protocol_v1.2.0.md",
+        "mode": "100644",
+        "blob_sha": "0be8213fca3199f8e8efb743a64565b49f851e68",
+        "size_bytes": 9408
+      },
+      {
+        "path": "contracts/canonical/NAGAPLAS_120_Functions_Product_Contract_Rev0.1.md",
+        "mode": "100644",
+        "blob_sha": "c504d649af99aed094ec24cf3153dc9f4869e57a",
+        "size_bytes": 151527
+      },
+      {
+        "path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.3.2.md",
+        "mode": "100644",
+        "blob_sha": "2eab2b84e087d60aba96e736aa000d7ae119d95d",
+        "size_bytes": 76574
+      },
+      {
+        "path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md",
+        "mode": "100644",
+        "blob_sha": "5a3544cf3f10610918408ff9a04a1eabfc525657",
+        "size_bytes": 108935
+      },
+      {
+        "path": "contracts/canonical/SEC-001_SHIELD_Rev0.5.md",
+        "mode": "100644",
+        "blob_sha": "78f3e9fa431518e325eee61635ffa729f47b60b5",
+        "size_bytes": 102560
+      },
+      {
+        "path": "ncves отчеты/README.md",
+        "mode": "100644",
+        "blob_sha": "2d6ee9b2a78f217864a9a5e7c3ee4b2e77758a16",
+        "size_bytes": 2816
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/INDEX.md",
+        "mode": "100644",
+        "blob_sha": "489a85112a2a4fc577e2d54606fcb175c4779058",
+        "size_bytes": 19774
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/LATEST.md",
+        "mode": "100644",
+        "blob_sha": "0a7a06cac96939bf82efba75268c6eaab72eb168",
+        "size_bytes": 616
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/README.md",
+        "mode": "100644",
+        "blob_sha": "00b6f6537f46390732d15a14e2bdd319a45cc040",
+        "size_bytes": 1102
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T092000Z-001_NCVES_initial_independent_audit.md",
+        "mode": "100644",
+        "blob_sha": "e9fbad6b36ab546ad7d71cdf6ed3ccf2cc74f46a",
+        "size_bytes": 14944
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T102105Z-001_NCVES_independent_audit_batch01.md",
+        "mode": "100644",
+        "blob_sha": "c5d72126cfe789a986c66ce76f60ad58fc085dee",
+        "size_bytes": 16733
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T102500Z-002_NCVES_runner_type_safety_addendum.md",
+        "mode": "100644",
+        "blob_sha": "d5faed2b55b8aa1b9d0ae8a33b1af12843fe8e24",
+        "size_bytes": 7828
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T113146Z-003_NCVES_REPORT_004_independent_audit.md",
+        "mode": "100644",
+        "blob_sha": "78e15bcd4907ef137f1cd77ac007e7912979e332",
+        "size_bytes": 19571
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T130053Z-004_NCVES_REPORT_010_independent_audit.md",
+        "mode": "100644",
+        "blob_sha": "e6b04909d2b4b57fda450f5cc3bf85953f3a39b2",
+        "size_bytes": 27217
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T130648Z-005_NCVES_CASE_SEMANTIC_REVIEW_CONTINUATION.md",
+        "mode": "100644",
+        "blob_sha": "2ddcf26fb29f3dc6623be2467a020eddc48e9761",
+        "size_bytes": 19414
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T132000Z-006_NCVES_REPORT_011_independent_retest.md",
+        "mode": "100644",
+        "blob_sha": "3b3341bf5d79b715eccf987b7ff119a231415588",
+        "size_bytes": 14321
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T133227Z-007_NCVES_F010_REMEDIATION_HANDOFF.md",
+        "mode": "100644",
+        "blob_sha": "ad79ae4c69a4116a99b2457af87d598bc8609c7b",
+        "size_bytes": 16059
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T141506Z-008_NCVES_REPORT_012_F010_independent_retest.md",
+        "mode": "100644",
+        "blob_sha": "8fe47c0de83486555cb0715baac66761401f39c1",
+        "size_bytes": 20596
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T154504Z-009_NCVES_REPORT_013_partial_independent_audit.md",
+        "mode": "100644",
+        "blob_sha": "045b63f2da7455e3e61cb008d7edd6b589b868b6",
+        "size_bytes": 68700
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T180400Z-012_NCVES_REPORT_017_independent_retest.md",
+        "mode": "100644",
+        "blob_sha": "28e613fce015143370b05bd5b283bb4e94cdf719",
+        "size_bytes": 13438
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261219T181518Z-013_NCVES_LEVEL1-3_FULL_AUDIT.md",
+        "mode": "100644",
+        "blob_sha": "233706ee505db36c31e379eaf24808eaae78e676",
+        "size_bytes": 26819
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261220T011500Z-014_NCVES_REPORT_019_full_independent_audit.md",
+        "mode": "100644",
+        "blob_sha": "87f8c81edb8c2521f726188fdfeb53f20ed56090",
+        "size_bytes": 24173
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261220T013607Z-015_NCVES_REPORT_020_full_independent_audit.md",
+        "mode": "100644",
+        "blob_sha": "d2a6bbaa3fee15c124fb12582146166aa714cbfd",
+        "size_bytes": 19811
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261221T062400Z-016_NCVES_DEP01_SUT_BOUNDARY_AUDIT.md",
+        "mode": "100644",
+        "blob_sha": "1c1360a99d5c9b2bcedb7babad8f0e3ae3bc5639",
+        "size_bytes": 12744
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261221T065837Z-017_NCVES_REPORT_024_INDEPENDENT_REVIEW.md",
+        "mode": "100644",
+        "blob_sha": "ccc6a257fca5191059a543448dffb8ca5bf20835",
+        "size_bytes": 14983
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261221T134624Z-018_NCVES_REPORT_022_027_CURRENT_STATE_AUDIT.md",
+        "mode": "100644",
+        "blob_sha": "b0dc495004ca6e79ba608ff71c662f3da575b215",
+        "size_bytes": 25388
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261221T152129Z-019_NCVES_REPORT_028_INDEPENDENT_RETEST.md",
+        "mode": "100644",
+        "blob_sha": "447795dd3a02ec8ee535aa6eedbf335291de0af4",
+        "size_bytes": 13157
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261222-020-ADDENDUM-001_VERDICT_COUNT_CORRECTION.md",
+        "mode": "100644",
+        "blob_sha": "06eb7f7c2af45510a6d928a13b26e8e3f88e5dd3",
+        "size_bytes": 1167
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261222-020_NCVES_ADV01-17_INDEPENDENT_SEMANTIC_AUDIT.md",
+        "mode": "100644",
+        "blob_sha": "024780163cd66f21495c23ddca58a96624d51de3",
+        "size_bytes": 17869
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261222T083828Z-021_NCVES_REPORT_023_UITS_INDEPENDENT_AUDIT.md",
+        "mode": "100644",
+        "blob_sha": "3f8a00c5c0e73537bdfa017af9232bbb43ad512f",
+        "size_bytes": 26762
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261222T093924Z-022_NCVES_REPORT_024_RDX_INVALID_HANDOFF_AUDIT.md",
+        "mode": "100644",
+        "blob_sha": "a1016e04ebfce7153ab123504907abfa9a8d0653",
+        "size_bytes": 21290
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261222T154500Z-023_NCVES_LEVEL4_249_CASE_INDEPENDENT_AUDIT.md",
+        "mode": "100644",
+        "blob_sha": "eea8994291aeda05f81fd8ebc72f9ee1a0d74264",
+        "size_bytes": 608141
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261223T142400Z-024_NCVES_REPORT_034_RDX_INVALID_HANDOFF.md",
+        "mode": "100644",
+        "blob_sha": "d3d0e0c8a3d607cfc0297397b82150a13e0b2c74",
+        "size_bytes": 11383
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261223T174342Z-025_NCVES_ORACLE250_INDEPENDENT_AUDIT.md",
+        "mode": "100644",
+        "blob_sha": "e21aded4d335fca6547c01f9fb5f109e6033005d",
+        "size_bytes": 13860
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261223T191606Z-026_NCVES_REPORT056_INDEPENDENT_REVIEW.md",
+        "mode": "100644",
+        "blob_sha": "1145d02e2c1a0f0ade66994c442224798eb7b9e6",
+        "size_bytes": 31448
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/20261224T062100Z-027_NCVES_UNIVERSAL_ROADMAP_REV1_AUDIT.md",
+        "mode": "100644",
+        "blob_sha": "746738002c1261fa4fef91752fa46d13fed8dc89",
+        "size_bytes": 35604
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/NAGAPLAS_AUDIT_HANDOFF.md",
+        "mode": "100644",
+        "blob_sha": "b9cd707e00fd8ffbef0784efbe6293faddaa344f",
+        "size_bytes": 4356
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/NCVES_AUDIT026_CASE_ASSESSMENT_250.csv",
+        "mode": "100644",
+        "blob_sha": "b83701b0879efa53e91f023fc43af3ea2e7bf0d6",
+        "size_bytes": 1812698
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/NCVES_AUDIT026_CASE_ASSESSMENT_250.json",
+        "mode": "100644",
+        "blob_sha": "9c4cce0319afe7687bfe6351f5be99eb1f440040",
+        "size_bytes": 2348502
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/NCVES_AUDIT026_EVIDENCE_INDEX.json",
+        "mode": "100644",
+        "blob_sha": "6ce7263bffccd3cd98925f00c115d5995269fe9d",
+        "size_bytes": 7012
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/ORACLE250_CASE_ASSESSMENT.csv",
+        "mode": "100644",
+        "blob_sha": "8172207e08d06e08ffc8531089921a6f2f730250",
+        "size_bytes": 516852
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/ORACLE250_CASE_ASSESSMENT.json",
+        "mode": "100644",
+        "blob_sha": "3a4a25e21f8f6d307d297218f4712c188a95defc",
+        "size_bytes": 1598643
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/ORACLE250_COMMON_MODE_AND_FALSE_PASS_REGISTER.md",
+        "mode": "100644",
+        "blob_sha": "9dd0651e821f78397cf78f60fbf4f19d2593a2ba",
+        "size_bytes": 5340
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/ORACLE250_EXECUTION_EVIDENCE_INDEX.json",
+        "mode": "100644",
+        "blob_sha": "ecad9914731f0b3589532e52b6015e9d1ff0bc98",
+        "size_bytes": 328684
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/ORACLE250_FINDINGS_REGISTER.md",
+        "mode": "100644",
+        "blob_sha": "57d6625c9e69ffcb2aad1aec5dad5fb95732008f",
+        "size_bytes": 8721
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/ORACLE250_LEVEL4_GATE_ASSESSMENT.md",
+        "mode": "100644",
+        "blob_sha": "727b7e56f21be55e8037726b5574e239cb035e14",
+        "size_bytes": 2492
+      },
+      {
+        "path": "ncves отчеты/аудитор-для-инженера/reports/ORACLE250_ORACLE_INVENTORY.md",
+        "mode": "100644",
+        "blob_sha": "c64e86ba0dd2bd037e77b2f264ff56c6af75531f",
+        "size_bytes": 44531
+      },
+      {
+        "path": "ncves отчеты/дорожные карты/NCVES_UNIVERSAL_ROADMAP_Rev1.0.0.md",
+        "mode": "100644",
+        "blob_sha": "e908783993bedc1ef781f1721a6b0d036ea9d4ab",
+        "size_bytes": 38050
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/INDEX.md",
+        "mode": "100644",
+        "blob_sha": "76b7f3b94baaa0b7ff6565e7b37e7bce474d9d40",
+        "size_bytes": 36091
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/LATEST.md",
+        "mode": "100644",
+        "blob_sha": "ba544778f4d4541e2a2fa2a58d3430da3a41a523",
+        "size_bytes": 3370
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/README.md",
+        "mode": "100644",
+        "blob_sha": "119c320f3216581c8ff6aad150662cc6061c9907",
+        "size_bytes": 1016
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/handoffs/NCVES-AUDIT-015_HANDOFF_021.md",
+        "mode": "100644",
+        "blob_sha": "66319fa2389beed9c2a1951233f993add6679b55",
+        "size_bytes": 3347
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T093542Z-002_NCVES_full_independent_execution_audit.md",
+        "mode": "100644",
+        "blob_sha": "5c66acf98b5d04b7deced05878a427ed02900505",
+        "size_bytes": 35467
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T103541Z-003_NCVES_runner_type_safety_fix.md",
+        "mode": "100644",
+        "blob_sha": "6bbc513ec605665139d133a94f732f4d5b97b725",
+        "size_bytes": 13036
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T112504Z-004_NCVES_locator_crosswalk_and_preflight_refresh.md",
+        "mode": "100644",
+        "blob_sha": "c7346f08aaa29c01e7da3d2b4fe98880c8665444",
+        "size_bytes": 18346
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T113343Z-005_NCVES_false_success_and_recursive_subset_fixes.md",
+        "mode": "100644",
+        "blob_sha": "c66b7e9c0da4cd5dd515c0d0a66371e6af7523cb",
+        "size_bytes": 14726
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T113735Z-006_NCVES_F006_provenance_successor.md",
+        "mode": "100644",
+        "blob_sha": "610cdce6556c820c965b857a9661821c7dcdaab7",
+        "size_bytes": 7930
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T114557Z-007_NCVES_F006_reconciliation_and_gigachat_source_pin_fix.md",
+        "mode": "100644",
+        "blob_sha": "4f0b39a7f4d868c252557bed8204d93485cb9738",
+        "size_bytes": 18743
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T121100Z-001_NCVES_runner_independent_audit.md",
+        "mode": "100644",
+        "blob_sha": "166e3b52797c6ff8058d874673bb2e6a721bda73",
+        "size_bytes": 21451
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T122146Z-008_NCVES_LEVEL1_LEVEL2_ALL_250_REPLAY.md",
+        "mode": "100644",
+        "blob_sha": "c629f43f83031a698647bb3e62b16ef93b05b694",
+        "size_bytes": 9764
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T122648Z-009_NCVES_LEVEL3_ORACLE_BOUNDARY_ALL_250.md",
+        "mode": "100644",
+        "blob_sha": "4e9b880c2bf7834afba042484c7bc5ed4ce141df",
+        "size_bytes": 8438
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T124238Z-010_NCVES_SEVEN_LEVEL_PLAN_AND_LEVEL4_AUDITOR_HANDOFF.md",
+        "mode": "100644",
+        "blob_sha": "0aaa065d8ddaca826fc21a7ebd6e2ae1bc9d2682",
+        "size_bytes": 11300
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T131820Z-011_NCVES_F007_F008_LEVEL2_LEVEL3_REMEDIATION.md",
+        "mode": "100644",
+        "blob_sha": "f247178331e2b38722ceb9239636e28eab781976",
+        "size_bytes": 9616
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T133939Z-012_NCVES_F010_fail_closed_remediation.md",
+        "mode": "100644",
+        "blob_sha": "59688f14aada3b34eec8b9dd389b656de111ae36",
+        "size_bytes": 12931
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T145347Z-013_NCVES_level4_signed_auditor_lifecycle.md",
+        "mode": "100644",
+        "blob_sha": "ed1fb92217203846aa929c6522a4a957ebd6202f",
+        "size_bytes": 13194
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T170440Z-014_NCVES_F011_F014_remediation.md",
+        "mode": "100644",
+        "blob_sha": "463cd251035f7031a7a128034a6d9f69e9567375",
+        "size_bytes": 13576
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T171904Z-015_NCVES_F011_F014_remediation_on_level4_branch.md",
+        "mode": "100644",
+        "blob_sha": "819f25bbc38c0421dc1a3a1903b52d554db5a42e",
+        "size_bytes": 11917
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T172257Z-016_NCVES_F011_F014_F013_integrity_regressions.md",
+        "mode": "100644",
+        "blob_sha": "3547d1ee8ac255a88b54a9c0b8e6df842a5b47e5",
+        "size_bytes": 9098
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T174248Z-017_NCVES_LEVEL4_RUNTIME_INTEGRATION.md",
+        "mode": "100644",
+        "blob_sha": "dc657ba0f8255c694787235083a6e7a9e1a0b9c9",
+        "size_bytes": 13932
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T183200Z-018_NCVES_AUDIT013_REMEDIATION.md",
+        "mode": "100644",
+        "blob_sha": "4c2790fcd5164f2a0b72018efcd86b4b39031cf1",
+        "size_bytes": 11772
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261219T185000Z-019_NCVES_LEVEL4_F018_SCHEMA_HARDENING.md",
+        "mode": "100644",
+        "blob_sha": "3fb1936fba4c83ce8ae5ec3cb8e4dd068eef0702",
+        "size_bytes": 10104
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T012500Z-020_NCVES_AUDIT014_F019_F021_LEVEL4_REMEDIATION.md",
+        "mode": "100644",
+        "blob_sha": "024f5835ac7bee00486144a07a265af65afebdf5",
+        "size_bytes": 30999
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T020918Z-021_NCVES_AUDIT015_F022_F023_LEVEL4_CONTINUATION.md",
+        "mode": "100644",
+        "blob_sha": "63dc59a4fa243b01242e53b6f9072022e82b1176",
+        "size_bytes": 23139
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T021245Z-021-ADDENDUM-001_CHANGED_FILES.md",
+        "mode": "100644",
+        "blob_sha": "0ddfd742391cfc92b9bca3e918b835cd402eb645",
+        "size_bytes": 3378
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T021418Z-021-ADDENDUM-002_PUBLICATION_READBACK.md",
+        "mode": "100644",
+        "blob_sha": "2bd8aaf5fcbe7701257b49316ca6747ac532c098",
+        "size_bytes": 2893
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T021600Z-021-ADDENDUM-003_FINAL_PR_INVENTORY.md",
+        "mode": "100644",
+        "blob_sha": "3da5612ca5a283728f1c85a23b293b6a714a1e1c",
+        "size_bytes": 3385
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T075929Z-022_NCVES_LEVEL4_DEP01_L3_BOUNDARY_RECONCILIATION.md",
+        "mode": "100644",
+        "blob_sha": "c3dacbc5cf087ff8335fc0279598f0e3de59bb57",
+        "size_bytes": 17333
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T080051Z-022-ADDENDUM-001_PATH_CORRECTION.md",
+        "mode": "100644",
+        "blob_sha": "c37df467433c1400634a373687daec32755cf03b",
+        "size_bytes": 1495
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T080140Z-022-ADDENDUM-002_PUBLICATION_READBACK.md",
+        "mode": "100644",
+        "blob_sha": "fe6fce7f0c63457c0bfe6a2da087ffae1ed0f8e8",
+        "size_bytes": 1288
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T080735Z-022-ADDENDUM-003_EAX_CONTINUITY_UPDATE.md",
+        "mode": "100644",
+        "blob_sha": "488802ac803acf5172868c1c875641d94b957e50",
+        "size_bytes": 1675
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261220T081200Z-022-ADDENDUM-004_FINAL_EAX_AND_ARCHIVE_UPDATE.md",
+        "mode": "100644",
+        "blob_sha": "5b460d4125f189e9b364bd5b7438c322b1b9da4f",
+        "size_bytes": 2713
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T062225Z-023_NCVES_UITS_ENGINEERING_PREAUDIT.md",
+        "mode": "100644",
+        "blob_sha": "f60b16b27f2fb5ada6ea23c032f94f8481fe7b3f",
+        "size_bytes": 28594
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T062253Z-023-ADDENDUM-001_PUBLICATION_SCOPE_CORRECTION.md",
+        "mode": "100644",
+        "blob_sha": "54b1869d5294f1eaddf0343f684c0fd4262a8f61",
+        "size_bytes": 1575
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T062348Z-023-ADDENDUM-002_SEMANTIC_SCOPE_CORRECTION.md",
+        "mode": "100644",
+        "blob_sha": "ef4b2d7306ee9e98b77be4d4dc9ed7aab29f83ba",
+        "size_bytes": 3348
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T091659Z-024_NCVES_UITS_REMEDIATION_RESPONSE.md",
+        "mode": "100644",
+        "blob_sha": "f083de0f2db4c12c1787ddef8acb71bcabe974b7",
+        "size_bytes": 23250
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T102031Z-025_NCVES_RDX_HANDOFF_CORRECTION.md",
+        "mode": "100644",
+        "blob_sha": "1be284234716cbd8e2279a1a9140965ebe7a21be",
+        "size_bytes": 19989
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T111024Z-030_NCVES_LEVEL4_FULL_EVIDENCE_AND_AUDITOR_HANDOFF.md",
+        "mode": "100644",
+        "blob_sha": "6afd6cdb1d168b7e952a4426e7bc0a4c493d805b",
+        "size_bytes": 19547
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T120743Z-031_NCVES_LEVEL4_EVIDENCE_CUSTODY_AND_AUDITOR_REAUDIT.md",
+        "mode": "100644",
+        "blob_sha": "17c04d8e23b48759fb118150f212c678853ce749",
+        "size_bytes": 20277
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T161100Z-032_NCVES_AUDIT023_DEP03_REMEDIATION_AND_REAUDIT_REQUEST.md",
+        "mode": "100644",
+        "blob_sha": "8779f1fd24f59b58295a1bc4366dcef188867d7d",
+        "size_bytes": 11149
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T161316Z-033_NCVES_REPORT_032_METADATA_CORRECTION.md",
+        "mode": "100644",
+        "blob_sha": "ca20094352c50329214ba4acc26f276356a2701d",
+        "size_bytes": 2204
+      },
+      {
+        "path": "ncves отчеты/инженер-для-аудитора/reports/20261222T164346Z-034_NCVES_DEP03_BINDING_FAIL_CLOSED_V430.md",
+        "mode": "100644",
+        "blob_sha": "228cd56ede8e6323e76d37a876767db510b1aaf6",
+        "size_bytes": 7372
+      },
+      {
+        "path": "reports/20261219T164850Z-010_NCVES_REPORT_013_extended_independent_audit.md",
+        "mode": "100644",
+        "blob_sha": "166b636521220e3bc31ddc97dd6c6f00e4866bf4",
+        "size_bytes": 39710
+      },
+      {
+        "path": "reports/20261219T165758Z-011_NCVES_NCGS_138_candidate_audit.md",
+        "mode": "100644",
+        "blob_sha": "b02ec0b84087772d304e5d9836ce79f8d9f34200",
+        "size_bytes": 39899
+      },
+      {
+        "path": "reports/20261220T075929Z-022_NCVES_LEVEL4_DEP01_L3_BOUNDARY_RECONCILIATION.md",
+        "mode": "100644",
+        "blob_sha": "c3dacbc5cf087ff8335fc0279598f0e3de59bb57",
+        "size_bytes": 17333
+      }
+    ]
+  },
+  "absence_claim_scope": {
+    "scope": "Only the exact commit and recursive tree identified in source above.",
+    "method": "GitHub Git Trees API recursive tree enumeration plus exact path inspection of relevant files.",
+    "commands_observed": [
+      "GET /repos/2nw8m4zf5y-jpg/Documents/git/trees/2da40b162456e81f3e7d347d2a0d88c44abb917a?recursive=1"
+    ],
+    "limitations": "No repository-wide content grep, no unpinned branch search, and no claim about external repositories or files outside this exact tree. Absence means no matching path in this pinned tree, not global nonexistence."
+  },
+  "verification_baseline": {
+    "registry_path": "contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json",
+    "registry_blob_sha": "5e25f7b774d7ae68e5522a0fa1c7cbaa2a6d6c1b",
+    "registry_entry_count": 757,
+    "schema_test_suite_in_candidate_tree": false,
+    "dedicated_validation_workflow_in_candidate_tree": false,
+    "candidate_test_execution": "NOT EXECUTED / NO RUN EVIDENCE IN THIS SNAPSHOT"
+  },
+  "separate_engineering_workflow_evidence": {
+    "note": "These workflow runs are on the separate Engineering branch and are not tests of the immutable candidate commit above.",
+    "runs": [
+      {
+        "run_id": 52127607070,
+        "head_sha": "3c50ff341a268949b7f5006f9a4d103e83b01b46",
+        "result": "FAILED_BEFORE_STEPS"
+      },
+      {
+        "run_id": 52127735931,
+        "head_sha": "d866a0741b2dda5a5e9699a8d60db82d97c29e8b",
+        "result": "FAILED_BEFORE_STEPS"
+      },
+      {
+        "run_id": 52128106768,
+        "head_sha": "b08f93b08a5fa98333d070e743b9152bc6173681",
+        "result": "FAILED_BEFORE_STEPS"
+      },
+      {
+        "run_id": 52128973176,
+        "head_sha": "8f61ba01906bff8214ed47ef2b97e40dd7c990a5",
+        "result": "FAILED_BEFORE_STEPS"
+      },
+      {
+        "run_id": 52131825414,
+        "head_sha": "dc84bdb957554f677c08ebb14aa54fa997313d53",
+        "result": "FAILED_BEFORE_STEPS"
+      },
+      {
+        "run_id": 52153521054,
+        "head_sha": "717641a2cffba24a7ccaedb771dacecae5aba342",
+        "result": "FAILED_BEFORE_STEPS"
+      },
+      {
+        "run_id": 52153971720,
+        "head_sha": "3f759a497e8d7c0b32f1f4924788a0367c65e01c",
+        "result": "FAILED_BEFORE_STEPS"
+      },
+      {
+        "run_id": 52154324464,
+        "head_sha": "d81282ce022f05b9c32f2c50398728685dc48b87",
+        "result": "FAILED_BEFORE_STEPS"
+      },
+      {
+        "run_id": 52154790553,
+        "head_sha": "3310a749ca8850c889b85dc8ff707d2237944d22",
+        "result": "FAILED_BEFORE_STEPS"
+      }
+    ]
+  },
+  "integrity_note": "Git tree blob SHAs, commit SHA and content SHA-256 are distinct identity types. This manifest records Git blob SHA only; no SHA-256 file digests were computed."
+}

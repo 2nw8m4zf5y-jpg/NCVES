@@ -869,3 +869,17 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No new finding ID created; existing Batch007 origin, architecture and traceability findings remain open.
 - No Owner-controlled fields, normative contract/roadmap/register, implementation code, or downstream phase artifacts changed.
 - FND-008 test execution NOT EXECUTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.
+
+
+## Session 048 — Requirement-to-roadmap traceability re-performance for Batch007 (2026-12-27)
+
+- Work package: PH-00 / Layer 00 / FND-008 Batch007; requirement-specific candidate mapping review for SYS-151–SYS-175 against Contract Rev0.3.0 and Roadmap Rev1.2.0.
+- Baseline NCVES HEAD `e0979899a0da0309e76f1da5bb464a24b85b6449`; Documents HEAD `e8b2fdb2aeedb2672be7935597a902d42477a578`; branch `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Current traceability companion blob `05ba18d3297d5ca7704c451868cb8a361de22b81`; current Roadmap blob `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`.
+- Re-performed all 25 candidate phase/WI/GATE mappings by matching actual WI objectives to requirement obligations.
+- Result: 6 DIRECT_CANDIDATE; 7 PARTIAL_CANDIDATE; 7 PARTIAL_CROSS_PHASE_CANDIDATE; 5 NO_DIRECT_WI.
+- Existing mapping pattern was overbroad: all six PH-11 WIs were assigned to each SYS-151–171 row; broad PH-07 set plus PH-09-WI-001 assigned to SYS-172–175.
+- Five no-direct-WI gaps include incident/CAPA lifecycle, public-disclosure approval, data egress/service approval, license redistribution review and cross-border transfer/processor obligations; partial gaps recorded for other IDs.
+- Created Requirement Traceability Re-performance Matrix Rev0.1.0 DRAFT, Review Rev0.1.0 DRAFT, Current Package Reconciliation Rev0.16.0 DRAFT and Master Quality Status Rev0.15.0 DRAFT.
+- No canonical traceability, Roadmap WI, contract requirement, Owner decision or normative artifact changed. No WI was created or activated.
+- Existing Batch007 findings remain open; FND-008 execution NOT EXECUTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.

@@ -1,14 +1,22 @@
 # NCVES Engineering Evidence Handoff — NCGS Rev0.4.0 / AUDIT-064
 
-**Evidence packages:** NCGS-ENG-PKG-000, PKG-001, PKG-002  
+**Evidence packages:** NCGS-ENG-PKG-000, PKG-001, PKG-002, PKG-003  
 **Date:** 2026-12-27  
 **Role:** Engineering execution; not independent audit and not Owner approval.
+
+## Authority and recovered mandate
+
+- Recovered owner-authorized NCGS Researcher Mandate from Documents branch governance/ncgs-researcher-mandate-20261224; it is research-only and does not itself grant engineering authority.
+- Recovered the Engineering execution prompt at Prompts/001_engineering_ncgs_promt.md; it is operational guidance, not a separate normative engineering mandate.
+- The Owner's current 2026-12-27 message is the explicit separate authorization for this bounded Engineering remediation.
+- The NCGS completion roadmap places engineering remediation and researcher re-verification next; it is a tracking aid, not a normative contract amendment.
+- Canonical NCGS Rev0.3.2 remains protected. NCGS Rev0.4.0 is a draft candidate.
 
 ## Current baseline
 
 - Documents candidate commit: 90f59b5c32bd91c0be9d9affc705083af056160e.
 - Documents Engineering branch: engineering/ncgs-rev040-audit064-remediation-20261227.
-- Current Documents Engineering HEAD: a8810cd869927085054746f96ebee78901d40c46.
+- Current Documents Engineering HEAD: 1d1401e9ddbaef75f6c138217c5a277e062106bd.
 - NCVES evidence branch: engineering/ncgs-rev040-audit064-evidence-20261227.
 - AUDIT-064 report blob: 5962a6f619e4f48c1337decc06c01e0721dee628.
 - Researcher findings: 41 OPEN / 2 BLOCKED; Auditor findings: 5 OPEN.
@@ -25,7 +33,7 @@ Corrected registry blob: cb4e63da7cd4f0790b0bb0198d29d6959cd45535.
 - 757/757 previews independently reconstructed in the Engineering session.
 - Contract text unchanged.
 - Preview validator, fixtures, tests and CI workflow added.
-- F-005 and Auditor finding AUD-003 remain OPEN pending normative marker semantics and independent retest.
+- F-005 and Auditor finding NCGS-AUD-2026-003 remain OPEN pending normative marker semantics and independent retest.
 
 ## NCGS-ENG-PKG-002 — F-001 applicability schema enforcement
 
@@ -43,6 +51,17 @@ Tests blob: 10b6560901da7d76054ec184cf4e95fa2f63589d.
 - Owner decision proposal is stored; role-assessment criteria remain unresolved.
 - F-001 remains OPEN; schema implementation is not acceptance.
 
+## NCGS-ENG-PKG-003 — F-009 contract-index validation
+
+Implementation commit: dc84bdb957554f677c08ebb14aa54fa997313d53.
+- Entry schema enforces primary subject family membership in applicable families.
+- Top-level Draft 2020-12 index schema added.
+- Entry schema now requires title and typed authoritative source location.
+- Semantic validator enforces canonical family/refinement ordering, derived cross_cutting, duplicate identity and source integrity.
+- One SEC-001 index entry is based on the explicit NCGS example; this is a PARTIAL validation instance, not a full index.
+- Coverage register lists six canonical Documents contracts; five require Owner-approved classification and index-scope decision.
+- F-009 remains OPEN.
+
 ## Auditor finding intake and GitHub Issues
 
 No pre-existing NCGS GitHub Issues were found in Documents, Bimob or NCVES. Five Engineering tracking Issues were created in Documents and each received an explicit acknowledgement comment:
@@ -57,9 +76,16 @@ All five remain OPEN. The issue register is an Engineering mirror, not the Audit
 
 ## CI execution blocker
 
-Four push-triggered runs were recorded: 52127607070, 52127735931, 52128106768 and 52128973176. Each completed with FAILURE before any test step: steps=null, logs_url=null, artifacts empty. The first two API job payloads showed runner_id=0. No Python tests, Draft 2020-12 validation, preview validator or applicability validator are proven executed. Root cause of runner allocation failure is UNKNOWN.
+Five push-triggered runs were recorded: 52127607070, 52127735931, 52128106768, 52128973176 and 52131825414. Each completed with FAILURE before any test step: steps=null, logs_url=null, artifacts empty. The first two API job payloads showed runner_id=0. No Python tests, Draft 2020-12 validation, preview validator, applicability validator or contract-index validator are proven executed. Root cause of runner allocation failure is UNKNOWN.
 
-The four attempts are preserved in NCGS_ENG_PKG_001_CI_RUNS_ADDENDUM_20261227.md. Do not describe the failures as test failures; no test command ran. Owner/repository-administrator action is required to restore an authorized runner or provide another approved execution environment.
+The five attempts are preserved in NCGS_ENG_PKG_001_CI_RUNS_ADDENDUM_20261227.md. Do not describe the failures as test failures; no test command ran. Owner/repository-administrator action is required to restore an authorized runner or provide another approved execution environment.
+
+## Draft PR
+
+- Documents PR #40: https://github.com/2nw8m4zf5y-jpg/Documents/pull/40
+- Base: research/ncgs-id-normalization-rev040-20261224.
+- Head: engineering/ncgs-rev040-audit064-remediation-20261227 @ 1d1401e9ddbaef75f6c138217c5a277e062106bd.
+- PR remains DRAFT / OPEN / NOT MERGED.
 
 ## Authority and source protection
 
@@ -74,9 +100,12 @@ This NCVES branch stores evidence/handoff artifacts only. It does not modify the
 - evidence/NCGS/NCGS_ENG_PKG_001_CI_RUNS_ADDENDUM_20261227.md
 - evidence/NCGS/NCGS_ENG_PKG_002_F001_SCHEMA_ENFORCEMENT_20261227.md
 - evidence/NCGS/NCGS_F001_OWNER_DECISION_PROPOSAL_20261227.md
+- evidence/NCGS/NCGS_ENG_PKG_003_F009_CONTRACT_INDEX_VALIDATION_20261227.md
+- evidence/NCGS/NCGS_F009_CONTRACT_INDEX_CLASSIFICATION_OWNER_DECISION_20261227.md
 - handoffs/NCGS/NCGS_AUDIT064_ENGINEERING_HANDOFF_20261227.md
 - registers/NCGS/NCGS_ENGINEERING_FINDING_MATRIX_20261227.csv
 - registers/NCGS/NCGS_AUDIT_FINDING_REGISTER.md
+- registers/NCGS/NCGS_CONTRACT_INDEX_COVERAGE_20261227.csv
 
 Documents also contains the 3,370-row source-locator crosswalk. No tests are claimed as executed.
 

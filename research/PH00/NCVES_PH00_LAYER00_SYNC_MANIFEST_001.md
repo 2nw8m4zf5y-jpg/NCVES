@@ -1235,3 +1235,14 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Master Quality Status Rev0.16.0 blob `e4774ec003fdfd3c2c1214b8c33760fcddad8c8c`.
 - Session Log through Session049 blob `3c129171a417c3ad0db106bd55a0eba7b1388bfe`.
 - Sync Manifest self-SHA is established by post-commit read-back.
+
+
+### 23.41 Session 051 — Requirement-to-WI gap decomposition and architecture population crosswalk
+
+- Isolated branch: `engineering/ncves-b007-session051-gap-analysis-20261227`; source NCVES base `21b772a618e1810468562737d43b5d0371fac526`; Documents base `888d01f1f0e290418088b7d71705ff885e753bb6`.
+- Architecture 13-to-18 crosswalk Rev0.1.0 — 18 rows; 13 direct/name-equivalent matches; five candidate composition rows; no approved hierarchy.
+- No-direct-WI Gap Matrix Rev0.2.0 — five rows: SYS-152, SYS-162, SYS-164, SYS-170, SYS-171.
+- Architecture Review Rev0.6.0; No-direct-WI Gap Review Rev0.2.0; Current Package Rev0.19.0; Master Quality Status Rev0.18.0.
+- Session Log through Session051 and this manifest section are synchronized in the isolated branch. Exact blob identities are established by post-commit read-back.
+- All artifacts remain DRAFT / NOT ACCEPTED / NORMATIVE EFFECT NONE. No source contract, roadmap, register, worksheet, canonical traceability, Owner Decision or approved mandate changed.
+- Shared working branch was not changed by Session051. No merge, FND-008 execution, implementation, independent audit, CI or Owner acceptance occurred.

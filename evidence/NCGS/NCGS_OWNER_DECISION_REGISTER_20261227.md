@@ -64,3 +64,19 @@
 ## E. Approval semantics
 
 This register is a decision aid only. No row is approved by being present here. A normative edit may proceed only after an explicit Owner decision identifying the selected option and scope. Engineering must preserve all previous evidence and create a new candidate commit; Independent Auditor must retest the exact resulting SHA.
+
+
+## F. Additional Owner decisions from AUDIT-064 remediation
+
+| Decision ID | Finding | Source IDs / clauses | Required Owner decision | Engineering recommendation |
+|---|---|---|---|---|
+| ODR-031 | F-005 / NCGS-AUD-2026-003 | §2, §9, §10; all 757 source markers; exact observed marker distribution in `NCGS_AUD_003_F005_FULL_757_PREVIEW_RECONCILIATION_20261227.md` | Approve, reject or amend one normative marker grammar covering bracket-suffix and HTML-comment forms, source_line offsets, CODE_BLOCK preceding-fence markers, CODE_TREE_NODE suffixes, paragraph standalone/inline markers, whitespace preservation and fail-closed duplicate/missing marker handling. | Adopt the evidence-backed grammar proposal in the linked report: exactly one marker per ID; suffix markers remove one delimiter space; HTML markers remove only the token; no trimming; CODE_BLOCK marker immediately precedes opening fence; paragraph extent ends at blank line. No normative edit until explicit approval. |
+| ODR-032 | NCGS-F-049 / NCGS-AUD-2026-004 | §26.2 lines 1056–1058; NCGS-000741–000743; NCGS-F-037 | Decide whether SEC-001 SHIELD Rev0.5 is an independently addressable revision object requiring its own stable, revision-bound NCGS ID, or whether existing ID000742 is intended to identify the latest revision. Clarify ID000743's relationship to Rev0.4. | Treat ID000741 as family, ID000742 as contract identity/container and ID000743 as Rev0.4 revision; allocate a separate Rev0.5 ID only if Owner approves the identity boundary and ID-allocation rule. Do not allocate an ID in advance. |
+
+### ODR-030 correction / supersession note
+
+ODR-030 was originally framed as a decision about adding Rev0.5 to a tree from which it was believed omitted. Exact reinspection proves Rev0.5 is already present at candidate source line 1057 and in the pinned security tree. The factual omission premise is withdrawn. ODR-030 is superseded by ODR-032, which narrows the unresolved question to the untagged revision/object identity boundary. No Researcher source file or normative contract text is edited by this note.
+
+### Operational Owner/admin action (not a normative decision)
+
+GitHub Actions has created 12 push-triggered workflow runs on the Engineering branch, but all 12 jobs ended before runner assignment (`runner_id=0`, empty runner name, zero steps). Retry attempt 2 of run 52155756891 also failed before steps. Workflow `workflow_dispatch` is now enabled. A repository Owner/admin must inspect Actions settings/runner availability or authorize an alternate execution environment. Until then all tests and schema validators remain NOT EXECUTED.

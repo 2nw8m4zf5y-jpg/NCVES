@@ -810,3 +810,17 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No source Contract, Roadmap, Mandate, Register, Worksheet, Traceability, Owner Decision, approved Engineering Mandate or application code changed. No Owner-controlled field was populated.
 - Not performed: FND-008 execution, Oracle execution, stakeholder validation, independent audit, CI, security scan, implementation, merge, release, deployment or Owner acceptance.
 - Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.
+
+ 
+## Session 044 — SYS-151–SYS-171 Owner input dependency crosswalk (2026-12-27)
+
+- Work package: PH-00 / Layer 00 / FND-008 Batch007; Owner input and governance traceability research only.
+- Live baseline before publication: NCVES HEAD `c78cf6af40a1927eb966c1748293fd5c9b3ecc0c`; Documents HEAD `f21327e9fcba9122afd05d6347380f8981adbe08`; branch `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Re-read controlled Owner Decision Register Rev0.1.0 (15 rows), Owner Decision Reconciliation Rev0.2.0 (19 rows) and SYS-151–SYS-171 Oracle Design Reperformance Matrix.
+- Exact ID comparison of all 21 SYS IDs against ODR `affected_requirements` returned 0/21 direct references. All 15 controlled ODR rows remain PENDING_OWNER_DECISION. Four reconciliation entries are proposal/successor candidates and none has recorded Owner disposition or directly maps to SYS-151–171.
+- Candidate adjacent topics identified: ODR-004/015 roles; ODR-005 publication/data policy; ODR-006 source intake/connectors; ODR-007/008 retention/deletion; ODR-009 risk acceptance; ODR-013 provider boundaries; ODR-014 session recovery. All remain candidate-only and not imported.
+- Created Owner Input Dependency Crosswalk Rev0.1.0 DRAFT, Owner Input Dependency Review Rev0.1.0 DRAFT, Reconciliation Findings Rev0.6.0 DRAFT with new finding NCVES-B007-REC-F010, Current Package Reconciliation Rev0.12.0 DRAFT and Master Quality Status Rev0.11.0 DRAFT.
+- NCVES-B007-REC-F010 records the Owner decision input traceability gap. It blocks authoritative expected-result inputs and Oracle instantiation/acceptance but is not a requirement rejection or test failure.
+- No controlled ODR row, Owner disposition, decision ID, affected_requirements field, WI, Gate, acceptance criterion, Oracle instance, Contract, Register, Roadmap, Mandate or application code changed.
+- Not performed: Owner decision, FND-008 execution, Oracle execution, stakeholder validation, independent audit, CI, security scan, implementation, merge, release, deployment or Owner acceptance.
+- Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.

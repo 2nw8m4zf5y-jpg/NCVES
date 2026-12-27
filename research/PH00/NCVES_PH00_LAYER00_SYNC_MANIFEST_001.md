@@ -1146,3 +1146,20 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
   - Session Log through Session043 — `3b81570cfa84af68df50d87ea6ba79d43cc08585`.
 - Recovered Roadmap Rev0.1–Rev0.3 and NCVES v2.2; verified SYS-151–171 declaration parity across Contract Rev0.1.0/0.2.0/0.3.0 (21/21). Direct source derivation remains NOT ESTABLISHED (0/21).
 - No normative source or Owner-controlled field changed. No FND-008 execution or independent audit occurred.
+
+ 
+### 23.34 Session 044 — SYS-151–SYS-171 Owner input dependency crosswalk (2026-12-27)
+
+- Baseline branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Baseline NCVES HEAD: `c78cf6af40a1927eb966c1748293fd5c9b3ecc0c`.
+- Baseline Documents HEAD: `f21327e9fcba9122afd05d6347380f8981adbe08`.
+- Session044 artifacts expected in both repositories with identical Git blob SHA:
+  - Owner Input Dependency Crosswalk Rev0.1.0 — `6eac64b46499be8d1fa94db60917f629db4db4ec`.
+  - Owner Input Dependency Review Rev0.1.0 — `a73195f8328e27391d6c4fcee6c9d6a7f043f3aa`.
+  - Reconciliation Findings Rev0.6.0 — `385839e284a1e276d130c92add133809ae9555e7`.
+  - Current Package Reconciliation Rev0.12.0 — `a6a6b99a2ca3912821c34ff13aea2aadec4dd2cc`.
+  - Master Quality Status Rev0.11.0 — `f7b45d4e4ed855d82a271734150ec6a33732fdf9`.
+  - Session Log through Session044 — `81a49eab6299882533a2ae82584cfd5bdb6398e0`.
+- Verified direct ODR references for SYS-151–SYS-171: 0/21; all 15 controlled decisions remain pending; four proposal/successor rows remain unapproved.
+- Finding NCVES-B007-REC-F010 OPEN. No controlled Owner Decision or Owner-controlled field changed.
+- The Sync Manifest itself is updated in this commit; its own SHA is established by post-commit read-back and Git tree, not embedded in its content.

@@ -893,3 +893,17 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Created Current Package Reconciliation Rev0.17.0 and Master Quality Status Rev0.16.0 to point to corrected report.
 - No normative source, Owner decision, WI, requirement or canonical traceability row changed.
 - Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.
+
+
+## Session 050 — Architecture finding disposition and Batch007 synchronization reconciliation (2026-12-27)
+
+- Starting verified branch heads: NCVES `56bb4e6167e440960d354a820f18c3004bc31f67`; Documents `634e02cb498604832930ac99993adcd119abc282`. Branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Re-read approved Engineering Mandate Rev0.6.1 (blob `b85f43ef4b7309ddee9ceac15febebb325727b12`), selected working System Contract Rev0.3.0 (blob `e6a0bf2f11ac32467db93595202566b9e96cc575`) and selected working Roadmap Rev1.2.0 (blob `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`). Contract and Roadmap remain DRAFT; no normative effect inferred.
+- Independently parsed the 25-row Batch007 requirement-to-roadmap re-performance matrix (blob `b95c1171783d36a86294f3f0c22314d47211dd74`). Verified IDs SYS-151–SYS-175 exactly once and disposition counts: 7 DIRECT_CANDIDATE, 6 PARTIAL_CANDIDATE, 7 PARTIAL_CROSS_PHASE_CANDIDATE, 5 NO_DIRECT_WI.
+- Reconciled finding F-B007-ARC-010. The Architecture Findings Ledger records it as `REMEDIATED_IN_REV0.4.0_SUCCESSOR; HISTORICAL_SOURCE_PRESERVED`, while Architecture Review Rev0.4.0 still listed it OPEN. This was a reporting-status inconsistency, not a new architecture defect.
+- Created Architecture Design Coverage Review Rev0.5.0 DRAFT; blob `9ae61700bd453d23359cbf8680cac98c5c52eda4`. F-B007-ARC-001..009 remain OPEN; F-B007-ARC-010 is REMEDIATED IN REV0.4.0.
+- Created Current Package Reconciliation Rev0.18.0 DRAFT; blob `ccf64dbf924970320bba3184a0bde1127ad81bda`.
+- Created Master Quality Status Rev0.17.0 DRAFT; blob `07fe7f54dddc37dca100861ab91b76ae49516d84`.
+- All three successors were synchronized to Documents and read back with byte-identical Git blob SHAs. Earlier snapshots remain unchanged.
+- No System Contract, Roadmap, Mandate, Register, Worksheet, Owner Decision Register, Oracle schema, test register, protected branch or application code was changed. No FND-008 execution, stakeholder validation, independent audit, downstream phase implementation, build, CI, merge, release or deployment occurred.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 sequencing deviation UNRESOLVED; Batch009 NOT STARTED.

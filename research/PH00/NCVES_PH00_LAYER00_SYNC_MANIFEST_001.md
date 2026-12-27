@@ -1163,3 +1163,18 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Verified direct ODR references for SYS-151–SYS-171: 0/21; all 15 controlled decisions remain pending; four proposal/successor rows remain unapproved.
 - Finding NCVES-B007-REC-F010 OPEN. No controlled Owner Decision or Owner-controlled field changed.
 - The Sync Manifest itself is updated in this commit; its own SHA is established by post-commit read-back and Git tree, not embedded in its content.
+
+ 
+### 23.35 Session 045 — SYS-151–SYS-171 Owner review question pack (2026-12-27)
+
+- Baseline branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Baseline NCVES HEAD: `65b7c3a1d40b06acac0250e5b06bee888ce040d6`.
+- Baseline Documents HEAD: `12dfdea8c901e12a6f5d3a54ffa1214b51311208`.
+- Session045 artifacts expected in both repositories with identical Git blob SHA:
+  - Owner Review Question Crosswalk Rev0.1.0 — `420aa1e1bcd23f636a85c703cba40e1e9b6be0a4`.
+  - Owner Review Question Pack Rev0.1.0 — `5d6b6ebbb6948af52cfddfcab2869e3101229248`.
+  - Current Package Reconciliation Rev0.13.0 — `272bcae92c2047fbd48243dc3eeb859bdbba50a0`.
+  - Master Quality Status Rev0.12.0 — `94839514371b7185323f137bbb704b2d86c87454`.
+  - Session Log through Session045 — `f05dc62e9fdaf92422d7f55ca02dac95be9decce`.
+- Ten grouped Owner questions cover SYS-151–171. Direct controlled ODR links remain 0/21; all 15 controlled decisions remain pending. No ODR change or Owner decision made.
+- The Sync Manifest itself is updated in this commit; its own SHA is established by post-commit read-back and Git tree, not embedded in its content.

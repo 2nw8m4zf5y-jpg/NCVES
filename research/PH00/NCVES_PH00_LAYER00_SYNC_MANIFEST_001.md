@@ -993,3 +993,32 @@ The Session Log and all three artifact pairs must be fetched independently from 
 
 #### Read-back controls
 All five Session 036 artifact pairs must be independently fetched from both repositories after publication. Exact content equality and common Git blob SHA are required. The manifest's own blob and final branch heads are verified separately after its commit.
+
+
+### 23.27. Batch007 deep package reconciliation and navigation correction — Session 037
+
+| Artifact | NCVES path | Documents path | Common Git blob SHA | Disposition |
+|---|---|---|---|---|
+| Reconciliation Findings Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.2.0_DRAFT.csv` | `ebe096e05d2c7ca935d52e491ee2c03e5e71b7a9` | Appends F003 path/header revision mismatch and F004 stale status navigation; Rev0.1.0 preserved. |
+| Current Package Reconciliation Rev0.5.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.5.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.5.0_DRAFT.md` | `5e04ec48a0f70715f8031d813a6dceca168c9ce8` | Corrects revision metadata and records verified source/matrix baseline; research-only. |
+| Master Quality Status Rev0.4.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.4.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.4.0_DRAFT.md` | `dbad7219f0b442c40ee3989b1304c61fe1bc9f95` | Replaces stale Rev0.3.0 navigation for current use; historical snapshot retained. |
+| PH-00 Layer00 Session Log after Session 037 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `28b51ed14d65d3650a8e0fa1c840fcf26b39b14e` | Appends research method, exact checks, findings, status and next bounded work. |
+
+#### Verified Batch007 structure and source fidelity
+- Register: 310 rows / 24 columns; Worksheet: 310 rows / 21 columns; Contract Traceability: 310 rows / 12 columns.
+- Batch007 matrices: Acceptance/Oracle 25×16; Deep-quality 25×14; Master Quality Ledger 25×40; Atomicity/Traceability 25×7; Source/Stakeholder 25×20; Rationale/Validation 25×15.
+- Architecture Module Inventory: 18×15; Descriptor Coverage: 18×18.
+- All inspected CSV row widths were consistent and the expected IDs/locators were unique and ordered.
+- Exact declaration strings match across Register, Worksheet, Contract Traceability, Acceptance/Oracle Matrix and Master Quality Ledger: 25/25.
+- All 25 source Worksheet rows retain pending/unassessed Owner-controlled fields; no value was inferred or populated.
+
+#### New package findings
+- F003: Current Package Reconciliation path says Rev0.4.0 while its internal Revision field says Rev0.3.0. Corrected by Rev0.5.0 successor; Rev0.4.0 immutable.
+- F004: Master Quality Status Rev0.3.0 still points to Current Package Reconciliation Rev0.2.0 and omits later successors. Corrected by Rev0.4.0 status successor; Rev0.3.0 immutable.
+- FND-008 group sequencing and downstream boundaries remain unchanged. Batch008 deviation unresolved; no Batch008 continuation, Batch009, PH-01, implementation, test execution or independent audit occurred.
+
+#### Source synchronization limitation
+The current Documents working branch does not contain the selected System Contract, Register, Worksheet or Contract Traceability source files at corresponding current-branch paths. This was recorded as a limitation; no source files were copied or relocated. All four Session 037 research outputs above were created with identical Git blob SHAs for NCVES and Documents and must be independently read back after commit.
+
+#### Read-back controls
+The four new research outputs plus updated Session Log must be independently fetched from both working branches after publication. Exact content equality and common Git blob SHA are required. The manifest's own blob SHA and final branch heads are verified separately after its commit.

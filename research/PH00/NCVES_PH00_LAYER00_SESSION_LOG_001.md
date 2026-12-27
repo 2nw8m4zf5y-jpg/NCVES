@@ -625,3 +625,40 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Working recommendation only: use Roadmap §7's 13 boundaries as provisional top-level vocabulary; keep five added Contract responsibilities unallocated pending explicit crosswalk. No parent-child mapping or module ID is inferred.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED; FND-008 execution NOT EXECUTED; Independent Audit NOT STARTED.
 - No normative source, Owner Decision, protected branch or downstream phase implementation changed.
+
+
+## Session 037 — Deep Batch007 package audit, metadata correction and navigation refresh
+
+**Date:** 2026-12-27  
+**Mode:** TECHNICAL / ENGINEERING RESEARCH; PH-00 / FND-008 Group 07 / Batch007 only. No product implementation or independent audit.
+
+### Recovery and baseline
+- Recovered EAX stream `conv-20261224-ncves-ph00-research-002`, records OWNER-026 and ENGINEER-027, with exact predecessor chain.
+- Live baseline before this session's publication: NCVES HEAD `d296063a43f8de938ea9f03d45755a64d2a3d61b`; Documents HEAD `954b330c529744d57b37b6fb0e78ee98086612ca`.
+- Re-read approved Engineering Mandate Rev0.6.1 (`b85f43ef4b7309ddee9ceac15febebb325727b12`), System Contract Rev0.3.0 (`e6a0bf2f11ac32467db93595202566b9e96cc575`) and Roadmap Rev1.2.0 (`dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`).
+
+### Deep verification
+- Parsed the 310-row Register (24 columns), 310-row Origin/SYS-288 Worksheet (21 columns) and 310-row Contract Traceability (12 columns).
+- Parsed the Batch007 Acceptance/Oracle Matrix (25×16), Deep-quality Matrix (25×14), Master Quality Ledger (25×40), Atomicity/Traceability Matrix (25×7), Source/Stakeholder Matrix (25×20), Rationale/Validation Matrix (25×15), Architecture Module Inventory (18×15) and Descriptor Coverage Matrix (18×18). All row widths were consistent; IDs/locators were unique and ordered.
+- Exact declaration strings match across Register, Worksheet, Contract Traceability, Acceptance/Oracle Matrix and Master Quality Ledger: 25/25.
+- Rechecked all 25 source Worksheet rows: origin, owner, priority, risk, applicability, rationale, acceptance, validation, change-history and atomicity fields remain pending/unassessed; no Owner-controlled value was populated.
+- Rechecked current status report and current-package report against all published successors and Session 036 manifest entries.
+
+### New defects and corrections
+- F003: Current Package Reconciliation filename/path says Rev0.4.0 while its internal Revision field says Rev0.3.0. Created clean successor Rev0.5.0; preserved Rev0.4.0 unchanged.
+- F004: Master Quality Status Rev0.3.0 still points to Current Package Reconciliation Rev0.2.0 and omits later successors. Created current-navigation successor Rev0.4.0; preserved Rev0.3.0 unchanged.
+- Appended F003 and F004 to Reconciliation Findings Rev0.2.0; original Rev0.1.0 remains immutable.
+
+### Published research successors
+- Current Package Reconciliation Rev0.5.0 DRAFT: blob `5e04ec48a0f70715f8031d813a6dceca168c9ce8`.
+- Master Quality Status Rev0.4.0 DRAFT: blob `dbad7219f0b442c40ee3989b1304c61fe1bc9f95`.
+- Reconciliation Findings Rev0.2.0 DRAFT: blob `ebe096e05d2c7ca935d52e491ee2c03e5e71b7a9`.
+- Prior supporting evidence and exact IDs are enumerated in Current Package Reconciliation Rev0.5.0.
+
+### Important limitations and disposition
+- The Documents current working branch does not contain the selected System Contract, Register, Worksheet or Contract Traceability files at corresponding current-branch paths. Those source artifacts were not copied or relocated. New research outputs are synchronized to both working branches.
+- Root origin remains UNKNOWN / NOT ESTABLISHED for 25/25; stakeholder links remain 12 PARTIAL / 13 NO DIRECT NEED IDENTIFIED / 0 accepted.
+- SYS-172 measured architecture decision is not recorded; SYS-173 descriptors remain incomplete; SYS-174 generic module contracts remain not established; SYS-175 module-level data authority and transaction/conflict semantics remain incomplete.
+- Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED. Batch008 sequence deviation remains unresolved.
+
+No protected branch, main branch, normative contract, Roadmap, Register, Worksheet, Traceability, Owner Decision Register or Owner-controlled field was changed. No tests, CI, security scan, independent audit, Owner acceptance, merge or release occurred.

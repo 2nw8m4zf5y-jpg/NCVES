@@ -1267,3 +1267,38 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - 18 questions prepared; no decisions recorded and no Owner-controlled fields populated.
 - ODR exact-path lookup returned 404; no global absence claim or replacement register.
 - Manifest self-SHA established by post-commit read-back.
+
+
+### 23.42 Session 052 — Owner input provenance and grouped question reconciliation
+
+- Owner Review Question Pack Rev0.3.0 — common blob `7db2d3537f1e2a57c75bc1a6b190af6ee7e60800`.
+- Owner Review Question Crosswalk Rev0.2.0 — common blob `a4fe88263cf265c0d97f40db6c90bf437cff3981`; 14 grouped questions cover SYS-151–SYS-175.
+- Owner Input Gap Review Rev0.2.0 — common blob `4202c9bb8b62706d42ce974a7138f7fc3d062237`; corrected controlled register path is `specifications/governance/NCVES_PH00_OWNER_DECISION_REGISTER_Rev0.1.0_DRAFT.csv`, blob `62b984a8d950c4e67fbe8ae4ff39af6be4614fda`; 15 rows remain pending.
+- Current Package Reconciliation Rev0.20.0 — common blob `fc07d27830c960486f7bd5ba338e43610a74f753`.
+- Master Quality Status Rev0.19.0 — common blob `b15cac385c83c70e62b57fee491d1b7c99736e33`.
+- All artifacts remain DRAFT / NOT SUBMITTED / NON-NORMATIVE. No Owner decision, ODR ID, WI, requirement or Gate was created or approved.
+
+### 23.43 Session 053 — Architecture crosswalk, gap evidence, and governance reconciliation
+
+- Isolated parallel branch reviewed: `engineering/ncves-b007-session051-gap-analysis-20261227`; NCVES HEAD `71c62e17d93dd03077a3e4656eae546e7004bd0a`; Documents HEAD `a81ce5c6e25aab702e29c55afa89e081e7d06c03`. Selected draft artifacts reproduced on the active branch without merging.
+- Architecture 13-to-18 Crosswalk Rev0.1.0 — common blob `693c571a636516e913f163719683449779be2312`; 13 direct/name-equivalent correspondences; five candidate composition relationships; no approved hierarchy.
+- No-Direct-WI Gap Package Rev0.2.0 — common blob `ceef7d8fce1c3cdb061a8ca3c76f2ca71d026c20`.
+- No-Direct-WI Gap Review Rev0.2.0 — common blob `89280719e199e856425120157a4b1af6f07deefd`.
+- Architecture Review Rev0.7.0 — common blob `71cb9b976aaf504921e85fb1d29226d2423f5fc0`.
+- Architecture Findings Ledger Rev0.2.0 — common blob `0f450475ec650808a2bbb030c12986237c53794d`.
+- Current Package Reconciliation Rev0.21.0 — common blob `5e99b492ffd8ab3bf26be6b59ee89add638ebdbc`.
+- Master Quality Status Rev0.20.0 — common blob `76b71dfcf6b07848f68ee9a40c17d684ced3d91c`.
+- F-B007-ARC-009 remains OPEN as wording ambiguity requiring Owner review; a semantic contradiction is not established. F-B007-ARC-010 remains REMEDIATED IN REV0.4.0.
+- Five NO_DIRECT_WI requirements: SYS-152, SYS-162, SYS-164, SYS-170, SYS-171. SYS-152 defect/CAPA and SYS-162 security/privacy response remain distinct.
+- All new/reproduced artifacts read back from NCVES and Documents with matching blob SHAs and content.
+
+### 23.44 Governance incident — unintended main-branch research files and corrective Draft PR
+
+- Two non-normative current-package draft files were inadvertently committed to NCVES `main` after two create-file calls omitted the explicit branch argument. The original commits are preserved; no history rewrite was attempted.
+- Current NCVES main HEAD: `430b6a4ad20bb5e990ad6a60820d21c0f9e1f155`.
+- Corrective branch: `repair/remove-unauthorized-main-research-artifacts-20261227`; HEAD `df88408a3946aa04e114bf3f376ca43c33150cbb`.
+- Draft PR #5: `https://github.com/2nw8m4zf5y-jpg/NCVES/pull/5`; OPEN / DRAFT / NOT MERGED. It proposes deleting only the two unintended files. Owner review/merge is required; main was not rewritten or directly corrected.
+- No additional main-branch write occurred after the two accidental commits.
+
+- Branch heads immediately before this manifest append: NCVES `ea60fa5ee18c8ba5d0328c7604d9a95879f55fe3`; Documents `5aa4a63197aa97ab0fcb1cd7e5c1da0f588ad689`. Manifest self-blob and post-commit heads are established by read-back.
+- Program state unchanged: Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.

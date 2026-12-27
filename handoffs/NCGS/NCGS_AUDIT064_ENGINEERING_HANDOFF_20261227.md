@@ -112,3 +112,14 @@ Documents also contains the 3,370-row source-locator crosswalk. No tests are cla
 ## Next bounded work
 
 Continue with non-normative schema/index/validator work whose requirements are explicit. Keep Owner-dependent role-assessment criteria, normative contradictions, missing authority and unresolved lifecycle semantics blocked; continue independent work in parallel.
+
+
+## NCGS-ENG-PKG-004 — F-011 §11.2 contract-index model
+
+Documents implementation commit: 717641a2cffba24a7ccaedb771dacecae5aba342. Current Documents branch head at synchronization: 74a32985b37441f8b048079ea0ce619caba8c419.
+
+Implemented strict Draft 2020-12 entry and top-level index schemas requiring the §11.2 minimum fields, exact source revision identity, parent/child links, typed relationships, dependencies, implementation/verification/integration/delivery/acceptance states, and conflict/deviation/blocker collections. Added generation provenance, semantic duplicate/reciprocity/target checks, synthetic complete fixture and seven tests. Existing SEC-001 example remains deliberately incomplete and is expected to fail closed; no Owner-controlled approver, spec_hash or state was invented.
+
+CI run 52153521054 completed FAILURE before test steps; steps list empty. Tests and schema validation remain NOT EXECUTED in CI. F-011 remains OPEN pending full authoritative index generation, full graph/cycle validation, exact-SHA test execution and Independent Auditor retest.
+
+Evidence report: evidence/NCGS/NCGS_ENG_PKG_004_F011_CONTRACT_INDEX_MODEL_20261227.md. Engineering matrix copy updated; F-011 engineering status IMPLEMENTED / RETEST_PENDING. PR #40 remains DRAFT / OPEN / NOT MERGED.

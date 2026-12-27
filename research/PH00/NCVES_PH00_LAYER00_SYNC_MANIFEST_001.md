@@ -902,3 +902,39 @@ Both artifacts were fetched from NCVES and Documents; full content and blob SHA 
 #### Read-back controls
 - The addendum and updated Session Log must be fetched independently from both repositories after publication. Exact content and common Git blob SHAs are required.
 - This manifest section is not self-referential. The final manifest blob SHA and resulting branch heads are established only by post-commit read-back.
+
+
+### 23.24. Roadmap pointer synchronization and SYS-172–175 module inventory reconciliation — Session 034
+
+| Artifact | NCVES path | Documents path | Common Git blob SHA | Read-back disposition |
+|---|---|---|---|---|
+| Non-normative Roadmap pointer | `ROADMAP.md` | `ROADMAP.md` | `0599c8fa2918f1edd9588670aba4a84be10d9d16` | Exact content and blob verified in both repositories. |
+| Historical Roadmap Rev1.0.0 preservation | `specifications/historical/NCVES_UNIVERSAL_ROADMAP_Rev1.0.0_HISTORICAL.md` | `ncves отчеты/дорожные карты/NCVES_UNIVERSAL_ROADMAP_Rev1.0.0.md` | `e908783993bedc1ef781f1721a6b0d036ea9d4ab` | Original Rev1.0.0 content preserved byte-identically. |
+| Selected Roadmap Rev1.2.0 mirror | `specifications/NCVES_UNIVERSAL_ROADMAP_Rev1.2.0.md` | `ncves отчеты/дорожные карты/NCVES_UNIVERSAL_ROADMAP_Rev1.2.0.md` | `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7` | Exact source blob mirrored; canonical source remains the dedicated Documents Rev1.2 branch. |
+| SYS-172–175 module inventory matrix Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_MODULE_INVENTORY_MATRIX_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_MODULE_INVENTORY_MATRIX_Rev0.1.0_DRAFT.csv` | `c4a5bb24cb47e20b45f8e895a028e40eb1aa237e` | 18 data rows / 15 columns; exact mirror verified. |
+| SYS-172–175 Architecture Design Coverage Review Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_DESIGN_COVERAGE_REVIEW_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_DESIGN_COVERAGE_REVIEW_Rev0.2.0_DRAFT.md` | `503f5e6d25015467ceda02318366cf8edbd997af` | Adds F-B007-ARC-008; exact mirror verified. |
+| Source/Stakeholder Reassessment Review Rev0.2.3 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SOURCE_STAKEHOLDER_REASSESSMENT_REVIEW_Rev0.2.3_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SOURCE_STAKEHOLDER_REASSESSMENT_REVIEW_Rev0.2.3_DRAFT.md` | `98b3e7ea0e111b55be8bdf203aae973fdb9daa21` | Corrects F-B007-SRC-005 working-branch availability status; exact mirror verified. |
+| Session Log after Session 034 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `5ce280232d6d5f6cfbcc8727456ce80c556a8411` | Session 034 appended; exact mirror verified. |
+
+#### Roadmap synchronization result
+
+- Canonical source remains Documents branch `docs/ncves-universal-roadmap-rev1.2.0-20261224`, source commit `4ad2fb9d7e1e7cc57a27bf7851fbb30c4ebdc80d`, blob `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`.
+- Exact Rev1.2.0 content is now available in both current engineering branches. The root `ROADMAP.md` pointer in both repositories identifies Rev1.2.0 as the selected working sequence and clearly states DRAFT / OWNER REVIEW REQUIRED / normative effect NONE.
+- The prior Rev1.0.0 root content is preserved byte-for-byte; no historical source was deleted or rewritten.
+- This resolves the working-branch availability gap. It does not approve Roadmap Rev1.2.0, change its contents, or modify the System Contract.
+
+#### Architecture reconciliation result
+
+- Contract Rev0.3.0 §14.1 contains 18 logical architecture responsibilities; Roadmap Rev1.2.0 §7 contains 13 initial logical modules.
+- Thirteen entries correspond by name/meaning. Five additional Contract entries have related concepts in Roadmap §34, PH-04 or PH-14, but no explicit parent/child classification in §7.
+- Contract §14.1's “thirteen deployable services” phrase is internally inconsistent with its 18-item list. No inference of 18 deployable services or microservices is permitted.
+- New engineering finding candidate F-B007-ARC-008 records the unresolved inventory/hierarchy decision. No module IDs, owners, WIs, Gates or Owner decisions were created.
+
+#### Exact read-back and content-commit pins
+
+All seven artifact pairs in the table above were independently fetched from both repositories after publication. For every pair, full UTF-8 content and Git blob SHA matched exactly.
+
+- NCVES content commit after Session 034 artifact publication: `fd720e93024c4eadb81698df1563bc8769d87893`.
+- Documents content commit after Session 034 artifact publication: `450074d5cd951b0cc13cbe93f483d719bf264c5e`.
+
+This Manifest section is appended after those read-backs. The final Manifest blob and the branch heads after the Manifest-only commit are verified separately; they are not self-referenced here.

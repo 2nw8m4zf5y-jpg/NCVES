@@ -763,3 +763,19 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No source Contract, Roadmap, Register, Worksheet, Traceability, Owner Decision, approved Mandate, protected branch or application code changed. No Owner-controlled field was populated.
 - Not performed: implementation, FND-008 test execution, stakeholder validation, independent Oracle execution, independent audit, CI, security scan, merge, release, deployment or Owner acceptance.
 - Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.
+
+ 
+## Session 041 — SYS-151–SYS-171 source coverage re-performance (2026-12-27)
+
+- Work package: PH-00 / Layer 00 / FND-008 Batch007; source-origin research only.
+- Live baseline before publication: NCVES HEAD `3d2938dd705e83b04352133832afd291b6625114`; Documents HEAD `4e9aab498f990d54d5deb52ddc97b88567733c5a`; branch `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Re-read mandate Rev0.6.1, System Contract Rev0.3.0, Roadmap Rev1.2.0, current package Rev0.8.0, status Rev0.7.0, source-origin review, row-level lineage matrix, traceability reassessment and Batch13/14 source research.
+- Recovered initial NCVES owner prompt from EAX stream `conv-20261213-sec001-docs-6c8f2a91`, sequence 115, record blob `f730206d27893c4e765ff4326b9ecffd4bc65957`. Compared all 40,168 characters with Documents `Prompts/002_NCVES.md`, blob `cdd575404e3501025fb6ebb32f206177e1c6e140`; exact content equality verified.
+- Verified Roadmap Rev1.0.0 blob `e908783993bedc1ef781f1721a6b0d036ea9d4ab`, SEC-001 blob `78f3e9fa431518e325eee61635ffa729f47b60b5`, NCGS blob `2eab2b84e087d60aba96e736aa000d7ae119d95d`, AI-Interop blob `0be8213fca3199f8e8efb743a64565b49f851e68`.
+- Verified first preserved Contract Rev0.1.0 blob `4945764f8b957a81069574b22576397da2d1fb67`; commit `4f27196a87be0ce74afdb3d901c71496809046d2` added the 1,009-line contract as a new file. Parent commit `024dcf477a6681d2a554bcb8fad97b279aa735e9` tree retrieval was complete and contained no earlier NCVES System Contract or requirements register.
+- Re-performance conclusion: initial owner prompt and Roadmap provide broad architecture/security/authority and PH-01/PH-11 work-item precursors; SEC-001/NCGS provide NAGAPLAS-specific thematic precedents; AI-Interop provides a narrow LLM/Core trust-boundary precedent. No direct clause-level derivation was found for SYS-151–171 in the bounded inspected source set. Root origin remains UNKNOWN / NOT ESTABLISHED (21/21).
+- Created Source Coverage Reperformance Matrix Rev0.1.0 DRAFT (21 rows), Origin Lineage Supplement Rev0.1.0 DRAFT, Current Package Reconciliation Rev0.9.0 DRAFT and Master Quality Status Rev0.8.0 DRAFT.
+- No new origin finding ID was created. F-B007-ORIGIN-002 and F-B007-ORIGIN-003 are refined with exact source evidence; F-B007-ORIGIN-001–005 remain OPEN.
+- No source Contract, Roadmap, Register, Worksheet, Traceability, Owner Decision, approved Mandate or application code changed. No Owner-controlled field was populated.
+- Not performed: FND-008 execution, Oracle execution, stakeholder validation, independent audit, CI, security scan, implementation, merge, release, deployment or Owner acceptance.
+- Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.

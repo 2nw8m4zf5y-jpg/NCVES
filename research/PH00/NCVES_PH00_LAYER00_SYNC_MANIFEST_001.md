@@ -1096,3 +1096,20 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - EAX current turn records are handled separately on `conversation-archive/bootstrap`; this manifest does not claim EAX archival before its own verified commit/read-back.
 - Historical mirror exceptions remain: four exact source blobs absent from Documents and two same-basename Batch02 files with divergent content. No source authority or missing governance destination was guessed.
 - Status: seven Session040 outputs SYNC VERIFIED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; independent audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED.
+
+ 
+### 23.31 Session 041 — SYS-151–SYS-171 source coverage re-performance (2026-12-27)
+
+- Baseline branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Baseline NCVES HEAD: `3d2938dd705e83b04352133832afd291b6625114`.
+- Baseline Documents HEAD: `4e9aab498f990d54d5deb52ddc97b88567733c5a`.
+- Session041 artifacts expected in both repositories with identical Git blob SHA:
+  - Source Coverage Reperformance Matrix Rev0.1.0 — `1df53fd23eb6fec45dc2a73ea56ea991d513bb8b`.
+  - Origin Lineage Supplement Rev0.1.0 — `17e13ebacda2d69647d2bed71696c4b2bed93d22`.
+  - Current Package Reconciliation Rev0.9.0 — `df4b916ff8a8090fd56aed029f54bd0d075176f5`.
+  - Master Quality Status Rev0.8.0 — `9e5f9ed66076b69b4e28c31e5d7c8b2fa7a4ebb6`.
+  - Session Log through Session041 — `574aa337462d3d4e4b56accf35edb50890871d44`.
+- The Sync Manifest itself is updated in this commit; its exact blob SHA is established by post-commit read-back and the repository commit tree, not self-embedded in its own content.
+- Source recovery: owner prompt sequence 115 exactly matches Documents Prompts/002_NCVES; Roadmap Rev1.0.0 and earlier NAGAPLAS contracts are thematic predecessors only. Direct clause-level origin remains UNKNOWN for SYS-151–171.
+- No normative source or Owner-controlled field changed. No FND-008 execution, Oracle execution, independent audit, implementation, CI or Owner acceptance occurred.
+- Session041 six deliverables require exact NCVES/Documents read-back verification before sync status is final.

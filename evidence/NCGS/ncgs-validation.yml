@@ -1,0 +1,71 @@
+name: NCGS Rev0.4.0 Draft Validation
+
+on:
+  push:
+    branches:
+      - engineering/ncgs-rev040-audit064-remediation-20261227
+    paths:
+      - "contracts/NCGS/registry/**"
+      - "contracts/NCGS/index/**"
+      - "contracts/NCGS/schemas/**"
+      - "contracts/NCGS/tests/**"
+      - "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md"
+      - ".github/workflows/ncgs-validation.yml"
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ncgs-validation:
+    name: Draft 2020-12, registry, preview and regression tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact commit
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Record execution provenance
+        run: |
+          python --version
+          python -m pip --version
+          git rev-parse HEAD
+          git status --short
+      - name: Install pinned test dependency
+        run: python -m pip install --requirement contracts/NCGS/tests/requirements-test.txt
+      - name: Record dependency versions
+        run: python -m pip freeze
+      - name: Meta-validate every NCGS schema
+        run: python contracts/NCGS/tests/validators/validate_schema_set.py
+      - name: Execute NCGS tests
+        run: python -m unittest discover -s contracts/NCGS/tests -p "test_*.py" -v
+      - name: Run preview validator and retain report
+        run: >-
+          python contracts/NCGS/tests/validators/preview_validator.py
+          --contract contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md
+          --registry contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json
+          --report ncgs-preview-validation.json
+      - name: Run applicability validator and retain report
+        run: >-
+          python contracts/NCGS/tests/validators/applicability_validator.py
+          --registry contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json
+          --report ncgs-applicability-validation.json
+      - name: Run contract-index validator and retain report
+        run: >-
+          python contracts/NCGS/tests/validators/contract_index_validator.py
+          --index contracts/NCGS/index/contract-index.json
+          --schema-dir contracts/NCGS/schemas
+          --report ncgs-contract-index-validation.json
+      - name: Upload validation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ncgs-validation-evidence
+          path: |
+            ncgs-preview-validation.json
+            ncgs-applicability-validation.json
+            ncgs-contract-index-validation.json
+          if-no-files-found: warn

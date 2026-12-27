@@ -166,3 +166,10 @@ Documents implementation commit: 327c72333d6b5af0a4e3f534e5c7ed76ed4ea473. Track
 Delegation schema now requires delegate_type HUMAN/AI/AUTOMATION. Semantic validator rejects the explicit AI/automation prohibited capabilities from NCGS-000514/000518 and reversed validity intervals. Added positive/negative policy tests. NCGS-000390 still contains the broader “unless separately delegated” exception; normative edit is blocked pending Owner decision ODR-002. Cryptographic signature verification and trusted key registry are not established. CI run 52155335880 was queued at last observation; no step results were available. F-021 remains CRITICAL / OPEN.
 
 Consolidated Owner decision register: evidence/NCGS/NCGS_OWNER_DECISION_REGISTER_20261227.md.
+
+
+## NCGS-ENG-PKG-004 Addendum 001 — F-011 graph integrity
+
+Documents implementation commit: 5433e1d5cbba44354175ef562b5fc51f61ff272b. Tracking update commit: bdf94e81fe7c32ecb3da530b45a0b5be1b5dcbb7.
+
+Contract-index semantic validator now checks reciprocal exact-revision parent/child links, matching parent requirement coverage on both sides, duplicate references and acyclic parent hierarchy. Added negative tests for coverage mismatch and hierarchy cycles. CI run 52155756891 failed before steps; tests NOT EXECUTED. F-011 remains OPEN pending complete authoritative index, exact-SHA execution and Independent Auditor retest.

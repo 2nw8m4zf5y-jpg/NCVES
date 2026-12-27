@@ -949,3 +949,19 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Governance incident: two unintended draft package files were committed to NCVES `main` because two create-file calls omitted the explicit branch argument. Main HEAD is `430b6a4ad20bb5e990ad6a60820d21c0f9e1f155`; original commits remain preserved. Draft corrective PR #5 (`https://github.com/2nw8m4zf5y-jpg/NCVES/pull/5`) deletes only those two unintended files, without rewriting history or merging. Repair branch `repair/remove-unauthorized-main-research-artifacts-20261227` HEAD `df88408a3946aa04e114bf3f376ca43c33150cbb`. PR is OPEN / DRAFT / NOT MERGED; Owner review/merge remains required. No further main-branch write occurred.
 - No System Contract, Roadmap, Mandate, requirements Register, Owner Decision Register, Oracle schema, test register, protected branch or application code was intentionally modified. No FND-008 execution, stakeholder validation, independent audit, downstream implementation, build, CI, release or deployment occurred.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 sequencing deviation UNRESOLVED; Batch009 NOT STARTED.
+
+
+## Session 054 — Architecture classification correction and package metadata repair (2026-12-27)
+
+- Work package: PH-00 / Layer 00 / FND-008 Batch007; SYS-172–SYS-175 source-based architecture reconciliation and correction of stale report metadata.
+- Live intake branch: `engineering/ncves-ph00-layer00-rev050-20261226`; NCVES HEAD `ea60fa5ee18c8ba5d0328c7604d9a95879f55fe3`; Documents HEAD `5aa4a63197aa97ab0fcb1cd7e5c1da0f588ad689`.
+- Re-read approved Engineering Mandate Rev0.6.1 (blob `b85f43ef4b7309ddee9ceac15febebb325727b12`), selected working Contract Rev0.3.0 (blob `e6a0bf2f11ac32467db93595202566b9e96cc575`) and Roadmap Rev1.2.0 (blob `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`).
+- Confirmed Contract §14.1 contains 18 logical responsibilities; Roadmap §7 contains 13 initial logical modules; entries 01–13 have direct/name-equivalent matches; entries 14–18 have no §7 module match.
+- Roadmap §§34.1–34.4 distinguishes requirement, capability, executable function, WI, scenario/test and Oracle, and does not mandate one deployable service per function. Later operational sections provide topic affinity for entries 14–18 but no parent/child mapping.
+- Architecture 13-to-18 Crosswalk Rev0.2.0 corrects the prior unsupported `CROSS_CUTTING_COMPOSITION_CANDIDATE` label to `UNCLASSIFIED_ADDITIONAL_LOGICAL_RESPONSIBILITY` for entries 14–18. No hierarchy, module ID, owner, WI or Gate is created.
+- Architecture Design Coverage Review Rev0.8.0 records the source evidence, three viable alternatives, and verdict INSUFFICIENT EVIDENCE to freeze hierarchy. F-B007-ARC-009 remains OPEN for Owner review; no semantic contradiction is claimed.
+- Corrected stale document metadata through Current Package Reconciliation Rev0.22.0 and Master Quality Status Rev0.21.0. Rev0.21.0 and Rev0.20.0 historical files remain unchanged.
+- Verified current controlled ODR path and 15 pending rows. No Owner decision is recorded.
+- Rechecked Draft PR #5: OPEN / DRAFT / NOT MERGED; repair branch `df88408a3946aa04e114bf3f376ca43c33150cbb`. No merge or main-branch write performed.
+- No Contract, Roadmap, Mandate, requirement register, worksheet, Owner Decision Register, test register, application code or protected branch changed. No FND-008 execution, stakeholder validation, implementation, build, test, CI, security scan, independent audit, release or deployment occurred.
+- Program state: Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 sequencing deviation UNRESOLVED; Batch009 NOT STARTED.

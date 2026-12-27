@@ -1022,3 +1022,34 @@ The current Documents working branch does not contain the selected System Contra
 
 #### Read-back controls
 The four new research outputs plus updated Session Log must be independently fetched from both working branches after publication. Exact content equality and common Git blob SHA are required. The manifest's own blob SHA and final branch heads are verified separately after its commit.
+
+
+### 23.28. Historical source recovery and Roadmap precursor crosswalk — Session 038
+
+| Artifact | NCVES path | Documents path | Common Git blob SHA | Disposition |
+|---|---|---|---|---|
+| Historical Source Recovery Addendum Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_HISTORICAL_SOURCE_RECOVERY_ADDENDUM_001_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_HISTORICAL_SOURCE_RECOVERY_ADDENDUM_001_Rev0.2.0_DRAFT.md` | `c28f202f20a41ca80f4db0e1ae3e8555b561a399` | Extends source-lineage research; root origin remains unknown. |
+| Roadmap Precursor Crosswalk Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_ROADMAP_PRECURSOR_CROSSWALK_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_ROADMAP_PRECURSOR_CROSSWALK_Rev0.1.0_DRAFT.csv` | `8104ee68a21ab4a38987589f650a9f6b3cd87fed` | 25 rows; contextual predecessor classes only; no accepted origin links. |
+| Reconciliation Findings Rev0.3.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.3.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.3.0_DRAFT.csv` | `f130f4140c2bf974d1df24c0bf99176cf87457f8` | Adds F005 for non-PH-00 overlap with SYS-172–175; OPEN. |
+| Current Package Reconciliation Rev0.6.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.6.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.6.0_DRAFT.md` | `1fdfbe5449c56115111049959014f2abb233685c` | Updates current source-lineage and cross-context status; no acceptance implied. |
+| Master Quality Status Rev0.5.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.5.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.5.0_DRAFT.md` | `86bf6783007bcec1f48eb260fb32108e9b74fbda` | Updates navigation; substantive Batch007 status unchanged. |
+| PH-00 Layer00 Session Log after Session 038 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `1c31b024315fc892037dc815a748c2531257974a` | Appends exact scope, source checks, limits, findings and status. |
+
+#### Verified source and authority conclusions
+- Contract Rev0.1.0 contains SYS-151–175; exact declarations are unchanged in Rev0.2.0 and Rev0.3.0 (25/25).
+- The first located Contract file addition is commit `4f27196a87be0ce74afdb3d901c71496809046d2`; parent lacks the contract path and contains Roadmap `ROADMAP.md` at blob `e908783993bedc1ef781f1721a6b0d036ea9d4ab`.
+- Roadmap Rev1.0.0 gives direct textual predecessor evidence for SYS-172, partial design/scope context for selected other requirements, and no located clause-level predecessor for several.
+- Prompt 002 is a different earlier NCVES system scope and is not established as the origin of the universal SYS-151–175 clauses.
+- The located 15-row ODR draft and 19-row reconciliation contain no SYS-151–175 decision; no Owner disposition was found.
+- Non-PH-00 SYS-172–187 traceability proposal overlaps SYS-172–175 but remains proposal-only. F005 is OPEN.
+- Root origin UNKNOWN / NOT ESTABLISHED 25/25; accepted stakeholder needs 0; scoped Owner decisions 0; no `DERIVES_FROM` relation accepted.
+
+#### Status and sequence
+- Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED.
+- PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN.
+- Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.
+- Batch008 sequence deviation unresolved; Batch009 not started.
+- No normative source, Owner Decision, protected branch or Owner-controlled field changed.
+
+#### Read-back controls
+All six artifact pairs listed above must be independently fetched from both working branches after publication. Exact content equality and common Git blob SHA are required. The manifest's own blob SHA and final branch heads are verified separately after its commit.

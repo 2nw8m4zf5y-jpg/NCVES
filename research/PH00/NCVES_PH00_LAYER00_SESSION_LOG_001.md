@@ -662,3 +662,44 @@ Next: finish 310-row review in groups <=25, all five PH-00 work items, complete 
 - Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED. Batch008 sequence deviation remains unresolved.
 
 No protected branch, main branch, normative contract, Roadmap, Register, Worksheet, Traceability, Owner Decision Register or Owner-controlled field was changed. No tests, CI, security scan, independent audit, Owner acceptance, merge or release occurred.
+
+
+## Session 038 — Historical source recovery and Roadmap precursor crosswalk
+
+**Date:** 2026-12-27  
+**Mode:** DEEP ENGINEERING RESEARCH; PH-00 / FND-008 Group 07 / Batch007 (SYS-151–SYS-175). No implementation and no independent audit.  
+**Live baseline before publication:** NCVES HEAD `37329e872314dc24dcc77b43959052f5c88ebba2`; Documents HEAD `1b0a6c575a92ac7ef86a687561dbf91a87aa1d90`; EAX branch head `cbf501783b03bde851b1495f5c01095b277229ab`.
+
+### EAX recovery
+- Recovered workstream `conv-20261224-ncves-ph00-research-002`, including OWNER-024 / ENGINEER-025 and OWNER-026 / ENGINEER-027, in addition to the already verified records 028–029.
+- Sequence and predecessor links for records 024–029 were read from the archive; no missing sequence in this range was observed.
+- Recovered historical Prompt 002 owner record 115 from stream `conv-20261213-sec001-docs-6c8f2a91`; exact content equals Documents `Prompts/002_NCVES.md` at commit `ecbdbd8784aa63882b3ae900c39596fce8a330b3` (40,168 characters).
+
+### Primary source recovery and exact comparison
+- Located Contract Rev0.1.0 blob `120407d9cd749348f0de242bd045beba831f4d7b`, Rev0.2.0 blob `8ad3d83dea15ead366177ce516c861ca3ce90764`, and Rev0.3.0 blob `e6a0bf2f11ac32467db93595202566b9e96cc575`.
+- Extracted SYS-151–SYS-175 from all three revisions and compared exact declaration strings: 25/25 present in each revision; 25/25 unchanged.
+- Verified initial Contract Rev0.1.0 addition in commit `4f27196a87be0ce74afdb3d901c71496809046d2` at 2026-12-24T07:22:22Z. Its parent `024dcf477a6681d2a554bcb8fad97b279aa735e9` lacks the contract path and contains `ROADMAP.md` with blob `e908783993bedc1ef781f1721a6b0d036ea9d4ab`. The commit is unsigned; no cryptographic authorship claim is made.
+- Roadmap Rev1.0.0 §7/§13 gives a direct textual precursor for SYS-172. PH-11 and §14 provide partial scope/design precursors for selected security/privacy requirements; several SYS-151–175 clauses have no located clause-level predecessor in the reviewed Roadmap text.
+- Created 25-row Roadmap Precursor Crosswalk Rev0.1.0 DRAFT; it records coverage class and limits without creating accepted `DERIVES_FROM` relations.
+- Prompt 002 is a prior NCVES mandate with a different system scope; it is not established as origin for the universal research-platform requirements.
+
+### Owner decision and cross-context checks
+- Located Owner Decision Register draft: 15 rows, no SYS-151–175 references.
+- Located Owner Decision Reconciliation Rev0.2.0: 19 rows, comprising 15 existing rows plus four proposed candidates; no SYS-151–175 references and no Owner dispositions.
+- Located separate non-PH-00 SYS-172–SYS-187 traceability proposal. Its 16-row matrix includes SYS-172–175 but the report labels it DRAFT / PROPOSAL ONLY / NORMATIVE EFFECT NONE / OWNER APPROVAL REQUIRED. It is not accepted mapping evidence.
+- Added finding `NCVES-B007-REC-F005` for the cross-context overlap. No phase, WI, gate, sequence or authority mapping was promoted.
+
+### Published research successors
+- Historical Source Recovery Addendum Rev0.2.0 DRAFT — blob `c28f202f20a41ca80f4db0e1ae3e8555b561a399`.
+- Roadmap Precursor Crosswalk Rev0.1.0 DRAFT — blob `8104ee68a21ab4a38987589f650a9f6b3cd87fed`.
+- Reconciliation Findings Rev0.3.0 DRAFT — blob `f130f4140c2bf974d1df24c0bf99176cf87457f8`.
+- Current Package Reconciliation Rev0.6.0 DRAFT — blob `1fdfbe5449c56115111049959014f2abb233685c`.
+- Master Quality Status Rev0.5.0 DRAFT — blob `86bf6783007bcec1f48eb260fb32108e9b74fbda`.
+
+### Conclusions and limits
+- Root origin remains UNKNOWN / NOT ESTABLISHED for 25/25; accepted stakeholder need 0; scoped Owner decisions 0 in the located draft register.
+- Rationale/Validation Matrix Rev0.2.0 remains unchanged: all 25 rows remain inference-only relative to empty source Register/Worksheet rationale fields. Historical Roadmap context does not populate Owner-controlled fields.
+- Cross-context non-PH-00 proposal remains DRAFT only. F005 OPEN.
+- Search was bounded to the pinned current branch artifacts, the cited initial Contract commit/parent, the cited Prompt 002 historical commit, the located ODR files, and recovered EAX records. Not every historical branch, EAX stream or external/off-repository draft was exhaustively searched.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; FND-008 execution NOT EXECUTED; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED. Batch008 sequence deviation remains unresolved.
+- No tests, CI, SUT verification, Oracle execution, security scan, independent audit, Owner acceptance, implementation, merge or release occurred.

@@ -853,3 +853,19 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No source Contract, Register, Roadmap, Mandate, ODR, Oracle Registry Schema, test register, Owner Decision or application code changed. No Owner-controlled field was populated.
 - Not performed: FND-008 execution, Oracle execution, stakeholder validation, independent audit, CI, security scan, implementation, merge, release, deployment or Owner acceptance.
 - Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.
+
+
+## Session 047 — Batch007 requirement-quality re-performance against current Contract Rev0.3.0 (2026-12-27)
+
+- Work package: PH-00 / Layer 00 / FND-008 Batch007; current requirement-quality review only, SYS-151–SYS-175.
+- Baseline branch `engineering/ncves-ph00-layer00-rev050-20261226`; NCVES HEAD `20ee400dc30acc8ed9e12f8ae2caa546a2f1a11e`; Documents HEAD `6d6c58fe1f36f24a1da09161fafe6c7c58fe33c8`.
+- Active working source: System Contract Rev0.3.0 blob `e6a0bf2f11ac32467db93595202566b9e96cc575`; Roadmap Rev1.2.0 blob `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`; Engineering Mandate Rev0.6.1 blob `b85f43ef4b7309ddee9ceac15febebb325727b12`.
+- Re-performed exact declaration comparison for SYS-151–SYS-175 against the 310-row Rev0.3.0 traceability companion: 25/25 exact matches.
+- Inspected all 25 Batch007 Oracle design rows. Decomposition proposals and measurable criteria exist, but all remain PROPOSED_ONLY / INCOMPLETE_DRAFT / NOT_EXECUTED; Oracle independence is not established.
+- Identified that all 25 current traceability rows remain PROPOSED_CANDIDATE with generic mapping notes and blank row-level rationale, verification and evidence fields.
+- Requirement-level quality gaps remain: origin, accountable owner, priority, risk/criticality, applicability, validation, approved rationale and change-history disposition.
+- Created Requirement Quality Re-performance Matrix Rev0.1.0 DRAFT, Requirement Quality Review Rev0.1.0 DRAFT, Current Package Reconciliation Rev0.15.0 DRAFT and Master Quality Status Rev0.14.0 DRAFT.
+- Contract Rev0.1.0 and Rev0.2.0 were not used as active design or requirement baselines; their historical files remain unchanged.
+- No new finding ID created; existing Batch007 origin, architecture and traceability findings remain open.
+- No Owner-controlled fields, normative contract/roadmap/register, implementation code, or downstream phase artifacts changed.
+- FND-008 test execution NOT EXECUTED; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED.

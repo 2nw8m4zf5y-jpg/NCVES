@@ -141,3 +141,12 @@ Documents implementation commit: d81282ce022f05b9c32f2c50398728685dc48b87. Docum
 F-025: created contracts/NCGS/templates/CONTRACT_TEMPLATE_Rev0.1.md with all 16 §9 sections, requirement metadata and explicit N/A rationale process; added synthetic sample and structural tests. F-018: added contracts/NCGS/README.md and a mode-120000 symlink to the existing canonical NCGS Rev0.4.0 file. Canonical Markdown bytes and location remain unchanged; Auditor must decide whether symlink satisfies §15. F-032: added validate_schema_set.py and a CI step to meta-validate every NCGS schema. Run 52154324464 failed before steps; all new tests and schema checks are NOT EXECUTED.
 
 F-014: normative edit remains blocked. No contract text changed. Owner proposal evidence/NCGS/NCGS_F014_OWNER_DECISION_PROPOSAL_20261227.md presents options A/B/C for a controlled candidate-only amendment. The engineering matrix records F-014 BLOCKED — OWNER NORMATIVE DECISION REQUIRED.
+
+
+## NCGS-ENG-PKG-007 — F-013 / F-015 / F-036
+
+Documents implementation commit: 3310a749ca8850c889b85dc8ff707d2237944d22. Documents tracking update commit: feddc4de1b8349f3551f3db3927d3533fe7d290f.
+
+F-013: added requirement-record schema for seven exact §10.3 states plus separate implementation/verification states and traceability fields. The normative source does not define requirement-status transitions; no transition matrix was invented. Owner proposal is included. F-015: added strict traceability-edge schema for adjacent node pairs in §11.1. F-036: registry schema now requires a single DOCUMENT root with null parent and non-root NCGS parent IDs; added graph validator and SPLIT/MERGE lineage event schema with semantic checks. Baseline inspection observed 757 records, one DOCUMENT root and no unresolved parent refs; this was not a committed validator run.
+
+CI run 52154790553 failed before steps; all new tests are NOT EXECUTED. F-013, F-015 and F-036 remain OPEN pending exact-SHA execution and Independent Auditor retest. F-013 additionally requires Owner decision on lifecycle transition semantics.

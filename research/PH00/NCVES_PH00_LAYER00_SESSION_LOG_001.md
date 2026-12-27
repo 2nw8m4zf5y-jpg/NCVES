@@ -795,3 +795,18 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No source Contract, Register, Roadmap, Oracle Registry Schema, test register, Owner Decision, approved Mandate or application code changed. No Owner policy, role, threshold, WI, Gate mapping, acceptance criterion or Oracle instance was created.
 - Not performed: test implementation, test execution, FND-008 execution, independent Oracle execution, stakeholder validation, independent audit, CI, security scan, merge, release, deployment or Owner acceptance.
 - Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.
+
+ 
+## Session 043 — Historical source-chain re-performance for SYS-151–SYS-171 (2026-12-27)
+
+- Work package: PH-00 / Layer 00 / FND-008 Batch007; historical source-origin research only.
+- Live baseline before publication: NCVES HEAD `0ae9460be9fc35fed0bea45d034df031667fdfcf`; Documents HEAD `43c75eb2ba5cd47edf0e2d9b7e3b319cade0f899`; EAX `research/ncves-bootstrap` HEAD `aa98dde2e23dda5b1445743da411542540d57934`.
+- Recovered historical Contract Roadmaps Rev0.1, Rev0.2 and Rev0.3 from Documents branch `roadmaps/contract-roadmaps-bootstrap-20261217`; verified blobs `57ac3a1b873e8aff555ae500aa503398c8b1dc51`, `a79866f5957abde0403c0044ffb5f7b8233fb0f2`, `8744b28b6f9d0a246e82a2b40c255fb685d7ab6a`.
+- Recovered NCVES v2.2 mandate from EAX `research/ncves-bootstrap`, blob `ca403eef0038da3d074d17f020893925d98ba2b2`. Its status is RESEARCH / BOOTSTRAP / NOT APPROVED. EAX owner sequence 5 blob `60ac4e7125748c7e8e2ef5ca57aa6ca5a459f97e` accepted it as a working Phase A mandate only and expressly prohibited individual contract-content research; engineer sequence 6 blob `4cb0bf6215748c7e8e2ef5ca57aa6ca5a459f97e` reports compliance with that restriction.
+- Verified Roadmap Rev0.2 states Mandate v1.0 and v2.2 remained separate proposed sources and no controlling mandate was selected. Roadmap Rev0.1 contains broad security/privacy/licensing/IP/secret and provenance precursors; Rev0.2/0.3 contain component/gate/evidence/provenance themes, not the detailed SYS clauses.
+- Re-extracted SYS-151–SYS-171 exact declarations from Contract Rev0.1.0 blob `4945764f8b957a81069574b22576397da2d1fb67`, Rev0.2.0 blob `8ad3d83dea15ead366177ce516c861ca3ce90764`, and Rev0.3.0 blob `e6a0bf2f11ac32467db93595202566b9e96cc575`; byte-for-byte equality verified 21/21.
+- Created Source Coverage Reperformance Matrix Rev0.2.0 DRAFT and Origin Lineage Supplement Rev0.2.0 DRAFT, with expanded historical source inventory and exact contract text-parity result.
+- No new finding ID created. F-B007-ORIGIN-002 and F-B007-ORIGIN-003 refined; F-B007-ORIGIN-001–005 remain OPEN. Root origin remains UNKNOWN / NOT ESTABLISHED (21/21).
+- No source Contract, Roadmap, Mandate, Register, Worksheet, Traceability, Owner Decision, approved Engineering Mandate or application code changed. No Owner-controlled field was populated.
+- Not performed: FND-008 execution, Oracle execution, stakeholder validation, independent audit, CI, security scan, implementation, merge, release, deployment or Owner acceptance.
+- Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.

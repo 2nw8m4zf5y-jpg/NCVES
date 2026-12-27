@@ -1130,3 +1130,19 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Session040 section 23.30 self-reference marker is corrected in this successor; the manifest's own SHA is established by post-commit read-back and Git tree, not embedded in its content.
 - Verified: Oracle design/requirement declaration parity 21/21; adversarial integration 21/21; Oracle registry instances 0; direct SYS-151–171 test mappings 0; execution NOT EXECUTED.
 - Findings NCVES-B007-REC-F007 OPEN; NCVES-B007-REC-F008 and F009 remediated by successors. No normative source or Owner-controlled field changed.
+
+ 
+### 23.33 Session 043 — Historical source-chain re-performance for SYS-151–SYS-171 (2026-12-27)
+
+- Baseline branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Baseline NCVES HEAD: `0ae9460be9fc35fed0bea45d034df031667fdfcf`.
+- Baseline Documents HEAD: `43c75eb2ba5cd47edf0e2d9b7e3b319cade0f899`.
+- EAX v2.2 source branch: `research/ncves-bootstrap`; HEAD `aa98dde2e23dda5b1445743da411542540d57934`.
+- Session043 artifacts expected in both repositories with identical Git blob SHA:
+  - Source Coverage Reperformance Matrix Rev0.2.0 — `42632611297783a658bd46ff9e2a81cfe052b0b0`.
+  - Origin Lineage Supplement Rev0.2.0 — `bfcec9d211247309e5c13ff7d7a031d81f84032f`.
+  - Current Package Reconciliation Rev0.11.0 — `bdc235b0d0a4d138bcf7f34196ca232d475bf5c5`.
+  - Master Quality Status Rev0.10.0 — `43c5b663caa8ece59891dffb9115912585069862`.
+  - Session Log through Session043 — `3b81570cfa84af68df50d87ea6ba79d43cc08585`.
+- Recovered Roadmap Rev0.1–Rev0.3 and NCVES v2.2; verified SYS-151–171 declaration parity across Contract Rev0.1.0/0.2.0/0.3.0 (21/21). Direct source derivation remains NOT ESTABLISHED (0/21).
+- No normative source or Owner-controlled field changed. No FND-008 execution or independent audit occurred.

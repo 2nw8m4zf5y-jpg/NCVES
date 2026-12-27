@@ -860,3 +860,26 @@ Both artifacts were fetched from NCVES and Documents; full content and blob SHA 
 - Source/Stakeholder matrix Rev0.2.2 structural validation: 25 rows, 20 columns, IDs SYS-151–SYS-175 exactly once and in order; stakeholder candidate counts remain 12/13/0.
 - Architecture matrix structural validation: 4 rows, 15 columns, IDs SYS-172–SYS-175 exactly once and in order.
 - Session Log blob SHA was independently read back from both repositories before this Manifest append; final Sync Manifest blob SHA is established only after post-append read-back and is not self-referenced here.
+
+
+### 23.22. Mandate authority-reference correction and bounded source-origin recovery — Session 032
+
+| Artifact | NCVES path | Documents path | Common Git blob SHA | Disposition |
+|---|---|---|---|---|
+| Current-Package Reconciliation Rev0.3.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.3.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.3.0_DRAFT.md` | `a7ea0c591c7e97475f920eeae6013653b5d80cb2` | Corrects current mandate authority reference; prior Rev0.2.0 preserved. |
+| Rationale/Validation Review Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_REVIEW_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_RATIONALE_VALIDATION_REVIEW_Rev0.2.0_DRAFT.md` | `2daa9a831f830a5f28094c232ffcb83a108ab159` | Corrects current mandate authority reference; prior Rev0.1.0 preserved. |
+| SYS-151–SYS-171 Acceptance/Oracle Design Rev0.1.4 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.4_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS151_SYS171_ACCEPTANCE_ORACLE_DESIGN_Rev0.1.4_DRAFT.md` | `4a5183cb36ec77fe8c262fa2de273b7bcfc93660` | Corrects current mandate authority reference only; prior Rev0.1.3 preserved. |
+| Session Log after Session 032 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ecfb3e37f4ff4cf9b9cbf3ea8ae2e94f77a3b993` | Session 032 appended; exact mirror read-back pending. |
+
+#### Authority and source-recovery findings
+- Engineering Mandate Rev0.6.1 blob `b85f43ef4b7309ddee9ceac15febebb325727b12` is APPROVED / ACTIVE within its declared scope. System Contract Rev0.3.0 remains DRAFT / OWNER APPROVAL REQUIRED.
+- Three current-navigation research artifacts had stale references to Mandate Rev0.6.0 as DRAFT. Successor artifacts correct the current authority reference without changing substantive criteria or promoting any draft to approved status.
+- Historical EAX Owner record 115 contains the original `Prompts/002_NCVES.md` content and is explicitly NOT APPROVED. It is an earlier thematic input, not accepted root-origin evidence for SYS-151–175.
+- GitHub code search returned zero results but marked the result set incomplete; issue/PR searches returned zero matches for the bounded SYS-151/SYS-172 queries. These results do not prove absence. Owner Decision Register still has no SYS-151–175 decisions.
+- Root origin remains NOT ESTABLISHED for 25/25; no DERIVES_FROM relation accepted; stakeholder mappings remain 12 PARTIAL / 13 NO DIRECT NEED IDENTIFIED / 0 accepted.
+- The Roadmap Rev1.2.0 / Documents working-branch discrepancy and stale `ROADMAP.md` pointer remain unresolved. No copy, merge or normative edit was made because canonicalization is an owner-controlled configuration decision.
+- No tests, FND-008 execution, stakeholder validation, system verification, implementation, CI, Independent Audit, Owner acceptance or release action occurred. Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED; Batch008 deviation unresolved.
+
+#### Read-back controls
+- The three successor artifacts and updated Session Log must be fetched independently from both repositories after publication. Exact content and common Git blob SHAs are required for each pair.
+- This manifest section is not self-referential. The final manifest blob SHA and resulting branch heads are established only by post-commit read-back.

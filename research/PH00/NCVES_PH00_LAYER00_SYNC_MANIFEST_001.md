@@ -1091,7 +1091,7 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
   - Current Package Reconciliation Rev0.8.0 — `2bf08ced2a5aca77851aedd84031d4da5917441b`.
   - Master Quality Status Rev0.7.0 — `c98858db53f689f921b3fa6c817fe8e6cc91a6fe`.
   - Session Log through Session040 — `b6744fb7f78599749cf87735f5404a9f64c98081`.
-  - Sync Manifest section 23.30 — `{{MANIFEST_SHA}}`.
+  - Sync Manifest section 23.30 — self SHA is established by post-commit read-back and the Git tree; it is not embedded in its own content.
 - Exact NCVES and Documents read-back completed for all seven artifacts; full content and blob SHA matched. No source/normative/Owner-controlled artifact changed.
 - EAX current turn records are handled separately on `conversation-archive/bootstrap`; this manifest does not claim EAX archival before its own verified commit/read-back.
 - Historical mirror exceptions remain: four exact source blobs absent from Documents and two same-basename Batch02 files with divergent content. No source authority or missing governance destination was guessed.
@@ -1113,3 +1113,20 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Source recovery: owner prompt sequence 115 exactly matches Documents Prompts/002_NCVES; Roadmap Rev1.0.0 and earlier NAGAPLAS contracts are thematic predecessors only. Direct clause-level origin remains UNKNOWN for SYS-151–171.
 - No normative source or Owner-controlled field changed. No FND-008 execution, Oracle execution, independent audit, implementation, CI or Owner acceptance occurred.
 - Session041 six deliverables require exact NCVES/Documents read-back verification before sync status is final.
+
+ 
+### 23.32 Session 042 — SYS-151–SYS-171 Oracle design assurance re-performance (2026-12-27)
+
+- Baseline branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Baseline NCVES HEAD: `f4e3baf6801ba2b623df0f938e5507918556ea40`.
+- Baseline Documents HEAD: `bf533398b9e6f7b75c0dd539cbd077ac119889ca`.
+- Session042 artifacts expected in both repositories with identical Git blob SHA:
+  - Oracle Design Reperformance Matrix Rev0.1.0 — `79bf958cb5b2652e82d776859bf60dcb00c6d83e`.
+  - Oracle Design Assurance Reperformance Rev0.1.0 — `ab7621126f9f3df462fa24be1920e0f48bb42ef2`.
+  - Reconciliation Findings Rev0.5.0 — `9a50659aa17ee7c039d82ec6650297f0f57fa152`.
+  - Current Package Reconciliation Rev0.10.0 — `b084c14628c3b92c6e77b4b1f658a90c2825fd5f`.
+  - Master Quality Status Rev0.9.0 — `bca1d2d03cfe5962c5098e0c23d8bc1f6339de93`.
+  - Session Log through Session042 — `a1f0d304cbfd09e0181acd5dea3125bf806dc8ff`.
+- Session040 section 23.30 self-reference marker is corrected in this successor; the manifest's own SHA is established by post-commit read-back and Git tree, not embedded in its content.
+- Verified: Oracle design/requirement declaration parity 21/21; adversarial integration 21/21; Oracle registry instances 0; direct SYS-151–171 test mappings 0; execution NOT EXECUTED.
+- Findings NCVES-B007-REC-F007 OPEN; NCVES-B007-REC-F008 and F009 remediated by successors. No normative source or Owner-controlled field changed.

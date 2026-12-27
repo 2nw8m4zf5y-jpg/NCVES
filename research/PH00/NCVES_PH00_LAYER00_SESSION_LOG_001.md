@@ -779,3 +779,19 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No source Contract, Roadmap, Register, Worksheet, Traceability, Owner Decision, approved Mandate or application code changed. No Owner-controlled field was populated.
 - Not performed: FND-008 execution, Oracle execution, stakeholder validation, independent audit, CI, security scan, implementation, merge, release, deployment or Owner acceptance.
 - Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.
+
+ 
+## Session 042 — SYS-151–SYS-171 Oracle design assurance re-performance (2026-12-27)
+
+- Work package: PH-00 / Layer 00 / FND-008 Batch007; Oracle design and execution-readiness research only.
+- Live baseline before publication: NCVES HEAD `f4e3baf6801ba2b623df0f938e5507918556ea40`; Documents HEAD `bf533398b9e6f7b75c0dd539cbd077ac119889ca`; branch `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Re-read System Contract Rev0.3.0, Requirements Register Rev0.1.0, Oracle design/matrix Rev0.1.3/Rev0.1.4, adversarial challenge matrix/report, Oracle Registry Schema/Instantiation Plan, Oracle and Evaluation Model, Foundation Acceptance Tests, PH-00 Acceptance Test Protocol and synthetic fixture set.
+- Verified exact declaration parity Contract/Register/Oracle Matrix: 21/21; Oracle Matrix 21 rows and 16 non-empty columns; Adversarial Matrix 21 rows; dependency tokens and challenge dispositions reflected in Oracle Matrix: 21/21.
+- Verified Oracle Registry Schema is header-only (19 columns, zero instances); Instantiation Plan explicitly says zero Oracle instances and no independent execution environment, external custodian, signing identity or trust root claimed.
+- Foundation Acceptance Tests contains 55 rows and no direct SYS-151–171 test mapping. PH-00 Acceptance Test Protocol contains 21 rows and no direct SYS-151–171 mapping. The generic PH-00 fixture pack does not instantiate 21 row-specific Oracles.
+- Re-read Session041 Current Package Rev0.9.0 and found four unresolved template markers; re-read Session040 Sync Manifest §23.30 and found an unresolved self-reference marker. Added findings NCVES-B007-REC-F008 and F009; both are remedied in the current package/manifest successors, with historical snapshots preserved.
+- Created Oracle Design Reperformance Matrix Rev0.1.0 DRAFT, Oracle Design Assurance Reperformance Rev0.1.0 DRAFT, Reconciliation Findings Rev0.5.0 DRAFT with new finding NCVES-B007-REC-F007 and documentation findings NCVES-B007-REC-F008/F009, Current Package Reconciliation Rev0.10.0 DRAFT and Master Quality Status Rev0.9.0 DRAFT.
+- NCVES-B007-REC-F007 records the Oracle instantiation and test-mapping gap. It is an engineering finding, not a test failure. Oracle independence remains NOT ESTABLISHED and execution NOT EXECUTED.
+- No source Contract, Register, Roadmap, Oracle Registry Schema, test register, Owner Decision, approved Mandate or application code changed. No Owner policy, role, threshold, WI, Gate mapping, acceptance criterion or Oracle instance was created.
+- Not performed: test implementation, test execution, FND-008 execution, independent Oracle execution, stakeholder validation, independent audit, CI, security scan, merge, release, deployment or Owner acceptance.
+- Current state remains Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.

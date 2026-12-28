@@ -347,9 +347,9 @@ The tracker records seven of thirteen SYS-288 batch artifacts. Batch 007 remains
 
 | Artifact | NCVES path | Documents mirror path | Common Git blob SHA |
 |---|---|---|---|
-| SYS-172–175 traceability reassessment Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TRACEABILITY_REASSESSMENT_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TRACEABILITY_REASSESSMENT_Rev0.2.0_DRAFT.md` | 255314bf5e933bd40f62337aa3f0d9eb4a02ae1e |
+| SYS-172–175 traceability reassessment Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TRACEABILITY_REASSESSMENT_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TRACEABILITY_REASSESSMENT_Rev0.2.0_DRAFT.md` | d0e1763c8f275af7a55099f9a8ca8f6c8a9ed959 |
 | SYS-172–175 typed traceability matrix Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TYPED_TRACEABILITY_MATRIX_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_TYPED_TRACEABILITY_MATRIX_Rev0.2.0_DRAFT.csv` | e5c3434848471532852a6413d8ef67cf87d2aaaf |
-| PH-00 Layer 00 session log after Session 017 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | 4acf252bd3ac56ee20604accba0d3f596657f596 |
+| PH-00 Layer 00 session log after Session 017 | `research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_001.md` | 2d0cd8f457cfabd387157551087d07033c2309b9 |
 | PH-00 Layer 00 sync manifest after Session 017 | `research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | `ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md` | PENDING_READBACK |
 
 - Roadmap review distinguishes design coverage, implementation ownership, supporting dependencies, verification ownership and gate applicability. The prior broad mapping was narrowed where a work-item definition did not cover the full requirement.

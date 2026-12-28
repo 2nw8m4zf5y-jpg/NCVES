@@ -1548,3 +1548,16 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Exact read-back: 2/2 artifact pairs matched byte-for-byte at the returned content level and shared identical Git blob SHAs. Session Log and Sync Manifest prior versions also matched across repositories.
 - NCVES first publication commit: `712bb260cd297e04e118e8238ec0c6f1832668e3`; Documents first publication commit: `2cc945ca87f2bb74ad436706ae68e8f13ce1f74a`.
 - Correction retained: 10 true multi-affinity rows; Subject is association-only and excluded. No ownership, interface, writer or transaction guarantee was created.
+
+
+### §23.66 Session068 supplemental — Roadmap 13-to-18 cross-check
+
+| Artifact | NCVES path | Documents mirror path | Git blob SHA |
+|---|---|---|---|
+| Multi-Affinity Roadmap 13-to-18 Cross-Check Rev0.1.0 | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.md` | pending paired publication read-back |
+| Multi-Affinity Roadmap 13-to-18 Cross-Check CSV Rev0.1.0 | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.csv` | pending paired publication read-back |
+
+- Roadmap Rev1.2.0 §7 has 13 initial modules; Contract Rev0.3.0 §14.1 has 18 responsibility locators.
+- 7/10 candidate pairs use only Roadmap §7 locators; 3/10 involve items 16–18 absent from §7. No hierarchy or ownership inferred.
+- F-B007-ARC-004 and ARC-008 remain OPEN. DRAFT / NON-NORMATIVE / NOT ACCEPTED.
+- Publication SHA and paired read-back to be appended after successful publication.

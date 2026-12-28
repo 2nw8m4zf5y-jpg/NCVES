@@ -1226,3 +1226,16 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Exact read-back verified for both artifact pairs: 2/2 content matches and 2/2 common Git blob SHA matches.
 - Session Log and Sync Manifest were also read back after paired publication; content and blob SHA matched across NCVES and Documents before this verification addendum.
 - The corrected multi-affinity denominator is 10; Subject is excluded as association-only. F-B007-ARC-004 remains OPEN.
+
+
+### Session068 supplemental package — Roadmap §7–§8 population cross-check
+
+- Compared all ten corrected multi-affinity rows with canonical Roadmap Rev1.2.0 §§7–8 (blob `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`).
+- Seven pairs use responsibility locators both present in the 13-module Roadmap §7 list. Three pairs involve Contract items absent from §7: Defect (18/11), ChangeEvent (07/18), Invocation (16/17).
+- Items 14–18 remain unclassified relative to the 13 initial Roadmap modules. No parent/child/cross-cutting classification is inferred.
+- Roadmap §7–§8 supports conceptual distinctions, not accepted interfaces, ownership, write authority or transactions. INF-002 remains inferred/unaccepted.
+- F-B007-ARC-004 and F-B007-ARC-008 remain OPEN; no new finding ID.
+- Supplemental paired artifacts:
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.md` ↔ `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.md`.
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.csv` ↔ `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.csv`.
+- Static review only; no runtime tests, implementation, build, CI, independent assurance, Owner decision or normative change.

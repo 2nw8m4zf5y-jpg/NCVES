@@ -1643,3 +1643,25 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Crosswalk CSV blob SHA: `ed3a8fbb032e7e30b53f027c4d38bca18397b728`; exact content read back in both repositories.
 - Active Rev0.7.0 mandate, Owner Approval record, Session Log and Sync Manifest pairs were also read back and confirmed identical.
 - Finding disposition remains ARC-004 OPEN / ARC-008 OPEN; no new finding IDs or status changes.
+
+
+### §23.73 Session070 — SYS-173 descriptor coverage reconciliation
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| SYS-173 Five-Field Descriptor Coverage Reconciliation Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_SYS173_FIVE_FIELD_DESCRIPTOR_COVERAGE_RECONCILIATION_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_SYS173_FIVE_FIELD_DESCRIPTOR_COVERAGE_RECONCILIATION_Rev0.1.0_DRAFT.md` | `1064c5cd1bb7f1c8fc498f1a07f0a5c7954bb053` |
+| Architecture Module Descriptor Coverage Matrix Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_MODULE_DESCRIPTOR_COVERAGE_MATRIX_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARCHITECTURE_MODULE_DESCRIPTOR_COVERAGE_MATRIX_Rev0.2.0_DRAFT.csv` | `2cbe5c683a9ed3a10cff9cc3ad1df03769d7c7af` |
+
+- Descriptor denominator remains 18 Contract §14.1 responsibility locators, not 18 approved module IDs.
+- Complete five-field descriptors: 0/18. Five SYS-173 field counts are recorded in the report.
+- Items 14–18 are labelled `UNCLASSIFIED_ADDITIONAL_LOGICAL_RESPONSIBILITY` in the successor matrix; no hierarchy is assigned.
+- ARC-001, ARC-004 and ARC-008 remain OPEN; no new findings or status changes.
+- Exact paired read-back and resulting commit SHAs are appended after verification.
+
+### §23.74 Session070 — activation commit identities
+
+- NCVES Rev0.7.0 activation commit: `ccb76ff639ccdac821f0fd45a3e33cab30dbf852`.
+- Documents Rev0.7.0 activation commit: `2c2093bcaf7fd7371dbfeb7594e6ce7fe99dc896`.
+- Rev0.7.0 approved mandate blob: `eb3e054a56ff038403a7271825373c6be6fbdae0`.
+- Owner Approval record blob: `6108cab60839585aa61661b6d62673a873e253e9`.
+- Activation read-back confirmed identical mandate, approval record, Session Log and Sync Manifest pairs.

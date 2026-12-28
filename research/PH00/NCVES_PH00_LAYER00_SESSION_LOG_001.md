@@ -1295,3 +1295,14 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - Documents: `6a03369cb34776359521d254b7cbd09f874d7ddc`
 - Exact read-back verified for the new Markdown and CSV crosswalks, approved Rev0.7.0 mandate, Owner Approval record, Session Log and Sync Manifest; each canonical/mirror pair has identical content and Git blob SHA.
 - Crosswalk blob SHAs: Markdown `f5f2a05519e8e8bed963f4cc56e9eeb67d5b7bb3`; CSV `ed3a8fbb032e7e30b53f027c4d38bca18397b728`.
+
+
+- INFINITY activation commit and final paired verification:
+  - NCVES activation commit: `ccb76ff639ccdac821f0fd45a3e33cab30dbf852`
+  - Documents activation commit: `2c2093bcaf7fd7371dbfeb7594e6ce7fe99dc896`
+  - Approved mandate blob `eb3e054a56ff038403a7271825373c6be6fbdae0` and Owner Approval blob `6108cab60839585aa61661b6d62673a873e253e9` read back exactly in both repositories.
+- Second bounded package: SYS-173 five-field descriptor coverage reconciliation across all 18 Contract §14.1 locators.
+- Matrix Rev0.1.0 counts: responsibilities 13 PARTIAL / 5 NOT ESTABLISHED; owned data 0/18 established; public interfaces 18 PARTIAL; dependencies 18 PARTIAL; failure behavior 18 PARTIAL; complete five-field descriptors 0/18.
+- Identified stale relationship wording for Contract items 14–18 in matrix Rev0.1.0. Successor Rev0.2.0 changes only the relationship classification to `UNCLASSIFIED_ADDITIONAL_LOGICAL_RESPONSIBILITY`, aligned with Architecture Design Coverage Review Rev0.8.0. Original Rev0.1.0 remains immutable.
+- F-B007-ARC-001, F-B007-ARC-004 and F-B007-ARC-008 remain OPEN; no new finding IDs or status changes. No module IDs, owners, hierarchy, WIs, Gates or ODR decisions created.
+- New descriptor reconciliation report and matrix successor are DRAFT / NOT ACCEPTED. Runtime tests/build/CI/Independent Audit not executed.

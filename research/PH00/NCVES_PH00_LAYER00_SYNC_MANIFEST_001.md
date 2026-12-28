@@ -1487,3 +1487,15 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Source-bounded review confirmed narrow test scopes; no duplicate case IDs or unsupported universal transaction/recovery claims identified.
 - No existing case/assertion/finding, normative contract, owner-controlled field, roadmap, Gate, WI or acceptance state was changed.
 - Exact pair synchronization and read-back required before this session is reported verified.
+
+
+### 23.60 Session065 — Authorization scope and source alignment review
+
+| Artifact | NCVES path | Documents mirror path | Git blob SHA |
+|---|---|---|---|
+| Authorization Scope Review Rev0.1.0 | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_AUTHORIZATION_SCOPE_REVIEW_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_AUTHORIZATION_SCOPE_REVIEW_Rev0.1.0_DRAFT.md` | `18c9de74f0c33c4aef2dafcb223c5f125bbbc3bc` |
+
+- Artifact content and blob SHA read back from both repositories before tracking-file updates: NCVES `18c9de74f0c33c4aef2dafcb223c5f125bbbc3bc`; Documents `18c9de74f0c33c4aef2dafcb223c5f125bbbc3bc`.
+- Source basis: System Contract Rev0.3.0 `e6a0bf2f11ac32467db93595202566b9e96cc575`; Roadmap Rev1.2.0 `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`; AUTHORIZATION boundary subset `201746f8065576c576ee13930cc95e83dc757eee`; negative-case register `a25ee1d611d6be7804edb7d30c59426338636696`.
+- SYS-257 is excluded from Batch007 because Roadmap Rev1.2.0 maps dispatch/capability-grant work to PH-09 WI-008 / GATE-07.
+- All assertions remain NOT_EXECUTED / NOT_ACCEPTED; Independent Oracle NOT_ESTABLISHED. No implementation or tests were run.

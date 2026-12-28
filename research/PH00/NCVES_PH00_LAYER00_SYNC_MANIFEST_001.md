@@ -1713,3 +1713,12 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Seven later dimension-specific cases reviewed; none directly tests entity/module ownership or competing sources of truth.
 - ARC-004 remains OPEN; no new finding ID or status change.
 - Exact paired read-back and resulting commit SHAs are appended after verification.
+
+
+### §23.79 Session070 — ARC-004 boundary/Oracle coverage publication verification
+
+- NCVES commit: `523c57c6c62806ddec08e2b53436e6e75bd1eb53`.
+- Documents commit: `8c4ca66f775b56ef18dd0867af9746e3e1ebecb9`.
+- Reassessment report blob: `9b325fee4d176be21466ec7dc9cb8388b3f4fd79`; exact paired read-back verified.
+- Session Log blob: `13c968a2db9d3f487689ee180f0b9192a9dde039`; exact paired read-back verified before this addendum.
+- Sync Manifest blob: `03f3785afe03cfa60e8741a9498fb0365a407083`; exact paired read-back verified before this addendum.

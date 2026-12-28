@@ -1335,3 +1335,9 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Seven later candidates DIM-NEG-034…039 and EXT-NEG-009-ATOMIC-01 cover replay, retry/partial-write, checkpoint, interruption, evidence write/read-back and narrow ID allocation; none directly tests competing authoritative owners.
 - F-B007-ARC-004 remains OPEN; no new finding ID or status change. No invented reject/quarantine/last-write-wins/single-writer behavior. Ownership-conflict expected result remains UNKNOWN pending source/Owner definition.
 - New boundary/Oracle coverage reassessment is DRAFT / NOT ACCEPTED; no test executed, no runtime/build/CI/Independent Audit.
+
+
+- Paired publication commits for the ARC-004 boundary/Oracle coverage reassessment:
+  - NCVES: `523c57c6c62806ddec08e2b53436e6e75bd1eb53`
+  - Documents: `8c4ca66f775b56ef18dd0867af9746e3e1ebecb9`
+- Exact read-back verified for the coverage reassessment report and both tracking files; canonical/mirror content and Git blob SHAs match.

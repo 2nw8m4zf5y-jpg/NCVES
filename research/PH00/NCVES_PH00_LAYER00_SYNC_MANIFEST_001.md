@@ -1399,3 +1399,12 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Defect: original B and C expected-result text each had one unique value repeated 33 times. Corrected successor tailors B/C by operation class, target object, observable output and pinned source clause; unspecified semantics remain UNKNOWN.
 - All new files are DRAFT / NON-NORMATIVE / NOT ACCEPTED. Assertions NOT_EXECUTED; Independent Oracle NOT ESTABLISHED. No normative, governance, module, owner, WI, Gate or acceptance changes.
 - Exact blob SHA and post-update branch heads are established by the paired repository read-back below.
+
+
+### 23.51 Session060 — Exact paired read-back verification
+
+- Artifact publication commits: NCVES `1aaa9e050fb7dfb7a362bbd689b07ff8d005c4bd`; Documents `10d716387aaf4639e10dbe94ff28c11fa34357db`.
+- Matrix Rev0.2.0 common Git blob SHA: `9068d19af78850fd75d90908bff7ab256ebf369b`; exact content and SHA verified in both repositories.
+- Specificity Review Rev0.1.0 common Git blob SHA: `997a758a1d0765421c11f8c95c26bf24c7f3b1fe`; exact content and SHA verified in both repositories.
+- Session Log pre-addendum common Git blob SHA: `0942ac71a9ec32f446ebd702124270168335399b`; Sync Manifest pre-addendum common Git blob SHA: `8d48221d97dfd6bac1aae2222d8c45faef6c3ca7`.
+- All four Session060 publication paths were read back from NCVES and Documents: 4/4 content-equal and blob-SHA-equal. Branch refs observed immediately after publication: NCVES `1aaa9e050fb7dfb7a362bbd689b07ff8d005c4bd`; Documents `10d716387aaf4639e10dbe94ff28c11fa34357db`.

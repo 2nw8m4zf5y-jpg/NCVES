@@ -1057,3 +1057,14 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - New artifacts remain DRAFT / NON-NORMATIVE / NOT ACCEPTED; all 99 assertions remain NOT_EXECUTED; independent Oracle authority remains NOT_ESTABLISHED.
 - No module IDs, owners, provider/consumer edges, hierarchy, WIs, Gates, ODR decisions, normative changes, implementation, tests, build, CI, audit, release, deployment or merge.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.
+
+
+### Session060 verification addendum
+
+- Paired publication commits: NCVES `1aaa9e050fb7dfb7a362bbd689b07ff8d005c4bd`; Documents `10d716387aaf4639e10dbe94ff28c11fa34357db`.
+- Exact read-back from both repositories confirmed identical content and Git blob SHA for all four updated paths:
+  - Negative Oracle Decomposition Matrix Rev0.2.0 — `9068d19af78850fd75d90908bff7ab256ebf369b`.
+  - Operation Boundary/Oracle Specificity Review Rev0.1.0 — `997a758a1d0765421c11f8c95c26bf24c7f3b1fe`.
+  - Session Log — `0942ac71a9ec32f446ebd702124270168335399b`.
+  - Sync Manifest before this verification addendum — `8d48221d97dfd6bac1aae2222d8c45faef6c3ca7`.
+- Matrix and review are each synchronized 2/2; Session Log and Sync Manifest are byte-identical across NCVES and Documents. Read-back confirmed branch refs after artifact publication: NCVES `1aaa9e050fb7dfb7a362bbd689b07ff8d005c4bd`; Documents `10d716387aaf4639e10dbe94ff28c11fa34357db`.

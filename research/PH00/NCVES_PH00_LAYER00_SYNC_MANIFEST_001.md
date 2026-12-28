@@ -1686,3 +1686,15 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Reassessment report blob: `da237000ebcd69d46880373fcd582dd8fac6ac6d`; exact paired read-back verified.
 - Session Log blob: `5a756ddd9ba2547c7ca7ce0ec3b452f3d2507c98`; exact paired read-back verified.
 - Sync Manifest blob: `1a202defba59a97ee1e4fc0bec60966be06bf271`; exact paired read-back verified before this addendum.
+
+
+### §23.77 Session070 — SYS-173 matrix diff correction
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| SYS-173 Descriptor Coverage Reconciliation Correction Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_SYS173_DESCRIPTOR_COVERAGE_RECONCILIATION_CORRECTION_001.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_SYS173_DESCRIPTOR_COVERAGE_RECONCILIATION_CORRECTION_001.md` | `e1759c746c979ab2258ee33a78a0d9bbf2489fd4` |
+
+- Direct diff between immutable matrix Rev0.1.0 and successor Rev0.2.0: exactly 23 changed data cells (18 source_evidence_refs additions + 5 relationship_class corrections); all other data cells unchanged.
+- The earlier reconciliation report's "only five cells changed" statement is superseded by this correction addendum; original artifacts remain immutable.
+- F-B007-ARC-001, ARC-004 and ARC-008 remain OPEN.
+- Pre-correction heads: NCVES `891799c2fcd527efa7ad26662fa2c6b7756177d6`; Documents `144b06fb87105894b6a331be82b6e5171ba2c2b5`. Final correction publication/read-back commit identities are recorded after verification.

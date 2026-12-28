@@ -1320,3 +1320,9 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - NCVES: `dfd682597c3c7f518186863269b56094d1b09b39`
   - Documents: `613fb626f34cfcd1e3d0094c04bc5b73a679312a`
 - Exact read-back verified for the Rev0.2.0 reassessment report and both tracking files; canonical/mirror content and Git blob SHAs match.
+
+
+- Correction to SYS-173 matrix successor change statement: direct cell-by-cell diff confirms 23 changed cells, not only five. Eighteen `source_evidence_refs` cells add the relevant Architecture Design Coverage Review Rev0.8.0 §3 reference; five `relationship_class` cells for items 14–18 change to `UNCLASSIFIED_ADDITIONAL_LOGICAL_RESPONSIBILITY`. No other data cells changed.
+- Correction addendum: `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_SYS173_DESCRIPTOR_COVERAGE_RECONCILIATION_CORRECTION_001.md`; blob `e1759c746c979ab2258ee33a78a0d9bbf2489fd4`. The prior report's narrower change statement is superseded; original report/matrix remain immutable.
+- 35-row Aggregate/Entity Authority and Duplicate Reassessment Rev0.2.0: blob `da237000ebcd69d46880373fcd582dd8fac6ac6d`; paired read-back verified. Result: 35 distinct exact labels, 0 exact duplicates, 0 accepted module owners, 0 concrete write paths, 0 entity-specific transaction boundaries, 10 true multi-affinity rows.
+- Pre-correction branch heads: NCVES `891799c2fcd527efa7ad26662fa2c6b7756177d6`; Documents `144b06fb87105894b6a331be82b6e5171ba2c2b5`.

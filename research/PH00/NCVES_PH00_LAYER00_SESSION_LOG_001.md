@@ -1145,3 +1145,9 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - Dimension-Specific Oracle Assertions Rev0.1.0 — blob `c6a663eae8ff83eb81d550dd00a804c1140c8f27`.
   - Dimension-Specific Negative Test Review Rev0.1.0 — blob `f108eca09aa60149e962090aaaf2450c6cb3bf17`.
 - All 21 assertions NOT_EXECUTED / NOT_ACCEPTED; Independent Oracle NOT_ESTABLISHED. No implementation, build, CI, fault injection, replay, concurrency, crash/restart or recovery test executed. No new ARC finding, module ID, owner, WI, Gate, ODR or normative decision.
+
+
+### Session063 — Append-only source-hash correction
+
+- Correction to the Session063 source-baseline bullet: the System Contract Rev0.3.0 blob SHA is `e6a0bf2f11ac32467db93595202566b9e96cc575`. The earlier Session063 line contained a transcription error in that SHA. The inspected file path and revision were correct; this addendum is the controlling hash reference.
+- No artifact content, source file, normative text or status was changed by this correction.

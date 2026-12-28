@@ -1470,3 +1470,9 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Exact paired read-back: 3/3 artifact pairs matched byte-for-byte and by Git blob SHA.
 - Added 6 candidate cases + 1 test-vector refinement attached to NEG-009; 21 assertion rows; prior 99 assertion IDs unchanged.
 - No tests executed; all candidates NOT_EXECUTED / NOT_ACCEPTED; Independent Oracle NOT_ESTABLISHED.
+
+
+### 23.58 Session063 — Source-hash transcription correction
+
+- Correct System Contract Rev0.3.0 blob SHA: `e6a0bf2f11ac32467db93595202566b9e96cc575`.
+- The earlier Session063 source-baseline line contained a SHA transcription error. Corrected by append-only note; no source or normative artifact modified.

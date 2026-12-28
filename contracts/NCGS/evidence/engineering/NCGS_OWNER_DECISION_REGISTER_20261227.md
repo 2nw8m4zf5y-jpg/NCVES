@@ -142,3 +142,11 @@ GitHub Actions has created 12 push-triggered workflow runs on the Engineering br
 | ODR-039 | NCGS-F-048; NCGS-000449–000451; §23/§24 boundary; Rev0.2.0 normative extent | Decide whether NCGS-000449 should be clarified as the end of the retained Rev0.1 base text, with §24 explicitly remaining part of Rev0.2.0 (Option A), or whether a separately versioned Rev0.2.0 source/approval artifact and a different boundary model must first be established (Option B). Confirm whether any separately preserved Rev0.2.0 artifact/approval record is authoritative. | Option A: approve a minimal boundary-marker clarification only; preserve §24, amendment precedence and historical Rev0.1 wording. Do not infer standalone Rev0.2.0 approval or create a new revision artifact. |
 
 **Status:** PENDING OWNER DECISION. No normative contract text, revision history, registry, schema or validator changed.
+
+## N. ODR-040 — Refinement-level canonical token and display-label mapping
+
+| Decision ID | Scope | Required Owner decision | Engineering recommendation |
+|---|---|---|---|
+| ODR-040 | NCGS-F-042; §5.1; NCGS-000110–000118 and NCGS-000121–000126; contract-index refinement_levels | Approve or amend the six one-to-one mappings in the F-042 report. Confirm whether `L0`–`L5` are the sole canonical serialized values and the expanded forms are display labels only, with no expanded-value aliases. | Approve the existing schema/fixture convention: canonical serialized tokens `L0`–`L5`; expanded forms are display labels only. After approval, add one concise normative mapping to §5.1; keep schema enum unchanged. |
+
+**Status:** PENDING OWNER DECISION. No normative contract, schema, registry, fixture or validator change made.

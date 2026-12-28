@@ -1288,3 +1288,10 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No module IDs, owners, hierarchy, interfaces, WIs, Gates, ODR decisions, normative Contract/Roadmap changes, implementation, build, runtime tests, independent Oracle or Independent Audit.
 - New evidence-dependency crosswalk is DRAFT / NOT ACCEPTED. Static comparison completed only for the bounded scope.
 - Next bounded package: reconcile SYS-173's five descriptor fields and denominator against all 18 Contract §14.1 locators and current 13-to-18 evidence, without inventing classification for entries 14–18.
+
+
+- Paired publication commits for Session070 crosswalk:
+  - NCVES: `4ad8efdc6709af9c893cfc8dfbd1d69735f2ac3d`
+  - Documents: `6a03369cb34776359521d254b7cbd09f874d7ddc`
+- Exact read-back verified for the new Markdown and CSV crosswalks, approved Rev0.7.0 mandate, Owner Approval record, Session Log and Sync Manifest; each canonical/mirror pair has identical content and Git blob SHA.
+- Crosswalk blob SHAs: Markdown `f5f2a05519e8e8bed963f4cc56e9eeb67d5b7bb3`; CSV `ed3a8fbb032e7e30b53f027c4d38bca18397b728`.

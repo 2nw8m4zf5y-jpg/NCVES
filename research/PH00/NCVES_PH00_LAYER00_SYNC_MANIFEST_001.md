@@ -1632,3 +1632,14 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Activation commits: NCVES `ccb76ff639ccdac821f0fd45a3e33cab30dbf852`; Documents `2c2093bcaf7fd7371dbfeb7594e6ce7fe99dc896`. Paired read-back was exact for mandate, approval record, Session Log and Sync Manifest before this package publication.
 - Finding disposition: ARC-004 OPEN; ARC-008 OPEN; no status changes. Verdict: distinct scopes, shared evidence, partial dependency.
 - Final paired artifact and tracking read-back plus resulting commit SHAs are appended after verification.
+
+
+### §23.72 Session070 — paired commit and read-back verification
+
+- Crosswalk publication commits:
+  - NCVES: `4ad8efdc6709af9c893cfc8dfbd1d69735f2ac3d`
+  - Documents: `6a03369cb34776359521d254b7cbd09f874d7ddc`
+- Crosswalk Markdown blob SHA: `f5f2a05519e8e8bed963f4cc56e9eeb67d5b7bb3`; exact content read back in both repositories.
+- Crosswalk CSV blob SHA: `ed3a8fbb032e7e30b53f027c4d38bca18397b728`; exact content read back in both repositories.
+- Active Rev0.7.0 mandate, Owner Approval record, Session Log and Sync Manifest pairs were also read back and confirmed identical.
+- Finding disposition remains ARC-004 OPEN / ARC-008 OPEN; no new finding IDs or status changes.

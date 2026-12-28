@@ -1247,3 +1247,15 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Roadmap 13-to-18 Cross-Check CSV Rev0.1.0: common NCVES/Documents Git blob SHA `f1aae54c61ef53162747a0fbcc63ebbe58f39bb7`.
 - Exact read-back verified: 2/2 supplemental artifact pairs have identical content and common blob SHA across NCVES and Documents.
 - The paired Session Log and Sync Manifest versions were also read back and matched across repositories before this addendum.
+
+
+### Session069 — INFINITY mandate successor draft
+
+- Owner requested a new mandate section named **INFINITY**, governing continuous autonomous Engineering Assistant execution for NCVES development, not a new NCVES product subsystem.
+- Recovered and compared the live Rev0.6.1 canonical and mirror files: exact content match; source blob SHA `b85f43ef4b7309ddee9ceac15febebb325727b12`; NCVES HEAD `4ffb8b2f3368764adb75872ca04ff1b04ce72553`; Documents HEAD `e2bf29a6ca013a3afb6158e20e1f474ce83f373e`.
+- Identified existing §25 Continuity Engine as platform continuity design. New §47 INFINITY explicitly governs Engineering Assistant operating behavior and prevents scope conflation.
+- Prepared Engineering Mandate Rev0.7.0 DRAFT / OWNER REVIEW REQUIRED / NOT ACTIVE. Rev0.6.1 remains the active approved mandate pending separate explicit approval and activation of Rev0.7.0.
+- INFINITY covers automatic next-ready-task selection, continuous active-session work, genuine background execution only when a host facility is available and activation verified, cross-session recovery, persistent checkpoints, autonomous authorized remediation, bounded retries, dependency-aware scheduling, repository read-back, Owner authority boundaries and 10 conformance scenarios.
+- No changes to System Contract, Roadmap, ODR, protected/main branches, code, gates or acceptance statuses. No actual background worker was started or claimed.
+- INFINITY conformance scenarios were specified but not executed; status NOT TESTED.
+- Publication and paired read-back details are recorded in the matching Sync Manifest entry after commit.

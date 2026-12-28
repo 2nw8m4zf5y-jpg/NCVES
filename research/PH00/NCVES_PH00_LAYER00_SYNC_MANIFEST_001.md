@@ -1573,3 +1573,15 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Exact read-back: 2/2 supplemental artifact pairs matched content and Git blob SHA. Session Log and Sync Manifest prior versions also matched.
 - First supplemental publication commits: NCVES `2b270ee5747a321f0eb62b33c4b0a60f0d2089e5`; Documents `14832e860aa22364ae4513b1a4f7ab9335edb833`.
 - 7/10 pairs use locators within Roadmap §7's 13-module list; 3/10 involve Contract items 16–18 absent from §7. No hierarchy/ownership inferred.
+
+
+### §23.68 Session069 — proposed Engineering Mandate Rev0.7.0 / INFINITY
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| NCVES Engineering Mandate Rev0.7.0 DRAFT | `specifications/NCVES_ENGINEERING_MANDATE_Rev0.7.0_DRAFT.md` | `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.7.0_DRAFT.md` | `652817dd8009a0eb48d6c4ba4646434f94991c6a` |
+
+- Exact content is intended to be identical in both repositories. Rev0.6.1 remains immutable and active until Rev0.7.0 receives explicit Owner approval and activation.
+- New §47 INFINITY governs Engineering Assistant execution, not NCVES product architecture; existing §25 remains unchanged.
+- Status: DRAFT / OWNER REVIEW REQUIRED / NOT ACTIVE. Conformance scenarios INF-01…INF-10 are specified, NOT TESTED.
+- Session Log and Sync Manifest are updated in the same paired publication. Final commit SHAs and read-back status are appended only after verification.

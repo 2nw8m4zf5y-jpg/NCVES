@@ -1151,3 +1151,15 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 
 - Correction to the Session063 source-baseline bullet: the System Contract Rev0.3.0 blob SHA is `e6a0bf2f11ac32467db93595202566b9e96cc575`. The earlier Session063 line contained a transcription error in that SHA. The inspected file path and revision were correct; this addendum is the controlling hash reference.
 - No artifact content, source file, normative text or status was changed by this correction.
+
+
+### Session064 — Dimension-specific negative case source validation
+
+- Revalidated 165 adversarial dimension rows (33 operations × 5 dimensions), 99 existing negative-oracle assertions (33 cases × 3 layers), 7 dimension-specific vectors (6 new + one NEG-009 refinement), 21 new assertions, four SYS-172–175 acceptance/oracle rows and ten existing ARC findings.
+- Confirmed all seven candidate vectors map to existing operation IDs and dimension rows. All 21 new assertion IDs are unique against the existing 99 assertion IDs; all seven vectors have the three expected assertion layers.
+- Source support verified against exact draft source revisions: SYS-258–260, SYS-276–277, SYS-306; Identity Standard §4 and required tests; Lifecycle §§3–4; Work-Package §6; ConOps §7.
+- No source-backed overreach requiring a correction was found. Limits remain explicit: SYS-276 replay rejection is limited to pinned run identity; identity atomicity is limited to stable identity allocation; no universal transaction/rollback rule is inferred; evidence failure does not imply zero writes.
+- Duplicate review: DIM-034…038 are distinct from adjacent NEG cases; DIM-039 remains a distinct write/read-back interruption linked to NEG-026; EXT-NEG-009-ATOMIC-01 remains a refinement to NEG-009, not a new case ID.
+- No new ARC finding or status change. F-B007-ARC-001…009 remain OPEN; ARC-010 remains REMEDIATED IN REV0.4.0 SUCCESSOR.
+- New review artifact: `NCVES_SYS288_BATCH007_SYS172_SYS175_DIMENSION_SPECIFIC_NEGATIVE_CASE_VALIDATION_REVIEW_Rev0.1.0_DRAFT.md` (DRAFT / NON-NORMATIVE / NOT ACCEPTED). All 21 assertions remain NOT_EXECUTED / NOT_ACCEPTED; Independent Oracle NOT_ESTABLISHED.
+- No implementation, build, CI, runtime test, fault injection, replay/concurrency test, crash/restart, recovery drill, Independent Audit, owner decision, normative change, module ID, owner, WI or Gate was created.

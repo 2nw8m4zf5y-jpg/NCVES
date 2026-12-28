@@ -1476,3 +1476,14 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 
 - Correct System Contract Rev0.3.0 blob SHA: `e6a0bf2f11ac32467db93595202566b9e96cc575`.
 - The earlier Session063 source-baseline line contained a SHA transcription error. Corrected by append-only note; no source or normative artifact modified.
+
+
+### 23.59 Session064 — Dimension-specific negative case validation review
+
+- NCVES path: `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_DIMENSION_SPECIFIC_NEGATIVE_CASE_VALIDATION_REVIEW_Rev0.1.0_DRAFT.md`.
+- Documents path: `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_DIMENSION_SPECIFIC_NEGATIVE_CASE_VALIDATION_REVIEW_Rev0.1.0_DRAFT.md`.
+- Artifact status: DRAFT / NON-NORMATIVE / NOT ACCEPTED.
+- Validation scope: 165 boundary-dimension rows, 99 existing negative-oracle assertions, 7 new/refined test vectors, 21 new assertions, 4 SYS-172–175 acceptance rows and 10 ARC findings.
+- Source-bounded review confirmed narrow test scopes; no duplicate case IDs or unsupported universal transaction/recovery claims identified.
+- No existing case/assertion/finding, normative contract, owner-controlled field, roadmap, Gate, WI or acceptance state was changed.
+- Exact pair synchronization and read-back required before this session is reported verified.

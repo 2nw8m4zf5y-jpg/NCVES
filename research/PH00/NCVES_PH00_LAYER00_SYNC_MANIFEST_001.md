@@ -1722,3 +1722,17 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Reassessment report blob: `9b325fee4d176be21466ec7dc9cb8388b3f4fd79`; exact paired read-back verified.
 - Session Log blob: `13c968a2db9d3f487689ee180f0b9192a9dde039`; exact paired read-back verified before this addendum.
 - Sync Manifest blob: `03f3785afe03cfa60e8741a9498fb0365a407083`; exact paired read-back verified before this addendum.
+
+
+### §23.80 Session070 — final Session070 paired verification
+
+- Boundary/Oracle reassessment commits: NCVES `523c57c6c62806ddec08e2b53436e6e75bd1eb53`; Documents `8c4ca66f775b56ef18dd0867af9746e3e1ebecb9`.
+- Final read-back verified identical content and Git blob SHAs for:
+  - Engineering Mandate Rev0.7.0 and Owner Approval record;
+  - ARC-004/ARC-008 evidence-dependency crosswalk;
+  - SYS-173 descriptor coverage report and correction addendum;
+  - 35-row authority/duplicate reassessment;
+  - ARC-004 boundary/Oracle coverage reassessment;
+  - Session Log and Sync Manifest.
+- Active branch remains `engineering/ncves-ph00-layer00-rev050-20261226`; protected/main branches were not modified.
+- Final branch HEADs after this tracking publication are reported in the Session070 handoff.

@@ -1341,3 +1341,9 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - NCVES: `523c57c6c62806ddec08e2b53436e6e75bd1eb53`
   - Documents: `8c4ca66f775b56ef18dd0867af9746e3e1ebecb9`
 - Exact read-back verified for the coverage reassessment report and both tracking files; canonical/mirror content and Git blob SHAs match.
+
+
+- Boundary/Oracle reassessment paired publication commits:
+  - NCVES: `523c57c6c62806ddec08e2b53436e6e75bd1eb53`
+  - Documents: `8c4ca66f775b56ef18dd0867af9746e3e1ebecb9`
+- Final exact read-back confirmed the approved mandate, Owner Approval record, correction addendum, four Session070 research reports, Session Log and Sync Manifest are byte/content-identical across the two repositories, with matching Git blob SHAs.

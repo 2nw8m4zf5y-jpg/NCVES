@@ -1805,3 +1805,18 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Three artifacts are DRAFT / NON-NORMATIVE / NOT ACCEPTED. The vector successor is synthetic and NOT EXECUTED.
 - No Owner decisions, authority assignments, production schema, runtime semantics, implementation, tests, Independent Oracle or Independent Audit are established by this publication.
 - Paired read-back and commit identities to be appended after publication verification.
+
+
+## Session072 — final NEG-006 paired verification
+
+| Artifact | Common Git blob SHA | NCVES path | Documents mirror path |
+|---|---|---|---|
+| Five-Package Adversarial and Owner Decision Report Rev0.1.0 DRAFT | `d0e1763c8f275af7a55099f9a8ca8f6c8a9ed959` | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_FIVE_PACKAGE_ADVERSARIAL_AND_OWNER_DECISION_REPORT_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_FIVE_PACKAGE_ADVERSARIAL_AND_OWNER_DECISION_REPORT_Rev0.1.0_DRAFT.md` |
+| Static Check Test Vectors Rev0.2.0 DRAFT | `e5c3434848471532852a6413d8ef67cf87d2aaaf` | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.2.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.2.0_DRAFT.csv` |
+| Owner Decision Requirements Rev0.1.0 DRAFT | `2d0cd8f457cfabd387157551087d07033c2309b9` | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_OWNER_DECISION_REQUIREMENTS_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_OWNER_DECISION_REQUIREMENTS_Rev0.1.0_DRAFT.csv` |
+
+- Exact paired read-back: 5/5 artifact/tracking pairs matched in complete content and Git blob SHA.
+- Vector successor: 15 data rows, 8 columns; synthetic design only; NOT EXECUTED.
+- Owner Decision Requirements contains ten proposed Owner Decision Questions (ODQ-NEG006-01…10), not approved decisions or Owner Decision Register entries.
+- Final verified branch heads at this check: NCVES `030c02c4cfdd3e6daf3433848f7f4934feb0f764`; Documents `0a9931e04733afb5e79526b90ea258526de8516f`.
+- No protected/main branch, normative source, ODR, implementation or acceptance status changed.

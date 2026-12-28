@@ -1392,3 +1392,14 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Package 5: established real authority-map validation BLOCKED and selected the next bounded action: prepare a concise Owner decision brief for ODQ-NEG006-01…07. No Owner decisions were made.
 - Created three DRAFT artifacts: five-package report, synthetic vector successor Rev0.2.0 (15 vectors), and Owner decision prerequisite matrix Rev0.1.0. No normative or implementation changes.
 - F-B007-ARC-004 remains OPEN; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+
+
+## Session072 — final NEG-006 five-package read-back verification (2026-12-28)
+
+- Five-package report Rev0.1.0 DRAFT: blob `d0e1763c8f275af7a55099f9a8ca8f6c8a9ed959`.
+- Synthetic vector successor Rev0.2.0 DRAFT: blob `e5c3434848471532852a6413d8ef67cf87d2aaaf`; 15 data rows and 8 columns; NOT EXECUTED.
+- Owner Decision Requirements Rev0.1.0 DRAFT: blob `2d0cd8f457cfabd387157551087d07033c2309b9`; ten ODQ question IDs, not Owner decisions or ODR entries.
+- Exact paired read-back verified for all three research artifacts and both tracking files. NCVES and Documents contents and Git blob SHAs match.
+- Final verified NCVES HEAD: `030c02c4cfdd3e6daf3433848f7f4934feb0f764`; Documents HEAD: `0a9931e04733afb5e79526b90ea258526de8516f`.
+- Artifact/correction commits: NCVES `de154a163ea48e556f7112c7f811db94affb7772`, `d94e328b4bd5b52b24fd8451f9b82aa3404b3b2c`, `030c02c4cfdd3e6daf3433848f7f4934feb0f764`; Documents `560362a883e8bd5a5b119920d802dc7453f66d14`, `8d46a1b0df1680d63099cdc51849b85b6bba837c`, `0a9931e04733afb5e79526b90ea258526de8516f`.
+- No normative changes, Owner decisions, owner assignments, implementation, runtime tests, independent Oracle, Independent Audit, merge, release or protected/main changes.

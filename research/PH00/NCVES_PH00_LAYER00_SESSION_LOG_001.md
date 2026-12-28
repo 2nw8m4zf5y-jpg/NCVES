@@ -1239,3 +1239,11 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.md` ↔ `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.md`.
   - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.csv` ↔ `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.csv`.
 - Static review only; no runtime tests, implementation, build, CI, independent assurance, Owner decision or normative change.
+
+
+### Session068 supplemental paired publication verification
+
+- Roadmap 13-to-18 Cross-Check Rev0.1.0: common NCVES/Documents Git blob SHA `fded2c6140a09ff536c3ba479267888a9352b051`.
+- Roadmap 13-to-18 Cross-Check CSV Rev0.1.0: common NCVES/Documents Git blob SHA `f1aae54c61ef53162747a0fbcc63ebbe58f39bb7`.
+- Exact read-back verified: 2/2 supplemental artifact pairs have identical content and common blob SHA across NCVES and Documents.
+- The paired Session Log and Sync Manifest versions were also read back and matched across repositories before this addendum.

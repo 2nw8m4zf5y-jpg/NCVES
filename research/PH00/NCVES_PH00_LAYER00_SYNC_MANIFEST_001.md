@@ -1561,3 +1561,15 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - 7/10 candidate pairs use only Roadmap §7 locators; 3/10 involve items 16–18 absent from §7. No hierarchy or ownership inferred.
 - F-B007-ARC-004 and ARC-008 remain OPEN. DRAFT / NON-NORMATIVE / NOT ACCEPTED.
 - Publication SHA and paired read-back to be appended after successful publication.
+
+
+### §23.67 Session068 supplemental paired read-back
+
+| Artifact | Common Git blob SHA | NCVES path | Documents mirror path |
+|---|---|---|---|
+| Multi-Affinity Roadmap 13-to-18 Cross-Check Rev0.1.0 | `fded2c6140a09ff536c3ba479267888a9352b051` | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.md` |
+| Multi-Affinity Roadmap 13-to-18 Cross-Check CSV Rev0.1.0 | `f1aae54c61ef53162747a0fbcc63ebbe58f39bb7` | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_ROADMAP_13_TO_18_CROSSCHECK_Rev0.1.0_DRAFT.csv` |
+
+- Exact read-back: 2/2 supplemental artifact pairs matched content and Git blob SHA. Session Log and Sync Manifest prior versions also matched.
+- First supplemental publication commits: NCVES `2b270ee5747a321f0eb62b33c4b0a60f0d2089e5`; Documents `14832e860aa22364ae4513b1a4f7ab9335edb833`.
+- 7/10 pairs use locators within Roadmap §7's 13-module list; 3/10 involve Contract items 16–18 absent from §7. No hierarchy/ownership inferred.

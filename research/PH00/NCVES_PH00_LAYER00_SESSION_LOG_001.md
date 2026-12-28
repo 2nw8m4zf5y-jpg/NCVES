@@ -1163,3 +1163,15 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No new ARC finding or status change. F-B007-ARC-001…009 remain OPEN; ARC-010 remains REMEDIATED IN REV0.4.0 SUCCESSOR.
 - New review artifact: `NCVES_SYS288_BATCH007_SYS172_SYS175_DIMENSION_SPECIFIC_NEGATIVE_CASE_VALIDATION_REVIEW_Rev0.1.0_DRAFT.md` (DRAFT / NON-NORMATIVE / NOT ACCEPTED). All 21 assertions remain NOT_EXECUTED / NOT_ACCEPTED; Independent Oracle NOT_ESTABLISHED.
 - No implementation, build, CI, runtime test, fault injection, replay/concurrency test, crash/restart, recovery drill, Independent Audit, owner decision, normative change, module ID, owner, WI or Gate was created.
+
+
+### Session065 — Authorization scope and source alignment review
+
+- Work package: PH-00 / Layer 00 / FND-008 / Batch007 / SYS-172–SYS-175; bounded static review of the AUTHORIZATION dimension across 33 candidate operations.
+- Live pre-change refs: NCVES `108165df57c77b1151dcb132a1deb57fd4baddc3`; Documents `b4270c9b641642f4c4edd17fe4eae6a4088d63b6`; branch `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Reconciled all 33 AUTHORIZATION rows to 33 operation IDs and 33 existing negative cases. Twelve rows contain operation-related draft role/authority clauses beyond generic actor/permission statements; 21 rely only on general role/permission statements. None establishes a complete accepted grant model.
+- SYS-172–SYS-175 do not define actor grants. SYS-173 descriptor/failure fields, SYS-174 versioned cross-module contracts and SYS-175 authoritative data ownership are architectural context, not a role/grant schema or per-operation authorization rule.
+- Corrected Session064's proposed next step: SYS-257 Dispatch Preflight is mapped to PH-09 / WI-008 / GATE-07 in Roadmap Rev1.2.0, not PH-00 Batch007. Preserve SYS-257 for its roadmap-aligned PH-09 package; no PH-09 work was started.
+- Created Authorization Scope Review Rev0.1.0 DRAFT / NON-NORMATIVE / NOT ACCEPTED. No new negative case, assertion, contract field, finding, module ID, owner, WI, Gate or ODR decision was created.
+- All existing cases/assertions remain NOT_EXECUTED; Independent Oracle NOT_ESTABLISHED. No implementation, build, CI, security test, Independent Audit or acceptance performed.
+- No normative source, mandate, Roadmap, ODR, protected branch, main or application code changed.

@@ -1380,3 +1380,15 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 
 - Session071 paired read-back verified: static-check spec blob 0ef59af9c52dd2bd1e3d651ca3fad9fe913239da; 14-vector CSV blob 771dc9f68985a74292bce8133ff8076c341a5191; exact contents and blob SHA match in NCVES and Documents.
 - Artifact publication commits: NCVES 259e219ce8862f1764c1078c13daf4eafa307a5f; Documents 77c12c387ec8f1705355a375df0496c219965367. The Sync Manifest is updated with the verified vector SHA and these publication commits.
+
+
+## Session072 — five consecutive INFINITY packages for SYS-175 / NEG-006 (2026-12-28)
+
+- Active mandate: Engineering Mandate Rev0.7.0 APPROVED / ACTIVE; §47 INFINITY. Work remained within PH-00 / Layer 00 / FND-008 Batch007 / SYS-175.
+- Package 1: adversarially reviewed all 14 original synthetic vectors. Identified DAC-V12 delimiter collision; scope-inventory grammar ambiguity; acceptance/overlap conflation; missing exact claim-revision binding in fixtures; incomplete UNKNOWN handling in DAC-V08; and missing explicit-UNKNOWN coverage vector.
+- Package 2: prepared 10 Owner-decision prerequisites, separating seven documentary-validation decisions from projection, physical-writer and runtime decisions.
+- Package 3: rechecked 35-row authority evidence. 35 labels, zero exact duplicates, zero accepted owner assignments, zero concrete write paths and zero entity-specific transaction boundaries. The map is not an approved complete entity/field denominator.
+- Package 4: separated expected-result sources: approved scope denominator, authorized decision evidence, effective snapshot rule and canonical scope identity. Synthetic vectors remain NOT EXECUTED; independent Oracle NOT ESTABLISHED.
+- Package 5: established real authority-map validation BLOCKED and selected the next bounded action: prepare a concise Owner decision brief for OD-NEG006-01…07. No Owner decisions were made.
+- Created three DRAFT artifacts: five-package report, synthetic vector successor Rev0.2.0 (15 vectors), and Owner decision prerequisite matrix Rev0.1.0. No normative or implementation changes.
+- F-B007-ARC-004 remains OPEN; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.

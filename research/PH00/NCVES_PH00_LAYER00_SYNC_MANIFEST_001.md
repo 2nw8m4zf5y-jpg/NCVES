@@ -1792,3 +1792,16 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Sync Manifest prior blob: 963fb31b02a521b50829e05cd2c4ea9b7157235d in both repositories; this revision now records the exact vector SHA.
 - Research artifact publication commits: NCVES 259e219ce8862f1764c1078c13daf4eafa307a5f; Documents 77c12c387ec8f1705355a375df0496c219965367.
 - All four artifact/tracking pairs were fetched from both branches; exact content and blob SHA matched. No protected branch was modified.
+
+
+## Session072 — NEG-006 five-package publication (2026-12-28)
+
+| Artifact | NCVES path | Documents path | Git blob SHA |
+|---|---|---|---|
+| Five-Package Adversarial and Owner Decision Report Rev0.1.0 DRAFT | research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_FIVE_PACKAGE_ADVERSARIAL_AND_OWNER_DECISION_REPORT_Rev0.1.0_DRAFT.md | ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_FIVE_PACKAGE_ADVERSARIAL_AND_OWNER_DECISION_REPORT_Rev0.1.0_DRAFT.md | PENDING_READBACK |
+| Static Check Test Vectors Rev0.2.0 DRAFT | research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.2.0_DRAFT.csv | ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.2.0_DRAFT.csv | PENDING_READBACK |
+| Owner Decision Requirements Rev0.1.0 DRAFT | research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_OWNER_DECISION_REQUIREMENTS_Rev0.1.0_DRAFT.csv | ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_OWNER_DECISION_REQUIREMENTS_Rev0.1.0_DRAFT.csv | PENDING_READBACK |
+
+- Three artifacts are DRAFT / NON-NORMATIVE / NOT ACCEPTED. The vector successor is synthetic and NOT EXECUTED.
+- No Owner decisions, authority assignments, production schema, runtime semantics, implementation, tests, Independent Oracle or Independent Audit are established by this publication.
+- Paired read-back and commit identities to be appended after publication verification.

@@ -1,0 +1,22 @@
+readiness_id,field_or_group,state,reason,blocking_for_generation
+R-001,scenario_id_revision_and_matrix_pin,PINNED,"WLS-001 Rev0.2.0 and exact scenario matrix Git blob SHA are recorded.",false
+R-002,profile_id_and_revision,EXPLICIT,"Local profile identity and revision are explicit.",false
+R-003,generator_spec_revision,PINNED,"Dataset/Profile Specification Rev0.2.0 is pinned.",false
+R-004,profile_object_counts,EXPLICIT,"All object-family counts are non-negative integers.",false
+R-005,source_artifact_byte_sizes,EXPLICIT,"Each source fixture has an exact integer byte size.",false
+R-006,source_format_mix,EXPLICIT,"Two Markdown and one Text source are specified.",false
+R-007,revision_policy,EXPLICIT,"Maximum depth and linear branching are specified.",false
+R-008,relation_count_and_types,EXPLICIT,"18 relations are divided across three fixture-local synthetic relation types.",false
+R-009,session_partition,EXPLICIT,"One subject, one session, one actor; no cross-session relations.",false
+R-010,concurrency_schedule,EXPLICIT,"One worker and sequential execution.",false
+R-011,fault_injection,EXPLICIT_EMPTY,"No fault injection is included in this baseline profile.",false
+R-012,seed,EXPLICIT,"Seed is set to zero; it has no effect until a PRNG is selected.",false
+R-013,content_digest_algorithm,EXPLICIT_CANDIDATE,"SHA-256 is specified for fixture content only; this is not a project-wide hashing policy.",false
+R-014,generator_implementation_revision,NOT_AVAILABLE,"No generator implementation exists.",true
+R-015,prng_algorithm_id_and_version,NOT_SELECTED,"No deterministic PRNG is selected or implemented.",true
+R-016,serialization_version,NOT_IMPLEMENTED,"Canonical JSON V1 remains a candidate without an implementation.",true
+R-017,input_fixture_catalogue_revision,NOT_AVAILABLE,"No separately versioned fixture catalogue exists.",true
+R-018,resource_budgets,NOT_APPROVED,"No Owner-approved CPU/memory/time/storage/network budgets exist.",true
+R-019,parameter_manifest_sha256,NOT_CALCULATED,"Canonical profile serialization/digest procedure is not implemented.",true
+R-020,output_dataset_manifest_and_counts,NOT_GENERATED,"No dataset bytes have been generated.",true
+R-021,execution_environment,NOT_APPLICABLE_TO_PROFILE,"Environment belongs to a run manifest; no run has been executed.",false

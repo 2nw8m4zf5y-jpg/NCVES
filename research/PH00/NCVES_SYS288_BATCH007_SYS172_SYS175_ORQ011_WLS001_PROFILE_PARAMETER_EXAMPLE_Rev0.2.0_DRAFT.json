@@ -1,0 +1,151 @@
+{
+  "artifact_id": "NCVES-ORQ011-WLS001-PROFILE-EXAMPLE-001",
+  "artifact_revision": "0.2.0-DRAFT",
+  "profile_status": "NOT_EXECUTABLE",
+  "scenario_id": "WLS-001",
+  "scenario_revision": "0.2.0",
+  "scenario_matrix_git_blob_sha": "687950446f469809f1f33e2cf4ee60396c70e07d",
+  "profile_id": "WLS-001-SYNTHETIC-BASELINE-EXAMPLE",
+  "profile_revision": "0.1.0",
+  "generator_spec_revision": "0.2.0",
+  "generator_spec_git_blob_sha": "16d1ecc9315e863a75bd8d15d2da316b1ca9ebfa",
+  "generator_implementation_revision": {
+    "state": "NOT_AVAILABLE",
+    "reason": "No synthetic dataset generator implementation exists in the repository."
+  },
+  "prng_algorithm_id": {
+    "state": "NOT_SELECTED",
+    "reason": "No deterministic PRNG implementation has been selected or approved."
+  },
+  "prng_version": {
+    "state": "NOT_AVAILABLE",
+    "reason": "No PRNG implementation exists."
+  },
+  "seed": 0,
+  "serialization_version": "CANONICAL_JSON_V1_CANDIDATE",
+  "parameter_manifest_sha256": {
+    "state": "NOT_CALCULATED",
+    "reason": "The canonical parameter-manifest serialization/digest procedure has not been implemented."
+  },
+  "input_fixture_catalogue_revision": {
+    "state": "NOT_AVAILABLE",
+    "reason": "No separately versioned synthetic fixture catalogue has been established."
+  },
+  "content_digest_algorithm": "SHA-256",
+  "content_digest_set": {
+    "state": "NOT_GENERATED",
+    "reason": "No fixture content bytes have been generated."
+  },
+  "dataset_classification": "SYNTHETIC_ONLY",
+  "profile_object_counts": {
+    "subjects": 1,
+    "sessions": 1,
+    "actors": 1,
+    "source_artifacts": 3,
+    "source_revisions": 4,
+    "extracted_sections": 6,
+    "extracted_items": 12,
+    "requirements": 8,
+    "findings": 3,
+    "evidence_records": 12,
+    "typed_relations": 18,
+    "work_packages": 4,
+    "function_invocations": 0,
+    "checkpoints": 1,
+    "event_records": 8,
+    "reports": 1,
+    "export_bundles": 1
+  },
+  "source_artifacts": [
+    {
+      "synthetic_id": "SYNTH-SOURCE-000001",
+      "format": "MARKDOWN",
+      "byte_size": 1024,
+      "revision_count": 2
+    },
+    {
+      "synthetic_id": "SYNTH-SOURCE-000002",
+      "format": "MARKDOWN",
+      "byte_size": 4096,
+      "revision_count": 1
+    },
+    {
+      "synthetic_id": "SYNTH-SOURCE-000003",
+      "format": "TEXT",
+      "byte_size": 8192,
+      "revision_count": 1
+    }
+  ],
+  "revision_policy": {
+    "maximum_depth": 2,
+    "branching": "LINEAR",
+    "cycle_allowed": false
+  },
+  "relation_count": 18,
+  "relation_type_counts": {
+    "SYNTH_SOURCE_TO_ITEM": 6,
+    "SYNTH_ITEM_TO_REQUIREMENT": 6,
+    "SYNTH_EVIDENCE_TO_FINDING": 6
+  },
+  "malformed_or_unsupported_inputs": [],
+  "fault_injection_cases": [],
+  "session_partition": {
+    "subjects": 1,
+    "sessions": 1,
+    "actors": 1,
+    "active_subjects_per_standard_session": 1,
+    "cross_session_relations": 0
+  },
+  "concurrency": {
+    "workers": 1,
+    "schedule": "SEQUENTIAL",
+    "concurrent_writes": 0
+  },
+  "resource_budgets": {
+    "state": "NOT_APPROVED",
+    "reason": "No Owner-approved CPU, memory, time, storage or network budget exists."
+  },
+  "event_checkpoint_profile": {
+    "event_records": 8,
+    "checkpoints": 1,
+    "event_ordering": "EXPLICIT_SEQUENCE"
+  },
+  "retention_and_export": {
+    "included_object_families": "ALL_GENERATED_OBJECTS",
+    "retention_period": {
+      "state": "NOT_APPLICABLE",
+      "reason": "This is a synthetic fixture profile; production retention policy is not being modeled."
+    },
+    "export_bundles": 1,
+    "export_format": "JSON"
+  },
+  "expected_output_dataset": {
+    "output_dataset_manifest_sha256": {
+      "state": "NOT_GENERATED",
+      "reason": "Dataset generation has not been executed."
+    },
+    "output_object_counts": {
+      "state": "NOT_GENERATED",
+      "reason": "Dataset generation has not been executed."
+    },
+    "output_byte_sizes": {
+      "state": "NOT_GENERATED",
+      "reason": "Dataset generation has not been executed."
+    }
+  },
+  "profile_blockers": [
+    "GENERATOR_IMPLEMENTATION_NOT_AVAILABLE",
+    "PRNG_ALGORITHM_NOT_SELECTED",
+    "PRNG_VERSION_NOT_AVAILABLE",
+    "SERIALIZATION_IMPLEMENTATION_NOT_AVAILABLE",
+    "INPUT_FIXTURE_CATALOGUE_NOT_ESTABLISHED",
+    "RESOURCE_BUDGETS_NOT_APPROVED",
+    "PARAMETER_MANIFEST_SHA256_NOT_CALCULATED",
+    "DATASET_OUTPUT_NOT_GENERATED"
+  ],
+  "limitations": [
+    "This is a parameter example only, not a generated dataset.",
+    "Counts and byte sizes are illustrative fixture parameters, not workload estimates or performance targets.",
+    "No production representativeness or architecture conclusion may be inferred."
+  ]
+}

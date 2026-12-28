@@ -1008,3 +1008,18 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No module IDs, provider/consumer edge, entity owner, field write authority, WI, Gate, Owner decision or acceptance criterion assigned. No normative contract, roadmap, mandate, requirement register, worksheet, ODR, protected branch or application code changed.
 - No FND-008 execution, build, tests, CI, security scan, independent Oracle, Independent Audit, stakeholder validation, release, deployment or merge performed.
 - Program state unchanged: Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 sequencing deviation UNRESOLVED; Batch009 NOT STARTED.
+
+
+## Session 058 — Operation traceability, field reconciliation and negative-test candidates (2026-12-28)
+
+- Work package: PH-00 / Layer 00 / FND-008 Batch007 / SYS-172–SYS-175; follow-on to Session057.
+- Live baseline before this package: NCVES HEAD `3cc6b77780dcb84bdff5c8f2246b336dadb1f572`; Documents HEAD `d95b31241f90fbfab348b35937012c37b6344f20`. New research artifacts were added only to the active feature branch.
+- Re-read exact System Contract Rev0.3.0 `e6a0bf2f11ac32467db93595202566b9e96cc575`, Requirement Register `48ba9c818ce27ba001fef303e790782f726b39fe`, Roadmap Rev1.2.0 `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`, candidate operation catalogue `6e9ed2edf401a661c7f9477547064d10b5860af4`, candidate field catalogue `6fe02cd24b27b4b6868257c48e221e9ad82e0dba`, module descriptor matrix `f0efd3a2dc746950cdbcf165a1f1d9a2f6631f8b`, acceptance/oracle matrix `f2b2d0adf54dd5da0c86387771cc54b264ae14ad), and typed traceability Rev0.2.0 `77576986900f49e1f163c75309053a6b273ef844).
+- Mapped 33/33 candidate operations to a candidate primary SYS requirement and conditional supporting applicability. SYS-172 is explicitly non-operational for every row: it is an architecture-topology decision. SYS-173 applies as a future module-descriptor obligation; SYS-174 applies only if a real cross-module edge is established; SYS-175 applies where authoritative data is read/written/projected, without inferring an owner.
+- Classified 8 operations OP-009–OP-015 and OP-020 as GENERIC_IDENTITY_LIFECYCLE_PRIMITIVE; remaining 25 as DOMAIN_OR_PLATFORM_WORKFLOW_OPERATION. Classification is analytical only.
+- Reconciled all 22 candidate contract fields against the descriptor matrix and acceptance/oracle criteria. CF-003/004 provider-consumer identity, CF-010 authority/grant, CF-012 ownership, CF-013 transaction, CF-014 ordering/conflict, CF-018 event envelope and CF-020 compatibility remain unresolved; CF-022 is an Oracle/acceptance control, not a module descriptor field.
+- Prepared 33 operation-specific negative-test candidates with expected outcomes and pinned source clauses. All NOT_EXECUTED; expected results are draft-derived and no independent Oracle authority is established.
+- No new finding ID; F-B007-ARC-001..009 remain OPEN; ARC-010 remains REMEDIATED IN REV0.4.0 SUCCESSOR.
+- New artifacts are DRAFT / NON-NORMATIVE / NOT ACCEPTED: operation-to-SYS traceability matrix, contract-field reconciliation matrix, operation-specific negative-test matrix and review report.
+- No module IDs, provider/consumer edges, owners, WIs, Gates, ODR rows, normative changes or application-code changes. No FND-008 execution, build/test/CI, independent audit, release, deployment or merge.
+- Program state unchanged: Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 sequencing deviation UNRESOLVED; Batch009 NOT STARTED.

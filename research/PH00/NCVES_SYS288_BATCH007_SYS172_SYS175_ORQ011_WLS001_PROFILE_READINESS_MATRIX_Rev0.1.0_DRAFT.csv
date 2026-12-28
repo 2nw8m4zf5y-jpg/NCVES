@@ -1,0 +1,18 @@
+source_id,field_or_group,state,reason,blocking_for_generation
+R-001,scenario_id_and_revision,PINNED,"WLS-001 Rev0.2.0 is pinned to the exact scenario matrix blob.",false
+R-002,object_counts,EXPLICIT,"All object-family counts are non-negative integers.",false
+R-003,source_byte_sizes,EXPLICIT,"Each synthetic source artifact has an exact integer byte size.",false
+R-004,source_format_mix,EXPLICIT,"Two Markdown and one Text source are specified.",false
+R-005,revision_policy,EXPLICIT,"Maximum depth and linear branching are specified.",false
+R-006,relation_count_and_types,EXPLICIT,"18 relations are divided across three fixture-local synthetic relation types.",false
+R-007,session_partition,EXPLICIT,"One subject, one session, one actor; no cross-session relations.",false
+R-008,concurrency_schedule,EXPLICIT,"One worker and sequential execution.",false
+R-009,fault_injection,EXPLICIT_EMPTY,"No fault injection is included in this baseline profile.",false
+R-010,seed,EXPLICIT,"Seed is set to zero; it has no effect until a PRNG is selected.",false
+R-011,serialization_version,CANDIDATE,"Canonical JSON V1 is a candidate and has no implementation.",true
+R-012,generator_implementation_revision,NOT_AVAILABLE,"No generator implementation exists.",true
+R-013,prng_algorithm_id_and_version,NOT_SELECTED,"No deterministic PRNG is selected or implemented.",true
+R-014,resource_budgets,NOT_APPROVED,"No Owner-approved resource budgets exist.",true
+R-015,parameter_manifest_sha256,NOT_CALCULATED,"Canonical serialization/digest generation is unavailable.",true
+R-016,dataset_manifest_sha256,NOT_GENERATED,"No dataset bytes have been generated.",true
+R-017,execution_environment,NOT_AVAILABLE,"No generator or benchmark run exists.",true

@@ -1068,3 +1068,12 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - Session Log — `0942ac71a9ec32f446ebd702124270168335399b`.
   - Sync Manifest before this verification addendum — `8d48221d97dfd6bac1aae2222d8c45faef6c3ca7`.
 - Matrix and review are each synchronized 2/2; Session Log and Sync Manifest are byte-identical across NCVES and Documents. Read-back confirmed branch refs after artifact publication: NCVES `1aaa9e050fb7dfb7a362bbd689b07ff8d005c4bd`; Documents `10d716387aaf4639e10dbe94ff28c11fa34357db`.
+
+
+### Session061 verification and classification precision addendum
+
+- The initial 165-row challenge matrix was independently reclassified to prevent candidate-boundary wording such as "atomicity UNKNOWN" or "recovery UNKNOWN" from being counted as source coverage.
+- Final source-coverage classes: AUTHORIZATION 12 source-linked incomplete rules / 21 general role statements; IDEMPOTENCY_REPLAY 8 source-linked incomplete rules / 13 general rules / 12 no operation-specific rules; TRANSACTION_ATOMICITY 6 source-linked limited guards/proposals / 27 no operation-specific transaction rules; ORDERING_CONCURRENCY 25 source-linked partial rules / 3 general context statements / 5 no operation-specific rules; FAILURE_RECOVERY 29 source-linked draft dispositions / 4 no recovery protocol.
+- This classification is stricter than a simple PARTIAL/UNKNOWN count. No operation-dimension is COMPLETE; every row remains NOT_EXECUTED / NOT_ESTABLISHED / NOT_ACCEPTED.
+- Final matrix blob SHA: `201746f8065576c576ee13930cc95e83dc757eee`; final review report blob SHA: `33ebc57deb73e1754f8a24eb9a71fe8e60bd3287`. Same blob identities created for both repositories.
+- Final paired read-back and branch commit identities are recorded in the synchronization manifest addendum.

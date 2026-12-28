@@ -116,3 +116,12 @@ GitHub Actions has created 12 push-triggered workflow runs on the Engineering br
 | ODR-036 | NCGS-F-045; §10.1; NCGS-000235–000238; registry entries NCGS-000236–000238 | Decide whether §10.1 should contain only REQUIREMENT_ID examples, replacing the lifecycle-event example with a verified approved requirement ID (Option A), or retain all values but separate and label the lifecycle-event example (Option B). Decide prospective versus retroactive applicability. | Option B: preserve all existing values, label NCGS-000237/000238 as requirement-ID examples and NCGS-000236 separately as a lifecycle-event ID example. No identifier allocation or normative edit until explicit approval. |
 
 **Status:** PENDING OWNER DECISION. No normative contract, registry or schema change made.
+
+
+## K. ODR-037 — AT_RISK status and downstream-impact model
+
+| Decision ID | Scope | Required Owner decision | Engineering recommendation |
+|---|---|---|---|
+| ODR-037 | NCGS-F-046; NCGS-000321, NCGS-000174–000176, NCGS-000197–000201, NCGS-000300 and NCGS-000464; registry status model | Decide whether AT_RISK is a separate typed downstream-impact assessment record (Option A), a value in selected existing status dimensions (Option B), or should be removed as a distinct normative state in favor of existing typed states (Option C). Define entity scope, coexistence with lifecycle states, entry/exit, authority, evidence, review triggers and resolution semantics. | Option A: separate linked impact-assessment record; preserve existing status enums. Define AT_RISK, BLOCKED and CONFLICTED as distinct concepts only after Owner approves exact scope and semantics. |
+
+**Status:** PENDING OWNER DECISION. No normative contract, registry, schema or validator change made.

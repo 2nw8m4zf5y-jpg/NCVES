@@ -104,15 +104,18 @@ class RecordSchemaBoundaryTests(unittest.TestCase):
         invalid["reviewer"]["reviewer_type"] = "AI"
         self.assert_rejected("human-review-attestation.schema.json", invalid)
 
-    def test_transition_initialization_requires_sequence_one(self):
-        invalid = copy.deepcopy(self.positive["transition-event.schema.json"])
-        invalid["sequence"] = 2
-        self.assert_rejected("transition-event.schema.json", invalid)
+    def test_transition_initialization_sequence_and_predecessor_constraints(self):
+        invalid_sequence = copy.deepcopy(
+            self.positive["transition-event.schema.json"]
+        )
+        invalid_sequence["sequence"] = 2
+        self.assert_rejected("transition-event.schema.json", invalid_sequence)
 
-    def test_transition_initialization_requires_null_predecessor_hash(self):
-        invalid = copy.deepcopy(self.positive["transition-event.schema.json"])
-        invalid["previous_event_hash"] = "a" * 64
-        self.assert_rejected("transition-event.schema.json", invalid)
+        invalid_predecessor = copy.deepcopy(
+            self.positive["transition-event.schema.json"]
+        )
+        invalid_predecessor["previous_event_hash"] = "a" * 64
+        self.assert_rejected("transition-event.schema.json", invalid_predecessor)
 
 
 if __name__ == "__main__":

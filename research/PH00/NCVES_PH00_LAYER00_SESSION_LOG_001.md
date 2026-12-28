@@ -1107,3 +1107,19 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - Boundary/Oracle Reconciliation Review Rev0.1.0: blob `103358d79470da5b3ccfbd7c9c64f027beeb2fce`.
 - No tests executed; all assertions remain NOT_EXECUTED; Independent Oracle NOT_ESTABLISHED; no implementation, build, CI, fault injection, runtime replay/concurrency/recovery tests or Independent Audit.
 - No new assertion IDs, findings, module IDs, owners, WIs, Gates, ODR decisions or normative changes. main, protected branches, mandate, System Contract, Roadmap and application code unchanged.
+
+
+### Session062 paired publication read-back verification
+
+- First publication commits: NCVES `48984f9c813a7cdbc5f8615f5708f5c672e1a27d`; Documents `8c20ef0b0b9b9ca441fe75f4eb56de60fb373864`.
+- Exact paired read-back: 7/7 artifact and tracking-file pairs matched byte-for-byte and by Git blob SHA.
+- Verified pairs:
+  1. Negative Oracle Decomposition Matrix Rev0.3.0 — `ad72d9288402ca8fbacb31fc1939700aa43673c0`.
+  2. Boundary-to-Oracle Alignment Crosswalk Rev0.1.0 — `72b153a7ec4dae686fae994ed47868cf228ab72e`.
+  3. Oracle Assertion Source Review Rev0.1.0 — `f11037b241b11744f5181703b5f51353dcdcf7e9`.
+  4. Findings Reconciliation Rev0.2.0 — `f2664983e4400a7933c3cc6af27ab67c9ab473a4`.
+  5. Boundary/Oracle Reconciliation Review Rev0.1.0 — `103358d79470da5b3ccfbd7c9c64f027beeb2fce`.
+  6. Session Log first-publication blob — `1344dd15fe16dd7c9b71cf2df071536a6b866f5d`.
+  7. Sync Manifest first-publication blob — `149c73c0de804b1d30270205a9972337243e7420`.
+- Branch refs after first publication: NCVES `48984f9c813a7cdbc5f8615f5708f5c672e1a27d`; Documents `8c20ef0b0b9b9ca441fe75f4eb56de60fb373864`.
+- CSV read-back confirms 99 revised assertions, 165 crosswalk rows, 99 source-review rows and 10 finding-reconciliation rows. All 99 assertion IDs preserved; execution/oracle/acceptance statuses remain NOT_EXECUTED / NOT_ESTABLISHED / NOT_ACCEPTED.

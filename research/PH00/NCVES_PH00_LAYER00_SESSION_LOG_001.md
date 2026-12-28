@@ -1259,3 +1259,16 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - No changes to System Contract, Roadmap, ODR, protected/main branches, code, gates or acceptance statuses. No actual background worker was started or claimed.
 - INFINITY conformance scenarios were specified but not executed; status NOT TESTED.
 - Publication and paired read-back details are recorded in the matching Sync Manifest entry after commit.
+
+
+### Session070 — Owner approval and activation of Engineering Mandate Rev0.7.0
+
+- Owner's exact instruction: "Утверждаю новую версию, можешь активировать и начать разработку по новой версии!"
+- Explicit Owner approval received for NCVES-ENG-MANDATE-001 Rev0.7.0, including §47 INFINITY.
+- Approved mandate blob SHA: `eb3e054a56ff038403a7271825373c6be6fbdae0`.
+- Approval record: `NCVES_OWNER_APPROVAL_ENG_MANDATE_20261228_001.md`; common canonical/mirror blob SHA: `6108cab60839585aa61661b6d62673a873e253e9`.
+- Rev0.7.0 status changed from DRAFT / OWNER REVIEW REQUIRED / NOT ACTIVE to APPROVED / ACTIVE (OWNER APPROVAL RECORDED). Rev0.6.1 remains immutable historical evidence.
+- §47 INFINITY is active as an Engineering Assistant operating requirement. It does not create a persistent runner or host capability; no background execution is claimed without verified activation of a supported mechanism.
+- Approval explicitly does not approve System Contract Rev0.3.0 or Roadmap Rev1.2.0, authorize PH-01/PH-09/Batch008/Batch009, or bypass existing gates, protected branches, Owner decisions or Independent Auditor authority.
+- Activation is subject to paired commits and exact read-back of mandate, approval record and tracking files.
+- Development resumes under Rev0.7.0 with the next authorized PH-00 / Batch007 bounded package; no phase advancement is implied.

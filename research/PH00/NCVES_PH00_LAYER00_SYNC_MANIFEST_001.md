@@ -1606,3 +1606,16 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
   - NCVES: `25eaf652207731a5878c3eef84fd087f6b94e9f5`
   - Documents: `73a60e529b6b8dbb694068b75b735b2cf55b8665`
 - Rev0.6.1 remains unchanged and active. Rev0.7.0 remains DRAFT / OWNER REVIEW REQUIRED / NOT ACTIVE.
+
+
+### §23.70 Session070 — Owner approval and activation of Engineering Mandate Rev0.7.0
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| NCVES Engineering Mandate Rev0.7.0 APPROVED / ACTIVE | `specifications/NCVES_ENGINEERING_MANDATE_Rev0.7.0.md` | `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.7.0.md` | `eb3e054a56ff038403a7271825373c6be6fbdae0` |
+| Owner Approval Record 20261228-001 | `specifications/NCVES_OWNER_APPROVAL_ENG_MANDATE_20261228_001.md` | `мандаты/NCVES_OWNER_APPROVAL_ENG_MANDATE_20261228_001.md` | `6108cab60839585aa61661b6d62673a873e253e9` |
+
+- Rev0.7.0 is approved by explicit Owner instruction dated 2026-12-28; Rev0.6.1 is preserved immutably.
+- §47 INFINITY is active for Engineering Assistant operating behavior only.
+- Approval does not authorize unapproved phase/batch transitions, protected branch operations, normative System Contract/Roadmap changes, releases, deployments or implementation beyond current gates.
+- Exact paired read-back and resulting commit SHAs are appended after activation verification.

@@ -1774,7 +1774,7 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 | Artifact | NCVES path | Documents canonical path | Git blob SHA |
 |---|---|---|---|
 | NEG-006 Authority-Claim Static Check Specification Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_AUTHORITY_CLAIM_STATIC_CHECK_SPEC_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_AUTHORITY_CLAIM_STATIC_CHECK_SPEC_Rev0.1.0_DRAFT.md` | `0ef59af9c52dd2bd1e3d651ca3fad9fe913239da` |
-| NEG-006 Static Check Synthetic Test Vectors Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.1.0_DRAFT.csv` | PENDING — see paired vector blob read-back |
+| NEG-006 Static Check Synthetic Test Vectors Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.1.0_DRAFT.csv` | 771dc9f68985a74292bce8133ff8076c341a5191 |
 
 - Specification and vector CSV are design-only, non-normative and not accepted. The 14-row, 7-column CSV structure was checked; no runtime or independent Oracle execution occurred.
 - Real authority-map validation is BLOCKED: no approved complete entity/field denominator or accepted authority-claim register is established in inspected evidence. Current evidence supports MAP_NOT_VERIFIABLE / OWNER_ASSIGNMENTS_UNKNOWN, not a claim that conflicts are absent or present.
@@ -1782,3 +1782,13 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Identifier qualification: local `NEG-006` in the boundary candidate CSV is distinct from local `NEG-006` in the Negative Oracle Decomposition Matrix; use artifact path + identifier column.
 - F-B007-ARC-004 remains OPEN; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
 - Exact paired read-back and resulting commit SHAs are appended after verification.
+
+
+#### Session071 exact synchronization verification
+
+- Static-check specification: 0ef59af9c52dd2bd1e3d651ca3fad9fe913239da in both repositories.
+- Synthetic vector CSV: 771dc9f68985a74292bce8133ff8076c341a5191 in both repositories.
+- Session Log blob after Session071: 6d04ecc783b1317af7437c4ee41eddfc6d8f96ef in both repositories.
+- Sync Manifest prior blob: 963fb31b02a521b50829e05cd2c4ea9b7157235d in both repositories; this revision now records the exact vector SHA.
+- Research artifact publication commits: NCVES 259e219ce8862f1764c1078c13daf4eafa307a5f; Documents 77c12c387ec8f1705355a375df0496c219965367.
+- All four artifact/tracking pairs were fetched from both branches; exact content and blob SHA matched. No protected branch was modified.

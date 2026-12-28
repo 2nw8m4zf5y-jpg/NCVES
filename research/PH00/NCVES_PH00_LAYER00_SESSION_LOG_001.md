@@ -1376,3 +1376,7 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Companion synthetic vector CSV contains 14 vectors and 7 columns. CSV structure checked: 14 data rows, all 7 columns. This is a structural check of the design artifact, not execution of an NCVES test or independent Oracle.
 - Static-check spec blob: `0ef59af9c52dd2bd1e3d651ca3fad9fe913239da`. Synthetic vector blob: see Sync Manifest §23.84.
 - F-B007-ARC-004 remains OPEN. Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+
+
+- Session071 paired read-back verified: static-check spec blob 0ef59af9c52dd2bd1e3d651ca3fad9fe913239da; 14-vector CSV blob 771dc9f68985a74292bce8133ff8076c341a5191; exact contents and blob SHA match in NCVES and Documents.
+- Artifact publication commits: NCVES 259e219ce8862f1764c1078c13daf4eafa307a5f; Documents 77c12c387ec8f1705355a375df0496c219965367. The Sync Manifest is updated with the verified vector SHA and these publication commits.

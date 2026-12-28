@@ -1272,3 +1272,19 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Approval explicitly does not approve System Contract Rev0.3.0 or Roadmap Rev1.2.0, authorize PH-01/PH-09/Batch008/Batch009, or bypass existing gates, protected branches, Owner decisions or Independent Auditor authority.
 - Activation is subject to paired commits and exact read-back of mandate, approval record and tracking files.
 - Development resumes under Rev0.7.0 with the next authorized PH-00 / Batch007 bounded package; no phase advancement is implied.
+
+
+### Session070 — ARC-004 / ARC-008 evidence-dependency analysis
+
+- Active mandate recovered and applied: NCVES Engineering Mandate Rev0.7.0 APPROVED / ACTIVE; mandate blob `eb3e054a56ff038403a7271825373c6be6fbdae0`; Owner Approval Record blob `6108cab60839585aa61661b6d62673a873e253e9`.
+- Activation commits and paired read-back:
+  - NCVES commit `ccb76ff639ccdac821f0fd45a3e33cab30dbf852`
+  - Documents commit `2c2093bcaf7fd7371dbfeb7594e6ce7fe99dc896`
+  - approved mandate, approval record, Session Log and Sync Manifest content/SHAs match in both repositories.
+- Bounded package: compare F-B007-ARC-004 (SYS-175 data authority) with F-B007-ARC-008 (13-to-18 responsibility/module population).
+- Verdict: DISTINCT FINDING SCOPES; SHARED EVIDENCE; PARTIAL DEPENDENCY. ARC-008 constrains the final denominator for ARC-004 but does not prove data ownership, write authority, transactions or conflict semantics. ARC-004 does not determine the 13-to-18 classification.
+- Ten multi-affinity rows: seven use locators within Roadmap §7's initial 13; three touch Contract locators 16–18 (Defect 18/11, ChangeEvent 07/18, Invocation 16/17).
+- Existing F-B007-ARC-004 and F-B007-ARC-008 remain OPEN; no new finding ID; no status change; no merge/split/reclassification.
+- No module IDs, owners, hierarchy, interfaces, WIs, Gates, ODR decisions, normative Contract/Roadmap changes, implementation, build, runtime tests, independent Oracle or Independent Audit.
+- New evidence-dependency crosswalk is DRAFT / NOT ACCEPTED. Static comparison completed only for the bounded scope.
+- Next bounded package: reconcile SYS-173's five descriptor fields and denominator against all 18 Contract §14.1 locators and current 13-to-18 evidence, without inventing classification for entries 14–18.

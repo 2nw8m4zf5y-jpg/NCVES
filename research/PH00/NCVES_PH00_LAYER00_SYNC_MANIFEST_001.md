@@ -1619,3 +1619,16 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - §47 INFINITY is active for Engineering Assistant operating behavior only.
 - Approval does not authorize unapproved phase/batch transitions, protected branch operations, normative System Contract/Roadmap changes, releases, deployments or implementation beyond current gates.
 - Exact paired read-back and resulting commit SHAs are appended after activation verification.
+
+
+### §23.71 Session070 — INFINITY activation read-back and ARC-004/ARC-008 crosswalk
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| NCVES ARC-004/ARC-008 Evidence-Dependency Crosswalk Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_ARC008_EVIDENCE_DEPENDENCY_CROSSWALK_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_ARC008_EVIDENCE_DEPENDENCY_CROSSWALK_Rev0.1.0_DRAFT.md` | `f5f2a05519e8e8bed963f4cc56e9eeb67d5b7bb3` |
+| NCVES ARC-004/ARC-008 Evidence-Dependency Crosswalk CSV Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_ARC008_EVIDENCE_DEPENDENCY_CROSSWALK_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_ARC008_EVIDENCE_DEPENDENCY_CROSSWALK_Rev0.1.0_DRAFT.csv` | `ed3a8fbb032e7e30b53f027c4d38bca18397b728` |
+
+- Active mandate: Rev0.7.0 blob `eb3e054a56ff038403a7271825373c6be6fbdae0`; approval record blob `6108cab60839585aa61661b6d62673a873e253e9`.
+- Activation commits: NCVES `ccb76ff639ccdac821f0fd45a3e33cab30dbf852`; Documents `2c2093bcaf7fd7371dbfeb7594e6ce7fe99dc896`. Paired read-back was exact for mandate, approval record, Session Log and Sync Manifest before this package publication.
+- Finding disposition: ARC-004 OPEN; ARC-008 OPEN; no status changes. Verdict: distinct scopes, shared evidence, partial dependency.
+- Final paired artifact and tracking read-back plus resulting commit SHAs are appended after verification.

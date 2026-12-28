@@ -71,19 +71,19 @@ The companion decision matrix separates decisions required to make the documenta
 
 ### Required for a real documentary validation
 
-1. **OD-NEG006-01 — Scope denominator:** approve the in-scope data inventory and inclusion/exclusion boundary, including whether entity-wide scopes and field scopes are separate inventory entries.
-2. **OD-NEG006-02 — Scope identity:** approve or identify the canonical entity/field identity source and equality/normalization rules. Until then, non-exact aliases and prefix relations remain UNKNOWN.
-3. **OD-NEG006-03 — Claim record contract:** approve the minimum authority-claim record fields and stable claim/revision identity. The static checker currently has only a proposed input envelope.
-4. **OD-NEG006-04 — Acceptance authority:** identify who/what is authorized to accept an authority claim and the exact decision record required to bind acceptance to a claim revision.
-5. **OD-NEG006-05 — Claim lifecycle vocabulary:** decide the authoritative meanings and transitions for proposed, accepted, rejected, superseded, withdrawn and revoked, if these states are needed. No state is inferred from dates or labels.
-6. **OD-NEG006-06 — Effective-state snapshot:** decide how simultaneous effectiveness is established for a pinned assessment snapshot. Until defined, simultaneous conflict remains UNKNOWN.
-7. **OD-NEG006-07 — Scope overlap/delegation:** decide whether aggregate/entity/field inheritance, delegation, partitioning or precedence exists. If no rule is approved, overlapping non-identical scopes remain OVERLAP_REVIEW / UNKNOWN.
+1. **ODQ-NEG006-01 — Scope denominator:** approve the in-scope data inventory and inclusion/exclusion boundary, including whether entity-wide scopes and field scopes are separate inventory entries.
+2. **ODQ-NEG006-02 — Scope identity:** approve or identify the canonical entity/field identity source and equality/normalization rules. Until then, non-exact aliases and prefix relations remain UNKNOWN.
+3. **ODQ-NEG006-03 — Claim record contract:** approve the minimum authority-claim record fields and stable claim/revision identity. The static checker currently has only a proposed input envelope.
+4. **ODQ-NEG006-04 — Acceptance authority:** identify who/what is authorized to accept an authority claim and the exact decision record required to bind acceptance to a claim revision.
+5. **ODQ-NEG006-05 — Claim lifecycle vocabulary:** decide the authoritative meanings and transitions for proposed, accepted, rejected, superseded, withdrawn and revoked, if these states are needed. No state is inferred from dates or labels.
+6. **ODQ-NEG006-06 — Effective-state snapshot:** decide how simultaneous effectiveness is established for a pinned assessment snapshot. Until defined, simultaneous conflict remains UNKNOWN.
+7. **ODQ-NEG006-07 — Scope overlap/delegation:** decide whether aggregate/entity/field inheritance, delegation, partitioning or precedence exists. If no rule is approved, overlapping non-identical scopes remain OVERLAP_REVIEW / UNKNOWN.
 
 ### Separate or deferred decisions
 
-8. **OD-NEG006-08 — Projection authority:** confirm the authoritative status of projections/read models for the selected scope, or explicitly defer to the relevant contract/model approval. The current supporting CDM is draft and does not independently create a normative rule.
-9. **OD-NEG006-09 — Physical write-path inventory:** decide whether a separate implementation-backed writer/handler inventory is required for a later runtime package, and its evidence boundary. It is not a substitute for logical authority ownership.
-10. **OD-NEG006-10 — Runtime conflict and transaction semantics:** defer to a separately sourced/approved architecture decision. NEG-006 documentary validation does not choose a winner, fail-closed response, transaction boundary, isolation level, locking strategy, retry policy or recovery algorithm.
+8. **ODQ-NEG006-08 — Projection authority:** confirm the authoritative status of projections/read models for the selected scope, or explicitly defer to the relevant contract/model approval. The current supporting CDM is draft and does not independently create a normative rule.
+9. **ODQ-NEG006-09 — Physical write-path inventory:** decide whether a separate implementation-backed writer/handler inventory is required for a later runtime package, and its evidence boundary. It is not a substitute for logical authority ownership.
+10. **ODQ-NEG006-10 — Runtime conflict and transaction semantics:** defer to a separately sourced/approved architecture decision. NEG-006 documentary validation does not choose a winner, fail-closed response, transaction boundary, isolation level, locking strategy, retry policy or recovery algorithm.
 
 The matrix is a decision-request preparation artifact, not an Owner Decision Register and not a set of decisions. No Owner decision has been made by this report.
 
@@ -120,7 +120,7 @@ The current 14/15 vectors are synthetic design fixtures. They have no execution 
 
 **Readiness verdict:** NOT READY for real authority-map validation; READY for Owner-decision package review and further source-backed design refinement.
 
-The next dependency-bounded package is to prepare the exact Owner decision brief for OD-NEG006-01 through OD-NEG006-07, with source clause, unresolved choice, minimal alternatives, consequence of leaving UNKNOWN, and explicit non-decision recommendation. The Owner must decide those items before a real authority-map validation can be run. In parallel, any further vector refinements must remain synthetic and must not define production schema.
+The next dependency-bounded package is to prepare the exact Owner decision brief for ODQ-NEG006-01 through ODQ-NEG006-07, with source clause, unresolved choice, minimal alternatives, consequence of leaving UNKNOWN, and explicit non-decision recommendation. The Owner must decide those items before a real authority-map validation can be run. In parallel, any further vector refinements must remain synthetic and must not define production schema.
 
 The following remain outside this package:
 - runtime conflict resolution and transaction semantics;

@@ -1389,6 +1389,6 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Package 2: prepared 10 Owner-decision prerequisites, separating seven documentary-validation decisions from projection, physical-writer and runtime decisions.
 - Package 3: rechecked 35-row authority evidence. 35 labels, zero exact duplicates, zero accepted owner assignments, zero concrete write paths and zero entity-specific transaction boundaries. The map is not an approved complete entity/field denominator.
 - Package 4: separated expected-result sources: approved scope denominator, authorized decision evidence, effective snapshot rule and canonical scope identity. Synthetic vectors remain NOT EXECUTED; independent Oracle NOT ESTABLISHED.
-- Package 5: established real authority-map validation BLOCKED and selected the next bounded action: prepare a concise Owner decision brief for OD-NEG006-01…07. No Owner decisions were made.
+- Package 5: established real authority-map validation BLOCKED and selected the next bounded action: prepare a concise Owner decision brief for ODQ-NEG006-01…07. No Owner decisions were made.
 - Created three DRAFT artifacts: five-package report, synthetic vector successor Rev0.2.0 (15 vectors), and Owner decision prerequisite matrix Rev0.1.0. No normative or implementation changes.
 - F-B007-ARC-004 remains OPEN; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.

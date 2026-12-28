@@ -1,0 +1,204 @@
+{
+  "model_id": "NCGS-F041-CLASSIFICATION-PROTOTYPE-0.1.0",
+  "status": "NON_NORMATIVE_RESEARCH_FIXTURE_CATALOGUE",
+  "oracle_kind": "ENGINEERING_EXPECTED_CLASSIFICATION_NOT_INDEPENDENTLY_ADJUDICATED",
+  "source_contract": {
+    "path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md",
+    "blob_sha": "5a3544cf3f10610918408ff9a04a1eabfc525657",
+    "locator": "§2 / NCGS-000049"
+  },
+  "cases": [
+    {
+      "case_id": "F041-T001",
+      "statement_text": "The registry MUST reject duplicate stable identifiers.",
+      "expected_statement_type": "NORMATIVE",
+      "expected_normative_strength": "MUST",
+      "split_required": false,
+      "oracle_rationale": "Explicit mandatory prohibition/obligation; normative force is separate from the statement class."
+    },
+    {
+      "case_id": "F041-T002",
+      "statement_text": "The validator SHOULD report the source locator for every rejected record.",
+      "expected_statement_type": "NORMATIVE",
+      "expected_normative_strength": "SHOULD",
+      "split_required": false,
+      "oracle_rationale": "A recommendation addressed to a governed validator."
+    },
+    {
+      "case_id": "F041-T003",
+      "statement_text": "The registry currently contains 757 entries.",
+      "expected_statement_type": "INFORMATIVE",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "A descriptive observation, not an obligation."
+    },
+    {
+      "case_id": "F041-T004",
+      "statement_text": "We assume the source repository remains reachable during the review window.",
+      "expected_statement_type": "ASSUMPTION",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "A provisional premise with a validation trigger."
+    },
+    {
+      "case_id": "F041-T005",
+      "statement_text": "We hypothesize that two reviewers will classify the controlled sample consistently after calibration.",
+      "expected_statement_type": "HYPOTHESIS",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "A falsifiable proposition with an observable prediction."
+    },
+    {
+      "case_id": "F041-T006",
+      "statement_text": "For example, a synthetic record with a duplicate ID illustrates the rejection path.",
+      "expected_statement_type": "EXAMPLE",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Illustrative case, not an additional requirement."
+    },
+    {
+      "case_id": "F041-T007",
+      "statement_text": "It remains unresolved whether legacy appendices are within the classification scope.",
+      "expected_statement_type": "UNRESOLVED",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Explicit open decision, not a permission or prohibition."
+    },
+    {
+      "case_id": "F041-T008",
+      "statement_text": "The word MUST is used in this paragraph only to explain the keyword convention.",
+      "expected_statement_type": "INFORMATIVE",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Mentioning a keyword does not itself create a requirement."
+    },
+    {
+      "case_id": "F041-T009",
+      "statement_text": "Example: the client MUST send a request before the server responds.",
+      "expected_statement_type": "EXAMPLE",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "A quoted normative-looking sentence remains an example in its framing context."
+    },
+    {
+      "case_id": "F041-T010",
+      "statement_text": "The system is required to preserve the original identifier.",
+      "expected_statement_type": "NORMATIVE",
+      "expected_normative_strength": "REQUIRED",
+      "split_required": false,
+      "oracle_rationale": "A clear obligation can be normative even without the literal token MUST; keyword policy is a separate F-040 decision."
+    },
+    {
+      "case_id": "F041-T011",
+      "statement_text": "The process must not infer missing approval evidence.",
+      "expected_statement_type": "UNRESOLVED",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Lowercase modal treatment depends on pending F-040; conservative disposition is unresolved until interpretation is approved."
+    },
+    {
+      "case_id": "F041-T012",
+      "statement_text": "The service MUST persist the decision; this assumes the storage service is available.",
+      "expected_statement_type": "NORMATIVE",
+      "expected_normative_strength": "MUST",
+      "split_required": true,
+      "oracle_rationale": "Contains two atomic propositions: one obligation and one assumption; split into separate records."
+    },
+    {
+      "case_id": "F041-T013",
+      "statement_text": "The index MUST retain the contract ID. Rationale: this supports exact traceability.",
+      "expected_statement_type": "NORMATIVE",
+      "expected_normative_strength": "MUST",
+      "split_required": true,
+      "oracle_rationale": "Requirement and rationale are distinct statement units; rationale must be separately classified as informative."
+    },
+    {
+      "case_id": "F041-T014",
+      "statement_text": "We assume the API is stable, and hypothesize that latency will remain below the target.",
+      "expected_statement_type": "ASSUMPTION",
+      "expected_normative_strength": null,
+      "split_required": true,
+      "oracle_rationale": "Two distinct epistemic statements; split assumption and hypothesis."
+    },
+    {
+      "case_id": "F041-T015",
+      "statement_text": "The example says to skip approval, although the normative clause requires approval.",
+      "expected_statement_type": "EXAMPLE",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Example may illustrate an invalid case but cannot override the normative requirement."
+    },
+    {
+      "case_id": "F041-T016",
+      "statement_text": "The issue is whether an approval is required; the source clauses conflict.",
+      "expected_statement_type": "UNRESOLVED",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Conflict or missing authority must remain unresolved, not be silently classified as normative."
+    },
+    {
+      "case_id": "F041-T017",
+      "statement_text": "All submitted evidence is retained for audit.",
+      "expected_statement_type": "UNRESOLVED",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Declarative form alone is insufficient to determine whether this is fact, policy or requirement; needs source/authority."
+    },
+    {
+      "case_id": "F041-T018",
+      "statement_text": "The report records the measured result from run 42.",
+      "expected_statement_type": "INFORMATIVE",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "A report of an observation; evidence provenance still needs separate validation."
+    },
+    {
+      "case_id": "F041-T019",
+      "statement_text": "The hypothesis is falsified if any independently reviewed sample is misclassified.",
+      "expected_statement_type": "HYPOTHESIS",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Contains an explicit falsification condition."
+    },
+    {
+      "case_id": "F041-T020",
+      "statement_text": "A positive example shows a valid parent-child link.",
+      "expected_statement_type": "EXAMPLE",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Illustrative demonstration of an existing rule."
+    },
+    {
+      "case_id": "F041-T021",
+      "statement_text": "The contract MUST identify the owner. It MUST also identify the approver.",
+      "expected_statement_type": "NORMATIVE",
+      "expected_normative_strength": "MUST",
+      "split_required": true,
+      "oracle_rationale": "Two independently verifiable obligations require separate atomic records/IDs."
+    },
+    {
+      "case_id": "F041-T022",
+      "statement_text": "The assumption was confirmed by an approved evidence record.",
+      "expected_statement_type": "INFORMATIVE",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "A status report about an assumption; not itself the assumption."
+    },
+    {
+      "case_id": "F041-T023",
+      "statement_text": "The proposal MAY be adopted after Owner approval.",
+      "expected_statement_type": "UNRESOLVED",
+      "expected_normative_strength": null,
+      "split_required": false,
+      "oracle_rationale": "Pending authority decision; the proposal text itself must not be treated as an approved permission."
+    },
+    {
+      "case_id": "F041-T024",
+      "statement_text": "A table row contains one obligation and one illustrative note in the same cell.",
+      "expected_statement_type": "UNRESOLVED",
+      "expected_normative_strength": null,
+      "split_required": true,
+      "oracle_rationale": "Mixed content should be split; if atomic separation cannot preserve meaning, keep unresolved."
+    }
+  ]
+}

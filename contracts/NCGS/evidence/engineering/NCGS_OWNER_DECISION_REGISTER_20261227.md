@@ -98,3 +98,12 @@ GitHub Actions has created 12 push-triggered workflow runs on the Engineering br
 | ODR-034 | NCGS §2 Rev0.3.2 and Rev0.4.0; F-040; RFC 2119 / RFC 8174 (BCP 14) | Approve, reject or amend adoption of BCP 14's all-uppercase-only requirement-strength semantics; decide whether to include the full BCP 14 keyword list (including RECOMMENDED and NOT RECOMMENDED); define treatment of existing lowercase modal occurrences and retroactive applicability. | Adopt BCP 14 explicitly. Preserve lowercase forms as ordinary English. Perform a clause-by-clause classification and uppercase/rephrase only statements confirmed as intended formal requirements. Do not globally convert text. |
 
 **Status:** PENDING OWNER DECISION. No normative contract text changed.
+
+
+## I. ODR-035 — statement classification model for NCGS-000049 (F-041)
+
+| Decision ID | Scope | Required Owner decision | Engineering recommendation |
+|---|---|---|---|
+| ODR-035 | NCGS §2 / NCGS-000049; F-041; statement classification across NCGS contracts | Approve, reject or amend the six-class interpretation (NORMATIVE, INFORMATIVE, ASSUMPTION, HYPOTHESIS, EXAMPLE, UNRESOLVED); atomic classification granularity; mixed-content split/unresolved handling; class-specific metadata and sidecar model; precedence/conflict rules; production schema/validator authorization; retroactive vs prospective scope; independent-review gold-set acceptance threshold. | Approve the conceptual separation of statement class from normative strength, atomic statement granularity, explicit unresolved handling and non-normative example boundaries. Keep proposed sidecar schema provisional until integration impact and canonical ownership are approved. |
+
+**Status:** PENDING OWNER DECISION. No normative contract or production schema changed.

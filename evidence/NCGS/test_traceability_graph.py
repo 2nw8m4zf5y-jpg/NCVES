@@ -73,6 +73,13 @@ class TraceabilityGraphTests(unittest.TestCase):
         graph["edges"][0]["source"].pop("source_identity")
         self.assertIn("AMBIGUOUS_EDGE_SOURCE", self.codes(graph))
 
+    def test_declared_path_must_include_contract_stage(self):
+        graph = copy.deepcopy(self.valid)
+        graph["required_paths"]["REQ-001"] = [
+            "SOURCE_OR_OWNER_DECISION", "REQUIREMENT", "IMPLEMENTATION"
+        ]
+        self.assertIn("REQUIRED_PATH_POLICY_INVALID", self.codes(graph))
+
     def test_unresolved_in_scope_requirement_is_rejected(self):
         graph = copy.deepcopy(self.valid)
         graph["in_scope_requirements"] = ["REQ-MISSING"]

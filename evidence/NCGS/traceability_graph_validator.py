@@ -204,6 +204,7 @@ def validate_traceability_graph(graph: Any, edge_schema_path: Path) -> list[dict
                 and len(declared_path) >= 3
                 and declared_path[0] == "SOURCE_OR_OWNER_DECISION"
                 and declared_path[1] == "REQUIREMENT"
+                and declared_path[2] == "CONTRACT"
                 and all(item in allowed_after_requirement for item in declared_path[2:])
                 and len(declared_path) == len(set(declared_path))
             )

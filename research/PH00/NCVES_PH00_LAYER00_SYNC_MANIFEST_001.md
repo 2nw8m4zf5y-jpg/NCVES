@@ -1388,3 +1388,14 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - No module ID, owner, provider/consumer edge, hierarchy, WI, Gate, ODR decision, normative change or implementation change.
 - Session Log appended as Session059; Sync Manifest appended as §23.49. Verify exact content and blob SHA in both repositories after publication.
 - No FND-008 execution, tests, CI, independent audit, release, deployment or merge.
+
+
+### 23.50 Session 060 — Operation-boundary / negative-oracle specificity challenge
+
+- NCVES artifact: `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEGATIVE_ORACLE_DECOMPOSITION_MATRIX_Rev0.2.0_DRAFT.csv`.
+- Documents mirror: `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEGATIVE_ORACLE_DECOMPOSITION_MATRIX_Rev0.2.0_DRAFT.csv`.
+- Specificity review: `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_OPERATION_BOUNDARY_ORACLE_SPECIFICITY_REVIEW_Rev0.1.0_DRAFT.md`; Documents mirror under `ncves отчеты/исследования/PH00/`.
+- Session060 cross-check: 33 operations / 33 boundaries / 33 negative cases / 99 assertions / 18 descriptor rows / 10 findings; no duplicate or orphan operation references; three layers per operation; 10/10 findings reconciled.
+- Defect: original B and C expected-result text each had one unique value repeated 33 times. Corrected successor tailors B/C by operation class, target object, observable output and pinned source clause; unspecified semantics remain UNKNOWN.
+- All new files are DRAFT / NON-NORMATIVE / NOT ACCEPTED. Assertions NOT_EXECUTED; Independent Oracle NOT ESTABLISHED. No normative, governance, module, owner, WI, Gate or acceptance changes.
+- Exact blob SHA and post-update branch heads are established by the paired repository read-back below.

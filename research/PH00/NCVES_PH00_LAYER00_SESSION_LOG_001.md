@@ -1044,3 +1044,16 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - All five artifacts mirrored to Documents with matching blob SHAs by source bytes. Session Log appended Session059; Sync Manifest appended §23.49; exact paired read-back required after publication.
 - No module IDs, owners, provider/consumer edges, hierarchy, WI, Gate, ODR row, normative source, mandate, app code, implementation handler, API or event producer created/changed. No FND-008 execution, build, tests, CI, security scan, independent Oracle, Independent Audit, stakeholder validation, release, deployment or merge.
 - Program state unchanged: Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 ENGINEERING IN PROGRESS / NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; Independent Oracle NOT ESTABLISHED; Independent Audit NOT STARTED; PH-01 NOT AUTHORIZED; Batch008 sequencing deviation UNRESOLVED; Batch009 NOT STARTED.
+
+
+### 23.50 Session 060 — Independent operation-boundary and negative-oracle specificity challenge
+
+- Active branch baseline: NCVES `dbcafb4b30f6ddede64a4379fceb970afee927bb`; Documents `c6ca009b8ba3ac7dc695008bcca99f70a051a75c`; branch `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Re-performed cross-artifact checks against 33 candidate operations, 33 operation boundaries, 33 negative cases, 99 oracle assertions, 18 descriptor rows and 10 existing findings.
+- Structural results: 33/33 operation IDs resolve; no duplicate operation IDs; no orphan oracle operation IDs; exactly three oracle layers per operation; 18/18 descriptor locators align to Contract §14.1 item 01–18; 10/10 findings are reconciled exactly once.
+- Defect discovered in Session059 decomposition: Layer A had 33 distinct expected-result strings, but Layer B and Layer C each had only one repeated expected-result string across 33 operations. The 99-row count therefore overstated operation-specific oracle specificity.
+- Corrective successor `NCVES_SYS288_BATCH007_SYS172_SYS175_NEGATIVE_ORACLE_DECOMPOSITION_MATRIX_Rev0.2.0_DRAFT.csv` tailors B/C to each operation class, target record/aggregate, observable output/event and source-clause basis. It preserves UNKNOWN for unspecified transaction/compensation, event-envelope, ordering, recovery and diagnostic semantics. No normative semantics or acceptance criteria were invented.
+- New specificity review report records the duplication defect, correction, exact coverage checks and finding reconciliation. Existing F-B007-ARC-001…009 remain OPEN; ARC-010 remains REMEDIATED IN REV0.4.0 SUCCESSOR. No new finding ID was created because the defect is a correction within the existing oracle/control and authority gaps.
+- New artifacts remain DRAFT / NON-NORMATIVE / NOT ACCEPTED; all 99 assertions remain NOT_EXECUTED; independent Oracle authority remains NOT_ESTABLISHED.
+- No module IDs, owners, provider/consumer edges, hierarchy, WIs, Gates, ODR decisions, normative changes, implementation, tests, build, CI, audit, release, deployment or merge.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; PH-01 NOT AUTHORIZED; Batch008 deviation UNRESOLVED; Batch009 NOT STARTED.

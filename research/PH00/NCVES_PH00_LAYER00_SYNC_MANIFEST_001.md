@@ -1536,3 +1536,15 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Contract §14.1 locators mapped for all ten pairs; 0 ownership assignments, 0 accepted directed edges, 0 write paths or entity transaction boundaries established.
 - F-B007-ARC-004 remains OPEN. Both artifacts are DRAFT / NON-NORMATIVE / NOT ACCEPTED.
 - Publication SHA and exact paired read-back are to be appended after successful publication.
+
+
+### §23.65 Session068 — paired publication read-back verified
+
+| Artifact | Common Git blob SHA | NCVES path | Documents mirror path |
+|---|---|---|---|
+| Multi-Affinity Responsibility Crosswalk Rev0.1.0 | `b1fadc1aaeec6e58e8ee09fb4063254fec16b9c1` | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.md` |
+| Multi-Affinity Responsibility Crosswalk CSV Rev0.1.0 | `446c8b8955af2327122abab5b64504bee81abb6f` | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.csv` |
+
+- Exact read-back: 2/2 artifact pairs matched byte-for-byte at the returned content level and shared identical Git blob SHAs. Session Log and Sync Manifest prior versions also matched across repositories.
+- NCVES first publication commit: `712bb260cd297e04e118e8238ec0c6f1832668e3`; Documents first publication commit: `2cc945ca87f2bb74ad436706ae68e8f13ce1f74a`.
+- Correction retained: 10 true multi-affinity rows; Subject is association-only and excluded. No ownership, interface, writer or transaction guarantee was created.

@@ -1217,3 +1217,12 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.csv` ↔ Documents mirror `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.csv`.
 - Static review only. No runtime tests, fault injection, implementation, build, CI, Independent Oracle, Independent Audit, Owner decision or normative change.
 - Program state unchanged: Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; PH-01 NOT AUTHORIZED.
+
+
+### Session068 paired publication verification
+
+- Multi-Affinity Responsibility Crosswalk Rev0.1.0: common NCVES/Documents Git blob SHA `b1fadc1aaeec6e58e8ee09fb4063254fec16b9c1`.
+- Multi-Affinity Responsibility Crosswalk CSV Rev0.1.0: common NCVES/Documents Git blob SHA `446c8b8955af2327122abab5b64504bee81abb6f`.
+- Exact read-back verified for both artifact pairs: 2/2 content matches and 2/2 common Git blob SHA matches.
+- Session Log and Sync Manifest were also read back after paired publication; content and blob SHA matched across NCVES and Documents before this verification addendum.
+- The corrected multi-affinity denominator is 10; Subject is excluded as association-only. F-B007-ARC-004 remains OPEN.

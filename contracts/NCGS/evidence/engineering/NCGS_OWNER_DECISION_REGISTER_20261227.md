@@ -107,3 +107,12 @@ GitHub Actions has created 12 push-triggered workflow runs on the Engineering br
 | ODR-035 | NCGS §2 / NCGS-000049; F-041; statement classification across NCGS contracts | Approve, reject or amend the six-class interpretation (NORMATIVE, INFORMATIVE, ASSUMPTION, HYPOTHESIS, EXAMPLE, UNRESOLVED); atomic classification granularity; mixed-content split/unresolved handling; class-specific metadata and sidecar model; precedence/conflict rules; production schema/validator authorization; retroactive vs prospective scope; independent-review gold-set acceptance threshold. | Approve the conceptual separation of statement class from normative strength, atomic statement granularity, explicit unresolved handling and non-normative example boundaries. Keep proposed sidecar schema provisional until integration impact and canonical ownership are approved. |
 
 **Status:** PENDING OWNER DECISION. No normative contract or production schema changed.
+
+
+## J. ODR-036 — §10.1 requirement-ID example type consistency
+
+| Decision ID | Scope | Required Owner decision | Engineering recommendation |
+|---|---|---|---|
+| ODR-036 | NCGS-F-045; §10.1; NCGS-000235–000238; registry entries NCGS-000236–000238 | Decide whether §10.1 should contain only REQUIREMENT_ID examples, replacing the lifecycle-event example with a verified approved requirement ID (Option A), or retain all values but separate and label the lifecycle-event example (Option B). Decide prospective versus retroactive applicability. | Option B: preserve all existing values, label NCGS-000237/000238 as requirement-ID examples and NCGS-000236 separately as a lifecycle-event ID example. No identifier allocation or normative edit until explicit approval. |
+
+**Status:** PENDING OWNER DECISION. No normative contract, registry or schema change made.

@@ -1,0 +1,233 @@
+{
+  "nodes": [
+    {
+      "node_type": "SOURCE",
+      "node_id": "SRC-001",
+      "revision": "Rev1",
+      "source_identity": "repo@commit:path#locator"
+    },
+    {
+      "node_type": "REQUIREMENT",
+      "node_id": "REQ-001",
+      "revision": "0.4.0",
+      "source_identity": "NCGS-000262"
+    },
+    {
+      "node_type": "CONTRACT",
+      "node_id": "NCGS-CGF-001",
+      "revision": "0.4.0",
+      "source_identity": "Documents@candidate:contracts/canonical/NCGS"
+    },
+    {
+      "node_type": "IMPLEMENTATION",
+      "node_id": "IMPL-001",
+      "revision": "commit-abc",
+      "source_identity": "repo@commit:path"
+    },
+    {
+      "node_type": "TEST",
+      "node_id": "TEST-001",
+      "revision": "1",
+      "source_identity": "repo@commit:test"
+    },
+    {
+      "node_type": "EVIDENCE",
+      "node_id": "EVID-001",
+      "revision": "1",
+      "source_identity": "NCVES@commit:path"
+    },
+    {
+      "node_type": "INTEGRATION",
+      "node_id": "INT-001",
+      "revision": "1",
+      "source_identity": "integration-record"
+    },
+    {
+      "node_type": "DELIVERY",
+      "node_id": "DEL-001",
+      "revision": "1",
+      "source_identity": "delivery-record"
+    },
+    {
+      "node_type": "OWNER_ACCEPTANCE",
+      "node_id": "ACC-001",
+      "revision": "1",
+      "source_identity": "owner-decision"
+    }
+  ],
+  "evidence_ids": [
+    "EVID-001"
+  ],
+  "in_scope_requirements": [
+    "REQ-001"
+  ],
+  "required_paths": {
+    "REQ-001": [
+      "SOURCE_OR_OWNER_DECISION",
+      "REQUIREMENT",
+      "CONTRACT",
+      "IMPLEMENTATION",
+      "TEST",
+      "EVIDENCE",
+      "INTEGRATION",
+      "DELIVERY",
+      "OWNER_ACCEPTANCE"
+    ]
+  },
+  "edges": [
+    {
+      "edge_id": "E-001",
+      "source": {
+        "node_type": "SOURCE",
+        "node_id": "SRC-001",
+        "revision": "Rev1",
+        "source_identity": "repo@commit:path#locator"
+      },
+      "target": {
+        "node_type": "REQUIREMENT",
+        "node_id": "REQ-001",
+        "revision": "0.4.0",
+        "source_identity": "NCGS-000262"
+      },
+      "rationale": "Synthetic positive fixture only",
+      "verification_method": "Synthetic graph validation",
+      "owner": "TEST-OWNER",
+      "evidence_refs": []
+    },
+    {
+      "edge_id": "E-002",
+      "source": {
+        "node_type": "REQUIREMENT",
+        "node_id": "REQ-001",
+        "revision": "0.4.0",
+        "source_identity": "NCGS-000262"
+      },
+      "target": {
+        "node_type": "CONTRACT",
+        "node_id": "NCGS-CGF-001",
+        "revision": "0.4.0",
+        "source_identity": "Documents@candidate:contracts/canonical/NCGS"
+      },
+      "rationale": "Synthetic positive fixture only",
+      "verification_method": "Synthetic graph validation",
+      "owner": "TEST-OWNER",
+      "evidence_refs": []
+    },
+    {
+      "edge_id": "E-003",
+      "source": {
+        "node_type": "CONTRACT",
+        "node_id": "NCGS-CGF-001",
+        "revision": "0.4.0",
+        "source_identity": "Documents@candidate:contracts/canonical/NCGS"
+      },
+      "target": {
+        "node_type": "IMPLEMENTATION",
+        "node_id": "IMPL-001",
+        "revision": "commit-abc",
+        "source_identity": "repo@commit:path"
+      },
+      "rationale": "Synthetic positive fixture only",
+      "verification_method": "Synthetic graph validation",
+      "owner": "TEST-OWNER",
+      "evidence_refs": []
+    },
+    {
+      "edge_id": "E-004",
+      "source": {
+        "node_type": "IMPLEMENTATION",
+        "node_id": "IMPL-001",
+        "revision": "commit-abc",
+        "source_identity": "repo@commit:path"
+      },
+      "target": {
+        "node_type": "TEST",
+        "node_id": "TEST-001",
+        "revision": "1",
+        "source_identity": "repo@commit:test"
+      },
+      "rationale": "Synthetic positive fixture only",
+      "verification_method": "Synthetic graph validation",
+      "owner": "TEST-OWNER",
+      "evidence_refs": []
+    },
+    {
+      "edge_id": "E-005",
+      "source": {
+        "node_type": "TEST",
+        "node_id": "TEST-001",
+        "revision": "1",
+        "source_identity": "repo@commit:test"
+      },
+      "target": {
+        "node_type": "EVIDENCE",
+        "node_id": "EVID-001",
+        "revision": "1",
+        "source_identity": "NCVES@commit:path"
+      },
+      "rationale": "Synthetic positive fixture only",
+      "verification_method": "Synthetic graph validation",
+      "owner": "TEST-OWNER",
+      "evidence_refs": [
+        "EVID-001"
+      ]
+    },
+    {
+      "edge_id": "E-006",
+      "source": {
+        "node_type": "EVIDENCE",
+        "node_id": "EVID-001",
+        "revision": "1",
+        "source_identity": "NCVES@commit:path"
+      },
+      "target": {
+        "node_type": "INTEGRATION",
+        "node_id": "INT-001",
+        "revision": "1",
+        "source_identity": "integration-record"
+      },
+      "rationale": "Synthetic positive fixture only",
+      "verification_method": "Synthetic graph validation",
+      "owner": "TEST-OWNER",
+      "evidence_refs": []
+    },
+    {
+      "edge_id": "E-007",
+      "source": {
+        "node_type": "INTEGRATION",
+        "node_id": "INT-001",
+        "revision": "1",
+        "source_identity": "integration-record"
+      },
+      "target": {
+        "node_type": "DELIVERY",
+        "node_id": "DEL-001",
+        "revision": "1",
+        "source_identity": "delivery-record"
+      },
+      "rationale": "Synthetic positive fixture only",
+      "verification_method": "Synthetic graph validation",
+      "owner": "TEST-OWNER",
+      "evidence_refs": []
+    },
+    {
+      "edge_id": "E-008",
+      "source": {
+        "node_type": "DELIVERY",
+        "node_id": "DEL-001",
+        "revision": "1",
+        "source_identity": "delivery-record"
+      },
+      "target": {
+        "node_type": "OWNER_ACCEPTANCE",
+        "node_id": "ACC-001",
+        "revision": "1",
+        "source_identity": "owner-decision"
+      },
+      "rationale": "Synthetic positive fixture only",
+      "verification_method": "Synthetic graph validation",
+      "owner": "TEST-OWNER",
+      "evidence_refs": []
+    }
+  ]
+}

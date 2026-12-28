@@ -1,0 +1,83 @@
+from __future__ import annotations
+
+import copy
+import json
+import sys
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+sys.path.insert(0, str(HERE / "validators"))
+from traceability_graph_validator import validate_traceability_graph
+
+
+class TraceabilityGraphTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.schema = ROOT / "contracts/NCGS/schemas/traceability-edge.schema.json"
+        cls.valid = json.loads(
+            (HERE / "fixtures/traceability-graph/valid-full-chain.json").read_text(encoding="utf-8")
+        )
+
+    def codes(self, graph):
+        return {error["code"] for error in validate_traceability_graph(graph, self.schema)}
+
+    def test_declared_full_chain_resolves(self):
+        self.assertEqual(validate_traceability_graph(self.valid, self.schema), [])
+
+    def test_unresolved_source_endpoint_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["edges"][0]["source"]["node_id"] = "SRC-MISSING"
+        self.assertIn("EDGE_SOURCE_UNRESOLVED", self.codes(graph))
+
+    def test_unresolved_evidence_reference_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["edges"][4]["evidence_refs"] = ["EVID-MISSING"]
+        self.assertIn("EVIDENCE_REFERENCE_UNRESOLVED", self.codes(graph))
+
+    def test_duplicate_edge_id_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["edges"][1]["edge_id"] = graph["edges"][0]["edge_id"]
+        self.assertIn("DUPLICATE_EDGE_ID", self.codes(graph))
+
+    def test_duplicate_source_target_edge_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["edges"].append(copy.deepcopy(graph["edges"][0]))
+        self.assertIn("DUPLICATE_EDGE", self.codes(graph))
+
+    def test_missing_source_link_for_in_scope_requirement_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["edges"] = graph["edges"][1:]
+        self.assertIn("REQUIREMENT_SOURCE_LINK_MISSING", self.codes(graph))
+
+    def test_missing_contract_link_for_in_scope_requirement_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["edges"] = [edge for edge in graph["edges"] if edge["edge_id"] != "E-002"]
+        self.assertIn("REQUIREMENT_CONTRACT_LINK_MISSING", self.codes(graph))
+
+    def test_missing_declared_applicable_stage_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["edges"] = graph["edges"][:-1]
+        self.assertIn("REQUIRED_TRACEABILITY_PATH_MISSING", self.codes(graph))
+
+    def test_ambiguous_endpoint_without_revision_binding_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["nodes"].append({
+            "node_type": "SOURCE",
+            "node_id": "SRC-001",
+            "revision": "Rev2",
+            "source_identity": "another-repository@commit:path#locator",
+        })
+        graph["edges"][0]["source"].pop("revision")
+        graph["edges"][0]["source"].pop("source_identity")
+        self.assertIn("AMBIGUOUS_EDGE_SOURCE", self.codes(graph))
+
+    def test_unresolved_in_scope_requirement_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["in_scope_requirements"] = ["REQ-MISSING"]
+        self.assertIn("REQUIREMENT_NODE_CARDINALITY", self.codes(graph))
+
+
+if __name__ == "__main__":
+    unittest.main()

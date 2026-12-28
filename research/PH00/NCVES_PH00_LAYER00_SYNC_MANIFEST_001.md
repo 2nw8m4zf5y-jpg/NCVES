@@ -1665,3 +1665,15 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Rev0.7.0 approved mandate blob: `eb3e054a56ff038403a7271825373c6be6fbdae0`.
 - Owner Approval record blob: `6108cab60839585aa61661b6d62673a873e253e9`.
 - Activation read-back confirmed identical mandate, approval record, Session Log and Sync Manifest pairs.
+
+
+### §23.75 Session070 — 35-row authority/duplicate reassessment
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| 35-Row Aggregate/Entity Authority and Duplicate Reassessment Rev0.2.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_35_ROW_AUTHORITY_DUPLICATE_REASSESSMENT_Rev0.2.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_35_ROW_AUTHORITY_DUPLICATE_REASSESSMENT_Rev0.2.0_DRAFT.md` | `da237000ebcd69d46880373fcd582dd8fac6ac6d` |
+
+- 35 rows / 35 distinct labels / 0 exact duplicate labels / 0 accepted module owners / 0 concrete write paths / 0 entity-specific transaction boundaries.
+- Corrected true multi-affinity denominator: 10; Subject is fixture-only association, excluded.
+- ARC-001, ARC-004 and ARC-008 remain OPEN; no new findings or status changes.
+- Exact paired read-back and resulting commit SHAs are appended after verification.

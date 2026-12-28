@@ -1306,3 +1306,11 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Identified stale relationship wording for Contract items 14–18 in matrix Rev0.1.0. Successor Rev0.2.0 changes only the relationship classification to `UNCLASSIFIED_ADDITIONAL_LOGICAL_RESPONSIBILITY`, aligned with Architecture Design Coverage Review Rev0.8.0. Original Rev0.1.0 remains immutable.
 - F-B007-ARC-001, F-B007-ARC-004 and F-B007-ARC-008 remain OPEN; no new finding IDs or status changes. No module IDs, owners, hierarchy, WIs, Gates or ODR decisions created.
 - New descriptor reconciliation report and matrix successor are DRAFT / NOT ACCEPTED. Runtime tests/build/CI/Independent Audit not executed.
+
+
+- Third bounded package: 35-row Aggregate/Entity/Field Authority and Duplicate Reassessment Rev0.2.0.
+- Reconciled source map and claim-classification matrix: 35 rows, 35 distinct exact labels, 0 exact duplicate labels, 0 accepted module-owner assignments, 0 concrete write paths/grants, 0 entity-specific transaction boundaries.
+- Corrected multi-affinity denominator remains 10; Subject is fixture-only association and excluded. Prior Session067 count of 11 is preserved historically; corrected interpretation is now explicit.
+- 32 rows have candidate responsibility affinities only; Project, Actor and Role have no candidate module affinity; Subject is an association-only candidate.
+- F-B007-ARC-001, ARC-004 and ARC-008 remain OPEN; no new finding IDs or status changes. No normative changes, implementation or runtime tests.
+- Report is DRAFT / NOT ACCEPTED and is paired across NCVES and Documents.

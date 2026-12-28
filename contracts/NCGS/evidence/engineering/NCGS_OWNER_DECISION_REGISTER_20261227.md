@@ -89,3 +89,12 @@ GitHub Actions has created 12 push-triggered workflow runs on the Engineering br
 | ODR-033 | 34 legacy NAGAPLAS-EAX issues `NCGS-F-001..034` versus Rev0.4.0 757-ID Researcher matrix `NCGS-F-011..034`; exact reconciliation in `NCGS_ENG_INTAKE_001_ISSUE_NAMESPACE_RECONCILIATION_20261228.md` | Approve, reject or amend a collision-free namespace policy. Preserve the legacy EAX issue identities and decide how the Rev0.4.0 757 findings are uniquely identified before any cross-register remapping or issue creation. | Preserve legacy `NCGS-F-001..034` unchanged; provisionally namespace the 757 research findings as `NCGS-REV040-RF-001..049`, retain source row IDs `F-001..F-049` as aliases, and publish an explicit crosswalk only after approval. No ID is allocated until Owner decision. |
 
 **Status:** PENDING OWNER DECISION. No issue was renamed, merged, closed or reassigned. No normative contract text changed.
+
+
+## H. ODR-034 — normative keyword capitalization and BCP 14 adoption
+
+| Decision ID | Scope | Required Owner decision | Engineering recommendation |
+|---|---|---|---|
+| ODR-034 | NCGS §2 Rev0.3.2 and Rev0.4.0; F-040; RFC 2119 / RFC 8174 (BCP 14) | Approve, reject or amend adoption of BCP 14's all-uppercase-only requirement-strength semantics; decide whether to include the full BCP 14 keyword list (including RECOMMENDED and NOT RECOMMENDED); define treatment of existing lowercase modal occurrences and retroactive applicability. | Adopt BCP 14 explicitly. Preserve lowercase forms as ordinary English. Perform a clause-by-clause classification and uppercase/rephrase only statements confirmed as intended formal requirements. Do not globally convert text. |
+
+**Status:** PENDING OWNER DECISION. No normative contract text changed.

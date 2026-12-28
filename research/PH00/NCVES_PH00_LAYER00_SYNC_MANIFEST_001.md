@@ -1767,3 +1767,18 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - NEG-014 overlaps existing idempotency cases; NEG-015 mixes conditions already represented by NEG-020/NEG-026.
 - No new test or finding ID; no finding status change; no normative effect.
 - Exact paired read-back and resulting commit SHAs are appended after verification.
+
+
+### §23.84 Session071 — SYS-175 NEG-006 Documentary Static Check
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| NEG-006 Authority-Claim Static Check Specification Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_AUTHORITY_CLAIM_STATIC_CHECK_SPEC_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_AUTHORITY_CLAIM_STATIC_CHECK_SPEC_Rev0.1.0_DRAFT.md` | `0ef59af9c52dd2bd1e3d651ca3fad9fe913239da` |
+| NEG-006 Static Check Synthetic Test Vectors Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_NEG006_STATIC_CHECK_TEST_VECTORS_Rev0.1.0_DRAFT.csv` | PENDING — see paired vector blob read-back |
+
+- Specification and vector CSV are design-only, non-normative and not accepted. The 14-row, 7-column CSV structure was checked; no runtime or independent Oracle execution occurred.
+- Real authority-map validation is BLOCKED: no approved complete entity/field denominator or accepted authority-claim register is established in inspected evidence. Current evidence supports MAP_NOT_VERIFIABLE / OWNER_ASSIGNMENTS_UNKNOWN, not a claim that conflicts are absent or present.
+- Explicitly excluded: owner assignments, module hierarchy, physical-writer count as authority proof, transaction semantics and runtime conflict response.
+- Identifier qualification: local `NEG-006` in the boundary candidate CSV is distinct from local `NEG-006` in the Negative Oracle Decomposition Matrix; use artifact path + identifier column.
+- F-B007-ARC-004 remains OPEN; Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.
+- Exact paired read-back and resulting commit SHAs are appended after verification.

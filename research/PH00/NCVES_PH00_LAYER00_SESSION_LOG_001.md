@@ -1361,3 +1361,18 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - NEG-006 is a source-bounded documentary/static candidate: SYS-175 supports not accepting conflicting authoritative ownership claims for the same data scope. Runtime response/disposition remains UNKNOWN. NEG-005 no-partial-mutation is not a general SYS-175 guarantee; NEG-007 concurrency semantics remain UNKNOWN; NEG-008 static projection authority is supported by SYS-176/CDM §7, runtime denial is not specified; NEG-009 concerns projection publication currency, not entity ownership.
 - NEG-014 overlaps existing idempotency cases and lacks operation scope; NEG-015 combines out-of-order and evidence-readback conditions already represented by NEG-020/026. No new test or finding ID created.
 - Scope extension addendum blob `96afe84ab8d9d02d5ca3fed8086761c4bef262d1`; paired publication/read-back required.
+
+
+## Session071 — SYS-175 NEG-006 Documentary Static Check (2026-12-28)
+
+**Mode:** DESIGN / DOCUMENTARY RESEARCH ONLY. No normative change, code implementation, runtime test, Owner assignment or finding closure.
+
+- Recovered and rechecked the active Engineering Mandate Rev0.7.0, System Contract Rev0.3.0 SYS-175, the 15-row boundary data-authority candidate set, 35-row entity/field responsibility map and authority-claim classification, Negative Oracle Decomposition Matrix Rev0.3.0, Acceptance Oracle Matrix, Conceptual Data Model, Lifecycle/State Machine, Source/Evidence Provenance and Write-Authority/Transaction Assessment.
+- Designed a source-bounded documentary/static authority-claim check. It separates denominator/scope coverage, accepted-claim conflict, unresolved/UNKNOWN status, projection authority, and physical writer inventory.
+- Key limits: only two distinct, explicitly accepted and simultaneously effective logical authority claims for the same exact canonical scope key produce a static conflict. Proposed/unaccepted claims are not counted as accepted. Non-exact possible overlap is UNKNOWN absent an approved schema/precedence rule.
+- Explicitly excluded physical writer cardinality, transaction/isolation/atomicity/concurrency semantics, runtime conflict response, adjudication, quarantine, last-write-wins and recovery.
+- Current application: the 35-row conceptual map marks all authority-owner statuses NOT_ESTABLISHED; no approved complete entity/field denominator or accepted authority-claim register was found. Real check result is MAP_NOT_VERIFIABLE / OWNER_ASSIGNMENTS_UNKNOWN, not “no conflict”.
+- Discovered an artifact-local identifier overlap: boundary candidate CSV `test_candidate_id=NEG-006` means conflicting authority claims; decomposition matrix `negative_case_id=NEG-006` means OP-006 PinSourceRevisionToSession. These are different local namespaces and must be referenced by artifact path + column + ID, not bare ID. No renumbering or new global ID.
+- Companion synthetic vector CSV contains 14 vectors and 7 columns. CSV structure checked: 14 data rows, all 7 columns. This is a structural check of the design artifact, not execution of an NCVES test or independent Oracle.
+- Static-check spec blob: `0ef59af9c52dd2bd1e3d651ca3fad9fe913239da`. Synthetic vector blob: see Sync Manifest §23.84.
+- F-B007-ARC-004 remains OPEN. Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 NOT ACCEPTED; GATE-00 OPEN; PH-01 NOT AUTHORIZED.

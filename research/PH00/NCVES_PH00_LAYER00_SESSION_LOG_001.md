@@ -1314,3 +1314,9 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - 32 rows have candidate responsibility affinities only; Project, Actor and Role have no candidate module affinity; Subject is an association-only candidate.
 - F-B007-ARC-001, ARC-004 and ARC-008 remain OPEN; no new finding IDs or status changes. No normative changes, implementation or runtime tests.
 - Report is DRAFT / NOT ACCEPTED and is paired across NCVES and Documents.
+
+
+- Paired publication commits for the 35-row authority/duplicate reassessment:
+  - NCVES: `dfd682597c3c7f518186863269b56094d1b09b39`
+  - Documents: `613fb626f34cfcd1e3d0094c04bc5b73a679312a`
+- Exact read-back verified for the Rev0.2.0 reassessment report and both tracking files; canonical/mirror content and Git blob SHAs match.

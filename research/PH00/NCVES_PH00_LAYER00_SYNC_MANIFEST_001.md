@@ -1677,3 +1677,12 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Corrected true multi-affinity denominator: 10; Subject is fixture-only association, excluded.
 - ARC-001, ARC-004 and ARC-008 remain OPEN; no new findings or status changes.
 - Exact paired read-back and resulting commit SHAs are appended after verification.
+
+
+### §23.76 Session070 — 35-row reassessment commit/read-back
+
+- NCVES commit: `dfd682597c3c7f518186863269b56094d1b09b39`.
+- Documents commit: `613fb626f34cfcd1e3d0094c04bc5b73a679312a`.
+- Reassessment report blob: `da237000ebcd69d46880373fcd582dd8fac6ac6d`; exact paired read-back verified.
+- Session Log blob: `5a756ddd9ba2547c7ca7ce0ec3b452f3d2507c98`; exact paired read-back verified.
+- Sync Manifest blob: `1a202defba59a97ee1e4fc0bec60966be06bf271`; exact paired read-back verified before this addendum.

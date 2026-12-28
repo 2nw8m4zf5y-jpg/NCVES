@@ -150,3 +150,11 @@ GitHub Actions has created 12 push-triggered workflow runs on the Engineering br
 | ODR-040 | NCGS-F-042; §5.1; NCGS-000110–000118 and NCGS-000121–000126; contract-index refinement_levels | Approve or amend the six one-to-one mappings in the F-042 report. Confirm whether `L0`–`L5` are the sole canonical serialized values and the expanded forms are display labels only, with no expanded-value aliases. | Approve the existing schema/fixture convention: canonical serialized tokens `L0`–`L5`; expanded forms are display labels only. After approval, add one concise normative mapping to §5.1; keep schema enum unchanged. |
 
 **Status:** PENDING OWNER DECISION. No normative contract, schema, registry, fixture or validator change made.
+
+## O. ODR-041 — Dependency taxonomy dimensions and edge semantics
+
+| Decision ID | Scope | Required Owner decision | Engineering recommendation |
+|---|---|---|---|
+| ODR-041 | NCGS-F-043; §6; NCGS-000148–000155; §24.2; NCGS-000457–000458; dependency edge schema/validator | Approve or amend the proposed two-axis model: `dependency_kind` (API_OR_DATA_CONTRACT, RUNTIME_DEPENDENCY, INTEGRATION_DEPENDENCY, VERIFICATION_DEPENDENCY) and `requiredness` (HARD_PREREQUISITE, OPTIONAL). Decide the exact blocked-transition/gate semantics, single-mechanism-per-edge rule, treatment of unresolved classification, compatibility/migration of any existing six-value records, and whether implementation of a dedicated schema/validator is authorized. | Approve the two orthogonal axes. Keep inter-contract relation types and traceability-stage edges separate. Only HARD_PREREQUISITE edges participate in the release-baseline DAG/SCC rule. No legacy reinterpretation or migration without evidence. |
+
+**Status:** PENDING OWNER DECISION. No normative contract, schema, registry, fixture or validator change made.

@@ -1355,3 +1355,19 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Existing F-B007-ARC-001..009 remain OPEN; ARC-010 remains remediated by successor. No hierarchy, module IDs, provider/consumer edge, owner, WI, Gate, ODR row or normative change created.
 - Session Log appended as Session057. Sync Manifest appended as §23.47. Exact read-back required in both repositories after publication.
 - No FND-008 execution, implementation, build, test, CI, independent audit, release, deployment or merge occurred.
+
+
+### 23.48 Session 058 — Operation traceability, field reconciliation and negative-test candidates
+
+- NCVES branch before update: `3cc6b77780dcb84bdff5c8f2246b336dadb1f572`; Documents branch before update: `d95b31241f90fbfab348b35937012c37b6344f20`.
+- Source inputs: System Contract Rev0.3.0 `e6a0bf2f11ac32467db93595202566b9e96cc575`; Requirement Register `48ba9c818ce27ba001fef303e790782f726b39fe`; Roadmap Rev1.2.0 `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`; Candidate Operation/Event Catalogue `6e9ed2edf401a661c7f9477547064d10b5860af4`; Candidate Contract Field Catalogue `6fe02cd24b27b4b6868257c48e221e9ad82e0dba`; Module Descriptor Coverage Matrix `f0efd3a2dc746950cdbcf165a1f1d9a2f6631f8b`; Acceptance/Oracle Matrix `f2b2d0adf54dd5da0c86387771cc54b264ae14ad`; Typed Traceability Matrix Rev0.2.0 `77576986900f49e1f163c75309053a6b273ef844`.
+- New artifacts, all DRAFT / NON-NORMATIVE / NOT ACCEPTED:
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_OPERATION_TO_SYS_TRACEABILITY_MATRIX_Rev0.1.0_DRAFT.csv` — 33 rows.
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_VERSIONED_CONTRACT_FIELD_RECONCILIATION_Rev0.1.0_DRAFT.csv` — 22 rows.
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_OPERATION_SPECIFIC_NEGATIVE_TEST_CANDIDATES_Rev0.1.0_DRAFT.csv` — 33 cases, NOT EXECUTED.
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_OPERATION_TRACEABILITY_NEGATIVE_TEST_REVIEW_Rev0.1.0_DRAFT.md` — analysis and status boundaries.
+- Mapping guardrails: SYS-172 has no direct per-operation mapping; SYS-173 is a descriptor obligation; SYS-174 is conditional on a proven cross-module edge; SYS-175 is conditional on authoritative data ownership/write/projection. No module ownership or edge inferred.
+- 8 generic identity/lifecycle primitive candidates and 25 workflow/platform candidates classified. All mappings and negative tests remain proposals.
+- Findings unchanged: F-B007-ARC-001..009 OPEN; ARC-010 REMEDIATED IN REV0.4.0 SUCCESSOR. No new duplicate finding.
+- No FND-008 execution, build, test, CI, independent Oracle, Independent Audit, stakeholder validation, release, deployment or merge.
+- Session Log appended as Session058; Sync Manifest appended as §23.48. Exact paired read-back required after publication.

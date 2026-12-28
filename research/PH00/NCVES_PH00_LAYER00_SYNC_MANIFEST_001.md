@@ -1698,3 +1698,18 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - The earlier reconciliation report's "only five cells changed" statement is superseded by this correction addendum; original artifacts remain immutable.
 - F-B007-ARC-001, ARC-004 and ARC-008 remain OPEN.
 - Pre-correction heads: NCVES `891799c2fcd527efa7ad26662fa2c6b7756177d6`; Documents `144b06fb87105894b6a331be82b6e5171ba2c2b5`. Final correction publication/read-back commit identities are recorded after verification.
+
+
+### §23.78 Session070 — SYS-175 authority vs boundary/Oracle coverage
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| ARC-004 Boundary/Oracle Coverage Reassessment Rev0.1.0 DRAFT | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_BOUNDARY_ORACLE_COVERAGE_REASSESSMENT_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_BOUNDARY_ORACLE_COVERAGE_REASSESSMENT_Rev0.1.0_DRAFT.md` | `9b325fee4d176be21466ec7dc9cb8388b3f4fd79` |
+
+- 165 boundary rows = 33 operations × 5 dimensions.
+- 99 oracle assertions = 33 negative cases × 3 assertion layers.
+- Alignment: 22 direct limited matches / 142 no dimension-specific case / 1 related guard-not-recovery.
+- Transaction atomicity: 3 direct limited matches; 30/33 operations without direct negative case.
+- Seven later dimension-specific cases reviewed; none directly tests entity/module ownership or competing sources of truth.
+- ARC-004 remains OPEN; no new finding ID or status change.
+- Exact paired read-back and resulting commit SHAs are appended after verification.

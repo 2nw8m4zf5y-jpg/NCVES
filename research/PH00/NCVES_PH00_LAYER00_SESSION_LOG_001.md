@@ -1326,3 +1326,12 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Correction addendum: `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_SYS173_DESCRIPTOR_COVERAGE_RECONCILIATION_CORRECTION_001.md`; blob `e1759c746c979ab2258ee33a78a0d9bbf2489fd4`. The prior report's narrower change statement is superseded; original report/matrix remain immutable.
 - 35-row Aggregate/Entity Authority and Duplicate Reassessment Rev0.2.0: blob `da237000ebcd69d46880373fcd582dd8fac6ac6d`; paired read-back verified. Result: 35 distinct exact labels, 0 exact duplicates, 0 accepted module owners, 0 concrete write paths, 0 entity-specific transaction boundaries, 10 true multi-affinity rows.
 - Pre-correction branch heads: NCVES `891799c2fcd527efa7ad26662fa2c6b7756177d6`; Documents `144b06fb87105894b6a331be82b6e5171ba2c2b5`.
+
+
+- Fifth bounded package: reconcile the 35-row SYS-175 authority map against 165 operation-boundary dimension rows, 99 negative-Oracle assertions and seven later dimension-specific negative-case candidates.
+- 165 rows = 33 candidate operations × 5 dimensions. 99 assertions = 33 negative cases × 3 assertion layers; not 99 independent negative cases.
+- 165-row alignment: 22 direct limited matches, 142 without dimension-specific negative case, 1 related guard that is not recovery. Transaction atomicity: 3 direct limited matches and 30/33 without.
+- Three transaction-linked cases are NEG-003 (scope-change ordering/idempotency), NEG-009 (stable identity key/payload/collision), NEG-020 (state-transition authorization/order). They do not establish entity/module data ownership or a complete transaction model.
+- Seven later candidates DIM-NEG-034…039 and EXT-NEG-009-ATOMIC-01 cover replay, retry/partial-write, checkpoint, interruption, evidence write/read-back and narrow ID allocation; none directly tests competing authoritative owners.
+- F-B007-ARC-004 remains OPEN; no new finding ID or status change. No invented reject/quarantine/last-write-wins/single-writer behavior. Ownership-conflict expected result remains UNKNOWN pending source/Owner definition.
+- New boundary/Oracle coverage reassessment is DRAFT / NOT ACCEPTED; no test executed, no runtime/build/CI/Independent Audit.

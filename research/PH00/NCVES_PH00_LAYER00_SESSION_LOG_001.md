@@ -1193,3 +1193,13 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_CRITERIA_SOURCE_RECONCILIATION_Rev0.1.0_DRAFT.csv` ↔ `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_CRITERIA_SOURCE_RECONCILIATION_Rev0.1.0_DRAFT.csv` — four-row acceptance-criteria/source reconciliation.
 - No module IDs, owners, hierarchy, WIs, Gates, ODR decisions, normative changes or implementation changes. No tests, build, CI, runtime verification, Independent Oracle or Independent Audit executed.
 - Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 remains NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; PH-01 NOT AUTHORIZED.
+
+
+### Session067 — paired publication and exact read-back verification
+
+- Aggregate/Entity Authority Duplicate Review Rev0.1.0: common NCVES/Documents Git blob SHA `c525f55f040a1d7a986720b77c1830ce3c5e9a6f`.
+- Aggregate/Entity Authority Claim Classification Rev0.1.0: common NCVES/Documents Git blob SHA `627c044d29673905d904117944468cf842c385bb`.
+- Both artifact pairs were fetched after publication from their exact branch paths. Result: 2/2 exact content matches and 2/2 identical Git blob SHA matches.
+- First artifact publication commits: NCVES `fb368e75a875cbad5c2affe27f514e5eed0b00c0`; Documents `a4c59867c3e4d8bc17b8a6f0ee5583b6a204ad59`.
+- Session066 artifact pair re-read during Session067: both prior research artifacts matched exact content and blob SHA across NCVES and Documents; prior Session Log and Sync Manifest versions also matched.
+- No tests or runtime execution occurred. F-B007-ARC-004 remains OPEN; no new finding ID or owner-controlled decision was created.

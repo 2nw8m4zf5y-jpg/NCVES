@@ -1511,3 +1511,15 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Source/authority result: SYS-172 SHOULD preserved; SYS-173 five required fields isolated from supplemental metadata; SYS-174 direct obligations separated from proposed contract completeness fields; SYS-175 ownership separated from handler/write/transaction semantics.
 - Descriptor coverage remains 0 complete five-field descriptors across 18 responsibility locators; explicit directed edges 0, inferred unaccepted candidates 8.
 - No controlled normative document, Owner Decision Register, mandate, Roadmap, protected branch, application code or implementation changed. No acceptance, test execution, Independent Oracle or Independent Audit claimed.
+
+
+### §23.63 Session067 — exact paired publication verification
+
+| Artifact | Common Git blob SHA | NCVES path | Documents mirror path |
+|---|---|---|---|
+| Aggregate/Entity Authority Duplicate Review Rev0.1.0 | `c525f55f040a1d7a986720b77c1830ce3c5e9a6f` | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_AGGREGATE_ENTITY_AUTHORITY_DUPLICATE_REVIEW_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_AGGREGATE_ENTITY_AUTHORITY_DUPLICATE_REVIEW_Rev0.1.0_DRAFT.md` |
+| Aggregate/Entity Authority Claim Classification Rev0.1.0 | `627c044d29673905d904117944468cf842c385bb` | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_AGGREGATE_ENTITY_AUTHORITY_CLAIM_CLASSIFICATION_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_AGGREGATE_ENTITY_AUTHORITY_CLAIM_CLASSIFICATION_Rev0.1.0_DRAFT.csv` |
+
+- Exact read-back: 2/2 artifact pairs have identical content and Git blob SHA in both repositories.
+- First artifact publication commits: NCVES `fb368e75a875cbad5c2affe27f514e5eed0b00c0`; Documents `a4c59867c3e4d8bc17b8a6f0ee5583b6a204ad59`.
+- Session067 review remains DRAFT / NON-NORMATIVE / NOT ACCEPTED. No implementation, tests, independent Oracle, Independent Audit, Owner decision or normative change.

@@ -1088,3 +1088,22 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - Session Log at first publication: `4bf2d1315db59e89f5a104b24f1bc6ef7afab5f2`.
   - Sync Manifest at first publication: `01b1d1882ef3029a048be3841e73a2b938c43ea8`.
 - Branch refs observed after publication: NCVES `85d50343d5f387d77d676eaa5c9633432c638971`; Documents `21c6b90f1f58a571131df0ea4d6cadb95ba0e52f`.
+
+
+### Session062 — Boundary / negative-oracle / ARC reconciliation
+
+- Reconciled the 165-row boundary matrix against the current 99-row negative-oracle decomposition and the 33-case negative candidate register.
+- Structural result: 165 unique operation×dimension pairs; 99 unique assertion IDs; 33 negative cases × 3 assertion layers; no duplicate assertion IDs or operation×layer pairs. The 99 assertions are not 99 independent scenarios and do not have direct dimension IDs; the new crosswalk exposes this.
+- Direct negative-case alignment counts: AUTHORIZATION 10/33; IDEMPOTENCY_REPLAY 2/33; TRANSACTION_ATOMICITY 3/33; ORDERING_CONCURRENCY 6/33; FAILURE_RECOVERY 1/33. OP-031 is an adjacent projection-reconciliation guard only, not a recovery protocol.
+- Source-backed expected-result review: 21 A-layer assertions revised and 12 retained with source limitations; all 33 B-layer assertions narrowed to avoid blanket zero-mutation/no-record assumptions; all 33 C-layer assertions revised for lineage status and explicit UNKNOWN recovery.
+- Corrections include OP-018 unknown-isolation sequential fallback; OP-027 required append-only invalidation and reevaluation lineage; NEG-003-C impact analysis only after a real scope change; NEG-020-C no unsupported immediate projection recomputation; and permitted incomplete/blocked/stale/partial records where source allows.
+- Existing ARC findings reconciled without new IDs. ARC-001…009 remain OPEN; ARC-010 remains REMEDIATED IN REV0.4.0 SUCCESSOR. Session059's statement that the 99 assertions directly tested private-state/undeclared-edge coupling was corrected: no such direct negative test is present in the 99-case set.
+- Observed a field-semantics anomaly in the Rev0.2.0 ARC ledger CSV; no ledger field or Owner-controlled status was changed.
+- New artifacts (all DRAFT / NON-NORMATIVE / NOT ACCEPTED):
+  - 99-row Negative Oracle Decomposition Matrix Rev0.3.0: blob `ad72d9288402ca8fbacb31fc1939700aa43673c0`.
+  - 165-row Boundary-to-Oracle Alignment Crosswalk Rev0.1.0: blob `72b153a7ec4dae686fae994ed47868cf228ab72e`.
+  - 99-row Oracle Assertion Source Review Rev0.1.0: blob `f11037b241b11744f5181703b5f51353dcdcf7e9`.
+  - 10-row Findings Reconciliation Rev0.2.0: blob `f2664983e4400a7933c3cc6af27ab67c9ab473a4`.
+  - Boundary/Oracle Reconciliation Review Rev0.1.0: blob `103358d79470da5b3ccfbd7c9c64f027beeb2fce`.
+- No tests executed; all assertions remain NOT_EXECUTED; Independent Oracle NOT_ESTABLISHED; no implementation, build, CI, fault injection, runtime replay/concurrency/recovery tests or Independent Audit.
+- No new assertion IDs, findings, module IDs, owners, WIs, Gates, ODR decisions or normative changes. main, protected branches, mandate, System Contract, Roadmap and application code unchanged.

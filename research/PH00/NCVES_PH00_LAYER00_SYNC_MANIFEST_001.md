@@ -1433,3 +1433,18 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Session Log first-publication blob: `4bf2d1315db59e89f5a104b24f1bc6ef7afab5f2`.
 - Sync Manifest first-publication blob: `01b1d1882ef3029a048be3841e73a2b938c43ea8`.
 - First publication branch heads: NCVES `85d50343d5f387d77d676eaa5c9633432c638971`; Documents `21c6b90f1f58a571131df0ea4d6cadb95ba0e52f`.
+
+
+### 23.55 Session062 — Boundary-to-oracle and findings reconciliation publication
+
+- Baseline working branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Source matrix identities: 165-row boundary matrix `201746f8065576c576ee13930cc95e83dc757eee`; negative-oracle Rev0.2.0 `9068d19af78850fd75d90908bff7ab256ebf369b`; 33-case negative register `a25ee1d611d6be7804edb7d30c59426338636696`; ARC ledger Rev0.2.0 `0f450475ec650808a2bbb030c12986237c53794d`; prior findings reconciliation `3f327cbc46441cb868aa1511235032fe3a324f04`.
+- New paired artifact blobs:
+  - Negative Oracle Decomposition Matrix Rev0.3.0: `ad72d9288402ca8fbacb31fc1939700aa43673c0`.
+  - Boundary-to-Oracle Alignment Crosswalk Rev0.1.0: `72b153a7ec4dae686fae994ed47868cf228ab72e`.
+  - Oracle Assertion Source Review Rev0.1.0: `f11037b241b11744f5181703b5f51353dcdcf7e9`.
+  - Findings Reconciliation Rev0.2.0: `f2664983e4400a7933c3cc6af27ab67c9ab473a4`.
+  - Boundary/Oracle Reconciliation Review Rev0.1.0: `103358d79470da5b3ccfbd7c9c64f027beeb2fce`.
+- The same Git blob SHA was created for each NCVES/Documents pair. Session Log and Sync Manifest updated as part of the paired publication; exact post-commit read-back will be recorded in the next append-only addendum.
+- Direct base-case alignment: authorization 10/33; idempotency/replay 2/33; transaction atomicity 3/33; ordering/concurrency 6/33; failure/recovery 1/33 plus one projection-reconciliation-only guard.
+- No tests executed; all draft and NOT_ACCEPTED; Independent Oracle NOT_ESTABLISHED. No IDs, ownership, WIs, Gates, ODR or normative decisions created.

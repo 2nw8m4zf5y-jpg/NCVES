@@ -1123,3 +1123,25 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   7. Sync Manifest first-publication blob — `149c73c0de804b1d30270205a9972337243e7420`.
 - Branch refs after first publication: NCVES `48984f9c813a7cdbc5f8615f5708f5c672e1a27d`; Documents `8c20ef0b0b9b9ca441fe75f4eb56de60fb373864`.
 - CSV read-back confirms 99 revised assertions, 165 crosswalk rows, 99 source-review rows and 10 finding-reconciliation rows. All 99 assertion IDs preserved; execution/oracle/acceptance statuses remain NOT_EXECUTED / NOT_ESTABLISHED / NOT_ACCEPTED.
+
+
+### Session063 — Source-bounded dimension-specific negative tests
+
+- Source baseline: System Contract Rev0.3.0 `e6a0bf2f523f3ef91824cb32c8480ec24eadf4c7` (DRAFT / normative effect NONE); Identity and Traceability Standard `5ca3a95ba7580137b4f82b253d20e55d916691f0`; Lifecycle and State Machine `a1320ec57cd117e58fafd9edb472f6f5f704d9c3`; Work-Package and Roadmap Model `761c9d3389165778124f9a4cd3436fdc8b1f636a`; ConOps `b9f8d1af4ebedae43ffd2abfbba468bf8fafcc0f).
+- New candidate test vectors: DIM-NEG-034…039 (6); one concurrency/atomicity refinement EXT-NEG-009-ATOMIC-01 linked to existing NEG-009 (no new negative-case ID).
+- New decomposition: 21 assertion candidates (7 vectors × DISPOSITION / AUTHORITATIVE_STATE_INTEGRITY / LINEAGE_EVIDENCE_AND_RECOVERY). Existing 99 assertion IDs in Negative Oracle Decomposition Rev0.3.0 are unchanged.
+- Source-backed scope:
+  - same-key/same-payload replay: one logical effect;
+  - mismatched pinned run identity: reject replay;
+  - retryable partial-write invocation: obey declared retry caps, preserve run identity, use idempotent effects or explicit compensation;
+  - stable identity allocation only: atomic authoritative registry / durable transaction or equivalent recoverable protocol / no duplicate ID / retry no second logical object;
+  - stale/incompatible checkpoint: reject;
+  - interrupted work package: preserve completed durable evidence, mark incomplete steps, do not close without exit-criterion evidence or authorized NOT_APPLICABLE;
+  - evidence write/read-back failure: no completion publication; preserve partial state and recovery reference.
+- Unknowns remain explicit: exact retry limits unless configured, transport exactly-once, generic transaction/rollback semantics, checkpoint storage/fallback, failed evidence retention/quarantine and exact recovery implementation.
+- Deduplication: NEG-009 receives a test-vector refinement, not a new case ID; DIM-NEG-039 links to NEG-026 as a distinct injected write/read-back failure; DIM-NEG-034/035 are distinct from conflicting-payload and missing-binding cases.
+- New artifacts, DRAFT / NON-NORMATIVE / NOT ACCEPTED:
+  - Dimension-Specific Negative Cases Rev0.1.0 — blob `899c5872268c81f55b068af27b606b1dd3564199`.
+  - Dimension-Specific Oracle Assertions Rev0.1.0 — blob `c6a663eae8ff83eb81d550dd00a804c1140c8f27`.
+  - Dimension-Specific Negative Test Review Rev0.1.0 — blob `f108eca09aa60149e962090aaaf2450c6cb3bf17`.
+- All 21 assertions NOT_EXECUTED / NOT_ACCEPTED; Independent Oracle NOT_ESTABLISHED. No implementation, build, CI, fault injection, replay, concurrency, crash/restart or recovery test executed. No new ARC finding, module ID, owner, WI, Gate, ODR or normative decision.

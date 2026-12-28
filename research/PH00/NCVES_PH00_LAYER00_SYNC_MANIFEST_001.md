@@ -1457,3 +1457,16 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - First publication branch heads: NCVES `48984f9c813a7cdbc5f8615f5708f5c672e1a27d`; Documents `8c20ef0b0b9b9ca441fe75f4eb56de60fb373864`.
 - Verified content counts: 99 revised assertions; 165 boundary/oracle crosswalk rows; 99 assertion-source review rows; 10 existing finding rows.
 - Status fields remain NOT_EXECUTED / NOT_ESTABLISHED / NOT_ACCEPTED. No acceptance, implementation, tests, Oracle authority or Owner decision was inferred.
+
+
+### 23.57 Session063 — Dimension-specific negative-test publication
+
+- Baseline working branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Three new paired artifacts published with common Git blob SHAs:
+  - `NCVES_SYS288_BATCH007_SYS172_SYS175_DIMENSION_SPECIFIC_NEGATIVE_CASES_Rev0.1.0_DRAFT.csv` — `899c5872268c81f55b068af27b606b1dd3564199`.
+  - `NCVES_SYS288_BATCH007_SYS172_SYS175_DIMENSION_SPECIFIC_ORACLE_ASSERTIONS_Rev0.1.0_DRAFT.csv` — `c6a663eae8ff83eb81d550dd00a804c1140c8f27`.
+  - `NCVES_SYS288_BATCH007_SYS172_SYS175_DIMENSION_SPECIFIC_NEGATIVE_TEST_REVIEW_Rev0.1.0_DRAFT.md` — `f108eca09aa60149e962090aaaf2450c6cb3bf17`.
+- First publication commits: NCVES `c6d7edcfce4271e8511f5aebe82021692f241604`; Documents `ac36cbc44c769024088d17a58ff4f54614e0c942`.
+- Exact paired read-back: 3/3 artifact pairs matched byte-for-byte and by Git blob SHA.
+- Added 6 candidate cases + 1 test-vector refinement attached to NEG-009; 21 assertion rows; prior 99 assertion IDs unchanged.
+- No tests executed; all candidates NOT_EXECUTED / NOT_ACCEPTED; Independent Oracle NOT_ESTABLISHED.

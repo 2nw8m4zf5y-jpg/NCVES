@@ -1736,3 +1736,13 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
   - Session Log and Sync Manifest.
 - Active branch remains `engineering/ncves-ph00-layer00-rev050-20261226`; protected/main branches were not modified.
 - Final branch HEADs after this tracking publication are reported in the Session070 handoff.
+
+
+### §23.81 Session070 — ARC-004 boundary/Oracle report typo correction
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| ARC-004 Boundary/Oracle Coverage Reassessment Correction | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_BOUNDARY_ORACLE_COVERAGE_REASSESSMENT_CORRECTION_001.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_BOUNDARY_ORACLE_COVERAGE_REASSESSMENT_CORRECTION_001.md` | `c22a6b936e4a0984de603ef0c818d71f4bc7b076` |
+
+- Correct vector population: six DIM-NEG-034…039 cases plus EXT-NEG-009-ATOMIC-01 refinement; 21 assertions = seven vectors × three layers. No DIM-NEG-040.
+- No coverage count, finding status or normative disposition changes.

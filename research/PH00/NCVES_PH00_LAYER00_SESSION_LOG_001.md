@@ -1347,3 +1347,6 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
   - NCVES: `523c57c6c62806ddec08e2b53436e6e75bd1eb53`
   - Documents: `8c4ca66f775b56ef18dd0867af9746e3e1ebecb9`
 - Final exact read-back confirmed the approved mandate, Owner Approval record, correction addendum, four Session070 research reports, Session Log and Sync Manifest are byte/content-identical across the two repositories, with matching Git blob SHAs.
+
+
+- Correction to ARC-004 Boundary/Oracle Coverage Reassessment Rev0.1.0 §5: the 21-row dimension-specific assertion file contains three layers for six new cases DIM-NEG-034…039 plus one refinement EXT-NEG-009-ATOMIC-01; there is no DIM-NEG-040. Correction addendum blob `c22a6b936e4a0984de603ef0c818d71f4bc7b076`. No coverage or finding disposition changes.

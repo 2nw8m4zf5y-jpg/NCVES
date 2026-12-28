@@ -125,3 +125,12 @@ GitHub Actions has created 12 push-triggered workflow runs on the Engineering br
 | ODR-037 | NCGS-F-046; NCGS-000321, NCGS-000174–000176, NCGS-000197–000201, NCGS-000300 and NCGS-000464; registry status model | Decide whether AT_RISK is a separate typed downstream-impact assessment record (Option A), a value in selected existing status dimensions (Option B), or should be removed as a distinct normative state in favor of existing typed states (Option C). Define entity scope, coexistence with lifecycle states, entry/exit, authority, evidence, review triggers and resolution semantics. | Option A: separate linked impact-assessment record; preserve existing status enums. Define AT_RISK, BLOCKED and CONFLICTED as distinct concepts only after Owner approves exact scope and semantics. |
 
 **Status:** PENDING OWNER DECISION. No normative contract, registry, schema or validator change made.
+
+
+## L. ODR-038 — IP-UNRESOLVED quarantine and protected-release control
+
+| Decision ID | Scope | Required Owner decision | Engineering recommendation |
+|---|---|---|---|
+| ODR-038 | NCGS-F-047; NCGS-000365–000366, NCGS-000380, NCGS-000388, NCGS-000515 and NCGS-000627; IP provenance and release gates | Identify the approved IP policy and exact revision/approval record; assign resolution and release authorities; define evidence by source category; define entity scope and protected release paths; select fail-closed enforcement points; define immutable quarantine/resolution/release/revocation events; decide retroactive scope. | Typed IP disposition record bound to exact artifact/source hashes and approved policy revision; keep provenance, rights determination and release authorization separate; unresolved content remains quarantined; separate authorized release approval required. No policy or gate is invented by Engineering. |
+
+**Status:** PENDING OWNER DECISION. No normative contract, policy, schema or release gate changed.

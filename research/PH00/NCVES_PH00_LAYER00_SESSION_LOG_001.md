@@ -1203,3 +1203,17 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - First artifact publication commits: NCVES `fb368e75a875cbad5c2affe27f514e5eed0b00c0`; Documents `a4c59867c3e4d8bc17b8a6f0ee5583b6a204ad59`.
 - Session066 artifact pair re-read during Session067: both prior research artifacts matched exact content and blob SHA across NCVES and Documents; prior Session Log and Sync Manifest versions also matched.
 - No tests or runtime execution occurred. F-B007-ARC-004 remains OPEN; no new finding ID or owner-controlled decision was created.
+
+
+### Session068 — multi-affinity responsibility crosswalk and Session067 count correction
+
+- Reconciled the 35-row SYS-175 entity map's multi-candidate rows against all 18 Contract §14.1 responsibility locators.
+- **Correction to Session067:** the prior count of 11 was overstated. Subject contains `UNKNOWN; Session Manager only as session association candidate`; the literal UNKNOWN fragment is not a responsibility candidate, and the source row is explicitly FIXTURE_ONLY_ASSOCIATION. Correct denominator: **10 true multi-affinity rows**, with Subject excluded.
+- Ten rows mapped: SourceItem (03/04), ResearchItem (05/07), Requirement (04/05), Question (08/11), Finding (08/11), EvaluationMethod (09/13), Defect (18/11), ChangeEvent (07/18), Invocation (16/17), MethodPack (13/08).
+- Conceptual separations are supported for several pairs by draft Conceptual Data Model, Identity, Lifecycle, Extension and Work-Package models; none establishes module ownership or accepted interfaces. Existing INF-002 is only an inferred/unaccepted adapter-to-itemization edge. The eight-edge inventory remains 0 accepted edges.
+- Authority/write path/transaction results unchanged: 0 accepted owners, 0 concrete entity write paths, 0 entity transaction boundaries. F-B007-ARC-004 remains OPEN; no new finding ID.
+- New paired artifacts (DRAFT / NON-NORMATIVE / NOT ACCEPTED):
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.md` ↔ Documents mirror `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.md`.
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.csv` ↔ Documents mirror `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.csv`.
+- Static review only. No runtime tests, fault injection, implementation, build, CI, Independent Oracle, Independent Audit, Owner decision or normative change.
+- Program state unchanged: Batch007 OPEN / INCOMPLETE_DRAFT; PH-00 NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; PH-01 NOT AUTHORIZED.

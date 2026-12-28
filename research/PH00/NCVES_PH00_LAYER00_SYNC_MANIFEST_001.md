@@ -1523,3 +1523,16 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Exact read-back: 2/2 artifact pairs have identical content and Git blob SHA in both repositories.
 - First artifact publication commits: NCVES `fb368e75a875cbad5c2affe27f514e5eed0b00c0`; Documents `a4c59867c3e4d8bc17b8a6f0ee5583b6a204ad59`.
 - Session067 review remains DRAFT / NON-NORMATIVE / NOT ACCEPTED. No implementation, tests, independent Oracle, Independent Audit, Owner decision or normative change.
+
+
+### §23.64 Session068 — SYS-172–175 multi-affinity responsibility crosswalk
+
+| Artifact | NCVES path | Documents mirror path | Git blob SHA |
+|---|---|---|---|
+| Multi-Affinity Responsibility Crosswalk Rev0.1.0 | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.md` | pending paired publication read-back |
+| Multi-Affinity Responsibility Crosswalk CSV Rev0.1.0 | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.csv` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_MULTI_AFFINITY_RESPONSIBILITY_CROSSWALK_Rev0.1.0_DRAFT.csv` | pending paired publication read-back |
+
+- Corrected Session067's overstated multi-affinity count: 10 true multi-affinity rows; Subject is one association-only row and is excluded.
+- Contract §14.1 locators mapped for all ten pairs; 0 ownership assignments, 0 accepted directed edges, 0 write paths or entity transaction boundaries established.
+- F-B007-ARC-004 remains OPEN. Both artifacts are DRAFT / NON-NORMATIVE / NOT ACCEPTED.
+- Publication SHA and exact paired read-back are to be appended after successful publication.

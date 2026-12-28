@@ -1175,3 +1175,21 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - Created Authorization Scope Review Rev0.1.0 DRAFT / NON-NORMATIVE / NOT ACCEPTED. No new negative case, assertion, contract field, finding, module ID, owner, WI, Gate or ODR decision was created.
 - All existing cases/assertions remain NOT_EXECUTED; Independent Oracle NOT_ESTABLISHED. No implementation, build, CI, security test, Independent Audit or acceptance performed.
 - No normative source, mandate, Roadmap, ODR, protected branch, main or application code changed.
+
+
+### Session066 — SYS-172–SYS-175 acceptance criteria, descriptor and authority review
+
+- Live baseline: NCVES `b24fb29d65d2108131c36e7767b8907a0f369f91`; Documents `c0ef60fa1b0b181e4ac3cb4b306866807ccabcd5`; branch `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Reconciled all four SYS-172–SYS-175 acceptance/oracle rows against System Contract Rev0.3.0, Roadmap Rev1.2.0 and existing descriptor, edge, field, aggregate/entity and write-authority research.
+- SYS-172: preserve SHOULD-level modular-monolith preference; current proposal's requirement that the monolith first fail a threshold is too narrow. Require measured justification for distribution without prescribing a universal benchmark or service count.
+- SYS-173: keep exactly the five source-named descriptor fields distinct. Stable ID, accountable owner and revision metadata are supplemental candidates, not silently added SYS-173 fields. Denominator remains unresolved.
+- SYS-174: preserve direct obligations (versioned cross-module contracts; no undocumented internal-state reliance). Stable IDs, schema, compatibility policy and error semantics are supplemental candidates unless separately sourced/approved. Explicit directed edges remain 0; inferred unaccepted candidates 8.
+- SYS-175: separate authoritative data ownership from write handlers, transaction boundaries and conflict algorithms. No single-code-writer rule inferred.
+- 18 responsibility locator coverage: responsibilities 13 PARTIAL / 5 not established as distinct module responsibilities; owned-data mapping 0/18; public interfaces 18/18 PARTIAL specialized only; dependencies 18/18 PARTIAL WI/function only; failure behavior 18/18 PARTIAL cross-cutting only. Complete five-field descriptors 0/18.
+- Prior entity/record review identified 35 conceptual types and no accepted entity-to-module ownership map. No implementation-backed write-path or transaction evidence added.
+- No new ARC finding or status change. F-B007-ARC-001…009 remain OPEN; ARC-010 remains REMEDIATED IN REV0.4.0 SUCCESSOR.
+- New artifacts, both DRAFT / NON-NORMATIVE / NOT ACCEPTED:
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_DESCRIPTOR_AUTHORITY_REVIEW_Rev0.1.0_DRAFT.md` ↔ `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_DESCRIPTOR_AUTHORITY_REVIEW_Rev0.1.0_DRAFT.md` — full source-bounded review.
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_CRITERIA_SOURCE_RECONCILIATION_Rev0.1.0_DRAFT.csv` ↔ `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_CRITERIA_SOURCE_RECONCILIATION_Rev0.1.0_DRAFT.csv` — four-row acceptance-criteria/source reconciliation.
+- No module IDs, owners, hierarchy, WIs, Gates, ODR decisions, normative changes or implementation changes. No tests, build, CI, runtime verification, Independent Oracle or Independent Audit executed.
+- Batch007 remains OPEN / INCOMPLETE_DRAFT; PH-00 remains NOT ACCEPTED; GATE-00 OPEN; FND-008 NOT EXECUTED; PH-01 NOT AUTHORIZED.

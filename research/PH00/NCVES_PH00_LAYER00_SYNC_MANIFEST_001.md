@@ -1499,3 +1499,15 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Source basis: System Contract Rev0.3.0 `e6a0bf2f11ac32467db93595202566b9e96cc575`; Roadmap Rev1.2.0 `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`; AUTHORIZATION boundary subset `201746f8065576c576ee13930cc95e83dc757eee`; negative-case register `a25ee1d611d6be7804edb7d30c59426338636696`.
 - SYS-257 is excluded from Batch007 because Roadmap Rev1.2.0 maps dispatch/capability-grant work to PH-09 WI-008 / GATE-07.
 - All assertions remain NOT_EXECUTED / NOT_ACCEPTED; Independent Oracle NOT_ESTABLISHED. No implementation or tests were run.
+
+
+### §23.61 Session066 — SYS-172–SYS-175 acceptance/descriptor/authority review
+
+- Working branch: `engineering/ncves-ph00-layer00-rev050-20261226`.
+- Baseline heads: NCVES `b24fb29d65d2108131c36e7767b8907a0f369f91`; Documents `c0ef60fa1b0b181e4ac3cb4b306866807ccabcd5`.
+- New paired artifacts:
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_DESCRIPTOR_AUTHORITY_REVIEW_Rev0.1.0_DRAFT.md` ↔ `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_DESCRIPTOR_AUTHORITY_REVIEW_Rev0.1.0_DRAFT.md` — blob SHA recorded in Session066 verification addendum.
+  - `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_CRITERIA_SOURCE_RECONCILIATION_Rev0.1.0_DRAFT.csv` ↔ `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ACCEPTANCE_CRITERIA_SOURCE_RECONCILIATION_Rev0.1.0_DRAFT.csv` — blob SHA recorded in Session066 verification addendum.
+- Source/authority result: SYS-172 SHOULD preserved; SYS-173 five required fields isolated from supplemental metadata; SYS-174 direct obligations separated from proposed contract completeness fields; SYS-175 ownership separated from handler/write/transaction semantics.
+- Descriptor coverage remains 0 complete five-field descriptors across 18 responsibility locators; explicit directed edges 0, inferred unaccepted candidates 8.
+- No controlled normative document, Owner Decision Register, mandate, Roadmap, protected branch, application code or implementation changed. No acceptance, test execution, Independent Oracle or Independent Audit claimed.

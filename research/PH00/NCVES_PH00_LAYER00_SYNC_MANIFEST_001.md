@@ -1585,3 +1585,24 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - New §47 INFINITY governs Engineering Assistant execution, not NCVES product architecture; existing §25 remains unchanged.
 - Status: DRAFT / OWNER REVIEW REQUIRED / NOT ACTIVE. Conformance scenarios INF-01…INF-10 are specified, NOT TESTED.
 - Session Log and Sync Manifest are updated in the same paired publication. Final commit SHAs and read-back status are appended only after verification.
+
+
+### §23.69 Session069 — publication commits and exact paired read-back
+
+- Initial paired publication commits:
+  - NCVES: `25eaf652207731a5878c3eef84fd087f6b94e9f5`
+  - Documents: `73a60e529b6b8dbb694068b75b735b2cf55b8665`
+- Engineering Mandate Rev0.7.0 DRAFT:
+  - Common Git blob SHA: `652817dd8009a0eb48d6c4ba4646434f94991c6a`
+  - Exact read-back: 100,574 characters in each repository; content identical.
+- Session Log:
+  - Common Git blob SHA: `2773a5b3c02f8d71ff792d73671fe5de0007e273`
+  - Exact read-back: 188,390 characters in each repository; content identical.
+- Sync Manifest before this verification addendum:
+  - Common Git blob SHA: `5749c6384b51426953195e23694dac6a73a9bcce`
+  - Exact read-back: 171,393 characters in each repository; content identical.
+- Both branches advanced by fast-forward only. No protected branch or main branch was modified.
+- Final branch HEADs after initial publication:
+  - NCVES: `25eaf652207731a5878c3eef84fd087f6b94e9f5`
+  - Documents: `73a60e529b6b8dbb694068b75b735b2cf55b8665`
+- Rev0.6.1 remains unchanged and active. Rev0.7.0 remains DRAFT / OWNER REVIEW REQUIRED / NOT ACTIVE.

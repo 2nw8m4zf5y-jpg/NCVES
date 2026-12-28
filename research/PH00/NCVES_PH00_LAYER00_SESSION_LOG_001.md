@@ -1350,3 +1350,8 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 
 
 - Correction to ARC-004 Boundary/Oracle Coverage Reassessment Rev0.1.0 §5: the 21-row dimension-specific assertion file contains three layers for six new cases DIM-NEG-034…039 plus one refinement EXT-NEG-009-ATOMIC-01; there is no DIM-NEG-040. Correction addendum blob `c22a6b936e4a0984de603ef0c818d71f4bc7b076`. No coverage or finding disposition changes.
+
+
+- Correction addendum for ARC-004 boundary/Oracle report §5 verified in both repositories: the seven vectors are DIM-NEG-034…039 (six new cases) plus EXT-NEG-009-ATOMIC-01 (one refinement to NEG-009); there is no DIM-NEG-040. Correction blob `c22a6b936e4a0984de603ef0c818d71f4bc7b076`. Coverage counts and finding dispositions unchanged.
+- INFINITY background capability check: Railway automation tooling is exposed, but connected project inventory lists only NAGAPLAS Auditor Trust Registry and NAGAPLAS EAX Runtime; no NCVES project/environment is available. No automation or background agent was created; neither unrelated project was repurposed. BACKGROUND EXECUTION FOR NCVES = UNAVAILABLE / NOT ACTIVATED in the current connected environment. No work between stopped sessions is claimed.
+- Cross-session checkpoint remains available through the synchronized Session Log and Sync Manifest. Next ready task: define a documentary SYS-175 authority-map completeness check from SYS-173/SYS-175 without inventing owner assignments, hierarchy or conflict-resolution behavior.

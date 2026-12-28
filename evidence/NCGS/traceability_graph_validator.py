@@ -13,6 +13,14 @@ from typing import Any
 
 from jsonschema import Draft202012Validator
 
+NODE_TYPES = {
+    "SOURCE", "OWNER_DECISION", "REQUIREMENT", "CONTRACT",
+    "IMPLEMENTATION", "TEST", "PROOF", "EVIDENCE",
+    "INTEGRATION", "DELIVERY", "OWNER_ACCEPTANCE",
+}
+GRAPH_KEYS = {"nodes", "edges", "evidence_ids", "in_scope_requirements", "required_paths"}
+NODE_KEYS = {"node_type", "node_id", "revision", "source_identity"}
+
 
 def _node_key(node: dict[str, Any]) -> tuple[str, str, str | None, str | None]:
     return (
@@ -66,10 +74,17 @@ def _path_exists(
     return bool(frontier)
 
 
-def validate_traceability_graph(graph: Any, edge_schema_path: Path) -> list[dict[str, str]]:
+def validate_traceability_graph(
+    graph: Any,
+    edge_schema_path: Path,
+    expected_requirement_ids: Any = None,
+) -> list[dict[str, str]]:
     errors: list[dict[str, str]] = []
     if not isinstance(graph, dict):
         return [{"code": "GRAPH_SHAPE_INVALID", "path": "$", "message": "graph must be an object"}]
+
+    for key in sorted(set(graph) - GRAPH_KEYS):
+        errors.append({"code": "GRAPH_PROPERTY_UNKNOWN", "path": f"$.{key}", "message": f"unknown graph property: {key}"})
 
     nodes = graph.get("nodes")
     edges = graph.get("edges")
@@ -86,6 +101,8 @@ def validate_traceability_graph(graph: Any, edge_schema_path: Path) -> list[dict
     if not isinstance(evidence, list) or any(not isinstance(item, str) or not item for item in evidence):
         errors.append({"code": "EVIDENCE_IDS_INVALID", "path": "$.evidence_ids", "message": "evidence_ids must be an array of non-empty strings"})
         evidence = []
+    elif len(evidence) != len(set(evidence)):
+        errors.append({"code": "DUPLICATE_EVIDENCE_ID", "path": "$.evidence_ids", "message": "evidence IDs must be unique"})
     if not isinstance(in_scope, list) or any(not isinstance(item, str) or not item for item in in_scope):
         errors.append({"code": "IN_SCOPE_REQUIREMENTS_INVALID", "path": "$.in_scope_requirements", "message": "in_scope_requirements must be an array of non-empty IDs"})
         in_scope = []
@@ -102,8 +119,22 @@ def validate_traceability_graph(graph: Any, edge_schema_path: Path) -> list[dict
             continue
         node_type = node.get("node_type")
         node_id = node.get("node_id")
-        if not isinstance(node_type, str) or not node_type or not isinstance(node_id, str) or not node_id:
-            errors.append({"code": "NODE_IDENTITY_INVALID", "path": path, "message": "node_type and node_id are required non-empty strings"})
+        invalid = False
+        unknown_node_keys = set(node) - NODE_KEYS
+        if unknown_node_keys:
+            errors.append({"code": "NODE_PROPERTY_UNKNOWN", "path": path, "message": f"unknown node properties: {sorted(unknown_node_keys)}"})
+            invalid = True
+        if not isinstance(node_type, str) or node_type not in NODE_TYPES:
+            errors.append({"code": "NODE_TYPE_INVALID", "path": f"{path}.node_type", "message": f"node_type must be one of {sorted(NODE_TYPES)}"})
+            invalid = True
+        if not isinstance(node_id, str) or not node_id:
+            errors.append({"code": "NODE_IDENTITY_INVALID", "path": f"{path}.node_id", "message": "node_id is required as a non-empty string"})
+            invalid = True
+        for optional_field in ("revision", "source_identity"):
+            if optional_field in node and (not isinstance(node[optional_field], str) or not node[optional_field]):
+                errors.append({"code": "NODE_FIELD_INVALID", "path": f"{path}.{optional_field}", "message": f"{optional_field} must be a non-empty string when present"})
+                invalid = True
+        if invalid:
             continue
         key = _node_key(node)
         if key in node_index:
@@ -128,8 +159,11 @@ def validate_traceability_graph(graph: Any, edge_schema_path: Path) -> list[dict
         if not isinstance(edge, dict):
             errors.append({"code": "EDGE_NOT_OBJECT", "path": path, "message": "edge must be an object"})
             continue
-        for schema_error in edge_validator.iter_errors(edge):
+        schema_errors = list(edge_validator.iter_errors(edge))
+        for schema_error in schema_errors:
             errors.append({"code": "EDGE_SCHEMA_ERROR", "path": path, "message": schema_error.message})
+        if schema_errors:
+            continue
         edge_id = edge.get("edge_id")
         if isinstance(edge_id, str) and edge_id:
             if edge_id in edge_ids:
@@ -162,6 +196,24 @@ def validate_traceability_graph(graph: Any, edge_schema_path: Path) -> list[dict
 
     if len(in_scope) != len(set(in_scope)):
         errors.append({"code": "DUPLICATE_IN_SCOPE_REQUIREMENT", "path": "$.in_scope_requirements", "message": "in-scope requirement IDs must be unique"})
+
+    if expected_requirement_ids is None:
+        errors.append({"code": "EXPECTED_REQUIREMENT_SET_MISSING", "path": "$.expected_requirement_ids", "message": "an externally supplied authoritative requirement-ID list is required"})
+    elif not isinstance(expected_requirement_ids, list) or any(not isinstance(item, str) or not item for item in expected_requirement_ids):
+        errors.append({"code": "EXPECTED_REQUIREMENT_SET_INVALID", "path": "$.expected_requirement_ids", "message": "expected requirement IDs must be an array of non-empty strings"})
+    elif not expected_requirement_ids:
+        errors.append({"code": "EXPECTED_REQUIREMENT_SET_EMPTY", "path": "$.expected_requirement_ids", "message": "expected requirement-ID list must not be empty"})
+    else:
+        if len(expected_requirement_ids) != len(set(expected_requirement_ids)):
+            errors.append({"code": "DUPLICATE_EXPECTED_REQUIREMENT_ID", "path": "$.expected_requirement_ids", "message": "expected requirement IDs must be unique"})
+        missing_from_graph = sorted(set(expected_requirement_ids) - set(in_scope))
+        unexpected_in_graph = sorted(set(in_scope) - set(expected_requirement_ids))
+        if missing_from_graph or unexpected_in_graph:
+            errors.append({
+                "code": "IN_SCOPE_REQUIREMENT_SET_MISMATCH",
+                "path": "$.in_scope_requirements",
+                "message": f"scope differs from external expected set; missing={missing_from_graph}; unexpected={unexpected_in_graph}",
+            })
 
     unknown_required_path_ids = set(required_paths) - set(in_scope)
     for requirement_id in sorted(unknown_required_path_ids):
@@ -205,6 +257,7 @@ def validate_traceability_graph(graph: Any, edge_schema_path: Path) -> list[dict
                 and declared_path[0] == "SOURCE_OR_OWNER_DECISION"
                 and declared_path[1] == "REQUIREMENT"
                 and declared_path[2] == "CONTRACT"
+                and all(isinstance(item, str) for item in declared_path)
                 and all(item in allowed_after_requirement for item in declared_path[2:])
                 and len(declared_path) == len(set(declared_path))
             )
@@ -224,10 +277,12 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--graph", required=True, type=Path)
     parser.add_argument("--edge-schema", required=True, type=Path)
+    parser.add_argument("--expected-requirements", required=True, type=Path, help="JSON array from an authoritative, separately pinned requirement inventory")
     parser.add_argument("--report", type=Path)
     args = parser.parse_args()
     graph = json.loads(args.graph.read_bytes().decode("utf-8", "strict"))
-    errors = validate_traceability_graph(graph, args.edge_schema)
+    expected_requirement_ids = json.loads(args.expected_requirements.read_bytes().decode("utf-8", "strict"))
+    errors = validate_traceability_graph(graph, args.edge_schema, expected_requirement_ids)
     report = {
         "validator": "NCGS §11.1 traceability graph validator v1",
         "node_count": len(graph.get("nodes", [])) if isinstance(graph, dict) and isinstance(graph.get("nodes"), list) else None,

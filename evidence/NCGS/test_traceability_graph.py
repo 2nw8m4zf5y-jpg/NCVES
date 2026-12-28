@@ -20,11 +20,13 @@ class TraceabilityGraphTests(unittest.TestCase):
             (HERE / "fixtures/traceability-graph/valid-full-chain.json").read_text(encoding="utf-8")
         )
 
-    def codes(self, graph):
-        return {error["code"] for error in validate_traceability_graph(graph, self.schema)}
+    def codes(self, graph, expected_requirement_ids=None):
+        if expected_requirement_ids is None:
+            expected_requirement_ids = ["REQ-001"]
+        return {error["code"] for error in validate_traceability_graph(graph, self.schema, expected_requirement_ids)}
 
     def test_declared_full_chain_resolves(self):
-        self.assertEqual(validate_traceability_graph(self.valid, self.schema), [])
+        self.assertEqual(validate_traceability_graph(self.valid, self.schema, ["REQ-001"]), [])
 
     def test_unresolved_source_endpoint_is_rejected(self):
         graph = copy.deepcopy(self.valid)
@@ -83,7 +85,49 @@ class TraceabilityGraphTests(unittest.TestCase):
     def test_unresolved_in_scope_requirement_is_rejected(self):
         graph = copy.deepcopy(self.valid)
         graph["in_scope_requirements"] = ["REQ-MISSING"]
-        self.assertIn("REQUIREMENT_NODE_CARDINALITY", self.codes(graph))
+        self.assertIn("REQUIREMENT_NODE_CARDINALITY", self.codes(graph, ["REQ-MISSING"]))
+
+    def test_missing_external_expected_set_is_rejected(self):
+        errors = validate_traceability_graph(self.valid, self.schema, None)
+        self.assertIn("EXPECTED_REQUIREMENT_SET_MISSING", {error["code"] for error in errors})
+
+    def test_empty_external_expected_set_is_rejected(self):
+        self.assertIn("EXPECTED_REQUIREMENT_SET_EMPTY", self.codes(self.valid, []))
+
+    def test_external_expected_set_mismatch_is_rejected(self):
+        self.assertIn("IN_SCOPE_REQUIREMENT_SET_MISMATCH", self.codes(self.valid, ["REQ-001", "REQ-002"]))
+
+    def test_unknown_graph_property_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["unexpected"] = True
+        self.assertIn("GRAPH_PROPERTY_UNKNOWN", self.codes(graph))
+
+    def test_unknown_node_type_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["nodes"][0]["node_type"] = "UNRECOGNIZED"
+        self.assertIn("NODE_TYPE_INVALID", self.codes(graph))
+
+    def test_unknown_node_property_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["nodes"][0]["unmodeled"] = "value"
+        self.assertIn("NODE_PROPERTY_UNKNOWN", self.codes(graph))
+
+    def test_duplicate_evidence_id_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["evidence_ids"].append("EVID-001")
+        self.assertIn("DUPLICATE_EVIDENCE_ID", self.codes(graph))
+
+    def test_non_string_required_path_item_is_rejected(self):
+        graph = copy.deepcopy(self.valid)
+        graph["required_paths"]["REQ-001"] = [
+            "SOURCE_OR_OWNER_DECISION", "REQUIREMENT", {"unexpected": "object"}
+        ]
+        self.assertIn("REQUIRED_PATH_POLICY_INVALID", self.codes(graph))
+
+    def test_malformed_edge_endpoint_type_is_rejected_without_exception(self):
+        graph = copy.deepcopy(self.valid)
+        graph["edges"][0]["source"]["node_id"] = []
+        self.assertIn("EDGE_SCHEMA_ERROR", self.codes(graph))
 
 
 if __name__ == "__main__":

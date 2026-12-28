@@ -1077,3 +1077,14 @@ No protected branch, main branch, normative contract, Roadmap, Register, Workshe
 - This classification is stricter than a simple PARTIAL/UNKNOWN count. No operation-dimension is COMPLETE; every row remains NOT_EXECUTED / NOT_ESTABLISHED / NOT_ACCEPTED.
 - Final matrix blob SHA: `201746f8065576c576ee13930cc95e83dc757eee`; final review report blob SHA: `33ebc57deb73e1754f8a24eb9a71fe8e60bd3287`. Same blob identities created for both repositories.
 - Final paired read-back and branch commit identities are recorded in the synchronization manifest addendum.
+
+
+### Session061 paired publication read-back verification
+
+- First publication commit: NCVES `85d50343d5f387d77d676eaa5c9633432c638971`; Documents `21c6b90f1f58a571131df0ea4d6cadb95ba0e52f`.
+- Exact paired read-back: 4/4 paths matched byte-for-byte and by Git blob SHA in both repositories:
+  - 165-row Adversarial Boundary Dimension Challenge Matrix Rev0.1.0: `201746f8065576c576ee13930cc95e83dc757eee`.
+  - Adversarial Boundary Dimension Review Rev0.1.0: `33ebc57deb73e1754f8a24eb9a71fe8e60bd3287`.
+  - Session Log at first publication: `4bf2d1315db59e89f5a104b24f1bc6ef7afab5f2`.
+  - Sync Manifest at first publication: `01b1d1882ef3029a048be3841e73a2b938c43ea8`.
+- Branch refs observed after publication: NCVES `85d50343d5f387d77d676eaa5c9633432c638971`; Documents `21c6b90f1f58a571131df0ea4d6cadb95ba0e52f`.

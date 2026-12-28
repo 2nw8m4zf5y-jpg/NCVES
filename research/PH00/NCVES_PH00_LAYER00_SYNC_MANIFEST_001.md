@@ -1754,3 +1754,16 @@ Batch007 OPEN / INCOMPLETE_DRAFT; FND-008 execution NOT EXECUTED; PH-00 ENGINEER
 - Railway automation tooling exists, but connected project inventory returned only NAGAPLAS Auditor Trust Registry and NAGAPLAS EAX Runtime. No NCVES project/environment is available.
 - No automation, schedule or background agent was created; no unrelated project was repurposed. Background execution for NCVES is UNAVAILABLE / NOT ACTIVATED in this connected environment.
 - No work between stopped sessions is claimed. Cross-session checkpoint is preserved in Session Log/Sync Manifest.
+
+
+### §23.83 Session070 — SYS-175 candidate test scope extension
+
+| Artifact | NCVES path | Documents canonical path | Git blob SHA |
+|---|---|---|---|
+| ARC-004 Boundary/Oracle Coverage Scope Extension | `research/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_BOUNDARY_ORACLE_COVERAGE_SCOPE_EXTENSION_001.md` | `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_SYS172_SYS175_ARC004_BOUNDARY_ORACLE_COVERAGE_SCOPE_EXTENSION_001.md` | `96afe84ab8d9d02d5ca3fed8086761c4bef262d1` |
+
+- Additional 15-row candidate file was reconciled. NEG-006 is retained as a static/documentary SYS-175 candidate; runtime conflict disposition remains UNKNOWN.
+- NEG-005's universal no-partial-mutation claim is unsupported; NEG-007 concurrency expected result remains UNKNOWN; NEG-008 is static projection authority only; NEG-009 is projection currency/publication.
+- NEG-014 overlaps existing idempotency cases; NEG-015 mixes conditions already represented by NEG-020/NEG-026.
+- No new test or finding ID; no finding status change; no normative effect.
+- Exact paired read-back and resulting commit SHAs are appended after verification.

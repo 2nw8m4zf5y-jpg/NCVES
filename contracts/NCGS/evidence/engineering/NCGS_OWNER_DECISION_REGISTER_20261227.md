@@ -134,3 +134,11 @@ GitHub Actions has created 12 push-triggered workflow runs on the Engineering br
 | ODR-038 | NCGS-F-047; NCGS-000365–000366, NCGS-000380, NCGS-000388, NCGS-000515 and NCGS-000627; IP provenance and release gates | Identify the approved IP policy and exact revision/approval record; assign resolution and release authorities; define evidence by source category; define entity scope and protected release paths; select fail-closed enforcement points; define immutable quarantine/resolution/release/revocation events; decide retroactive scope. | Typed IP disposition record bound to exact artifact/source hashes and approved policy revision; keep provenance, rights determination and release authorization separate; unresolved content remains quarantined; separate authorized release approval required. No policy or gate is invented by Engineering. |
 
 **Status:** PENDING OWNER DECISION. No normative contract, policy, schema or release gate changed.
+
+## M. ODR-039 — Rev0.2.0 base-text / amendment-register boundary
+
+| Decision ID | Scope | Required Owner decision | Engineering recommendation |
+|---|---|---|---|
+| ODR-039 | NCGS-F-048; NCGS-000449–000451; §23/§24 boundary; Rev0.2.0 normative extent | Decide whether NCGS-000449 should be clarified as the end of the retained Rev0.1 base text, with §24 explicitly remaining part of Rev0.2.0 (Option A), or whether a separately versioned Rev0.2.0 source/approval artifact and a different boundary model must first be established (Option B). Confirm whether any separately preserved Rev0.2.0 artifact/approval record is authoritative. | Option A: approve a minimal boundary-marker clarification only; preserve §24, amendment precedence and historical Rev0.1 wording. Do not infer standalone Rev0.2.0 approval or create a new revision artifact. |
+
+**Status:** PENDING OWNER DECISION. No normative contract text, revision history, registry, schema or validator changed.

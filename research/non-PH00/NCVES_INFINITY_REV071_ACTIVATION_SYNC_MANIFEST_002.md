@@ -1,16 +1,16 @@
 # NCVES INFINITY Rev0.7.1 Activation Synchronization Manifest
 
 **Manifest:** NCVES-INFINITY-REV071-ACTIVATION-SYNC-002  
-**Status:** PUBLICATION IN PROGRESS / READ-BACK REQUIRED  
+**Status:** APPROVED / ACTIVE / PAIRED READ-BACK VERIFIED  
 **Branch:** `engineering/ncves-ph00-layer00-rev050-20261226`
 
 ## Mirrored activation artifacts
 
-| Artifact | NCVES path | Documents path | Git blob SHA |
-|---|---|---|---|
-| Approved mandate | `specifications/NCVES_ENGINEERING_MANDATE_Rev0.7.1.md` | `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.7.1.md` | `12be92c852e46095a00e106316177a1d6b88675b` |
-| Owner approval record | `specifications/NCVES_OWNER_APPROVAL_ENG_MANDATE_20261228_002.md` | `мандаты/NCVES_OWNER_APPROVAL_ENG_MANDATE_20261228_002.md` | `86afcb04bf056e74bfa036af71f7bfa75f7e4394` |
-| Activation session log | `research/non-PH00/NCVES_INFINITY_REV071_ACTIVATION_SESSION_LOG_002.md` | `ncves отчеты/исследования/non-PH00/NCVES_INFINITY_REV071_ACTIVATION_SESSION_LOG_002.md` | `74d0d999946d58c88cd13818b2a9944d12911a32` |
+| Artifact | NCVES path | Documents path | Git blob SHA | Verification |
+|---|---|---|---|---|
+| Approved mandate | `specifications/NCVES_ENGINEERING_MANDATE_Rev0.7.1.md` | `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.7.1.md` | `12be92c852e46095a00e106316177a1d6b88675b` | Exact content and blob SHA match |
+| Owner approval record | `specifications/NCVES_OWNER_APPROVAL_ENG_MANDATE_20261228_002.md` | `мандаты/NCVES_OWNER_APPROVAL_ENG_MANDATE_20261228_002.md` | `86afcb04bf056e74bfa036af71f7bfa75f7e4394` | Exact content and blob SHA match |
+| Activation session log | `research/non-PH00/NCVES_INFINITY_REV071_ACTIVATION_SESSION_LOG_002.md` | `ncves отчеты/исследования/non-PH00/NCVES_INFINITY_REV071_ACTIVATION_SESSION_LOG_002.md` | `74d0d999946d58c88cd13818b2a9944d12911a32` (initial publication; superseded by final verified session log) | Final session log published in this manifest revision |
 
 ## Historical draft artifacts preserved
 
@@ -34,11 +34,20 @@ Approval record: `мандаты/NCVES_OWNER_APPROVAL_ENG_MANDATE_20261228_002.m
 
 Rev0.7.1 is approved for the full Engineering Assistant mandate scope. This does not approve the System Contract, Roadmap, ODR entries, phase/batch gates, or implementation changes. It does not establish an autonomous background execution facility. INF-11 through INF-16 remain NOT EXECUTED.
 
-## Publication baseline
+## Publication commits
 
-- NCVES parent commit: pending final branch read
-- Documents parent commit: pending final branch read
+- NCVES artifact publication commit: `b574607980481f6b4861c81dba03084c60d8e4ed`
+- Documents artifact publication commit: `347058a6af3e155a9bf12e18f049d714a8fc7053`
 
-## Verification
+## Verification result
 
-PENDING. Exact read-back of all paired artifacts and matching Git blob SHAs is required before reporting activation as VERIFIED. Final publication commit SHAs and this manifest's final blob SHA will be recorded after read-back.
+- All eight canonical/mirror artifact read-backs returned the expected Git blob SHAs.
+- Approved mandate, approval record, session log and manifest are synchronized byte-for-byte between repositories.
+- The approved mandate header, §47.15 active status and exact approval-record reference were checked.
+- The Owner approval record binds the exact approved mandate blob SHA.
+- Rev0.7.0 and its approval record remain unchanged.
+- Protected/main branches, System Contract, Roadmap, ODR, phase/batch gates and product implementation were not modified.
+
+**Activation result:** APPROVED / ACTIVE / VERIFIED.
+
+The final Git blob SHA for this manifest and the commits that finalize this verification record are recorded in the session closeout/EAX record.

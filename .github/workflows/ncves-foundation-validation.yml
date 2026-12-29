@@ -6,12 +6,14 @@ on:
       - engineering/ncves-foundation-charter-20261224
       - engineering/ncves-ph00-audit028-remediation-20261224
       - engineering/ncves-audit031-remediation-20261225-v2
+      - engineering/ncves-ph00-layer00-rev050-20261226
   pull_request:
     branches:
       - engineering/ncves-universal-system-contract-rev0.3.0-20261224
       - engineering/ncves-foundation-charter-20261224
       - engineering/ncves-ph00-audit028-remediation-20261224
       - engineering/ncves-ph00-audit029-remediation-20261224
+      - engineering/ncves-ph00-layer00-rev050-20261226
 
 permissions:
   contents: read

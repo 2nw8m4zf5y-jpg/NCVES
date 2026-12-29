@@ -2,7 +2,7 @@ import fs from "node:fs";
 import assert from "node:assert/strict";
 
 const ROOT = process.cwd();
-const CONTRACT_PATH = "specifications/NCVES_UNIVERSAL_SYSTEM_CONTRACT_Rev0.3.0.md";
+const CONTRACT_PATHS = [\n  ["specifications/NCVES_UNIVERSAL_SYSTEM_CONTRACT_Rev0.1.0.md", "120407d9cd749348f0de242bd045beba831f4d7b"],\n  ["specifications/NCVES_UNIVERSAL_SYSTEM_CONTRACT_Rev0.2.0.md", "8ad3d83dea15ead366177ce516c861ca3ce90764"],\n  ["specifications/NCVES_UNIVERSAL_SYSTEM_CONTRACT_Rev0.3.0.md", "e6a0bf2f11ac32467db93595202566b9e96cc575"]\n];
 const REGISTER_PATH = "specifications/requirements/NCVES_SYSTEM_REQUIREMENTS_REGISTER_Rev0.1.0_DRAFT.csv";
 const WORKSHEET_PATH = "specifications/requirements/NCVES_REQUIREMENT_ORIGIN_AND_SYS288_COMPLETION_WORKSHEET_Rev0.1.0_DRAFT.csv";
 const TRACEABILITY_PATH = "specifications/traceability/NCVES_UNIVERSAL_SYSTEM_CONTRACT_TRACEABILITY_Rev0.3.0.csv";
@@ -52,7 +52,7 @@ function uniqueIndex(rows, label) {
   return map;
 }
 
-const contract = read(CONTRACT_PATH);
+const contracts = CONTRACT_PATHS.map(([path, blob]) => ({ path, blob, text: read(path) }));
 const register = parseCsv(read(REGISTER_PATH), "requirements register");
 const worksheet = parseCsv(read(WORKSHEET_PATH), "origin/SYS-288 worksheet");
 const traceability = parseCsv(read(TRACEABILITY_PATH), "contract traceability");
@@ -85,7 +85,7 @@ for (const id of expectedIds) {
   for (const [label, candidate] of [["worksheet", w], ["traceability", t], ["quality matrix", q], ["PH00 origin matrix", p]]) {
     assert.equal(candidate.exact_requirement_declaration, r.exact_requirement_declaration, `${id}: declaration mismatch in ${label}`);
   }
-  assert.ok(contract.includes(r.exact_requirement_declaration), `${id}: exact declaration not found in pinned Contract Rev0.3.0 text`);
+  for (const contract of contracts) assert.ok(contract.text.includes(r.exact_requirement_declaration), `${id}: exact declaration not found in ${contract.path}`);
   assert.equal(r.contract_revision, "0.3.0", `${id}: unexpected register contract revision`);
   assert.equal(q.contract_revision, "0.3.0", `${id}: unexpected quality-matrix contract revision`);
   assert.equal(q.immediate_source_blob_sha, CONTRACT_BLOB, `${id}: immediate-source blob pin mismatch`);
@@ -110,7 +110,7 @@ console.log(JSON.stringify({
   result: "SYS288_B001_INPUT_INTEGRITY_PASS",
   scope: "SYS-001…SYS-025",
   denominator: { register: register.length, worksheet: worksheet.length, traceability: traceability.length, batch001: quality.length, ph00OriginMatrix: ph00Origin.length },
-  exactDeclarationParity: "25/25 across register, worksheet, traceability, Batch001 matrix, PH00 origin matrix and pinned Contract Rev0.3.0",
+  exactDeclarationParity: "25/25 across register, worksheet, traceability, Batch001 matrix, PH00 origin matrix and preserved Contract Rev0.1.0/0.2.0/0.3.0",\n  earliestPreservedContractOccurrence: "Rev0.1.0; this is repository occurrence lineage only, not proof of original authorship or root origin",
   immediateSource: "VERIFIED_AS_IMMEDIATE_DECLARATION_SOURCE 25/25",
   rootOrigin: "UNKNOWN_NOT_ESTABLISHED 25/25",
   ownerControlledAttributes: "PENDING_OWNER_ASSIGNMENT_OR_APPROVAL 25/25",

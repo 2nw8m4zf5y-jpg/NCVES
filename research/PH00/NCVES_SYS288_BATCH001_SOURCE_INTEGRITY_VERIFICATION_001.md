@@ -15,7 +15,7 @@ Verify that the first ordered 25-row FND-008 group is internally consistent with
 
 | Input | Git blob SHA | Expected rows |
 |---|---|---:|
-| System Contract Rev0.3.0 | `e6a0bf2f11ac32467db93595202566b9e96cc575` | — |
+| System Contract Rev0.1.0 | `120407d9cd749348f0de242bd045beba831f4d7b` | — |\n| System Contract Rev0.2.0 | `8ad3d83dea15ead366177ce516c861ca3ce90764` | — |\n| System Contract Rev0.3.0 | `e6a0bf2f11ac32467db93595202566b9e96cc575` | — |
 | Requirements Register Rev0.1.0 | `48ba9c818ce27ba001fef303e790782f726b39fe` | 310 |
 | Origin/SYS-288 Worksheet Rev0.1.0 | `f65bf6a862276eeeee594095f145db82c3320009` | 310 |
 | Traceability Rev0.3.0 | `05ba18d3297d5ca7704c451868cb8a361de22b81` | 310 |
@@ -30,7 +30,7 @@ The reusable Node.js validator parses quoted CSV, escaped quotes and embedded li
 2. Exactly 25 ordered Batch001 IDs, SYS-001 through SYS-025.
 3. Exactly 38 rows in the PH-00 origin matrix.
 4. Exact declaration parity for all 25 IDs across register, worksheet, traceability, Batch001 quality matrix and PH-00 origin matrix.
-5. Exact declaration presence in the pinned Contract Rev0.3.0 text.
+5. Exact declaration presence across preserved Contract Rev0.1.0, Rev0.2.0 and Rev0.3.0 texts. The 25 declarations are identical across these three revisions; Rev0.1.0 is the earliest preserved occurrence in the inspected repository set, not proof of original authorship/root origin.
 6. Contract revision and immediate-source blob pin consistency.
 7. Preservation of root-origin UNKNOWN, Owner-pending attributes, independent-review-not-started and Batch001 partial status.
 8. Stakeholder-link disposition counts: 21 register candidates, 1 Auditor-accepted proposal not promoted, and 3 with no direct stakeholder need identified.
@@ -39,7 +39,7 @@ The reusable Node.js validator parses quoted CSV, escaped quotes and embedded li
 
 A PASS means the selected files are structurally consistent and preserve the recorded uncertainty states. It does not prove the actual historical/root origin, validate stakeholder intent, approve requirement wording, assign Owner attributes, establish acceptance criteria, execute FND-008 acceptance tests, establish an independent Oracle, or accept Batch001.
 
-The immediate documentary source is recorded as verified for 25/25. Root origin remains UNKNOWN / NOT ESTABLISHED for 25/25. All 25 Owner-controlled attribute dispositions remain pending. Independent review remains NOT STARTED. Batch001 remains PARTIAL / OPEN.
+The immediate documentary source is recorded as verified for 25/25. All 25 exact declarations are present identically in Contract Rev0.1.0, Rev0.2.0 and Rev0.3.0; Rev0.1.0 is the earliest preserved repository occurrence inspected. This does not establish original authorship or root origin. Root origin remains UNKNOWN / NOT ESTABLISHED for 25/25. All 25 Owner-controlled attribute dispositions remain pending. Independent review remains NOT STARTED. Batch001 remains PARTIAL / OPEN.
 
 ## 5. CI integration
 

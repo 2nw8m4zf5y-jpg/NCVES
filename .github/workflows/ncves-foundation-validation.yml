@@ -43,3 +43,6 @@ jobs:
 
       - name: Validate contract inventory, traceability and foundation suite
         run: node tools/validation/validate_foundation.mjs
+
+      - name: Validate NEG-006 synthetic authority fixture parser
+        run: node tools/validation/validate_neg006_fixtures.mjs

@@ -49,13 +49,13 @@ The validator is integrated into `.github/workflows/ncves-foundation-validation.
 
 - Run #119 / `52474307040`: SUCCESS at `378c257a68726180492091abe1aa6c495f461db4`; validated the first implementation before multi-revision source-pin expansion.
 - Run #120 / `52474494985`: FAILED at `61cd1f83934ddb96c67d628a4a682465307e3745`; the validator update contained a JavaScript syntax error in the generated path-array declaration. Failure preserved; no PASS claimed for that attempt.
-- Corrected validator adds explicit Git blob-pin verification for all eight inputs and exact declaration checks across the three preserved Contract revisions. The corrected run result will be appended after execution.
+- Corrected validator adds explicit Git blob-pin verification for all eight inputs and exact declaration checks across the three preserved Contract revisions. Corrected validator evidence: Run #121 / `52474674884` completed SUCCESS at exact HEAD `8ca9f9c6f8ab67ffb6702515e4163c366471f5d5`. Validator blob: `39eaee64608f1f4406be39d78e3adf404ae181fc`. Output: `SYS288_B001_INPUT_INTEGRITY_PASS`. The run also passed the existing Foundation, NEG-006 and Batch007 consistency steps.
 
 The workflow only verifies configured checks on its exact SHA.
 
 ## 6. Closure status
 
-- Source/input integrity: VERIFIED only on a successful corrected CI run.
+- Source/input integrity: CI VERIFIED on exact commit `8ca9f9c6f8ab67ffb6702515e4163c366471f5d5` (Run #121 / `52474674884`, SUCCESS).
 - Batch001 engineering research: PARTIAL / OPEN.
 - Root origin: UNKNOWN / NOT ESTABLISHED.
 - Owner-controlled attributes: PENDING.

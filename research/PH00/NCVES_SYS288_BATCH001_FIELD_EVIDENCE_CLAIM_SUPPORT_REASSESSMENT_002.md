@@ -14,7 +14,7 @@ Assess Proposal 004's existing/candidate rationale, verification and evidence-ex
 Inspected repository artifacts:
 - Proposal 004: blob `6904172d85478fb6349a42a26f9d7ec9f1c74113`.
 - B01 Evidence Matrix: blob `8683dc030772b37a9c495447badfc5c04610241a`.
-- Direct-Gap Semantic Coverage 001: companion matrix blob `[TO_BE_FILLED]`.
+- Direct-Gap Semantic Coverage 001: companion matrix blob `189537e2f233b39fed8af271869f4992b79261d2`.
 - Source-Scope Reassessment 001: blob `7f68354e6350947e91ef6409297b3e55e047533d`.
 
 Public primary sources inspected:

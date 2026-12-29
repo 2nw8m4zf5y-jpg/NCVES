@@ -1,0 +1,719 @@
+{
+  "metadata": {
+    "artifact": "NCVES_SYS288_BATCH001_SYS005_TRACEABILITY_GRAPH_FIXTURE_002",
+    "status": "NON_NORMATIVE_FIXTURE",
+    "formal_test_id": null,
+    "approval_status": "NOT_APPROVED",
+    "execution_status": "NOT_EXECUTED",
+    "graph_schema_status": "FIXTURE_ONLY_NOT_NORMATIVE",
+    "data_origin": "SYNTHETIC_ONLY",
+    "materiality_precondition": "PREDECLARED_MATERIAL_FOR_FIXTURE_ONLY",
+    "authority_note": "All authority nodes are placeholders; no real person, role assignment or Owner authority is asserted.",
+    "revision": "002",
+    "supersedes": "NCVES_SYS288_BATCH001_SYS005_TRACEABILITY_GRAPH_FIXTURE_001"
+  },
+  "cases": [
+    {
+      "case_key": "CASE-01-COMPLETE-SYNTHETIC-GRAPH",
+      "nodes": [
+        {
+          "id": "OUT-01",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "SRC-01",
+          "type": "SOURCE_ITEM"
+        },
+        {
+          "id": "ACT-01",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "METH-01-V1",
+          "type": "METHOD_VERSION",
+          "method_id": "METH-01",
+          "version": "FIXTURE-V1"
+        },
+        {
+          "id": "EVID-01",
+          "type": "EVIDENCE_ITEM"
+        },
+        {
+          "id": "AUTH-PLACEHOLDER-01",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "FIXTURE_PLACEHOLDER_NOT_REAL"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-01",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-01"
+        },
+        {
+          "from": "OUT-01",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-01"
+        },
+        {
+          "from": "OUT-01",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-01-V1"
+        },
+        {
+          "from": "OUT-01",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-01"
+        },
+        {
+          "from": "OUT-01",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-PLACEHOLDER-01"
+        }
+      ],
+      "reverse_queries": [
+        {
+          "target": "SRC-01",
+          "expected_output_ids": [
+            "OUT-01"
+          ]
+        },
+        {
+          "target": "ACT-01",
+          "expected_output_ids": [
+            "OUT-01"
+          ]
+        },
+        {
+          "target": "METH-01-V1",
+          "expected_output_ids": [
+            "OUT-01"
+          ]
+        },
+        {
+          "target": "EVID-01",
+          "expected_output_ids": [
+            "OUT-01"
+          ]
+        },
+        {
+          "target": "AUTH-PLACEHOLDER-01",
+          "expected_output_ids": [
+            "OUT-01"
+          ]
+        }
+      ],
+      "expected_candidate_outcome": "ELIGIBLE_FOR_TRACEABILITY_REVIEW_ONLY",
+      "oracle_note": "All required fixture node types and links exist. Authority is still a non-real placeholder; this is not acceptance or an authority grant."
+    },
+    {
+      "case_key": "CASE-02-SOURCE-LINK-MISSING",
+      "nodes": [
+        {
+          "id": "OUT-02",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "ACT-02",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "METH-02-V1",
+          "type": "METHOD_VERSION",
+          "method_id": "METH-02",
+          "version": "FIXTURE-V1"
+        },
+        {
+          "id": "EVID-02",
+          "type": "EVIDENCE_ITEM"
+        },
+        {
+          "id": "AUTH-PLACEHOLDER-02",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "FIXTURE_PLACEHOLDER_NOT_REAL"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-02",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-02"
+        },
+        {
+          "from": "OUT-02",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-02-V1"
+        },
+        {
+          "from": "OUT-02",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-02"
+        },
+        {
+          "from": "OUT-02",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-PLACEHOLDER-02"
+        }
+      ],
+      "reverse_queries": [],
+      "expected_candidate_outcome": "BLOCKED_SOURCE_ITEM_LINK_MISSING",
+      "oracle_note": "A material output with no source-item link is not traceable to its source."
+    },
+    {
+      "case_key": "CASE-03-RESEARCH-ACTIVITY-DANGLING",
+      "nodes": [
+        {
+          "id": "OUT-03",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "SRC-03",
+          "type": "SOURCE_ITEM"
+        },
+        {
+          "id": "METH-03-V1",
+          "type": "METHOD_VERSION",
+          "method_id": "METH-03",
+          "version": "FIXTURE-V1"
+        },
+        {
+          "id": "EVID-03",
+          "type": "EVIDENCE_ITEM"
+        },
+        {
+          "id": "AUTH-PLACEHOLDER-03",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "FIXTURE_PLACEHOLDER_NOT_REAL"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-03",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-03"
+        },
+        {
+          "from": "OUT-03",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-03-MISSING"
+        },
+        {
+          "from": "OUT-03",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-03-V1"
+        },
+        {
+          "from": "OUT-03",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-03"
+        },
+        {
+          "from": "OUT-03",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-PLACEHOLDER-03"
+        }
+      ],
+      "reverse_queries": [],
+      "expected_candidate_outcome": "BLOCKED_DANGLING_RESEARCH_ACTIVITY",
+      "oracle_note": "The activity edge points to no declared node. Do not treat the edge string alone as proof that research work exists."
+    },
+    {
+      "case_key": "CASE-04-METHOD-VERSION-MISSING",
+      "nodes": [
+        {
+          "id": "OUT-04",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "SRC-04",
+          "type": "SOURCE_ITEM"
+        },
+        {
+          "id": "ACT-04",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "METH-04",
+          "type": "METHOD",
+          "method_id": "METH-04"
+        },
+        {
+          "id": "EVID-04",
+          "type": "EVIDENCE_ITEM"
+        },
+        {
+          "id": "AUTH-PLACEHOLDER-04",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "FIXTURE_PLACEHOLDER_NOT_REAL"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-04",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-04"
+        },
+        {
+          "from": "OUT-04",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-04"
+        },
+        {
+          "from": "OUT-04",
+          "type": "TRACEABLE_TO_METHOD",
+          "to": "METH-04"
+        },
+        {
+          "from": "OUT-04",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-04"
+        },
+        {
+          "from": "OUT-04",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-PLACEHOLDER-04"
+        }
+      ],
+      "reverse_queries": [],
+      "expected_candidate_outcome": "BLOCKED_METHOD_VERSION_MISSING",
+      "oracle_note": "A method label without a method-version reference does not satisfy this fixture's explicit method-version dimension."
+    },
+    {
+      "case_key": "CASE-05-EVIDENCE-LINK-MISSING",
+      "nodes": [
+        {
+          "id": "OUT-05",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "SRC-05",
+          "type": "SOURCE_ITEM"
+        },
+        {
+          "id": "ACT-05",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "METH-05-V1",
+          "type": "METHOD_VERSION",
+          "method_id": "METH-05",
+          "version": "FIXTURE-V1"
+        },
+        {
+          "id": "AUTH-PLACEHOLDER-05",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "FIXTURE_PLACEHOLDER_NOT_REAL"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-05",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-05"
+        },
+        {
+          "from": "OUT-05",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-05"
+        },
+        {
+          "from": "OUT-05",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-05-V1"
+        },
+        {
+          "from": "OUT-05",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-PLACEHOLDER-05"
+        }
+      ],
+      "reverse_queries": [],
+      "expected_candidate_outcome": "BLOCKED_EVIDENCE_LINK_MISSING",
+      "oracle_note": "The material output has no explicit evidence-item link."
+    },
+    {
+      "case_key": "CASE-06-DECISION-AUTHORITY-UNKNOWN",
+      "nodes": [
+        {
+          "id": "OUT-06",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "SRC-06",
+          "type": "SOURCE_ITEM"
+        },
+        {
+          "id": "ACT-06",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "METH-06-V1",
+          "type": "METHOD_VERSION",
+          "method_id": "METH-06",
+          "version": "FIXTURE-V1"
+        },
+        {
+          "id": "EVID-06",
+          "type": "EVIDENCE_ITEM"
+        },
+        {
+          "id": "AUTH-06",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "UNKNOWN"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-06",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-06"
+        },
+        {
+          "from": "OUT-06",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-06"
+        },
+        {
+          "from": "OUT-06",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-06-V1"
+        },
+        {
+          "from": "OUT-06",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-06"
+        },
+        {
+          "from": "OUT-06",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-06"
+        }
+      ],
+      "reverse_queries": [],
+      "expected_candidate_outcome": "BLOCKED_AUTHORITY_UNKNOWN",
+      "oracle_note": "An authority reference with UNKNOWN status remains UNKNOWN; no person, role or Owner decision is inferred."
+    },
+    {
+      "case_key": "CASE-07-DANGLING-EVIDENCE-REFERENCE",
+      "nodes": [
+        {
+          "id": "OUT-07",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "SRC-07",
+          "type": "SOURCE_ITEM"
+        },
+        {
+          "id": "ACT-07",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "METH-07-V1",
+          "type": "METHOD_VERSION",
+          "method_id": "METH-07",
+          "version": "FIXTURE-V1"
+        },
+        {
+          "id": "AUTH-PLACEHOLDER-07",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "FIXTURE_PLACEHOLDER_NOT_REAL"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-07",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-07"
+        },
+        {
+          "from": "OUT-07",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-07"
+        },
+        {
+          "from": "OUT-07",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-07-V1"
+        },
+        {
+          "from": "OUT-07",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-07-MISSING"
+        },
+        {
+          "from": "OUT-07",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-PLACEHOLDER-07"
+        }
+      ],
+      "reverse_queries": [],
+      "expected_candidate_outcome": "BLOCKED_DANGLING_EVIDENCE_REFERENCE",
+      "oracle_note": "A reference to a nonexistent evidence node is not evidence."
+    },
+    {
+      "case_key": "CASE-08-FORWARD-ONLY-TRACE",
+      "nodes": [
+        {
+          "id": "OUT-08",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "SRC-08",
+          "type": "SOURCE_ITEM"
+        },
+        {
+          "id": "ACT-08",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "METH-08-V1",
+          "type": "METHOD_VERSION",
+          "method_id": "METH-08",
+          "version": "FIXTURE-V1"
+        },
+        {
+          "id": "EVID-08",
+          "type": "EVIDENCE_ITEM"
+        },
+        {
+          "id": "AUTH-PLACEHOLDER-08",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "FIXTURE_PLACEHOLDER_NOT_REAL"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-08",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-08"
+        },
+        {
+          "from": "OUT-08",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-08"
+        },
+        {
+          "from": "OUT-08",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-08-V1"
+        },
+        {
+          "from": "OUT-08",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-08"
+        },
+        {
+          "from": "OUT-08",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-PLACEHOLDER-08"
+        }
+      ],
+      "reverse_queries": [
+        {
+          "target": "SRC-08",
+          "expected_output_ids": [
+            "OUT-08"
+          ],
+          "simulated_faulty_result_output_ids": []
+        }
+      ],
+      "expected_candidate_outcome": "DETECT_REVERSE_LOOKUP_FAILURE",
+      "oracle_note": "The graph edge establishes OUT-08 -> SRC-08. The correct reverse lookup must return OUT-08; the injected faulty result is empty. This is a designed negative fixture, not an executed observation."
+    },
+    {
+      "case_key": "CASE-09-SHARED-SOURCE-MULTI-OUTPUT",
+      "nodes": [
+        {
+          "id": "OUT-09A",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "OUT-09B",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "SRC-09",
+          "type": "SOURCE_ITEM"
+        },
+        {
+          "id": "ACT-09A",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "ACT-09B",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "METH-09-V1",
+          "type": "METHOD_VERSION",
+          "method_id": "METH-09",
+          "version": "FIXTURE-V1"
+        },
+        {
+          "id": "EVID-09A",
+          "type": "EVIDENCE_ITEM"
+        },
+        {
+          "id": "EVID-09B",
+          "type": "EVIDENCE_ITEM"
+        },
+        {
+          "id": "AUTH-PLACEHOLDER-09",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "FIXTURE_PLACEHOLDER_NOT_REAL"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-09A",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-09"
+        },
+        {
+          "from": "OUT-09B",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-09"
+        },
+        {
+          "from": "OUT-09A",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-09A"
+        },
+        {
+          "from": "OUT-09B",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-09B"
+        },
+        {
+          "from": "OUT-09A",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-09-V1"
+        },
+        {
+          "from": "OUT-09B",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-09-V1"
+        },
+        {
+          "from": "OUT-09A",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-09A"
+        },
+        {
+          "from": "OUT-09B",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-09B"
+        },
+        {
+          "from": "OUT-09A",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-PLACEHOLDER-09"
+        },
+        {
+          "from": "OUT-09B",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-PLACEHOLDER-09"
+        }
+      ],
+      "reverse_queries": [
+        {
+          "target": "SRC-09",
+          "expected_output_ids": [
+            "OUT-09A",
+            "OUT-09B"
+          ]
+        }
+      ],
+      "expected_candidate_outcome": "ELIGIBLE_FOR_TRACEABILITY_REVIEW_ONLY",
+      "oracle_note": "Reverse lookup returns both outputs. Shared provenance is not treated as an error or as proof of authority."
+    },
+    {
+      "case_key": "CASE-10-COMPLETE-STRUCTURE-AUTHORITY-UNKNOWN",
+      "nodes": [
+        {
+          "id": "OUT-10",
+          "type": "MATERIAL_OUTPUT"
+        },
+        {
+          "id": "SRC-10",
+          "type": "SOURCE_ITEM"
+        },
+        {
+          "id": "ACT-10",
+          "type": "RESEARCH_ACTIVITY"
+        },
+        {
+          "id": "METH-10-V1",
+          "type": "METHOD_VERSION",
+          "method_id": "METH-10",
+          "version": "FIXTURE-V1"
+        },
+        {
+          "id": "EVID-10",
+          "type": "EVIDENCE_ITEM"
+        },
+        {
+          "id": "AUTH-10",
+          "type": "DECISION_AUTHORITY_REFERENCE",
+          "authority_status": "UNKNOWN"
+        }
+      ],
+      "edges": [
+        {
+          "from": "OUT-10",
+          "type": "TRACEABLE_TO_SOURCE_ITEM",
+          "to": "SRC-10"
+        },
+        {
+          "from": "OUT-10",
+          "type": "TRACEABLE_TO_RESEARCH_ACTIVITY",
+          "to": "ACT-10"
+        },
+        {
+          "from": "OUT-10",
+          "type": "TRACEABLE_TO_METHOD_VERSION",
+          "to": "METH-10-V1"
+        },
+        {
+          "from": "OUT-10",
+          "type": "TRACEABLE_TO_EVIDENCE_ITEM",
+          "to": "EVID-10"
+        },
+        {
+          "from": "OUT-10",
+          "type": "TRACEABLE_TO_DECISION_AUTHORITY_REFERENCE",
+          "to": "AUTH-10"
+        }
+      ],
+      "reverse_queries": [
+        {
+          "target": "SRC-10",
+          "expected_output_ids": [
+            "OUT-10"
+          ]
+        },
+        {
+          "target": "ACT-10",
+          "expected_output_ids": [
+            "OUT-10"
+          ]
+        },
+        {
+          "target": "METH-10-V1",
+          "expected_output_ids": [
+            "OUT-10"
+          ]
+        },
+        {
+          "target": "EVID-10",
+          "expected_output_ids": [
+            "OUT-10"
+          ]
+        }
+      ],
+      "expected_candidate_outcome": "BLOCKED_AUTHORITY_UNKNOWN",
+      "oracle_note": "All other fixture links are present, but authority remains UNKNOWN. Structural completeness does not confer authority."
+    }
+  ]
+}

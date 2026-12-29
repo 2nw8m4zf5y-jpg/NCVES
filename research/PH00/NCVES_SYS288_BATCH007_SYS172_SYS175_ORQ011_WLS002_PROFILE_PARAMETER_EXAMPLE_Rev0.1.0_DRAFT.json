@@ -1,0 +1,233 @@
+{
+  "artifact_id": "NCVES-ORQ011-WLS002-PROFILE-EXAMPLE-001",
+  "artifact_revision": "0.1.0-DRAFT",
+  "profile_status": "NOT_EXECUTABLE",
+  "scenario_id": "WLS-002",
+  "scenario_revision": "0.2.0",
+  "scenario_matrix_git_blob_sha": "687950446f469809f1f33e2cf4ee60396c70e07d",
+  "profile_id": "WLS-002-SYNTHETIC-INGESTION-BURST-EXAMPLE",
+  "profile_revision": "0.1.0",
+  "generator_spec_revision": "0.3.0",
+  "generator_spec_git_blob_sha": "11b6736e734285c931868f96c067636e6bf4f969",
+  "generator_implementation_revision": {
+    "state": "NOT_AVAILABLE",
+    "reason": "No synthetic dataset generator implementation exists in the repository."
+  },
+  "prng_algorithm_id": {
+    "state": "NOT_SELECTED",
+    "reason": "No deterministic PRNG implementation has been selected or approved."
+  },
+  "prng_version": {
+    "state": "NOT_AVAILABLE",
+    "reason": "No PRNG implementation exists."
+  },
+  "seed": 0,
+  "serialization_version": "CANONICAL_JSON_V1_CANDIDATE",
+  "input_fixture_catalogue_revision": {
+    "state": "NOT_AVAILABLE",
+    "reason": "No separately versioned synthetic fixture catalogue has been established."
+  },
+  "content_digest_algorithm": "SHA-256",
+  "content_digest_set": {
+    "state": "NOT_GENERATED",
+    "reason": "No fixture content bytes have been generated."
+  },
+  "dataset_classification": "SYNTHETIC_ONLY",
+  "profile_object_counts": {
+    "subjects": 1,
+    "sessions": 1,
+    "actors": 1,
+    "source_artifacts": 4,
+    "source_revisions": 5,
+    "extracted_sections": 4,
+    "extracted_items": 8,
+    "requirements": 4,
+    "findings": 2,
+    "evidence_records": 8,
+    "typed_relations": 17,
+    "work_packages": 4,
+    "function_invocations": 0,
+    "checkpoints": 1,
+    "event_records": 12,
+    "reports": 1,
+    "export_bundles": 1
+  },
+  "source_artifacts": [
+    {
+      "synthetic_id": "SYNTH-SOURCE-000001",
+      "format": "MARKDOWN",
+      "byte_size": 1024,
+      "revision_count": 1
+    },
+    {
+      "synthetic_id": "SYNTH-SOURCE-000002",
+      "format": "PDF",
+      "byte_size": 4096,
+      "revision_count": 2
+    },
+    {
+      "synthetic_id": "SYNTH-SOURCE-000003",
+      "format": "TEXT",
+      "byte_size": 8192,
+      "revision_count": 1
+    },
+    {
+      "synthetic_id": "SYNTH-SOURCE-000004",
+      "format": "HTML",
+      "byte_size": 16384,
+      "revision_count": 1
+    }
+  ],
+  "revision_policy": {
+    "maximum_depth": 2,
+    "branching": "LINEAR",
+    "cycle_allowed": false
+  },
+  "relation_count": 17,
+  "relation_type_counts": {
+    "SYNTH_SOURCE_TO_REVISION": 5,
+    "SYNTH_REVISION_TO_SECTION": 4,
+    "SYNTH_SECTION_TO_ITEM": 8
+  },
+  "malformed_or_unsupported_inputs": [
+    {
+      "synthetic_id": "SYNTH-SOURCE-000004",
+      "fault_type": "SYNTHETIC_PARSE_ERROR_ON_FIRST_ATTEMPT",
+      "classification": "INTENTIONAL_FAULT_FIXTURE"
+    }
+  ],
+  "fault_injection_cases": [
+    {
+      "fault_id": "FAULT-INGEST-001",
+      "target_id": "SYNTH-SOURCE-000004",
+      "precondition": "First parse attempt for the target source fixture.",
+      "injection_point": "PARSE_EXTRACT",
+      "expected_fixture_level_result": "A deterministic synthetic parse-failure event is represented; the source artifact and pinned revision remain present; retry is represented as a separate event."
+    }
+  ],
+  "session_partition": {
+    "subjects": 1,
+    "sessions": 1,
+    "actors": 1,
+    "active_subjects_per_standard_session": 1,
+    "cross_session_relations": 0,
+    "ownership_declaration": "The sole standard session is assigned to the sole subject in this fixture.",
+    "isolation_declaration": "The fixture contains one subject and one session; cross-session sharing is not exercised."
+  },
+  "concurrency": {
+    "workers": 2,
+    "schedule": "TWO_WORKER_CONCURRENT_INGESTION",
+    "concurrent_writes": 2,
+    "queue_capacity": 2,
+    "queued_jobs": 4,
+    "source_context_isolation": "Each worker receives a distinct source-job context; no source job is shared between workers."
+  },
+  "ingestion_retry_profile": {
+    "initial_attempts": 1,
+    "retry_attempts": 1,
+    "retry_trigger": "SYNTHETIC_PARSE_ERROR_ON_FIRST_ATTEMPT",
+    "retry_delay_ms": {
+      "state": "NOT_APPROVED",
+      "reason": "No retry/backoff timing policy is approved or required for this static fixture profile."
+    },
+    "terminal_runtime_outcome": {
+      "state": "UNKNOWN",
+      "reason": "The parser/adapter runtime contract and retry outcome are not established."
+    }
+  },
+  "cancellation_case": {
+    "trigger": "QUEUE_AT_CAPACITY",
+    "request_state": "CANCELLATION_REQUEST_INPUT",
+    "expected_runtime_outcome": {
+      "state": "UNKNOWN",
+      "reason": "No accepted cancellation semantics or runtime implementation exists."
+    },
+    "target_source_id": "SYNTH-SOURCE-000004"
+  },
+  "resource_budgets": {
+    "state": "NOT_APPROVED",
+    "reason": "No Owner-approved CPU, memory, time, storage or network budget exists."
+  },
+  "event_checkpoint_profile": {
+    "event_records": 12,
+    "checkpoints": 1,
+    "event_ordering": "EXPLICIT_SEQUENCE"
+  },
+  "retention_and_export": {
+    "included_object_families": "ALL_GENERATED_OBJECTS",
+    "included_revisions": "ALL_GENERATED_REVISIONS",
+    "retention_period": {
+      "state": "NOT_APPLICABLE",
+      "reason": "This is a synthetic fixture profile; production retention policy is not being modeled."
+    },
+    "export_bundles": 1,
+    "export_format": "JSON"
+  },
+  "expected_output_dataset": {
+    "output_dataset_manifest_sha256": {
+      "state": "NOT_GENERATED",
+      "reason": "Dataset generation has not been executed."
+    },
+    "output_object_counts": {
+      "state": "NOT_GENERATED",
+      "reason": "Dataset generation has not been executed."
+    },
+    "output_byte_sizes": {
+      "state": "NOT_GENERATED",
+      "reason": "Dataset generation has not been executed."
+    }
+  },
+  "profile_blockers": [
+    "GENERATOR_IMPLEMENTATION_NOT_AVAILABLE",
+    "PRNG_ALGORITHM_NOT_SELECTED",
+    "PRNG_VERSION_NOT_AVAILABLE",
+    "SERIALIZATION_IMPLEMENTATION_NOT_AVAILABLE",
+    "INPUT_FIXTURE_CATALOGUE_NOT_ESTABLISHED",
+    "RESOURCE_BUDGETS_NOT_APPROVED",
+    "PARAMETER_MANIFEST_SHA256_NOT_CALCULATED",
+    "DATASET_OUTPUT_NOT_GENERATED",
+    "RETRY_BACKOFF_POLICY_NOT_APPROVED",
+    "CANCELLATION_RUNTIME_OUTCOME_UNKNOWN"
+  ],
+  "limitations": [
+    "This is a parameter example only, not a generated dataset.",
+    "Counts, byte sizes, worker count and queue capacity are illustrative fixture parameters, not production workload estimates or performance targets.",
+    "The synthetic parse failure and retry are fixture inputs; they do not establish adapter behavior or a successful retry.",
+    "The cancellation case defines an input trigger only; expected runtime semantics remain UNKNOWN.",
+    "No production representativeness or architecture conclusion may be inferred."
+  ],
+  "source_format_mix": {
+    "MARKDOWN": 1,
+    "PDF": 1,
+    "TEXT": 1,
+    "HTML": 1
+  },
+  "size_distribution_policy": "FIXED_EXACT_BYTES_NO_RANDOM_DISTRIBUTION",
+  "distribution_parameters": {
+    "state": "NOT_APPLICABLE",
+    "reason": "All source and generated-object sizes are fixed exact byte values; no stochastic size distribution is used."
+  },
+  "object_size_profile_bytes": {
+    "subject_record": 128,
+    "session_record": 256,
+    "actor_record": 128,
+    "source_artifact": [
+      1024,
+      4096,
+      8192,
+      16384
+    ],
+    "source_revision": 128,
+    "extracted_section": 256,
+    "extracted_item": 192,
+    "requirement": 160,
+    "finding": 256,
+    "evidence_record": 512,
+    "typed_relation": 96,
+    "work_package": 192,
+    "checkpoint": 512,
+    "event_record": 128,
+    "report": 2048,
+    "export_bundle": 4096
+  }
+}

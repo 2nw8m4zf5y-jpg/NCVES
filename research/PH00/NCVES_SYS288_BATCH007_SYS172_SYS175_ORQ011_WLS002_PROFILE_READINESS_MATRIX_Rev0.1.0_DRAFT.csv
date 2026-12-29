@@ -1,0 +1,26 @@
+readiness_id,field_or_group,state,reason,blocking_for_generation
+R-001,scenario_id_revision_and_matrix_pin,PINNED,"WLS-002 Rev0.2.0 and exact scenario matrix Git blob SHA are recorded.",false
+R-002,profile_id_and_revision,EXPLICIT,"Local profile identity and revision are explicit.",false
+R-003,generator_spec_revision,PINNED,"Dataset/Profile Specification Rev0.3.0 and exact Git blob SHA are pinned.",false
+R-004,profile_object_counts,EXPLICIT,"All object-family counts are non-negative integers.",false
+R-005,source_artifact_byte_sizes,EXPLICIT,"Four source fixtures have exact integer byte sizes.",false
+R-006,source_format_mix,EXPLICIT,"One Markdown, one PDF, one Text and one HTML source fixture are specified.",false
+R-007,revision_policy,EXPLICIT,"Maximum depth and linear branching are specified.",false
+R-008,relation_count_and_types,EXPLICIT,"17 relations are allocated across three fixture-local relation types.",false
+R-009,session_partition,EXPLICIT,"One subject and one session are explicitly assigned; cross-session sharing is not exercised.",false
+R-010,concurrency_schedule,EXPLICIT,"Two workers, two concurrent writes, queue capacity two and four queued jobs are specified as illustrative fixture inputs.",false
+R-011,fault_injection,EXPLICIT,"One deterministic parse-failure fixture has a unique ID, target, precondition, injection point and expected fixture-level result.",false
+R-012,seed,EXPLICIT,"Seed is set to zero; it has no effect until a PRNG is selected.",false
+R-013,content_digest_algorithm,EXPLICIT_CANDIDATE,"SHA-256 is specified for fixture content only; this is not a project-wide hashing policy.",false
+R-014,generator_implementation_revision,NOT_AVAILABLE,"No generator implementation exists.",true
+R-015,prng_algorithm_id_and_version,NOT_SELECTED,"No deterministic PRNG is selected or implemented.",true
+R-016,serialization_version,NOT_IMPLEMENTED,"Canonical JSON V1 remains a candidate without an implementation.",true
+R-017,input_fixture_catalogue_revision,NOT_AVAILABLE,"No separately versioned fixture catalogue exists.",true
+R-018,resource_budgets,NOT_APPROVED,"No Owner-approved CPU/memory/time/storage/network budgets exist.",true
+R-019,detached_parameter_manifest_sha256,NOT_CALCULATED,"Compute SHA-256 over canonical profile bytes externally and place it in the run manifest; never embed a profile self-digest.",true
+R-020,output_dataset_manifest_and_counts,NOT_GENERATED,"No dataset bytes have been generated.",true
+R-021,execution_environment,NOT_APPLICABLE_TO_PROFILE,"Environment belongs to a run manifest; no run has been executed.",false
+R-022,source_context_isolation,EXPLICIT,"Each concurrent worker receives a distinct source-job context; this is a profile declaration, not a verified runtime isolation result.",false
+R-023,ingestion_retry_profile,PARTIAL,"One retry input is declared; retry/backoff runtime policy and outcome remain unapproved or UNKNOWN.",true
+R-024,queue_saturation_and_cancellation,PARTIAL,"Queue capacity and cancellation trigger are specified; runtime cancellation semantics remain UNKNOWN.",true
+R-025,retention_and_export_revision_scope,EXPLICIT,"Export scope includes all generated object families and all generated revisions.",false

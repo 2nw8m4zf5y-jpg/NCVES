@@ -16,7 +16,7 @@
 
 - NCVES: `research/PH00/NCVES_SYS288_BATCH001_DECISION_EVIDENCE_REQUEST_MAP_002.csv`
 - Documents: `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH001_DECISION_EVIDENCE_REQUEST_MAP_002.csv`
-- Shared Git blob SHA: `4246e14378dd0470969ae47e2419dfd5d820c8a6`
+- Shared Git blob SHA: `e47a1cad0624e3e0b45af5bda1312c6f9f9e4de2`
 - Rows: 25; 18 columns; all row lengths match the header.
 - Nine original semantic columns are present in Map 002; the omitted Independent Auditor review field is explicitly reconstructed from existing qualified-authority text and the reconstruction basis is recorded. Eight current-evidence/decision-dependency fields are appended.
 

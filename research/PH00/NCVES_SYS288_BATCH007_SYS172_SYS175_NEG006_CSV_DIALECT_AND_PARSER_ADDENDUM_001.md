@@ -2,7 +2,7 @@
 
 **Artifact ID:** NCVES-RES-SYS288-B007-NEG006-CSV-DIALECT-ADD-001  
 **Revision:** 0.1.0 DRAFT  
-**Status:** ENGINEERING PROPOSAL / NOT ACCEPTED  
+**Status:** ENGINEERING PROPOSAL / NOT ACCEPTED / EXECUTABLE VALIDATOR VERIFIED IN CI  
 **Date:** 2026-12-29  
 **Normative effect:** NONE  
 **Applies to:** Synthetic fixture vectors DAC-V01…DAC-V19 and parser cases PFM-001…PFM-025  
@@ -61,7 +61,7 @@ Independent review must challenge the dialect selection, parser implementation, 
 
 - PFM-018 / PFM-023 design ambiguity: candidate resolution prepared.
 - Executable parser validator: implemented in a separate script.
-- CI execution: pending exact-branch workflow run.
+- CI validator: VERIFIED. Run #111 (`52469819254`) passed at SHA `624524e3a9dfb29117229133c8201cfab4a37ea0`; Run #113 (`52470386723`) passed at SHA `b4828ce6c635f97bbbb6f7ba381999a5a069f417` after expanded lexical/structural checks.
 - Real authority map: BLOCKED / MAP_NOT_VERIFIABLE / OWNER_ASSIGNMENTS_UNKNOWN.
 - Independent Oracle: NOT ESTABLISHED.
 - Independent Audit: NOT STARTED.
@@ -70,3 +70,14 @@ Independent review must challenge the dialect selection, parser implementation, 
 - PH-00: ENGINEERING IN PROGRESS / NOT ACCEPTED.
 - GATE-00: OPEN.
 - PH-01: NOT AUTHORIZED.
+
+
+## 7. Execution evidence addendum
+
+- Validator path: `tools/validation/validate_neg006_fixtures.mjs`.
+- Current validator blob: `18d4597683233d5ccd29e72e602473ba774c9608`.
+- Run #111 / `52469819254`: SUCCESS; initial PFM-018/023 lexical checks and vector/matrix structure checks passed.
+- Run #113 / `52470386723`: SUCCESS; expanded PFM-linked tuple, sentinel, duplicate-preservation, column-count, required-cell and CSV lexical boundary checks passed.
+- Exact tested HEAD: `b4828ce6c635f97bbbb6f7ba381999a5a069f417`.
+- The authored matrix execution-status cells remain `NOT_EXECUTED`: these CI runs execute the separate engineering validator, not the full semantic PFM suite or an independent Oracle.
+- No real authority map, acceptance authority, simultaneous-effectiveness claim, physical writer inventory, transaction behavior or runtime conflict behavior was tested.

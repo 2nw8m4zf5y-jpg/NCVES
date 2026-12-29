@@ -46,3 +46,6 @@ jobs:
 
       - name: Validate NEG-006 synthetic authority fixture parser
         run: node tools/validation/validate_neg006_fixtures.mjs
+
+      - name: Verify Batch007 quality artifact consistency
+        run: node tools/validation/validate_batch007_consistency.mjs

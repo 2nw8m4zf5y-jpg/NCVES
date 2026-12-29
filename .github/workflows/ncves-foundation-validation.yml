@@ -49,3 +49,6 @@ jobs:
 
       - name: Verify Batch007 quality artifact consistency
         run: node tools/validation/validate_batch007_consistency.mjs
+
+      - name: Verify SYS-288 Batch001 source and uncertainty integrity
+        run: node tools/validation/validate_sys288_batch001_quality_inputs.mjs

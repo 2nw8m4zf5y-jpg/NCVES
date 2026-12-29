@@ -1,0 +1,58 @@
+# NCVES PH-00 / FND-008 SYS-288 Batch001 — Source Integrity Verification 001
+
+**Artifact ID:** NCVES-FND008-B001-SOURCE-INTEGRITY-001  
+**Revision:** 0.1.0  
+**Date:** 2026-12-29  
+**Status:** ENGINEERING STATIC VERIFICATION / NOT ACCEPTED  
+**Normative effect:** NONE  
+**Scope:** SYS-001–SYS-025 only
+
+## 1. Objective
+
+Verify that the first ordered 25-row FND-008 group is internally consistent with the pinned Contract Rev0.3.0, 310-row requirement register, 310-row origin/SYS-288 worksheet, 310-row traceability companion, and 38-row PH-00 origin matrix. Preserve the distinction between immediate documentary source and root origin.
+
+## 2. Pinned input identities
+
+| Input | Git blob SHA | Expected rows |
+|---|---|---:|
+| System Contract Rev0.3.0 | `e6a0bf2f11ac32467db93595202566b9e96cc575` | — |
+| Requirements Register Rev0.1.0 | `48ba9c818ce27ba001fef303e790782f726b39fe` | 310 |
+| Origin/SYS-288 Worksheet Rev0.1.0 | `f65bf6a862276eeeee594095f145db82c3320009` | 310 |
+| Traceability Rev0.3.0 | `05ba18d3297d5ca7704c451868cb8a361de22b81` | 310 |
+| Batch001 Two-Level Provenance/Quality Matrix Rev0.1.0 | `7e98628d661dd5e8f6e1834b13dce7b12f583472` | 25 |
+| PH-00 Origin Matrix Rev0.1.0 | `f4009f37203241d41e892347ca88093f76d06453` | 38 |
+
+## 3. Re-performance checks
+
+The reusable Node.js validator parses quoted CSV, escaped quotes and embedded line breaks, rejects malformed row widths and duplicate headers, and checks:
+
+1. 310 unique requirement IDs in each global source register/worksheet/traceability file.
+2. Exactly 25 ordered Batch001 IDs, SYS-001 through SYS-025.
+3. Exactly 38 rows in the PH-00 origin matrix.
+4. Exact declaration parity for all 25 IDs across register, worksheet, traceability, Batch001 quality matrix and PH-00 origin matrix.
+5. Exact declaration presence in the pinned Contract Rev0.3.0 text.
+6. Contract revision and immediate-source blob pin consistency.
+7. Preservation of root-origin UNKNOWN, Owner-pending attributes, independent-review-not-started and Batch001 partial status.
+8. Stakeholder-link disposition counts: 21 register candidates, 1 Auditor-accepted proposal not promoted, and 3 with no direct stakeholder need identified.
+
+## 4. Interpretation
+
+A PASS means the selected files are structurally consistent and preserve the recorded uncertainty states. It does not prove the actual historical/root origin, validate stakeholder intent, approve requirement wording, assign Owner attributes, establish acceptance criteria, execute FND-008 acceptance tests, establish an independent Oracle, or accept Batch001.
+
+The immediate documentary source is recorded as verified for 25/25. Root origin remains UNKNOWN / NOT ESTABLISHED for 25/25. All 25 Owner-controlled attribute dispositions remain pending. Independent review remains NOT STARTED. Batch001 remains PARTIAL / OPEN.
+
+## 5. CI integration
+
+The validator is integrated into `.github/workflows/ncves-foundation-validation.yml` after the existing Batch007 consistency check. The exact run, commit and output must be appended after CI completion. The workflow only verifies the checks configured on its exact SHA.
+
+## 6. Closure status
+
+- Source/input integrity: pending CI execution at publication time.
+- Batch001 engineering research: PARTIAL / OPEN.
+- Root origin: UNKNOWN / NOT ESTABLISHED.
+- Owner-controlled attributes: PENDING.
+- Independent review: NOT STARTED.
+- FND-008 acceptance-test execution: NOT EXECUTED.
+- PH-00: ENGINEERING IN PROGRESS / NOT ACCEPTED.
+
+**End of verification report.**

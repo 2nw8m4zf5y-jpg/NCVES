@@ -2,7 +2,7 @@
 
 **Artifact ID:** NCVES-FND008-B007-XART-VERIFY-001  
 **Revision:** 0.1.0 DRAFT  
-**Status:** ENGINEERING VERIFICATION / PENDING CI RUN  
+**Status:** ENGINEERING VERIFICATION / VERIFIED IN CI  
 **Date:** 2026-12-29  
 **Normative effect:** NONE  
 **Scope:** SYS-151–SYS-175
@@ -43,4 +43,14 @@ A passing result establishes only cross-artifact structural and selected field c
 - execution of FND-008 acceptance tests;
 - Owner approval or Independent Auditor acceptance.
 
-**Initial status:** PENDING CI.  
+**CI status:** VERIFIED. Run #112 (`52470202462`) passed at SHA `55c74ee70f56d5918d668cac5da0e15441cb0cde`; Run #113 (`52470386723`) passed at SHA `b4828ce6c635f97bbbb6f7ba381999a5a069f417`.  
+
+
+## 5. CI execution evidence
+
+- Validator path: `tools/validation/validate_batch007_consistency.mjs`.
+- Validator blob: `1187f20ce88f6fb97c2a77ba8af936a77dbc35da`.
+- Run #112 / `52470202462`: SUCCESS; 25-row, three-artifact consistency validation passed.
+- Run #113 / `52470386723`: SUCCESS; the same consistency validation passed again on the final parser-expanded HEAD.
+- Exact final tested HEAD: `b4828ce6c635f97bbbb6f7ba381999a5a069f417`.
+- This is engineering cross-artifact consistency evidence only; it is not independent audit, requirement acceptance or FND-008 acceptance-test execution.

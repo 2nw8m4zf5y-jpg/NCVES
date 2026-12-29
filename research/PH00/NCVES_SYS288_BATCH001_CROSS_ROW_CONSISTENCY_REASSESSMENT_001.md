@@ -16,7 +16,7 @@
 
 ## 2. Structural consistency results
 
-<badge color="success">PASS — STRUCTURAL CHECKS</badge>
+**Structural validation: PASS (scope-limited).**
 
 | Check | Result |
 |---|---:|

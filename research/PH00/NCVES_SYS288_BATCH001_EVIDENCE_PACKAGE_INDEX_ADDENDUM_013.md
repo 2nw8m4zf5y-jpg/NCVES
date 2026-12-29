@@ -10,7 +10,7 @@
 
 - NCVES: `research/PH00/NCVES_SYS288_BATCH001_CROSS_ROW_CONSISTENCY_REASSESSMENT_001.md`
 - Documents: `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH001_CROSS_ROW_CONSISTENCY_REASSESSMENT_001.md`
-- Shared Git blob SHA: `82237527852e6f6d8dff5adec2425775cdb68306`
+- Shared Git blob SHA: `80e196618425d413e56073f42572e2054f8806d9`
 
 ## 2. Non-normative candidate correction register
 

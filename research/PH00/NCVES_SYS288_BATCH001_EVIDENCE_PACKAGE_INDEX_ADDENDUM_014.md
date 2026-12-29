@@ -10,15 +10,15 @@
 
 - NCVES: `research/PH00/NCVES_SYS288_BATCH001_DECISION_EVIDENCE_REQUEST_REASSESSMENT_002.md`
 - Documents: `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH001_DECISION_EVIDENCE_REQUEST_REASSESSMENT_002.md`
-- Shared Git blob SHA: `73f459040bc37d8f179ad5694170bdfe184baf88`
+- Shared Git blob SHA: `c866543ff2dd577515127a158683e42dfa5a69aa`
 
 ## 2. Refreshed Decision Evidence Request Map 002
 
 - NCVES: `research/PH00/NCVES_SYS288_BATCH001_DECISION_EVIDENCE_REQUEST_MAP_002.csv`
 - Documents: `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH001_DECISION_EVIDENCE_REQUEST_MAP_002.csv`
 - Shared Git blob SHA: `4246e14378dd0470969ae47e2419dfd5d820c8a6`
-- Rows: 25.
-- Existing map columns preserved; eight current-evidence/decision-dependency fields appended.
+- Rows: 25; 18 columns; all row lengths match the header.
+- Nine original semantic columns are present in Map 002; the omitted Independent Auditor review field is explicitly reconstructed from existing qualified-authority text and the reconstruction basis is recorded. Eight current-evidence/decision-dependency fields are appended.
 
 ## 3. Decision status
 

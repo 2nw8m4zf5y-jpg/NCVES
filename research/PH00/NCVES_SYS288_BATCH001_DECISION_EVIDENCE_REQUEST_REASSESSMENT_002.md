@@ -25,6 +25,14 @@ This is not a new Owner Decision Register and does not create, approve or dispos
 - Proposal 004: blob `6904172d85478fb6349a42a26f9d7ec9f1c74113`.
 - Current source-claim and cross-row reassessment chain: Addenda 004–013.
 
+## 2A. Source-map row-shape finding and reconstruction
+
+**OBSERVATION:** Decision Evidence Request Map 001 has a nine-column header but all 25 data rows contain only eight values. The omitted cell is `independent_auditor_review`. The remaining row values semantically align with the following fields: requirement ID, ODR dependencies, Owner decision scope, qualified authority, existing evidence, missing evidence/decision, non-Owner work and status. Map 001 is preserved unchanged.
+
+Map 002 restores the nine-column shape. Its explicit `independent_auditor_review` value is reconstructed from the auditor-specific phrase already present in each row's `qualified_authority_needed` field. The appended `independent_auditor_review_reconstruction_basis` column records that this is a reconstruction, not an original Map 001 value. No new reviewer qualification or authority is inferred.
+
+The first Map 002 draft created in this session had a shifted row shape; it was superseded before final read-back. The final Map 002 has 18 columns and 25 data rows, with every row matching the header.
+
 ## 3. ODR and dependency status
 
 - Controlled ODR entries: 15 (ODR-PH00-001…015).
@@ -42,7 +50,7 @@ The existing ODR map already covers the principal owner-controlled decisions. Th
 Created:
 - NCVES: `research/PH00/NCVES_SYS288_BATCH001_DECISION_EVIDENCE_REQUEST_MAP_002.csv`
 - Documents: `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH001_DECISION_EVIDENCE_REQUEST_MAP_002.csv`
-- Shared Git blob SHA: `968848e3861b1f8ce5841b5666624b1060a128a2`
+- Shared Git blob SHA: `e47a1cad0624e3e0b45af5bda1312c6f9f9e4de2`
 - Rows: 25, preserving the original map's columns and appending:
   - latest source claim-support reassessment;
   - candidate correction register reference;
@@ -76,7 +84,7 @@ Real-source retention, legal permission, Owner acceptance, reviewer qualificatio
 
 ## 7. Disposition and next action
 
-**Result:** DECISION EVIDENCE REQUEST REASSESSMENT COMPLETED / 25 ROWS REFRESHED / NO OWNER DECISIONS MADE.
+**Result:** DECISION EVIDENCE REQUEST REASSESSMENT COMPLETED / 25 ROWS REFRESHED / MAP-001 ROW-SHAPE DEFECT DOCUMENTED / NO OWNER DECISIONS MADE.
 
 - ODR Rev0.1.0 remains DRAFT; 15/15 decisions remain pending/not recorded.
 - Proposal 004 remains unchanged and NOT_APPROVED.

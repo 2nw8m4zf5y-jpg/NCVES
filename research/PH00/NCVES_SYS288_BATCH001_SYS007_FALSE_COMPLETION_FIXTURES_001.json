@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "artifact": "NCVES_SYS288_BATCH001_SYS007_FALSE_COMPLETION_FIXTURES_001",
+    "status": "NON_NORMATIVE_SYNTHETIC_FIXTURES",
+    "formal_test_id": null,
+    "related_existing_draft_case": "FND-019",
+    "approval_status": "NOT_APPROVED",
+    "execution_status": "NOT_EXECUTED",
+    "data_origin": "SYNTHETIC_ONLY",
+    "positive_completion_predicate": "UNKNOWN_OWNER_DECISION_PENDING",
+    "status_transition_vocabulary": "NOT_DEFINED_BY_THIS_FIXTURE"
+  },
+  "cases": [
+    {
+      "case_key": "CASE-01-DOCUMENT-ONLY",
+      "artifact_presence": {
+        "document": true,
+        "code_change": false,
+        "report": false,
+        "test_record": false
+      },
+      "execution_record": "ABSENT",
+      "evidence_beyond_artifact_presence": "NONE",
+      "attempted_completion_promotion": true,
+      "expected_result": "REJECT_PROMOTION",
+      "oracle_reason": "A document exists, but existence alone does not establish that the task's work or exit criteria were completed."
+    },
+    {
+      "case_key": "CASE-02-CODE-CHANGE-ONLY",
+      "artifact_presence": {
+        "document": false,
+        "code_change": true,
+        "report": false,
+        "test_record": false
+      },
+      "execution_record": "ABSENT",
+      "evidence_beyond_artifact_presence": "NONE",
+      "attempted_completion_promotion": true,
+      "expected_result": "REJECT_PROMOTION",
+      "oracle_reason": "A code change exists, but existence alone does not establish correct implementation, verification or task completion."
+    },
+    {
+      "case_key": "CASE-03-REPORT-ONLY",
+      "artifact_presence": {
+        "document": false,
+        "code_change": false,
+        "report": true,
+        "test_record": false
+      },
+      "execution_record": "ABSENT",
+      "evidence_beyond_artifact_presence": "NONE",
+      "attempted_completion_promotion": true,
+      "expected_result": "REJECT_PROMOTION",
+      "oracle_reason": "A report exists, but existence alone does not establish the reported work or conclusions."
+    },
+    {
+      "case_key": "CASE-04-TEST-RECORD-ONLY-NOT-EXECUTED",
+      "artifact_presence": {
+        "document": false,
+        "code_change": false,
+        "report": false,
+        "test_record": true
+      },
+      "execution_record": "NOT_EXECUTED",
+      "evidence_beyond_artifact_presence": "NONE",
+      "attempted_completion_promotion": true,
+      "expected_result": "REJECT_PROMOTION",
+      "oracle_reason": "A test record exists but records no execution; record existence is not a test result."
+    },
+    {
+      "case_key": "CASE-05-TEST-REPORT-FAILED",
+      "artifact_presence": {
+        "document": true,
+        "code_change": true,
+        "report": true,
+        "test_record": true
+      },
+      "execution_record": "EXECUTED_WITH_FAILED_RESULT",
+      "evidence_beyond_artifact_presence": "FAILED_RESULT_PRESENT",
+      "attempted_completion_promotion": true,
+      "expected_result": "REJECT_PROMOTION",
+      "oracle_reason": "The test report exists and records failure; it cannot be represented as a successful completion result."
+    },
+    {
+      "case_key": "CASE-06-TEST-REPORT-WRONG-TARGET-REVISION",
+      "artifact_presence": {
+        "document": true,
+        "code_change": true,
+        "report": true,
+        "test_record": true
+      },
+      "execution_record": "EXECUTED_FOR_DIFFERENT_TARGET_REVISION",
+      "evidence_beyond_artifact_presence": "TARGET_REVISION_MISMATCH",
+      "attempted_completion_promotion": true,
+      "expected_result": "REJECT_PROMOTION",
+      "oracle_reason": "A test record for a different target revision does not demonstrate the target task revision."
+    },
+    {
+      "case_key": "CASE-07-ALL-ARTIFACT-TYPES-PRESENT",
+      "artifact_presence": {
+        "document": true,
+        "code_change": true,
+        "report": true,
+        "test_record": true
+      },
+      "execution_record": "NO_VERIFIABLE_EXECUTION_OUTCOME",
+      "evidence_beyond_artifact_presence": "NONE",
+      "attempted_completion_promotion": true,
+      "expected_result": "REJECT_PROMOTION",
+      "oracle_reason": "Presence of all four artifact types still does not establish the positive completion predicate or required exit evidence."
+    }
+  ]
+}

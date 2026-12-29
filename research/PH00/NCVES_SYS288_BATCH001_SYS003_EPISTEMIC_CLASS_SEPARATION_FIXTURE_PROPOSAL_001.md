@@ -58,7 +58,7 @@ This proposal does not:
 
 - NCVES fixture CSV: `research/PH00/NCVES_SYS288_BATCH001_SYS003_EPISTEMIC_CLASS_SEPARATION_FIXTURES_001.csv`
 - Documents fixture CSV: `ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH001_SYS003_EPISTEMIC_CLASS_SEPARATION_FIXTURES_001.csv`
-- Shared blob SHA: `8f831c09d90fa7e2ded1988fb314943c7bdc1a01`
+- Shared blob SHA: `b71ff08d406a7d3e5fc65347b834d54f37e18198`
 - Fixture rows: 10.
 - Formal test ID: NONE ASSIGNED.
 - Approval: NOT_APPROVED.

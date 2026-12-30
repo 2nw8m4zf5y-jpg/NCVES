@@ -1,43 +1,35 @@
 # NCVES PH-00 Layer00 — Sync Manifest 041 Addendum 083
 
-**Date:** 2026-12-29
-**Session ID:** NCVES-SESSION-20261229-CONTINUATION-07
-**Branch:** engineering/ncves-ph00-layer00-rev050-20261226
-**Status:** BATCH004 RESEARCH EVIDENCE REFERENCE RECONCILIATION SYNCHRONIZED / EXACT READ-BACK VERIFIED
+**Date:** 2026-12-30
+**Session ID:** NCVES-SESSION-20261230-CONTINUATION-08
+**Branch:** `engineering/ncves-ph00-layer00-rev050-20261226`
+**Status:** BATCH003 RESEARCH REFERENCE PACKAGE SYNCHRONIZED / EXACT READ-BACK VERIFIED
 **Normative effect:** NONE
 
 ## 1. Synchronized artifacts
 
 | Artifact | NCVES path | Documents path | Shared Git blob SHA |
 |---|---|---|---|
-| Batch004 Research Evidence Reference Reconciliation 001 | research/PH00/NCVES_SYS288_BATCH004_RESEARCH_EVIDENCE_REFERENCE_RECONCILIATION_001.md | ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH004_RESEARCH_EVIDENCE_REFERENCE_RECONCILIATION_001.md | 604a2f06ed53721a6259512c174577194c89fbda |
-| Batch004 Reconciliation Rev0.2.0 DRAFT | research/PH00/NCVES_SYS288_RECONCILIATION_BATCH004_SYS076_SYS100_Rev0.2.0_DRAFT.csv | ncves отчеты/исследования/PH00/NCVES_SYS288_RECONCILIATION_BATCH004_SYS076_SYS100_Rev0.2.0_DRAFT.csv | f362aa5a8640946d3e28d4eb17b65563ead1855a |
-| Batch004 Evidence Package Index Addendum 001 | research/PH00/NCVES_SYS288_BATCH004_EVIDENCE_PACKAGE_INDEX_ADDENDUM_001.md | ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH004_EVIDENCE_PACKAGE_INDEX_ADDENDUM_001.md | b365470f40ff954e1843da020fb3a6ec9c261aed |
-| Session Log Addendum 083 | research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_083.md | ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_083.md | 09dd0a21dd39bc100dc64d337440926036753426 |
-| Session Event Journal Addendum 040 | research/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261229_SESSION_01_ADDENDUM_040.md | ncves отчеты/исследования/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261229_SESSION_01_ADDENDUM_040.md | a4d2890dd4f28572f597f261a49d95e79d3dbfc4 |
+| Batch003 Research Evidence Reference Reconciliation 001 | research/PH00/NCVES_SYS288_BATCH003_RESEARCH_EVIDENCE_REFERENCE_RECONCILIATION_001.md | ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH003_RESEARCH_EVIDENCE_REFERENCE_RECONCILIATION_001.md | f5046ed9376141f6b1f258b7a88b97e38b44db2f |
+| Batch003 Research Evidence Reference Matrix 001 | research/PH00/NCVES_SYS288_BATCH003_RESEARCH_EVIDENCE_REFERENCE_MATRIX_001.csv | ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH003_RESEARCH_EVIDENCE_REFERENCE_MATRIX_001.csv | ea781a02bbb5405b423f2504a2d5eeeb9a41d5b6 |
+| Evidence Package Index Addendum 072 | research/PH00/NCVES_PH00_RESEARCH_INDEX_ADDENDUM_072.md | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_INDEX_ADDENDUM_072.md | c0ce32c24924a2c1b366e06d25a0f88c3d5aa4bc |
+| Session Log Addendum 081 | research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_081.md | ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_081.md | 8d810a1b3b5419cc2f068c7ef0d517b02051479a |
+| Session Event Journal Addendum 038 | research/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261230_SESSION_01_ADDENDUM_038.md | ncves отчеты/исследования/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261230_SESSION_01_ADDENDUM_038.md | 56f966399aa11fedfc327e923ab54395579b6d72 |
+| Pre-publication Sync Manifest Addendum 082 | research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_041_ADDENDUM_082.md | ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_041_ADDENDUM_082.md | abbd79a073a7e074b10273052a863908f9dcd40e |
 
 ## 2. Package commits
 
-- NCVES package commit: ad171fa80b41456a92bed4772ab55711c013deca.
-- Documents package commit: a45b1ea9a2a1dc643fc0dea8e2cfda94122a8308.
+- NCVES package commit: `e43d92b9ed7fbb868fb8024ef5854dce31c09d6a`.
+- Documents package commit: `d27acfffe45df52e07e7edaf3da7b915dd51c633`.
 
-## 3. Verification
+## 3. Exact read-back
 
-All five artifacts were fetched back from both repositories after publication. For each pair:
-- NCVES Git blob SHA equals the expected SHA.
-- Documents Git blob SHA equals the same SHA.
-- Full fetched content is exactly equal across the two repositories.
+All six artifacts were fetched from both repositories after publication. Every NCVES and Documents Git blob SHA matched the expected SHA, and complete fetched content matched exactly.
 
-The corrected CSV was fetched back and statically retested after publication:
-- 25 rows / 25 unique IDs;
-- origin source NOT_RECORDED 25/25;
-- origin evidence NOT_ESTABLISHED 25/25;
-- B08/B09/B10 report and matrix coverage 6/16/3;
-- sync-verification and branch references present for all 25 rows;
-- all research artifacts remain DRAFT / NOT ACCEPTED / NOT AUDITED / NOT TESTED.
+The initial Addendum 082 is a pre-publication record and remains preserved unchanged. This Addendum 083 records final publication and verification.
 
 ## 4. Result
 
-Batch004 research evidence references are reconciled without changing origin status or merging research branches. Batch004 remains DRAFT / NOT ACCEPTED. No Independent Audit or Owner acceptance is claimed.
+Existing B06/B07/B08 research covers Batch003 SYS-051…SYS-075 with no gaps (12 + 9 + 4). Research references are explicitly classified as research artifacts only, not root-origin evidence. Root requirement origin remains UNKNOWN / NOT ESTABLISHED for 25/25. No normative contract or Owner-controlled record was changed.
 
 **End of Sync Manifest 041 Addendum 083.**

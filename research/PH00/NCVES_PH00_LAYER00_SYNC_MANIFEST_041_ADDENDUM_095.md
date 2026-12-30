@@ -1,42 +1,35 @@
 # NCVES PH-00 Layer00 — Sync Manifest 041 Addendum 095
 
 **Date:** 2026-12-30
+**Session ID:** NCVES-SESSION-20261230-CONTINUATION-08
 **Branch:** engineering/ncves-ph00-layer00-rev050-20261226
-**Status:** B10 SYS-101…SYS-119 PACKAGE AND CHECKPOINT PUBLISHED / DUAL-REPOSITORY READ-BACK VERIFIED
+**Status:** B007 OWNER AUTHORIZATION EVIDENCE ADDENDUM SYNCHRONIZED / EXACT READ-BACK VERIFIED
 **Normative effect:** NONE
 
-## 1. Repository package commits
+## 1. Synchronized artifacts
 
-- B10 SYS-098…SYS-100 package: NCVES 625bb01d29a9549842f2d13dc5633f5e51983dcf; Documents b545ff9dc4d0d93197605f72867fbcf61566f556.
-- B10 SYS-101…SYS-119 package: NCVES ae54f4ae75cc817e4057380158b171aa3cbab4d3; Documents 2d998a6d2f56d35eddfabfb754e3a926ace5c374.
-- Branch heads before this checkpoint commit: NCVES ae54f4ae75cc817e4057380158b171aa3cbab4d3; Documents 2d998a6d2f56d35eddfabfb754e3a926ace5c374.
+| Artifact | NCVES path | Documents path | Shared Git blob SHA |
+|---|---|---|---|
+| Batch007 EAX Historical Authoring and Decision Search Addendum 002 | research/PH00/NCVES_SYS288_BATCH007_EAX_AUTHORING_DECISION_SEARCH_ADDENDUM_002.md | ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_EAX_AUTHORING_DECISION_SEARCH_ADDENDUM_002.md | 28677e65853c5553c94d57a89e8a3b90441d0fca |
+| Batch007 EAX Search Evidence Matrix 002 | research/PH00/NCVES_SYS288_BATCH007_EAX_SEARCH_EVIDENCE_MATRIX_002.csv | ncves отчеты/исследования/PH00/NCVES_SYS288_BATCH007_EAX_SEARCH_EVIDENCE_MATRIX_002.csv | 5e1294e9891e5851864544e1489416620524d9aa |
+| Evidence Package Index Addendum 078 | research/PH00/NCVES_PH00_RESEARCH_INDEX_ADDENDUM_078.md | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_INDEX_ADDENDUM_078.md | eaea135ce79a0ce634dddc281dc9a79c3d5f5ebe |
+| Session Log Addendum 087 | research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_087.md | ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_087.md | ccfaddfffab5df3f8cf10072609a8551aadc7be6 |
+| Session Event Journal Addendum 044 | research/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261230_SESSION_01_ADDENDUM_044.md | ncves отчеты/исследования/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261230_SESSION_01_ADDENDUM_044.md | b98c328ae1071caf50daeb0e576d2ad0d6916339 |
+| Pre-publication Sync Manifest Addendum 094 | research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_041_ADDENDUM_094.md | ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_041_ADDENDUM_094.md | 41f4be600100404147d748fdac105404a2aedf9e |
 
-## 2. SYS-101…SYS-119 synchronized package
+## 2. Package commits
 
-| NCVES path | Documents path | Shared Git blob SHA |
-|---|---|---|
-| research/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS101_SYS119_Rev0.1.0_DRAFT.md | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS101_SYS119_Rev0.1.0_DRAFT.md | f62da218a2544286a3c7b06cb0b9a44c6b23bab0 |
-| research/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS101_SYS119_MATRIX_Rev0.1.0_DRAFT.csv | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS101_SYS119_MATRIX_Rev0.1.0_DRAFT.csv | 3337c629dcb52de38aa1dd565e5b157e38c060c6 |
-| research/PH00/NCVES_PH00_RESEARCH_SOURCE_REGISTER_SYS101_SYS119_Rev0.1.0_DRAFT.csv | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_SOURCE_REGISTER_SYS101_SYS119_Rev0.1.0_DRAFT.csv | 4389b44020d1214be7c0e17e090089c10ac7ab52 |
-| research/PH00/NCVES_PH00_RESEARCH_BATCH_10_SOURCE_PROVENANCE_CORRECTION_ADDENDUM_001.md | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_BATCH_10_SOURCE_PROVENANCE_CORRECTION_ADDENDUM_001.md | 1f304a591eca4c6971f6063367e5568843c7b5a0 |
-| research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.10_DRAFT.csv | ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.10_DRAFT.csv | f942f863681ae4ba2560cf5dca1160a850b1bd4b |
+- NCVES package commit: caba0ef94e624b9803206baf1964a72a1f4e8090.
+- Documents package commit: eff82764485bd3292da3842b274e0d313e2bbbe8.
 
-## 3. Checkpoint artifacts
+## 3. Exact read-back
 
-| Artifact | Shared Git blob SHA |
-|---|---|
-| Active Evidence Index 011 | 6f90fa7a6142b2d3d6363fd672c83cfc8b77ec29 |
-| Session Log 041 Addendum 098 | 0b24cd9e9626dc04f31cf290cefe4ad5214313e9 |
-| Session Event Journal 01 Addendum 055 | 484a3349e60711b85bfffd591d70ed7b1d5cb08d |
+All six artifacts were fetched from both repositories after publication. Every NCVES and Documents Git blob SHA matched the expected SHA, and complete fetched content matched exactly.
 
-The Sync Manifest is published in the same checkpoint commit and is not self-referentially listed.
+The initial Addendum 094 is a pre-publication record and remains preserved unchanged. This Addendum 095 records final publication and verification.
 
-## 4. Finding state and next queue
+## 4. Result
 
-FND-003/FND-014 PARTIALLY REMEDIATED; FND-015 PARTIALLY REMEDIATED; FND-016 OPEN; FND-017/FND-018 PARTIALLY REMEDIATED FOR REVIEW with original source attribution UNKNOWN.
-
-Group 05 SYS-101…SYS-125 has preliminary row-level coverage 19/25. Next eligible source slice is SYS-120…SYS-125 from Batch 11. Do not review SYS-126+ before the ordered queue permits it.
-
-No acceptance tests, AI model execution, implementation, Independent Audit, Owner acceptance, group closure, merge, protected-branch change or normative promotion is claimed.
+EAX records 471 and 473 establish Owner authorization to start the new universal NCVES contract and an explicit greenfield-from-zero boundary. They do not establish clause-level origin or approval for SYS-151…SYS-175. Root origin remains UNKNOWN / NOT ESTABLISHED 25/25. Record 472 retains a missing predecessor SHA field, documented without inference or repair.
 
 **End of Sync Manifest 041 Addendum 095.**

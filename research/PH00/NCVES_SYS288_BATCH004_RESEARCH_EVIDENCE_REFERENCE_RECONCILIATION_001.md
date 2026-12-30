@@ -1,93 +1,79 @@
-# NCVES PH-00 Batch004 — Research Evidence Reference Reconciliation 001
+# NCVES PH-00 / FND-008 Batch004 — Research Evidence Reference Reconciliation 001
 
-**Artifact ID:** NCVES-SYS288-B004-RESEARCH-REF-001
-**Date:** 2026-12-29
-**Session ID:** NCVES-SESSION-20261229-CONTINUATION-07
-**Status:** RESEARCH EVIDENCE REFERENCES RECONCILED / DRAFT / NOT ACCEPTED / NOT AUDITED / NOT TESTED
+**Artifact ID:** NCVES-SYS288-BATCH004-RESEARCH-REFERENCE-RECONCILIATION-001
+**Date:** 2026-12-30
+**Session ID:** NCVES-SESSION-20261230-CONTINUATION-08
+**Working branch:** `engineering/ncves-ph00-layer00-rev050-20261226`
+**Status:** 25-ROW RESEARCH-REFERENCE RECONCILIATION / NON-NORMATIVE
 **Normative effect:** NONE
-**Scope:** NCVES-SYS-076 through NCVES-SYS-100
-**Working branch:** engineering/ncves-ph00-layer00-rev050-20261226
-**Baseline before package:** NCVES HEAD e713f4a237d598eac017e32ca3bf5abf840b1aa9; Documents HEAD 381f22810781f9eb6690b68df45b5a9ab9c20b53.
 
 ## 1. Objective
 
-Continue the ordered FND-008 requirement groups by reconciling existing research-branch artifacts into the Batch004 working reconciliation. Do not duplicate existing research. Keep research-assessment evidence separate from requirement-origin evidence.
+Reconcile existing research coverage for FND-008 Batch004, SYS-076…SYS-100, with the Batch004 source-origin reconciliation. Reuse existing research artifacts and avoid duplicating work already performed.
 
-## 2. Existing Batch004 reconciliation baseline
+## 2. Pinned inputs
 
-- Path: `research/PH00/NCVES_SYS288_RECONCILIATION_BATCH004_SYS076_SYS100.csv`.
-- Blob: `177e813066c553b5dfdc7ad53482dbd45b2a1feb`.
-- Scope: 25 rows, SYS-076…SYS-100.
-- `origin_source_reference=NOT_RECORDED`: 25/25.
-- `origin_evidence_status=NOT_ESTABLISHED`: 25/25.
-- No research report/matrix reference fields were present.
+| Input | Git blob SHA | Scope |
+|---|---|---|
+| Batch004 reconciliation CSV | 177e813066c553b5dfdc7ad53482dbd45b2a1feb | 25 requirements SYS-076…SYS-100 |
+| B08 research report | 6c875483273336c2533ab94024de1881244f4a35 | SYS-072…SYS-081; overlap SYS-076…SYS-081 |
+| B08 evidence matrix | cff7c1ef4a2f783886b4bbd7cd688c10aae328bb | 10 requirements SYS-072…SYS-081 |
+| B09 research report | a2ef6e66bf8ec69bb10f95b20beaebee9286ab7e | SYS-082…SYS-097 |
+| B09 evidence matrix | 4a9b0a88766be3a061f31465054e6a1346733b94 | 16 requirements SYS-082…SYS-097 |
+| B10 research report | 5cadabbb63589a455ade40661bf2fbe55417731d | SYS-098…SYS-119; overlap SYS-098…SYS-100 |
+| B10 evidence matrix | a2490719c637ced95f7fbaca5333292cfb2c525b | 22 requirements SYS-098…SYS-119 |
+| Requirements Register | 48ba9c818ce27ba001fef303e790782f726b39fe | 310 requirement records |
+| Requirement Origin/SYS-288 method | a21db54b580039f13c160c0711aae112a9fc6058 | Origin classification rules |
 
-The existing origin fields already conform to the Requirement Origin / SYS-288 Completion Method. This reconciliation adds research references only; it does not change origin-source or origin-evidence status.
+## 3. Coverage and exact read-back
 
-## 3. Existing research artifacts verified
+Existing research covers Batch004 without gaps:
+- B08: SYS-076…SYS-081, 6 requirements.
+- B09: SYS-082…SYS-097, 16 requirements.
+- B10: SYS-098…SYS-100, 3 requirements within the wider B10 scope SYS-098…SYS-119.
 
-Report and evidence-matrix artifacts were fetched from both NCVES and Documents; exact shared Git blob SHAs matched. Group08/09/10 sync-verification records were inspected.
+Total: 6 + 16 + 3 = 25 unique Batch004 requirements. All three report/matrix pairs and the Batch004 reconciliation file were fetched from NCVES and Documents; each pair has identical Git blob SHA and exact full content.
 
-| Batch source | Requirements used by Batch004 | Report blob | Matrix blob | Sync verification blob | NCVES branch HEAD | Documents branch HEAD |
-|---|---|---|---|---|---|---|
-| B08 / Group08 | SYS-076…SYS-081 (6) | 6c875483273336c2533ab94024de1881244f4a35 | cff7c1ef4a2f783886b4bbd7cd688c10aae328bb | 9b78b62d6ba84946e6edf4043e361f6f27ca16c3 | 76bd98096457d3900824ce919bfcb110212fe1c0 | da398f0f24c02ecd5607a76731747cdb77c3a1e1 |
-| B09 / Group09 | SYS-082…SYS-097 (16) | a2ef6e66bf8ec69bb10f95b20beaebee9286ab7e | 4a9b0a88766be3a061f31465054e6a1346733b94 | 8a616784561490ebae8c27fc9b68b0ab907ec4ce | 5e1309e6cf05e7b0d1e64a9f1fd94c429541ba9e | bc1d1a0ff81308ffcbb3de44073b37bffcc24278 |
-| B10 / Group10 | SYS-098…SYS-119 (22) | 5cadabbb63589a455ade40661bf2fbe55417731d | a2490719c637ced95f7fbaca5333292cfb2c525b | b3cf344acbe7798e3363370d04da9492524f0d01 | 6ea6d87c59ebf49b3aadd2af92d44f481a483f2c | 8c75ed029daa629cd1f4cdeec96e65769203fad7 |
+The existing Batch004 reconciliation contains exactly 25 rows, SYS-076…SYS-100. For all 25:
+- contract declaration is present and marked `EXACT_TEXT_PRESENT`;
+- traceability row is present;
+- engineering disposition is `SOURCE_IDENTITY_AND_TRACEABILITY_RECONCILED_ONLY`;
+- `origin_source_reference=NOT_RECORDED`;
+- `origin_evidence_status=NOT_ESTABLISHED`;
+- overall assessment remains `INCOMPLETE_DRAFT`.
 
-Coverage is complete for the 25 Batch004 rows: B08 6 + B09 16 + B10 3.
+## 4. Correct reference classification
 
-The research reports are DRAFT / NOT ACCEPTED / NOT AUDITED / NOT TESTED. B09 and B10 explicitly state that their groups are not ready for acceptance and that research does not change register status. These artifacts are assessment evidence, not requirement-origin sources. No branch was merged or modified.
+The B08/B09/B10 reports and matrices are preliminary research evidence. They analyse proposed requirements against contract text and external standards/guidance. They do not prove historical root source, original authorship, validated stakeholder need, adoption authority, or controlled change history.
 
-## 4. Corrected working reconciliation
+The additive matrix therefore:
+- links B08 report/matrix for SYS-076…SYS-081;
+- links B09 report/matrix for SYS-082…SYS-097;
+- links B10 report/matrix for SYS-098…SYS-100;
+- labels all references `RESEARCH_ARTIFACT_REFERENCE_ONLY_NOT_ROOT_ORIGIN`;
+- preserves existing origin-evidence statuses;
+- keeps root requirement origin `UNKNOWN_NOT_ESTABLISHED` for all 25 rows.
 
-New file:
-- Path: `research/PH00/NCVES_SYS288_RECONCILIATION_BATCH004_SYS076_SYS100_Rev0.2.0_DRAFT.csv`.
-- Shared Git blob SHA: `f362aa5a8640946d3e28d4eb17b65563ead1855a`.
+The research reports remain preliminary, non-normative, unaudited and untested. Their requirement-level exceptions must remain visible: B08 identifies SYS-073 as UNDERSPECIFIED; B09 identifies SYS-088 as UNDERSPECIFIED; B10 identifies SYS-118 as UNDERSPECIFIED (outside this Batch004 overlap). No research verdict is promoted by this reconciliation.
 
-The new draft preserves every original column and row value and appends:
-- `research_assessment_report_reference`;
-- `research_assessment_matrix_reference`;
-- `research_sync_verification_reference`;
-- `research_branch_reference`;
-- `research_artifact_status`;
-- `research_reference_semantics`.
+## 5. Status
 
-For every row, `research_reference_semantics=ASSESSMENT_EVIDENCE_NOT_ORIGIN_SOURCE`.
+| Dimension | Result |
+|---|---:|
+| Batch004 requirements | 25/25 |
+| B08 coverage in Batch004 | 6/6 |
+| B09 coverage in Batch004 | 16/16 |
+| B10 coverage in Batch004 | 3/3 |
+| Newly linked research references | 25/25 |
+| Root requirement origin established | 0/25 |
+| Owner acceptance | NOT RECORDED |
+| Independent audit | NOT EXECUTED |
+| FND-008 acceptance-test execution | NOT EXECUTED |
 
-No requirement-origin field is changed:
-- `origin_source_reference=NOT_RECORDED` remains 25/25.
-- `origin_evidence_status=NOT_ESTABLISHED` remains 25/25.
+The Register, Worksheet, Origin Matrix, Batch004 reconciliation, Contract, Roadmap and Owner Decision records are not modified. No owner-controlled field, requirement status, gate or normative baseline is changed.
 
-The original Batch004 CSV remains unchanged as historical evidence. Rev0.2.0 is a non-normative working DRAFT.
+## 6. Next action
 
-## 5. Static validation
-
-Test ID: `NCVES-B004-RESEARCH-REF-CSV-CHECK-001`.
-
-Pre-publication checks passed:
-- 25 rows and 25 unique requirement IDs.
-- Exact scope SYS-076…SYS-100.
-- All original columns preserved exactly.
-- Origin source references NOT_RECORDED for 25/25.
-- Origin evidence status NOT_ESTABLISHED for 25/25.
-- B08 report/matrix references: 6 rows.
-- B09 report/matrix references: 16 rows.
-- B10 report/matrix references: 3 rows.
-- Sync-verification and branch/HEAD references present for 25/25.
-- Research status remains DRAFT / NOT ACCEPTED / NOT AUDITED / NOT TESTED.
-
-This is a static reconciliation check, not an executable product test, Independent Audit or Owner acceptance.
-
-## 6. Boundaries and disposition
-
-- Batch003 remains DRAFT / NOT ACCEPTED; this package does not change its status.
-- Batch004 research evidence references are reconciled; Batch004 remains DRAFT / NOT ACCEPTED.
-- No contract, Requirements Register, Origin Worksheet, Origin Matrix, Owner Decision Register, roadmap or protected branch was modified.
-- No requirement origin, stakeholder mapping, priority, risk, applicability, acceptance or validation status was promoted.
-- No research branch was merged.
-- No product tests were executed.
-- No Independent Audit or Owner acceptance is claimed.
-
-**Package result:** BATCH004 RESEARCH EVIDENCE REFERENCES RECONCILED / ORIGIN STATUS PRESERVED / DRAFT ONLY.
+After this package is synchronized and read back, inspect the next sequential FND-008 group SYS-101…SYS-125 against the active branch. Search for existing research coverage first; reuse and reconcile it where present, and only open new bounded research for uncovered requirements. Do not equate research with FND-008 acceptance-test execution.
 
 **End of Research Evidence Reference Reconciliation 001.**

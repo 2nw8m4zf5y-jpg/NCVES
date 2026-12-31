@@ -43,7 +43,7 @@ def _edge_cycles(entries,relation_type=None,dependency_type=None):
     start=nodes.index(target);cn=nodes[start:]+[target];ce=edges[start:]+[edge];sig=tuple(sorted(str(x.get("relation_id","")) for x in ce))
     if sig not in seen:
      seen.add(sig);resolved=all(isinstance(x.get("cycle_resolution"),dict) and x["cycle_resolution"].get("strategy")=="STAGED_BOOTSTRAP" and isinstance(x["cycle_resolution"].get("rationale"),str) and bool(x["cycle_resolution"]["rationale"].strip()) for x in ce)
-     cycles.append({"path":cn,"resolved":resolved})
+     cycles.append({"path":cn,"resolved":resolved,"edges":ce})
    else: visit(target,nodes+[target],edges+[edge])
  for n in sorted(adj): visit(n,[n],[])
  return cycles

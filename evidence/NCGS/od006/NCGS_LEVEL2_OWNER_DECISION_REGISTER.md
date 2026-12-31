@@ -1,0 +1,135 @@
+# NCGS Level 2 — Owner Decision and Source Restoration Register
+
+Status: OWNER DECISIONS APPROVED / CANDIDATE AMENDMENTS APPLIED / LEVEL 2 NOT ACCEPTED
+Candidate: NCGS Rev0.4.0, contract blob `5a3544cf3f10610918408ff9a04a1eabfc525657`
+Engineering branch: `engineering/ncgs-level2-audit065-remediation-20261231`
+Implementation/read-back checkpoint: `deb0b807a3d9b55c1bff7c2d30211eabfd727f72`
+
+This register preserves the original decision requests as historical context. Section E records the Owner's explicit decisions and Section F records their application. Auditor/Researcher source-restoration duties and external execution blockers remain separate.
+
+## A. Owner decisions required
+
+### ENG-NCGS-OD-001 — BRACKET_SUFFIX preceding U+0020 (F-005 / AUD-003, AUD-008)
+Affected population: 159 suffix-marker records.
+
+Decision required: when removing the exact `[NCGS-xxxxxx]` suffix token, is the immediately preceding U+0020 part of the marker (strip it) or source content (preserve it)?
+
+Current state: all 159 previews are byte-for-byte preserved from the pinned baseline. No normalization is applied. Engineering proposes the literal-token-only interpretation (preserve preceding space) as a candidate, but has not adopted it.
+
+### ENG-NCGS-OD-002 — ID allocation epochs and source-order scope (F-037 / AUD-009)
+Affected population: historical allocation, especially NCGS-000751–000757.
+
+Decision required: does source-order assignment apply globally or within Owner-authorized allocation batches? Define insertion-before-existing, next-unused ID, collisions, split/merge, concurrency, and epoch evidence.
+
+Current state: three commit-introduction observations are preserved. No fictional sub-batches, allocation_epoch values, renumbering or ID reuse.
+
+### ENG-NCGS-OD-003 — CODE_TREE_NODE parent versus continuation semantics (AUD-013)
+Affected population: NCGS-000748–000750; context NCGS-000565, 000746–000747.
+
+Decision required: are 000748–000750 independent children of root 000565, or is 000748 a nested child of 000747 with 000749–000750 represented as continuation lines?
+
+Current state: current parent_id values are preserved. No continuation_of field or parent-edge mutation.
+
+### ENG-NCGS-OD-004 — SEC-001 Rev0.5 object boundary (F-049 / AUD-004)
+Affected source: SEC-001 Rev0.5 at the candidate contract's untagged source line 1057.
+
+Decision required: should Rev0.5 be represented by a distinct NCGS object ID or remain within the existing SEC-001 object boundary?
+
+Current state: no new ID assigned. Audit 065 closeout explicitly says independent retraction verification remains outstanding and no retraction acceptance is claimed.
+
+### ENG-NCGS-OD-005 — Contract-index inventory scope and classification (AUD-010 / F-009 / NCGS-F-011)
+Accessible canonical source files inspected on Documents/main:
+- `contracts/canonical/ADR-006_Rev3.1_Candidate.md` — blob `9c8b842ff9e9335c4973ceee867eb83ca0f3bfb5`; candidate, not Owner-approved.
+- `contracts/canonical/AI_Copilot_CPP20_Interop_Protocol_v1.2.0.md` — blob `0be8213fca3199f8e8efb743a64565b49f851e68`; source baseline needs revision, not verified as implemented.
+- `contracts/canonical/NAGAPLAS_120_Functions_Product_Contract_Rev0.1.md` — blob `c504d649af99aed094ec24cf3153dc9f4869e57a`; proposed, not Owner-approved.
+- `contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.3.2.md` — blob `2eab2b84e087d60aba96e736aa000d7ae119d95d`; existing baseline.
+- `contracts/canonical/SEC-001_SHIELD_Rev0.5.md` — blob `78f3e9fa431518e325eee61635ffa729f47b60b5`; proposed draft.
+
+The NCGS Rev0.4.0 candidate itself is on the research branch and is represented by the single self-entry in the current PARTIAL index.
+
+Decision required: confirm the contract inventory scope and approve classification/lifecycle/applicability values for each included contract. Engineering has not guessed classifications or asserted coverage equality.
+
+## B. Auditor / Researcher source restoration required
+
+The pinned 43-row Audit 064 Findings Register blob `5289dd9c22fd03ead5d1b20511e5665ff5b5eb9e` does not contain canonical records for:
+- `F-006` (referenced by NCGS-000751–000752);
+- `F-008` (referenced by NCGS-000753–000754);
+- `F-010` (referenced by NCGS-000018 and NCGS-000076; Audit 065 closeout also says split-rubric acceptance criteria remain open).
+
+The 19 occurrence-level references are mapped in `NCGS_AUD_006_FINDING_REFERENCE_DISPOSITION.csv`. Engineering will not invent missing scope, requirements, expected behavior, test oracles, severity or acceptance criteria. Auditor/Researcher must restore the exact canonical records or issue explicit immutable dispositions.
+
+## C. External execution blocker
+
+GitHub Actions workflow runs #75 and #76 on the engineering branch failed before runner assignment:
+- #75 run ID `52939223314`, source SHA `5993a56ba228c2897817e58b0c4d746e55e0ef21`;
+- #76 run ID `52939228549`, source SHA `99080e8bdf39abc58972dfbb22e5134e2a263d66`;
+- both jobs report `runner_id=0`, empty runner name and no steps;
+- job logs return 404 BlobNotFound; run #76 has zero artifacts.
+
+No Python unittest, Draft 2020-12 runtime, or registry preview CLI execution is established. The current ChatGPT GitHub toolset exposes no workflow-dispatch action. Repository/organization settings and runner infrastructure are outside this engineering mandate; no settings were changed.
+
+## D. Non-authority note
+
+This register is a decision request, not a normative amendment. Owner approval must be explicit and recorded before any corresponding source or registry mutation.
+
+
+## E. Owner decisions approved and applied — 2026-12-31
+
+Approval source: explicit Owner instruction in the visible conversation to choose the best options and apply all five decisions.
+Scope: these approvals authorize the five decisions below and their application to the NCGS Rev0.4.0 engineering candidate and its registries. They do NOT approve or activate NCGS Rev0.4.0 as a whole, authorize unrelated implementation, accept Level 2, or waive independent verification.
+
+### ENG-NCGS-OD-001 — BRACKET_SUFFIX preceding U+0020 — APPROVED
+
+Decision: remove only the exact [NCGS-xxxxxx] token. Preserve the immediately preceding U+0020 as source content, consistently with HTML_INLINE markers. All 159 historical suffix cases are reconstructed under this rule. The immutable Audit 065 raw mismatch register and disposition map remain unchanged as historical evidence. Preview validator policy is v1.3.0; runtime CLI remains NOT EXECUTED.
+
+### ENG-NCGS-OD-002 — ID allocation batches — APPROVED
+
+Decision: IDs remain globally unique, immutable and never reused. Each new allocation uses an Owner-authorized, contiguous, non-overlapping batch bound to the exact pre-allocation source blob. IDs increase in physical source order within each batch. Later-discovered objects inserted earlier in source order receive IDs from a later batch; existing IDs are never renumbered. Batch reservations are serialized against the global high-water mark; collisions or ambiguous object boundaries fail closed. Splits create new child IDs while retaining predecessor history; merges preserve predecessor IDs as aliases/supersession links.
+
+Historical evidence supports source-order batches NCGS-000001–000694 (694 IDs) and NCGS-000695–000750 (56 IDs). The tail NCGS-000751–000757 has a non-monotonic source-line sequence within its introducing commit; no internal sub-batches are proven. Those seven IDs remain UNPROVEN, with no invented epochs, no renumbering and no reuse. A new Owner-authorized batch NCGS-ALLOC-BATCH-001 assigns NCGS-000758 to the Rev0.5 revision snapshot at source line 1057, bound to pre-allocation source blob 5a3544cf3f10610918408ff9a04a1eabfc525657; introducing source commit 3b9b78ed49ed2704cb062df0e84385111f2d279b. Next unused ID: NCGS-000759.
+
+### ENG-NCGS-OD-003 — CODE_TREE_NODE semantics — APPROVED
+
+Decision: branch glyphs and indentation define hierarchy. NCGS-000748 is a child of NCGS-000747. NCGS-000749 and NCGS-000750 are continuation segments of the logical node NCGS-000748. Each keeps its own immutable ID; each continuation has continuation_of=NCGS-000748 and parent_id=NCGS-000748. The source and registry are updated accordingly; the registry schema and preview validation helpers now model and check continuation edges. Auditor retest remains required.
+
+### ENG-NCGS-OD-004 — SEC-001 Rev0.5 object boundary — APPROVED
+
+Decision: Rev0.5 is a separately addressable revision snapshot and receives NCGS object ID NCGS-000758. It remains under the same external contract identity NAGAPLAS-SEC-001 / SEC-001; this does not create a second contract ID. Rev0.4 remains retained as an earlier proposal and is not declared superseded. The separate F-049 retraction-verification issue remains OPEN; this identity decision is not a retraction acceptance.
+
+### ENG-NCGS-OD-005 — Contract-index scope and classifications — APPROVED
+
+Decision: inventory all contract artifacts found in Documents and authorized NAGAPLAS repositories, including approved, draft, proposed, superseded and withdrawn contract artifacts. Keep lifecycle, approval, implementation authorization, verification, integration, delivery and acceptance as separate dimensions. Include drafts and proposals with their actual non-approved lifecycle states. Exclude research reports, test reports and evidence artifacts as standalone contracts unless independently governed as normative contracts; link them through typed INFORMS / VERIFIES relations where applicable.
+
+Approved classifications for the five currently evidenced contract identities:
+
+| Contract identity | Primary family | Applicable families | Levels | Lifecycle |
+|---|---|---|---|---|
+| NAGAPLAS-CGF-001 (NCGS Rev0.4.0 candidate) | GOVERNANCE | GOVERNANCE | L0 | DRAFT |
+| ADR-006 Rev3.1 candidate | ARCHITECTURE | ARCHITECTURE | L2 | DRAFT |
+| NAGAPLAS-AI-INTEROP-001 v1.2.0 | INTERFACE_PROTOCOL | INTERFACE_PROTOCOL | L3 | PROPOSED |
+| NAGAPLAS-PRODUCT-120 Rev0.1.0 | PRODUCT | PRODUCT | L1 | PROPOSED |
+| NAGAPLAS-SEC-001 Rev0.5 | SECURITY_PRIVACY_IP | PRODUCT, ARCHITECTURE, INTERFACE_PROTOCOL, DATA_PERSISTENCE, SECURITY_PRIVACY_IP, BUILD_RELEASE_DELIVERY | L1–L4 | PROPOSED |
+
+NCGS Rev0.3.2 remains the observed main baseline for the same NAGAPLAS-CGF-001 identity; it is not duplicated as a second current contract entry. The five-entry engineering index remains PARTIAL / ENGINEERING_DRAFT because the full inventory across every authorized repository has not been established. ADR-006 Rev3.1 remains a non-approved candidate; the older Rev2.7 working entry identified in NCGS materials is retained as a revision-lineage conflict, not silently superseded. No classification implies approval, activation or implementation authorization.
+
+## F. Application checkpoint
+
+- Candidate contract blob: 1394c265f6e4ebcd939c7752772d83b4a3e29a8d.
+- Registry blob: fe1f97ade8c0eb77a9b8138fa17e70d7a46beb96; 758 contiguous IDs.
+- Registry schema blob: a2e41545b4e43fc4d5963df2838e0f2d78cc4bbb.
+- Preview validator blob: 2132bfff59ffd6600b5f50e153cc75c4e4ecec34.
+- Contract Index blob: 1443835c389d56939c116ced0456a0132288d206; five identities, PARTIAL.
+- Static oracle: NCGS-ENG-STATIC-ORACLE-003, PASS WITH LIMITATIONS: 758/758 preview reconstructions; 159/159 suffix cases; 275/275 inline cases; 434 raw mismatches; 386/48 crosswalk; two continuation edges; seven historical IDs remain UNPROVEN.
+- Implementation/read-back checkpoint before this documentation commit: deb0b807a3d9b55c1bff7c2d30211eabfd727f72.
+- Python unit tests, Draft 2020-12 runtime validation and preview-validator CLI remain NOT EXECUTED; CI remains NOT VERIFIED.
+
+
+## G. ENG-NCGS-OD-006 — unified typed relation-edge model — APPROVED
+
+Owner approval: explicit confirmation in the visible Owner conversation on 2026-12-31: "Да подтверждаю OD-006!продолжай по мандату!"
+
+Decision: replace relationships[] and dependencies[] with one edges[] collection. Every edge carries one globally unique relation_id, distinct relation_type and dependency_type axes, source and target contract/revision/requirement bindings, target_revision equal to target.revision, owner, version, rationale, exit_condition, relation-specific control fields, and optional cycle_resolution only for explicitly recorded STAGED_BOOTSTRAP exceptions.
+
+Graph rules: HARD_PREREQUISITE cycles require STAGED_BOOTSTRAP on every cycle edge; SUPERSEDES cycles are forbidden; other relation cycles are not inherently invalid. Parent/child declarations must be reciprocal whenever both endpoints are indexed. Missing targets in PARTIAL indexes are explicit warnings; in COMPLETE indexes they are errors. Requirement-ID existence remains unverified until an authoritative requirement catalogue is available. DEPRECATED is added as a lifecycle projection only.
+
+Scope: this approval authorizes the bounded Engineering candidate change to entry schema, validator, tests and five-entry index shape plus linked evidence/documentation. It does not amend canonical NCGS Markdown, change classifications, make the index COMPLETE, approve NCGS Rev0.4.0, close F-010 or establish Auditor verification/Owner acceptance. The current index has no populated edges, so no populated-edge migration is needed. Preserve historical blobs and unrelated branches/PRs.

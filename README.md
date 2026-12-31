@@ -41,10 +41,10 @@ This product starts at PH-00. The historical NAGAPLAS Level 4 250-case register 
 - [PH-00 Acceptance Readiness Matrix](specifications/verification/NCVES_PH00_ACCEPTANCE_READINESS_MATRIX_Rev0.1.0_DRAFT.csv)
 - [Oracle Registry Schema](specifications/verification/NCVES_ORACLE_REGISTRY_SCHEMA_Rev0.1.0_DRAFT.csv)
 - [Owner Decision Reconciliation Proposal](specifications/governance/NCVES_PH00_OWNER_DECISION_RECONCILIATION_PROPOSAL_Rev0.1.0_DRAFT.md)
-- [NCVES-AUDIT-032 Remediation Plan Rev0.2.0](research/PH00/NCVES_AUDIT032_REMEDIATION_PACKAGE_PLAN_Rev0.4.0_DRAFT.md)
+- [NCVES-AUDIT-032 Remediation Plan Rev0.2.0](research/PH00/NCVES_AUDIT032_REMEDIATION_PACKAGE_PLAN_Rev0.5.0_DRAFT.md)
 - [NCVES-AUDIT-032 Checkpoint 019](research/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_019.md)
 - [PH-00 Active Evidence Index 006](research/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS051_SYS062_INDEX_002.md)
-- [Gate-08 Alignment Change Log 002](research/PH00/NCVES_GATE08_ALIGNMENT_CHANGELOG_002.md)
+- [Gate-08 Alignment Change Log 003](research/PH00/NCVES_GATE08_ALIGNMENT_CHANGELOG_003.md)
 
 ## Engineering sequence
 
@@ -59,7 +59,7 @@ The execution engine is deliberately not being started before the foundational d
 - Foundation acceptance suite: 55 cases defined; all NOT_EXECUTED (21 PH-00 cases).
 - Three-family fixture structural check: bounded OBSERVATION recorded; not a gate verdict.
 - Gate-08 Independent review: NOT STARTED / OPEN / NOT ACCEPTED. ODR-REQ-001 Option A selects the canonical name; Oracle/evaluation readiness remains required acceptance criteria; Oracle independence is NOT ESTABLISHED.
-- Gate-08 validation: first exact-head CI run failed on a validator assertion mismatch; corrective successor and exact-head rerun are pending.
+- Gate-08 validation: two exact-head CI runs exposed successive validator assertion mismatches; the latest correction is published and another exact-head rerun is pending.
 - NCVES-AUDIT-032: FND-003/FND-012 successor corrections prepared; independent Auditor retest pending.
 - PH-01: NOT AUTHORIZED.
 - Owner approval of the PH-00 charter: NOT RECORDED. The separate Audit032 Owner dispositions do not constitute charter acceptance.

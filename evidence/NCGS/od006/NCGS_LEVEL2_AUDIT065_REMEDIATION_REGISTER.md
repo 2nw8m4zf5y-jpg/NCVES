@@ -446,3 +446,8 @@ The current validator rejects repeated `contract_id` even when revisions differ,
 
 The 2026-12-27 Engineering mapping classifies F-006/F-008/F-010 as legacy dispositions; the 2026-12-31 mapping classifies them as missing canonical rows in the pinned 43-row register. The historical EAX register snapshot and issues #132/#134/#136 recover source records, but do not determine the current authoritative disposition. The conflict is documented in report blob `5fca8d17c3ea349eeeb9b9e1d8a2f7e2c2506037`, Evidence EVD-104. Researcher/Auditor must adjudicate without discarding either history. F-010 split-rubric acceptance criteria remain unresolved.
 
+
+
+## 47. CI run #97 — AI Interop source pointer update still fails before steps
+
+The index source-binding update triggered run #97 (`53029339207`, head SHA `beb2e9476f8449df90c67f305412f57365adf446`). Job `164201640607` completed FAILURE with `steps=null`, `logs_url=null`, artifacts 0. No Python or schema runtime execution is established. Cause remains UNKNOWN. Evidence EVD-097.

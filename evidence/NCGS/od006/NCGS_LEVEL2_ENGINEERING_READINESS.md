@@ -402,3 +402,22 @@ Created successor disposition map blob `517d69a7ea9e4a36e68f573f9140b171706a0b18
 
 Auditor Addendum 004-001 and the Auditor Remediation Verification Register say the retraction is VERIFIED; the later Final Closeout and Checkpoint 011 say independent verification remains outstanding. The status is therefore CONFLICTED pending Auditor clarification, not silently marked verified or unverified. Report blob `bed23e76d3159e40eca6ac404a1a980f0b8955aa`; Evidence EVD-096. OD-004 separately resolves the Owner-controlled object-boundary decision, but Auditor retest of NCGS-000758 remains pending.
 
+
+
+
+## 38. AI Interop v1.2.0 source identity
+
+The exact Owner-provided Library JSON was restored unchanged to `contracts/canonical/sources/ai-copilot-contract-v1.2.json`, blob `f741574358a746b576890db1592775abeaee55e1`. The NCGS index now points to that exact source (index blob `fbeaf5b76546d830a5ac5326dbe840307ecfaa86`). The Bimob same-version variant differs in one status value and remains a non-byte-identical source variant pending Owner clarification. Source identity report blob `8867beb60ea2f3099230ac6b8f99bdac1c95a8f4`.
+
+## 39. Additional contract inventory candidates
+
+Bimob feature branch `feature/nagaplas-foundation-001` / PR #20 OPEN / DRAFT contains multiple additional contract/proposal candidates. ADR-007 is also present as PROPOSED in Bimob architecture branches. The inventory scan and addendum are blobs `06f5c1164b092c9efa79ed89e93fc10154b7383e` and `ee164163e0666866ce89f049f957898fae0c5175`. Full Owner-authorized repository scope and candidate classifications remain open.
+
+## 40. OD-007 revision/source model proposal
+
+Proposal blob `48004d8308b4b6c1911ce6c1128242b0d53f29e5` recommends composite revision identity `(contract_id, revision)` and a typed `source_artifacts[]` collection. The current validator's unique-`contract_id` rule blocks representation of historical revisions. No implementation is authorized pending Owner approval and scope confirmation.
+
+## 41. Legacy finding mapping conflict
+
+The 2026-12-27 mapping labels F-006/F-008/F-010 as legacy dispositions, while the 2026-12-31 mapping labels them missing canonical rows. Source identities are recovered, but current disposition remains CONFLICTED pending Researcher/Auditor adjudication. Report blob `5fca8d17c3ea349eeeb9b9e1d8a2f7e2c2506037`.
+

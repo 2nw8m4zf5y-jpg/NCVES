@@ -28,24 +28,66 @@ def _semantic_errors(e,i):
  if isinstance(f,list) and isinstance(l,list) and e.get("cross_cutting") is not (len(f)>1 or len(l)>1): out.append(f"{p}: cross_cutting does not match applicability arrays")
  return out
 def _edge_cycles(entries,relation_type=None,dependency_type=None):
- adj={}
+ adj={};reverse={}
  for e in entries:
   for edge in e.get("edges",[]) if isinstance(e.get("edges",[]),list) else []:
    if not isinstance(edge,dict): continue
    if relation_type is not None and edge.get("relation_type")!=relation_type: continue
    if dependency_type is not None and edge.get("dependency_type")!=dependency_type: continue
-   a=edge.get("source",{});b=edge.get("target",{});src=a.get("contract_id") if isinstance(a,dict) else None;dst=b.get("contract_id") if isinstance(b,dict) else None
-   if isinstance(src,str) and isinstance(dst,str): adj.setdefault(src,[]).append((dst,edge));adj.setdefault(dst,[])
- cycles=[];seen=set()
- def visit(n,nodes,edges):
-  for target,edge in sorted(adj.get(n,[]),key=lambda x:(x[0],x[1].get("relation_id",""))):
-   if target in nodes:
-    start=nodes.index(target);cn=nodes[start:]+[target];ce=edges[start:]+[edge];sig=tuple(sorted(str(x.get("relation_id","")) for x in ce))
-    if sig not in seen:
-     seen.add(sig);resolved=all(isinstance(x.get("cycle_resolution"),dict) and x["cycle_resolution"].get("strategy")=="STAGED_BOOTSTRAP" and isinstance(x["cycle_resolution"].get("rationale"),str) and bool(x["cycle_resolution"]["rationale"].strip()) for x in ce)
-     cycles.append({"path":cn,"resolved":resolved,"edges":ce})
-   else: visit(target,nodes+[target],edges+[edge])
- for n in sorted(adj): visit(n,[n],[])
+   a=edge.get("source",{});b=edge.get("target",{})
+   src=a.get("contract_id") if isinstance(a,dict) else None
+   dst=b.get("contract_id") if isinstance(b,dict) else None
+   if isinstance(src,str) and isinstance(dst,str):
+    adj.setdefault(src,[]).append((dst,edge));adj.setdefault(dst,[])
+    reverse.setdefault(src,[]);reverse.setdefault(dst,[]).append(src)
+ for node in adj:
+  adj[node].sort(key=lambda x:(x[0],x[1].get("relation_id","")))
+  reverse.setdefault(node,[]).sort()
+ targets={node:[dst for dst,_ in adj[node]] for node in adj}
+ visited=set();finish=[]
+ for root in sorted(adj):
+  if root in visited: continue
+  visited.add(root);stack=[(root,0)]
+  while stack:
+   node,index=stack[-1];neighbors=targets[node]
+   if index<len(neighbors):
+    target=neighbors[index];stack[-1]=(node,index+1)
+    if target not in visited:
+     visited.add(target);stack.append((target,0))
+   else:
+    finish.append(node);stack.pop()
+ assigned=set();cycles=[]
+ for root in reversed(finish):
+  if root in assigned: continue
+  assigned.add(root);stack=[root];component=[]
+  while stack:
+   node=stack.pop();component.append(node)
+   for pred in reverse[node]:
+    if pred not in assigned:
+     assigned.add(pred);stack.append(pred)
+  members=set(component)
+  internal_edges=[edge for src in component for dst,edge in adj[src] if dst in members]
+  self_loop=any(src==dst for src in component for dst,_ in adj[src])
+  if len(component)==1 and not self_loop: continue
+  color={};parent={};witness=None
+  for start_node in sorted(component):
+   if color.get(start_node): continue
+   color[start_node]=1;stack=[(start_node,0)]
+   while stack and witness is None:
+    node,index=stack[-1];neighbors=[dst for dst in targets[node] if dst in members]
+    if index>=len(neighbors):
+     color[node]=2;stack.pop();continue
+    target=neighbors[index];stack[-1]=(node,index+1)
+    if color.get(target,0)==0:
+     parent[target]=node;color[target]=1;stack.append((target,0))
+    elif color[target]==1:
+     witness=[node]
+     while witness[-1]!=target: witness.append(parent[witness[-1]])
+     witness.reverse();witness.append(target)
+  if witness is None:
+   ordered=sorted(component);witness=ordered+[ordered[0]]
+  resolved=all(isinstance(x.get("cycle_resolution"),dict) and x["cycle_resolution"].get("strategy")=="STAGED_BOOTSTRAP" and isinstance(x["cycle_resolution"].get("rationale"),str) and bool(x["cycle_resolution"]["rationale"].strip()) for x in internal_edges)
+  cycles.append({"path":witness,"resolved":resolved,"edges":internal_edges})
  return cycles
 def _index_graph_errors(d):
  if isinstance(d,list): raw,status=d,None
@@ -98,7 +140,7 @@ def graph_warnings(d):
      t=edge.get("target",{});tid=t.get("contract_id") if isinstance(t,dict) else None
      if tid not in known: out.append(f"entry[{i}] edge {edge.get('relation_id')}: target {tid} unresolved in PARTIAL index")
   for collection in ("parent_contracts","child_contracts"):
-   for ref in entry.get(collection,[]):
+   for ref in e.get(collection,[]):
     if isinstance(ref,dict) and ref.get("contract_id") not in known:
      out.append(f"entry[{i}] {collection}: target {ref.get('contract_id')} unresolved in PARTIAL index")
  return out

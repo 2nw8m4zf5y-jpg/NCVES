@@ -424,7 +424,7 @@ assert.equal(oracleRegistry.length, 1, "Oracle registry schema must contain zero
 assert.equal(oracleRegistry[0].length, 19, "Oracle registry schema must contain 19 columns");
 
 const phaseTracker = await read("reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.4.0_DRAFT.md");
-assert.ok(phaseTracker.includes("| NCVES-GATE-08 | Independent review | NOT STARTED / OPEN / NOT ACCEPTED |"), "Gate-08 canonical name must match Owner Disposition ODR-REQ-001 Option A");
+assert.ok(phaseTracker.includes("GATE-08: Independent review — NOT STARTED / OPEN / NOT ACCEPTED."), "Gate-08 canonical name and status must match Owner Disposition ODR-REQ-001 Option A");
 assert.ok(phaseTracker.includes("Oracle/evaluation readiness remains required acceptance criteria"), "Oracle/evaluation readiness must remain a Gate-08 acceptance criterion");
 assert.ok(phaseTracker.includes("Mandate:** Rev0.7.1 APPROVED / ACTIVE"), "Phase tracker must reference active Engineering Mandate Rev0.7.1");
 assert.ok(phaseTracker.includes("PH-01 remains NOT AUTHORIZED"), "Phase tracker must preserve PH-01 authorization boundary");

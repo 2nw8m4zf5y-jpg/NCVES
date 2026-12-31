@@ -1,0 +1,17 @@
+# NCVES PH-00 Evidence Package Index — Addendum 108
+
+Date: 2026-12-31
+Session: NCVES-SESSION-20261231-AUDIT032-RESUME-14
+Status: NON-NORMATIVE / ADDITIVE
+
+| Artifact | NCVES path | Documents path |
+|---|---|---|
+| PH-00 Foundation Evidence Coverage Baseline 001 | research/PH00/NCVES_PH00_FOUNDATION_EVIDENCE_COVERAGE_BASELINE_001.md | ncves отчеты/исследования/PH00/NCVES_PH00_FOUNDATION_EVIDENCE_COVERAGE_BASELINE_001.md |
+| Requirement Coverage Profile 001 | research/PH00/NCVES_PH00_REQUIREMENT_COVERAGE_PROFILE_001.csv | ncves отчеты/исследования/PH00/NCVES_PH00_REQUIREMENT_COVERAGE_PROFILE_001.csv |
+| RP-06 Evidence Handoff 001 | research/PH00/NCVES_AUDIT032_RP06_EVIDENCE_HANDOFF_001.md | ncves отчеты/исследования/PH00/NCVES_AUDIT032_RP06_EVIDENCE_HANDOFF_001.md |
+| Recovery Checkpoint 015 | research/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_015.md | ncves отчеты/исследования/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_015.md |
+| Session Log Addendum 125 | research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_125.md | ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_125.md |
+| Event Journal Addendum 081 | research/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261231_SESSION_14_ADDENDUM_081.md | ncves отчеты/исследования/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261231_SESSION_14_ADDENDUM_081.md |
+| Sync Manifest Addendum 132 | research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_041_ADDENDUM_132.md | ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_041_ADDENDUM_132.md |
+
+End of Index Addendum 108.

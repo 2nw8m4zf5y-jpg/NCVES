@@ -1,0 +1,60 @@
+# NCGS-AUD-2026-004 / F-049 — Auditor record contradiction
+
+Date: 2026-12-31
+Status: CONFLICTED AUDITOR RECORDS / CLARIFICATION REQUIRED
+Mode: Evidence reconciliation only; Engineering does not amend Auditor-owned reports.
+
+## Exact Auditor sources
+
+1. **Auditor Addendum 004-001**
+   - Path: `ncves отчеты/аудитор-для-инженера/reports/20261231_NCGS_LEVEL2_AUDITOR_FINDINGS_ADDENDUM_AUDIT_065_004.csv`
+   - Blob: `94750249ca32303432cff6d984e62bd641699a9c`
+   - Introducing commit: `8d46f8825392525a75cc489b95a1d09ea17d4eb0`
+   - Commit time: 2026-12-31T05:33:45Z
+   - Row `NCGS-AUD-2026-004-ADD-001` states that the claim of Rev0.5 omission is false and that this verifies the Researcher F-049 retraction. It keeps a separate ID-granularity question open.
+
+2. **Auditor Remediation Verification Register**
+   - Path: `ncves отчеты/аудитор-для-инженера/reports/20261231_NCGS_LEVEL2_REMEDIATION_VERIFICATION_REGISTER_AUDIT_065.csv`
+   - Blob: `51a923d7d2dbbf2f39768567791efdbbda2b592d`
+   - Introducing commit: `ebcde2ea915f2133624418873b7171aefac5e2be`
+   - Commit time: 2026-12-31T04:42:36Z
+   - Row `NCGS-AUD-2026-004` status: `RETRACTION VERIFIED; SEPARATE ID-GRANULARITY QUESTION OPEN`.
+
+3. **Auditor Final Closeout**
+   - Path: `ncves отчеты/аудитор-для-инженера/reports/20261231_NCGS_LEVEL2_AUDIT_065_CLOSEOUT.md`
+   - Blob: `ecb8388677be7f3312960498fa0a142a2cfd95fe`
+   - Introducing commit: `711908f2e3dcf4032214052bd134ac17106ef1f6`
+   - Commit time: 2026-12-31T05:40:02Z
+   - Section 2 states: `F-049 retraction: independent verification remains outstanding; no retraction acceptance is claimed.`
+
+4. **Auditor Final Continuation Checkpoint 011**
+   - Path: `ncves отчеты/аудитор-для-инженера/reports/20261231_NCGS_LEVEL2_CONTINUATION_CHECKPOINT_AUDIT_065_011.md`
+   - Blob: `67f5866d60f09787df225ca589f721382c73db6d`
+   - Introducing commit: `ad4c8e70d98e4fbff53a5ae93121270c43902b12`
+   - Commit time: 2026-12-31T05:39:50Z
+   - Open-findings section says F-049 retraction verification remains open/unresolved.
+
+## Contradiction
+
+The earlier Auditor addendum and remediation verification register explicitly mark the retraction VERIFIED, while the later closeout and final checkpoint state that independent retraction verification remains outstanding. The closeout/checkpoint were committed after the addendum. The Auditor records therefore conflict within the same Audit 065 stream.
+
+Engineering cannot choose which Auditor-owned record is authoritative or silently overwrite the Auditor's closeout. The status is recorded as CONFLICTED pending Auditor clarification.
+
+## Separate Owner decision
+
+Owner Decision ENG-NCGS-OD-004 separately approved representing SEC-001 Rev0.5 as NCGS-000758 while retaining Rev0.4 under NAGAPLAS-SEC-001. This decision resolves the Owner-controlled object-boundary choice in the Engineering candidate. It does not itself settle the Auditor record contradiction or constitute an Independent Auditor retest of the new ID.
+
+## Required Auditor clarification
+
+The Independent Auditor should issue an append-only correction or clarification that:
+1. states whether NCGS-AUD-2026-004-ADD-001 and the remediation register's `RETRACTION VERIFIED` disposition remain valid;
+2. corrects or supersedes the contradictory closeout/checkpoint wording without deleting historical records;
+3. distinguishes the false omission claim from the separate Rev0.5 ID-granularity question;
+4. retests NCGS-000758 and OD-004 on the exact current candidate SHA.
+
+## Non-claims
+
+- Engineering does not mark F-049 closed.
+- Engineering does not invalidate the Auditor's verified-retraction addendum.
+- No Auditor-owned file was modified.
+- No Owner acceptance or overall NCGS conformance is inferred.

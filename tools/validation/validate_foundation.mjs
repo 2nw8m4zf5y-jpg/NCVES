@@ -340,7 +340,7 @@ const readme = await read("README.md");
 assert.ok(charter.includes("new standalone product"), "Charter must identify NCVES as a new standalone product");
 assert.ok(charter.includes("not the starting backlog"), "Historical Level 4 must not become the new product baseline");
 assert.ok(readme.includes("PH-00"), "README must identify PH-00 as the starting phase");
-assert.ok(readme.includes("20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.4.1_DRAFT.md"), "README must point to the exact current Phase Tracker successor");
+assert.ok(readme.includes("20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.4.2_DRAFT.md"), "README must point to the exact current Phase Tracker successor");
 assert.ok(!readme.includes("20261224_NCVES_PHASE_STATUS_TRACKER.md"), "README must not continue to advertise the legacy Phase Tracker");
 assert.ok(readme.includes("Engineering Mandate Rev0.7.1"), "README must identify the active Engineering Mandate");
 assert.ok(readme.includes("ODR-REQ-001 Option A"), "README must reflect the recorded Gate-08 Owner direction");
@@ -423,7 +423,7 @@ const oracleRegistry = parseCsv(await read("specifications/verification/NCVES_OR
 assert.equal(oracleRegistry.length, 1, "Oracle registry schema must contain zero instantiated Oracle records");
 assert.equal(oracleRegistry[0].length, 19, "Oracle registry schema must contain 19 columns");
 
-const phaseTracker = await read("reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.4.1_DRAFT.md");
+const phaseTracker = await read("reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.4.2_DRAFT.md");
 assert.ok(phaseTracker.includes("GATE-08: Independent review — NOT STARTED / OPEN / NOT ACCEPTED."), "Gate-08 canonical name and status must match Owner Disposition ODR-REQ-001 Option A");
 assert.ok(phaseTracker.includes("Oracle/evaluation readiness remains required acceptance criteria"), "Oracle/evaluation readiness must remain a Gate-08 acceptance criterion");
 assert.ok(phaseTracker.includes("Mandate:** Rev0.7.1 APPROVED / ACTIVE"), "Phase tracker must reference active Engineering Mandate Rev0.7.1");

@@ -421,3 +421,8 @@ Proposal blob `48004d8308b4b6c1911ce6c1128242b0d53f29e5` recommends composite re
 
 The 2026-12-27 mapping labels F-006/F-008/F-010 as legacy dispositions, while the 2026-12-31 mapping labels them missing canonical rows. Source identities are recovered, but current disposition remains CONFLICTED pending Researcher/Auditor adjudication. Report blob `5fca8d17c3ea349eeeb9b9e1d8a2f7e2c2506037`.
 
+
+
+## 42. CI run #97 — source-binding change not runtime-verified
+
+Run #97 (`53029339207`) / job `164201640607` completed FAILURE with `steps=null`, `logs_url=null`, artifacts 0. The AI Interop source-binding update therefore has exact source/read-back evidence but no runtime CI result. Cause remains UNKNOWN. Evidence EVD-097.

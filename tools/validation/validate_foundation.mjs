@@ -340,6 +340,10 @@ const readme = await read("README.md");
 assert.ok(charter.includes("new standalone product"), "Charter must identify NCVES as a new standalone product");
 assert.ok(charter.includes("not the starting backlog"), "Historical Level 4 must not become the new product baseline");
 assert.ok(readme.includes("PH-00"), "README must identify PH-00 as the starting phase");
+assert.ok(readme.includes("20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.4.0_DRAFT.md"), "README must point to the exact current Phase Tracker successor");
+assert.ok(!readme.includes("20261224_NCVES_PHASE_STATUS_TRACKER.md"), "README must not continue to advertise the legacy Phase Tracker");
+assert.ok(readme.includes("Engineering Mandate Rev0.7.1"), "README must identify the active Engineering Mandate");
+assert.ok(readme.includes("ODR-REQ-001 Option A"), "README must reflect the recorded Gate-08 Owner direction");
 
 
 const ownerDecisionPath = "specifications/governance/NCVES_PH00_OWNER_DECISION_REGISTER_Rev0.1.0_DRAFT.csv";
@@ -419,10 +423,17 @@ const oracleRegistry = parseCsv(await read("specifications/verification/NCVES_OR
 assert.equal(oracleRegistry.length, 1, "Oracle registry schema must contain zero instantiated Oracle records");
 assert.equal(oracleRegistry[0].length, 19, "Oracle registry schema must contain 19 columns");
 
-const phaseTracker = await read("reports/foundation/20261224_NCVES_PHASE_STATUS_TRACKER.md");
-assert.ok(phaseTracker.includes("| NCVES-GATE-08 | Oracle and evaluation readiness | NOT STARTED |"), "Tracker Gate-08 label and status must match pinned Roadmap Rev1.2.0");
-assert.ok(!phaseTracker.includes("| NCVES-GATE-08 | Independent review |"), "Independent review must not be conflated with Gate-08");
-assert.ok(phaseTracker.includes("Independent review is tracked separately"), "Tracker must distinguish independent review from Gate-08");
+const phaseTracker = await read("reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.4.0_DRAFT.md");
+assert.ok(phaseTracker.includes("| NCVES-GATE-08 | Independent review | NOT STARTED / OPEN / NOT ACCEPTED |"), "Gate-08 canonical name must match Owner Disposition ODR-REQ-001 Option A");
+assert.ok(phaseTracker.includes("Oracle/evaluation readiness remains required acceptance criteria"), "Oracle/evaluation readiness must remain a Gate-08 acceptance criterion");
+assert.ok(phaseTracker.includes("Mandate:** Rev0.7.1 APPROVED / ACTIVE"), "Phase tracker must reference active Engineering Mandate Rev0.7.1");
+assert.ok(phaseTracker.includes("PH-01 remains NOT AUTHORIZED"), "Phase tracker must preserve PH-01 authorization boundary");
+assert.ok(!phaseTracker.includes("GATE-08: CONFLICTED / OWNER DIRECTION REQUIRED"), "Resolved Gate-08 label conflict must not remain current tracker state");
+const ownerDisposition = await read("research/PH00/NCVES_AUDIT032_OWNER_DISPOSITION_001.md");
+assert.ok(ownerDisposition.includes("ODR-REQ-001 / Gate-08"), "Owner disposition must contain the Gate-08 decision");
+assert.ok(ownerDisposition.includes("**Option A.** Canonical name remains **Independent review**"), "Validator must bind Gate-08 semantics to the recorded Owner option");
+assert.ok(ownerDisposition.includes("Oracle/evaluation readiness is part of its acceptance criteria"), "Owner decision must keep Oracle/evaluation readiness as criteria");
+
 
 const ownerDecisionProposal = await read("specifications/governance/NCVES_PH00_OWNER_DECISION_RECONCILIATION_PROPOSAL_Rev0.1.0_DRAFT.md");
 assert.ok(ownerDecisionProposal.includes("ID intentionally NOT ALLOCATED"), "Missing methodology applicability decision must not receive an unauthorized ID");

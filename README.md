@@ -2,7 +2,7 @@
 
 **Product status:** FOUNDATION / DRAFT  
 **Current starting phase:** PH-00 — Mission, user needs and research charter  
-**Current gate:** NCVES-GATE-00 — Charter  
+**Current gate:** NCVES-GATE-00 — Charter / OPEN / NOT ACCEPTED  
 **System contract input:** Rev0.3.0 — DRAFT / NOT EFFECTIVE  
 **Roadmap input:** Rev1.2.0 — DRAFT / NOT EFFECTIVE
 
@@ -23,6 +23,7 @@ This product starts at PH-00. The historical NAGAPLAS Level 4 250-case register 
 - [Lifecycle and State Machine](specifications/architecture/NCVES_LIFECYCLE_AND_STATE_MACHINE_Rev0.1.0_DRAFT.md)
 - [Source and Evidence Provenance](specifications/architecture/NCVES_SOURCE_AND_EVIDENCE_PROVENANCE_Rev0.1.0_DRAFT.md)
 - [Roadmap and Work-Package Model](specifications/architecture/NCVES_WORK_PACKAGE_AND_ROADMAP_MODEL_Rev0.1.0_DRAFT.md)
+- [Engineering Mandate Rev0.7.1 — APPROVED / ACTIVE](specifications/NCVES_ENGINEERING_MANDATE_Rev0.7.1.md)
 - [Oracle and Evaluation Model](specifications/architecture/NCVES_ORACLE_AND_EVALUATION_MODEL_Rev0.1.0_DRAFT.md)
 - [Capability and Extension Model](specifications/architecture/NCVES_EXTENSION_AND_CAPABILITY_MODEL_Rev0.1.0_DRAFT.md)
 - [310-item Proposed Requirements Register](specifications/requirements/NCVES_SYSTEM_REQUIREMENTS_REGISTER_Rev0.1.0_DRAFT.csv)
@@ -30,7 +31,7 @@ This product starts at PH-00. The historical NAGAPLAS Level 4 250-case register 
 - [Three-Family Synthetic Fixtures](specifications/fixtures/synthetic/NCVES_THREE_FAMILY_MODEL_FIXTURES_Rev0.1.0_DRAFT.json)
 - [Bounded Structural Check Record](reports/foundation/20261224_NCVES_THREE_FAMILY_FIXTURE_STRUCTURAL_CHECK.md)
 - [PH-00 Coverage Gap Review](reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md)
-- [PH-00 to PH-14 Phase Tracker](reports/foundation/20261224_NCVES_PHASE_STATUS_TRACKER.md)
+- [PH-00 to PH-14 Phase Tracker — Rev0.4.0](reports/foundation/20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.4.0_DRAFT.md)
 - [Stakeholder Needs Traceability](specifications/traceability/NCVES_STAKEHOLDER_NEEDS_TRACEABILITY_Rev0.1.0_DRAFT.csv)
 - [Public Engineering Method Adaptation](specifications/architecture/NCVES_ENGINEERING_METHOD_ADAPTATION_Rev0.1.0_DRAFT.md)
 - [Pinned Roadmap Rev1.2.0 Identifier Catalog](specifications/traceability/NCVES_ROADMAP_REFERENCE_CATALOG_Rev1.2.0_DRAFT.csv)
@@ -40,6 +41,9 @@ This product starts at PH-00. The historical NAGAPLAS Level 4 250-case register 
 - [PH-00 Acceptance Readiness Matrix](specifications/verification/NCVES_PH00_ACCEPTANCE_READINESS_MATRIX_Rev0.1.0_DRAFT.csv)
 - [Oracle Registry Schema](specifications/verification/NCVES_ORACLE_REGISTRY_SCHEMA_Rev0.1.0_DRAFT.csv)
 - [Owner Decision Reconciliation Proposal](specifications/governance/NCVES_PH00_OWNER_DECISION_RECONCILIATION_PROPOSAL_Rev0.1.0_DRAFT.md)
+- [NCVES-AUDIT-032 Remediation Plan Rev0.2.0](research/PH00/NCVES_AUDIT032_REMEDIATION_PACKAGE_PLAN_Rev0.2.0_DRAFT.md)
+- [NCVES-AUDIT-032 Checkpoint 019](research/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_019.md)
+- [PH-00 Active Evidence Index 006](research/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS051_SYS062_INDEX_002.md)
 
 ## Engineering sequence
 
@@ -53,8 +57,10 @@ The execution engine is deliberately not being started before the foundational d
 - System requirements: 310 records; all PROPOSED / DRAFT_INPUT_ONLY.
 - Foundation acceptance suite: 55 cases defined; all NOT_EXECUTED (21 PH-00 cases).
 - Three-family fixture structural check: bounded OBSERVATION recorded; not a gate verdict.
-- Independent review: PENDING.
-- Owner approval: NOT RECORDED.
+- Gate-08 Independent review: NOT STARTED / OPEN / NOT ACCEPTED. ODR-REQ-001 Option A selects the canonical name; Oracle/evaluation readiness remains required acceptance criteria; Oracle independence is NOT ESTABLISHED.
+- NCVES-AUDIT-032: FND-003/FND-012 successor corrections prepared; independent Auditor retest pending.
+- PH-01: NOT AUTHORIZED.
+- Owner approval of the PH-00 charter: NOT RECORDED. The separate Audit032 Owner dispositions do not constitute charter acceptance.
 - Runtime engine, real-source connectors, production persistence, build, deployment and production use: NOT IMPLEMENTED.
 
-A document, commit, test definition or successful structural check does not by itself pass an acceptance gate.
+ODR-REQ-001 Option A resolves the Gate-08 label only. A document, commit, test definition or successful structural check does not by itself pass an acceptance gate.

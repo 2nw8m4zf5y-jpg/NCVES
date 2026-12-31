@@ -1,0 +1,16 @@
+# NCVES PH-00 Evidence Package Index — Addendum 109
+
+Date: 2026-12-31
+Session: NCVES-SESSION-20261231-AUDIT032-RESUME-15
+Status: NON-NORMATIVE / ADDITIVE
+
+| Artifact | NCVES path | Documents path |
+|---|---|---|
+| Owner Decision Bundle 001 | research/PH00/NCVES_AUDIT032_OWNER_DECISION_BUNDLE_001.md | ncves отчеты/исследования/PH00/NCVES_AUDIT032_OWNER_DECISION_BUNDLE_001.md |
+| Owner Decision Register 002 | research/PH00/NCVES_AUDIT032_OWNER_DECISION_REGISTER_002.md | ncves отчеты/исследования/PH00/NCVES_AUDIT032_OWNER_DECISION_REGISTER_002.md |
+| Recovery Checkpoint 016 | research/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_016.md | ncves отчеты/исследования/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_016.md |
+| Session Log Addendum 126 | research/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_126.md | ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SESSION_LOG_041_ADDENDUM_126.md |
+| Event Journal Addendum 082 | research/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261231_SESSION_15_ADDENDUM_082.md | ncves отчеты/исследования/PH00/NCVES_PH00_SESSION_EVENT_JOURNAL_20261231_SESSION_15_ADDENDUM_082.md |
+| Sync Manifest Addendum 133 | research/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_041_ADDENDUM_133.md | ncves отчеты/исследования/PH00/NCVES_PH00_LAYER00_SYNC_MANIFEST_041_ADDENDUM_133.md |
+
+End of Index Addendum 109.

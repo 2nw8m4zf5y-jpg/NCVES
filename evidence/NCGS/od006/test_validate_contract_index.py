@@ -48,4 +48,25 @@ class ContractIndexValidationTests(unittest.TestCase):
   self.assertTrue(any("unresolved in PARTIAL index" in w for w in graph_warnings(d)))
  def test_deprecated_lifecycle_projection_is_supported(self):
   self.assertEqual(validate_document({**BASE,"lifecycle_state":"DEPRECATED"}),[])
+ def test_partial_index_emits_unresolved_parent_warning(self):
+  d={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_revision":"test","index_status":"PARTIAL","authority":"ENGINEERING_DRAFT","scope_notice":"partial fixture","entries":[{**BASE,"parent_contracts":[{"contract_id":"NAGAPLAS-MISSING-PARENT","revision":"1.0.0"}]}]}
+  self.assertTrue(any("parent_contracts" in w and "unresolved in PARTIAL index" in w for w in graph_warnings(d)))
+ def test_partial_index_emits_unresolved_child_warning(self):
+  d={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_revision":"test","index_status":"PARTIAL","authority":"ENGINEERING_DRAFT","scope_notice":"partial fixture","entries":[{**BASE,"child_contracts":[{"contract_id":"NAGAPLAS-MISSING-CHILD","revision":"1.0.0"}]}]}
+  self.assertTrue(any("child_contracts" in w and "unresolved in PARTIAL index" in w for w in graph_warnings(d)))
+ def test_long_hard_prerequisite_chain_avoids_recursion_limit(self):
+  entries=[]
+  for i in range(1200):
+   cid=f"CHAIN-{i:04d}";edges=[]
+   if i<1199: edges=[edge(cid,f"CHAIN-{i+1:04d}",f"LONG-{i:04d}",dependency="HARD_PREREQUISITE")]
+   entries.append({**BASE,"contract_id":cid,"revision":"1.0.0","edges":edges})
+  self.assertEqual(validate_document(entries),[])
+ def test_cycle_resolution_is_rejected_on_acyclic_hard_edge(self):
+  r={"strategy":"STAGED_BOOTSTRAP","rationale":"No cycle exists."};x=edge("A","B","ACYCLIC",dependency="HARD_PREREQUISITE",resolution=r)
+  self.assertTrue(any("cycle_resolution is only permitted" in e for e in validate_document({**BASE,"edges":[x]})))
+ def test_every_hard_cycle_edge_requires_resolution(self):
+  r={"strategy":"STAGED_BOOTSTRAP","rationale":"Temporary bootstrap breaks ordering cycle."}
+  a={**BASE,"contract_id":"A","revision":"1.0.0","edges":[edge("A","B","RESOLVED",dependency="HARD_PREREQUISITE",resolution=r)]}
+  b={**BASE,"contract_id":"B","revision":"1.0.0","edges":[edge("B","A","UNRESOLVED",dependency="HARD_PREREQUISITE")]}
+  self.assertTrue(any("HARD_PREREQUISITE cycle requires STAGED_BOOTSTRAP" in e for e in validate_document([a,b])))
 if __name__=="__main__": unittest.main()

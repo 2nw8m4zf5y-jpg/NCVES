@@ -427,3 +427,22 @@ The immutable raw mismatch register contains 434 unique IDs and the original map
 
 Auditor Addendum 004-001 and the Auditor Remediation Verification Register state `RETRACTION VERIFIED; SEPARATE ID-GRANULARITY QUESTION OPEN`. The later Final Closeout and Checkpoint 011 state that independent retraction verification remains outstanding. Engineering recorded the conflict in `NCGS_AUD_004_F049_RETRACTION_STATUS_CONTRADICTION_20261231.md` (blob `bed23e76d3159e40eca6ac404a1a980f0b8955aa`), Evidence EVD-096. Engineering does not select or rewrite Auditor-owned records. Auditor clarification is required. Owner OD-004 has separately approved the Rev0.5 object boundary / ID 000758, but independent retest of that decision remains pending.
 
+
+
+
+## 43. AI Copilot v1.2.0 original source restored and index pointer corrected
+
+The exact Owner-provided Library JSON `ai-copilot-contract-v1.2.json` (47,322 characters; JSON parse PASS) was restored unchanged to `contracts/canonical/sources/ai-copilot-contract-v1.2.json`, blob `f741574358a746b576890db1592775abeaee55e1`. The NCGS entry `NAGAPLAS-AI-INTEROP-001` now points to that exact source and revision 1.2.0; index blob `fbeaf5b76546d830a5ac5326dbe840307ecfaa86`. The Documents Markdown file remains a separate review wrapper. The Bimob feature branch JSON variant has the same declared version but differs in one field (`performance_budgets_v1_2.status`, Russian vs English). Its authority/derivation remains unresolved and it is recorded as a non-byte-identical variant. Report blob `8867beb60ea2f3099230ac6b8f99bdac1c95a8f4`, Evidence EVD-098/EVD-099/EVD-102.
+
+## 44. Additional Bimob contract/proposal candidates found
+
+Bimob branch `feature/nagaplas-foundation-001` (HEAD `e11e41764d507f5f3593c89d817f6aa965ca0ed0`, PR #20 OPEN / DRAFT / NOT MERGED) contains AI Copilot v1.1.0, Workspace Design Contract W0, Workspace Grid Contract 104×48, UI Coordinate Contract 104×48, and two wall topology contract proposals. A further proposed ADR-007 exists in `architecture/kernel-extension-contracts-current` and `feature/kernel-extension-contracts-v1` (same blob `4139d8d815346966325fe25576dd00482e7b5b11`). Candidate scans are recorded in EVD-100/EVD-103. No new contract ID or classification was assigned.
+
+## 45. OD-007 proposal — revision and source artifact model
+
+The current validator rejects repeated `contract_id` even when revisions differ, and each entry has only one `canonical_source`. This prevents complete representation of all revisions and source variants required by OD-005. Owner Decision Proposal OD-007 recommends composite identity `(contract_id, revision)` and `source_artifacts[]` with exact provenance. It also recommends Documents + Bimob as contract repositories and treats NAGAPLAS-EAX/NCVES/ChatGPT-Collaboration-Archive as evidence/recovery repositories unless Owner explicitly authorizes otherwise. Proposal blob `48004d8308b4b6c1911ce6c1128242b0d53f29e5`, Evidence EVD-101. No schema/index implementation is authorized until Owner approval.
+
+## 46. F-006/F-008/F-010 legacy versus missing-row conflict
+
+The 2026-12-27 Engineering mapping classifies F-006/F-008/F-010 as legacy dispositions; the 2026-12-31 mapping classifies them as missing canonical rows in the pinned 43-row register. The historical EAX register snapshot and issues #132/#134/#136 recover source records, but do not determine the current authoritative disposition. The conflict is documented in report blob `5fca8d17c3ea349eeeb9b9e1d8a2f7e2c2506037`, Evidence EVD-104. Researcher/Auditor must adjudicate without discarding either history. F-010 split-rubric acceptance criteria remain unresolved.
+

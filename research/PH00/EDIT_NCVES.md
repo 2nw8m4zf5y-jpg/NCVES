@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.2.7  
+**Revision:** 0.2.8  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1436,7 +1436,7 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 **Pre-write NCVES HEAD:** `1e9707c509b6f6bb0fc970a431d3403753de0da3`.  
 **Pre-write Documents HEAD:** `e83a7af45904769ec608050b89e4531b266cd894`.
 
-### NCVES-EDIT-0067 — 38 frozen Audit-032 cases
+#### Progress update — NCVES-EDIT-0067 — 38 frozen Audit-032 cases
 
 - The authoritative Master Test Register, Audit Report, Findings Register and Evidence Matrix are now recovered by exact Git blob SHA from Documents; their canonical path/publication commit remains NOT_IDENTIFIED.
 - Derived Engineering reconciliation Rev0.1.2 and current-source recheck report T01…T08 are published and exactly mirrored.
@@ -1445,13 +1445,13 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - Frozen Auditor tests re-executed: 0. Engineering test re-performance claimed: 0. Independent Auditor retests: 0.
 - **Status:** OPEN / ENGINEERING ACTION REQUIRED / AUDITOR RETEST REQUIRED. No acceptance or closure.
 
-### NCVES-EDIT-0083 — Engineer-to-Auditor LATEST pointer
+#### Progress update — NCVES-EDIT-0083 — Engineer-to-Auditor LATEST pointer
 
 - T03 current-source recheck reconfirmed: Documents main LATEST points to REPORT-035 (blob `c8a13a99e55bc689b037d91a9444bbd2aed0d545`); the working-branch LATEST still points to REPORT-039 (blob `bc9ec0708ee9957e427fe33767e80c60712c8d7c`).
 - The NCVES branch is 906 commits ahead / 3 behind main; no PR targets the exact current HEAD. PR #4 is a separate ancestor branch; PR #5 is a cleanup proposal.
 - **Status:** OPEN / ENGINEERING ACTION REQUIRED. Required next correction remains a new Engineer RDX report bound to exact current NCVES and Documents HEADs, followed by an append-only INDEX/LATEST update on the authorized working branch. Do not write to main, merge, retarget or request Auditor review until the report and pointer are read-back verified.
 
-### NCVES-EDIT-0068 — NCVES-wide issue and improvement inventory
+#### Progress update — NCVES-EDIT-0068 — NCVES-wide issue and improvement inventory
 
 - Remains OPEN. The next bounded source sweep continues through PH-00…PH-14 after the remaining Audit-032 source rechecks.
 - New issues are not inferred from this recheck; create new stable IDs only for separately evidenced findings.
@@ -1465,3 +1465,46 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - No main cleanup, PR, merge, release, deployment or normative activation was performed.
 
 **End of EDIT NCVES Rev0.2.7.**
+
+ 
+## 20. Rev0.2.8 — Audit-032 current-source recheck batch 2 (T23…T27)
+
+**Package:** NCVES-PKG-AUD032-CURRENT-SOURCE-RECHECK-002  
+**Pre-write NCVES HEAD:** `52bfb1ac609dd6783d33add7134d157c7457b1b7`.  
+**Pre-write Documents HEAD:** `e94350a7b35019914ef82e8cec23761298e7badd`.
+
+### NCVES-EDIT-0089 — Frozen Audit-032 Master Test Register evidence mapping mismatch (T25/T26)
+
+- **Source:** immutable Master Test Register blob `f5b2e3c2d452756bf0ee5c660a3283aaa6c5959b`; immutable Evidence Matrix blob `c3ae09b9e3d731a2c39bdf0fb3cdd9090da26a61`.
+- **Observed T25:** test description requires B06 report/index identity but cites E52/E53/E55, which are the PH-00 readiness matrix, threat/data-flow worksheet and requirement-origin worksheet. Relevant B06 evidence IDs are E44/E45/E47.
+- **Observed T26:** test description requires 42 source references to resolve but cites E50/E51, which are the Requirements Register and Foundation Acceptance Tests. Relevant artifacts are E42/E43 (SYS140…SYS147 review matrix and source register).
+- **Impact:** frozen PASS_NARROW results cannot be reproduced from the cited Evidence Matrix IDs without an explicit Auditor mapping correction.
+- **Required action:** Independent Auditor must correct or formally disposition the frozen evidence-ID mapping; preserve the original register and audit history. Engineering must not edit Auditor-owned source files.
+- **Status:** OPEN / AUDITOR ACTION REQUIRED / SOURCE REGISTER FROZEN.
+- **Auditor disposition:** NOT YET REVIEWED.
+
+### NCVES-EDIT-0090 — Active Evidence Index 004 omits later B06 successor artifacts
+
+- **Source:** `NCVES_PH00_RESEARCH_REVIEW_SYS035_SYS050_INDEX_004.md`, blob `e222f62d5d0ef0d55572a2d9b2f268a027642cfb`.
+- **Observed:** Index004 lists B06 report Rev0.2.1 and B06 Evidence Matrix Rev0.2.0 as active. Later current-branch successors exist: B06 report Rev0.2.3 (blob `9ae9ce7e63fa0c52a167989ac752d725281d7794`), B06 Evidence Matrix Rev0.2.2 (blob `91101dce07e7d961c5a50530fb0ca4133330dbdd`) and B06 Mapping Disposition Rev0.2.4 (blob `3b06c6e2dcf0b5912620fbb40ed927732a353f65`). These later artifacts are exact NCVES/Documents mirrors but are absent from Index004.
+- **Impact:** the active review index does not identify the latest B06 artifact set and can misdirect downstream review.
+- **Required correction:** after the remaining B06 source/authority checks, publish append-only Evidence Index 005 that identifies the exact current report, matrix, mapping disposition and correction addenda. Preserve Index004 unchanged.
+- **Cross-link:** NCVES-EDIT-0031 (historical B06 report-path/content identity defect).
+- **Status:** OPEN / ENGINEERING ACTION REQUIRED / AUDITOR RETEST REQUIRED.
+
+### Existing linked issue updates
+
+- **NCVES-EDIT-0031:** remains OPEN. T25 current-source recheck confirms the later B06 successor set is not yet reflected in active Index004; NCVES-EDIT-0090 tracks the distinct index-freshness correction.
+- **NCVES-EDIT-0083:** remains OPEN / ENGINEERING ACTION REQUIRED. Working Engineer LATEST remains REPORT039 while main LATEST is REPORT035; the next exact-current-HEAD Engineer RDX report and authorized working-branch INDEX/LATEST update remain required after the remaining source checks.
+- **NCVES-EDIT-0068:** remains OPEN for the wider PH-00…PH-14 source and improvement inventory.
+
+### Revision and acceptance boundary
+
+- NCVES-EDIT-0001…0090 are present: 90 unique sequential stable IDs, no gaps or duplicates.
+- No Auditor-owned source artifact was edited.
+- No frozen test, negative mutation test, acceptance test or PH-00 readiness test was executed.
+- No Auditor finding, gate, phase, requirement, Owner Decision, contract or roadmap was accepted or closed.
+- PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
+- No main cleanup, PR, merge, release, deployment or normative activation was performed.
+
+**End of EDIT NCVES Rev0.2.8.**

@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.2.2  
+**Revision:** 0.2.3  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1308,3 +1308,46 @@ This revision retains all records 0001…0083 from Rev0.2.1 and appends the foll
 - Source reports, frozen test registers, formal findings, Owner decisions, requirements, test/Oracle registers and Auditor-owned artifacts remain authoritative and are not replaced by EDIT.
 
 **End of EDIT NCVES Rev0.2.2.**
+
+
+## 15. Rev0.2.3 — Audit-032 test evidence defects discovered during row-level reconciliation
+
+This revision retains records 0001…0083 and appends two distinct source-test findings. The frozen Auditor register is not edited.
+
+### NCVES-EDIT-0084 — AUD032-T19 evidence pointer E23 does not identify the 16-row matrix under test
+
+- Source: Master Test Register blob f5b2e3c2d452756bf0ee5c660a3283aaa6c5959b; Evidence Matrix blob c3ae09b9e3d731a2c39bdf0fb3cdd9090da26a61.
+- Test claim: AUD032-T19 says it inspects a 16-row non-PH00 matrix and records PASS with evidence E23.
+- Observed: E23 resolves to NCVES_SYS288_BATCH007_NONPH00_CROSS_CONTEXT_RECONCILIATION_SYS172_SYS175_MATRIX_Rev0.1.0_DRAFT.csv, blob 0254894669c66ef91997afbe6ae41b03ca5f2c30, which contains 4 rows (SYS-172…SYS-175). The separate 16-row matrix is research/non-PH00/NCVES_NONPH00_SYS172_187_TRACEABILITY_RECONCILIATION_MATRIX_Rev0.1.1_DRAFT.csv, blob b638a1d0ff91ef910956308b7dca7a06c9b51f61; it is not the E23 artifact.
+- Impact: frozen PASS cannot be verified from the cited evidence; evidence-to-test binding is defective.
+- Required correction: Auditor identifies the intended 16-row artifact, binds its exact path/branch/commit/blob to the test, corrects the evidence matrix, and performs an independent retest.
+- Severity: NOT RATED IN SOURCE.
+- Status: OPEN / WAITING_AUDITOR.
+
+### NCVES-EDIT-0085 — AUD032-T20 test objective and requirement mapping are semantically inconsistent
+
+- Source: Master Test Register blob f5b2e3c2d452756bf0ee5c660a3283aaa6c5959b; Evidence Matrix blob c3ae09b9e3d731a2c39bdf0fb3cdd9090da26a61; Requirements Register blob 48ba9c818ce27ba001fef303e790782f726b39fe.
+- Test definition: AUD032-T20 maps to SYS-180 and describes its objective as “Check dedicated decision-record WI”; its observed result is OPEN.
+- Exact requirement text: SYS-180 prohibits freezing a distributed architecture/technology stack before data lifecycle, scale, security, offline, concurrency and budget requirements are evaluated. SYS-290 separately requires immutable architecture decision records. The cited E23 artifact is a four-row SYS-172…SYS-175 matrix and contains neither SYS-180 nor SYS-290. No SYS-180-specific decision-record WI artifact was found in the inspected PH-00 directory.
+- Impact: test intent, requirement scope and cited evidence are not demonstrably aligned; a PASS/OPEN result cannot be interpreted reliably.
+- Required correction: Auditor clarifies whether the test is about SYS-180 architecture-freeze preconditions or SYS-290 architecture decision-record completeness; define the exact requirement/WI/evidence scope and expected result. Do not silently substitute SYS-290 for SYS-180.
+- Severity: NOT RATED IN SOURCE.
+- Status: OPEN / WAITING_AUDITOR.
+
+### Updated frozen-test reconciliation boundary
+
+- AUD032-T19 and AUD032-T20 are now independently flagged for evidence/scope integrity.
+- AUD032-T21 received a narrow current-source recheck: both current draft models contain SYS-186/SYS-187; no broader acceptance is implied.
+- AUD032-T22 and T36 remain stale due Engineer LATEST REPORT039.
+- AUD032-T28 confirms B007 REC-F005 remains partially remediated/open and REC-F007/REC-F010 remain open.
+- The 38-row matrix Rev0.1.1 is a derived Engineering reconciliation only; original Master Test Register, Evidence Matrix and Audit report remain Auditor-owned source artifacts.
+- No frozen test was re-executed by Engineering; independent Auditor retest is not performed.
+
+### Rev0.2.3 register count
+
+- Previous records: NCVES-EDIT-0001…0083 retained.
+- New records: NCVES-EDIT-0084…0085.
+- Current total: 85 unique stable EDIT IDs, 0001…0085.
+- No source finding, frozen test result, phase, gate, contract, roadmap or Owner decision is closed or accepted by this revision.
+
+**End of EDIT NCVES Rev0.2.3.**

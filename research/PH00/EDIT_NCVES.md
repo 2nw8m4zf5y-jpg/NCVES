@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.2.1  
+**Revision:** 0.2.2  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1231,3 +1231,80 @@ This revision is append-only with respect to the original 68 records. No origina
 - All source artifacts remain in their governing locations; EDIT is not their replacement.
 
 **End of EDIT NCVES Rev0.2.1.**
+
+
+## 14. Rev0.2.2 — Audit-032 frozen tests and current-source reconciliation
+
+This revision retains all records 0001…0083 from Rev0.2.1 and appends the following source-recovery and current-state corrections. Frozen Auditor results are not overwritten by Engineering rechecks.
+
+### Correction to NCVES-EDIT-0067 — 38-test register bytes recovered
+
+- The Master Test Register content was recovered by exact Git blob lookup: f5b2e3c2d452756bf0ee5c660a3283aaa6c5959b.
+- It contains 38 frozen cases AUD032-T01…AUD032-T38. The source report blob is be8335e700aa57d6df4e2d329989aca1c996ec78; Findings Register blob 21adf3ed783ea5457be36d28ac9319a8b6772e27; Evidence Matrix blob c3ae09b9e3d731a2c39bdf0fb3cdd9090da26a61.
+- The report declares a Master Test Register blob SHA but does not identify a file path or creation commit. The report path declared by the report was not found in the current Documents working-branch tree; Documents Auditor LATEST still points to Audit-028. This provenance/discoverability gap is tracked separately in EDIT-0079 and EDIT-0080.
+- A derived 38-row reconciliation matrix is published at NCVES_AUDIT032_FROZEN_TEST_RECONCILIATION_Rev0.1.0_DRAFT.csv. It preserves all eight original columns and adds source blob bindings, current recheck status, limits and independent-retest state. It is not the original Auditor register and does not replace it.
+- Cases T09–T18, T32–T33, T36–T38 received bounded current-source rechecks as recorded in the derived matrix. Other cases remain NOT_RECHECKED_IN_THIS_PACKAGE.
+- No frozen test was re-executed by Engineering in this package. The original source result remains separately preserved; every engineering re-performance status is NOT_REPERFORMED_IN_THIS_PACKAGE.
+- EDIT-0067 remains OPEN / RETEST REQUIRED until source path/commit provenance and all 38 evidence references are resolved and the required independent retest is completed.
+
+### NCVES-EDIT-0079 — Audit-032 Master Test Register source path and commit provenance missing
+
+- Source: Audit-032 report blob be8335e700aa57d6df4e2d329989aca1c996ec78 and retest addendum blob 94fdc08560f8aa6e1a396e0b6487f5894f2bb22d; declared Master Test Register blob f5b2e3c2d452756bf0ee5c660a3283aaa6c5959b.
+- Observed: the exact register bytes are retrievable from the Documents Git object database, but the file path and creation commit are not identified in the current working tree or in the addendum. The report does not bind the register to a retrievable path/commit.
+- Impact: source provenance, immutability and audit reproducibility cannot be fully verified from a blob-only reference.
+- Required correction: Auditor must identify the canonical report/register paths and publication commit, publish or restore the immutable source package in the Auditor report channel, and update INDEX/LATEST atomically. Engineering must not invent or republish the Auditor source as canonical.
+- Status: OPEN / WAITING_AUDITOR.
+
+### NCVES-EDIT-0080 — Audit-032 report channel LATEST remains stale
+
+- Source: Documents Auditor LATEST blob c4399d5261605b350a33f5529a8b0c800ed4813b; Audit-032 report blob be8335e700aa57d6df4e2d329989aca1c996ec78; Findings Register blob 21adf3ed783ea5457be36d28ac9319a8b6772e27; Evidence Matrix blob c3ae09b9e3d731a2c39bdf0fb3cdd9090da26a61.
+- Observed: the current Documents Auditor LATEST pointer identifies NCVES-AUDIT-028, while Audit-032 report and its companion registers are blob-retrievable but their declared report path is not present in the inspected working-branch tree.
+- Impact: the newest reported audit is not discoverable through the canonical latest pointer; downstream Engineering may consume a stale audit baseline.
+- Required correction: Independent Auditor publishes immutable Audit-032 report, findings register, evidence matrix and Master Test Register with exact paths/blob/commit metadata, then updates INDEX and LATEST in the same commit. Engineering does not modify the Auditor-owned channel.
+- Status: OPEN / WAITING_AUDITOR.
+
+### NCVES-EDIT-0081 — README Phase Tracker link label does not match linked revision
+
+- Source: NCVES README blob 03b215c82eb7b42c0be11f0830b233b76b465c13, line 34; linked tracker blob 40cdf67133b0b7cd026b92cc9c155761161c5b3f.
+- Observed: README link text says Rev0.4.0 while the linked file is 20261226_NCVES_PHASE_STATUS_TRACKER_Rev0.4.2_DRAFT.md.
+- Required correction: create a controlled README successor with the link label matching the exact file revision; preserve all other links and status boundaries; rerun exact-head CI and read-back.
+- Severity: NOT RATED IN SOURCE.
+- Status: OPEN.
+
+### NCVES-EDIT-0082 — Threat-model successor revision is not selected by README/validator
+
+- Sources: README blob 03b215c82eb7b42c0be11f0830b233b76b465c13; validator blob 94a6132c2597722e64c96313eecbdd736f3fef18; Threat Model Rev0.2.0 blob ecdb1b1ce8832273929b1711b37aa9486cb73c68; worksheet Rev0.2.0 blob f654cf4ff77e33990b6f802689930eae94c7e91d; README-linked Rev0.1.0 artifacts remain separate.
+- Observed: README and validator explicitly consume the Rev0.1.0 threat model/worksheet, while Rev0.2.0 successors exist with expanded data-flow and per-threat fields. Validator checks only the Rev0.1.0 worksheet. The repository does not clearly state whether Rev0.2.0 supersedes or supplements Rev0.1.0.
+- Required correction: establish the authoritative current draft revision and its predecessor/successor relation; align README, assessment method, threat model, worksheet and validator to that exact revision; add structural and negative tests for the selected schema. Do not silently overwrite Rev0.1.0 or claim security acceptance.
+- Severity: NOT RATED IN SOURCE.
+- Status: OPEN / SOURCE-OF-TRUTH RECONCILIATION REQUIRED.
+
+### NCVES-EDIT-0083 — Engineer-to-Auditor LATEST remains bound to stale REPORT-039
+
+- Source: Documents Engineer LATEST blob bc9ec0708ee9957e427fe33767e80c60712c8d7c; current NCVES branch pre-matrix HEAD db0b17fb1f74d2c32a3d1bb1137c271a8b2a9ac4; checkpoint referenced by REPORT-039: 49162533735109079c22f40a2713ac86b593675d.
+- Observed: the Engineer LATEST pointer still identifies REPORT-039 from 2026-12-25 and records a checkpoint that predates the current working HEAD. Audit-032 independently recorded the RDX intake as blocked/stale; no current exact-head Engineer handoff was found in the inspected Documents channel.
+- Impact: Independent Auditor may review stale evidence or wrong branch topology.
+- Required correction: prepare a new Engineer report bound to exact current NCVES and Documents HEADs, exact active mandate and current package evidence; update Engineer INDEX/LATEST through the authorized append-only report bridge; request Auditor review only after publication/read-back.
+- Status: OPEN / ENGINEERING ACTION REQUIRED. Cross-link possible overlap with EDIT-0065; do not merge without item-level reconciliation.
+
+### Current narrow recheck summary (not closure)
+
+- Foundation acceptance tests: 55/55 NOT_EXECUTED.
+- PH-00 readiness matrix: 33/33 NOT_READY and NOT_EXECUTED.
+- Requirement origin: 310/310 UNASSESSED / NOT_ESTABLISHED.
+- Non-PH00 origin: 272/272 UNASSESSED / INCOMPLETE_DRAFT.
+- Oracle registry: zero instantiated Oracle rows.
+- Group07: 25/25 origins not established; stakeholder mapping pending; Oracle designs remain proposals.
+- Gate-08: canonical name/criteria alignment implemented under Owner Option A; current exact-head static CI run 53099828245 passed on HEAD db0b17fb1f74d2c32a3d1bb1137c271a8b2a9ac4; Gate-08 remains OPEN/NOT ACCEPTED pending independent review and Oracle readiness.
+- ODR Rev0.2.0 is exactly mirrored between NCVES and Documents (shared blob 256b73df6b13aec7be3a8ec29a3063c325de05a0); this is a draft successor and does not turn the original controlled ODR or final Owner acceptance into completed work.
+- Threat-model Rev0.2.0 is richer but remains DRAFT / NOT TESTED / NOT OWNER-ACCEPTED; README/validator version alignment remains open.
+- No test execution, security acceptance, phase acceptance, Gate pass, PH-01 authorization, Auditor closure or Owner final acceptance is claimed.
+
+### Rev0.2.2 register count
+
+- Previous records: NCVES-EDIT-0001…0083 retained.
+- New records: NCVES-EDIT-0079…0083 (five new items; see correction to 0067 above).
+- Total: 83 unique stable IDs, NCVES-EDIT-0001…0083.
+- Source reports, frozen test registers, formal findings, Owner decisions, requirements, test/Oracle registers and Auditor-owned artifacts remain authoritative and are not replaced by EDIT.
+
+**End of EDIT NCVES Rev0.2.2.**

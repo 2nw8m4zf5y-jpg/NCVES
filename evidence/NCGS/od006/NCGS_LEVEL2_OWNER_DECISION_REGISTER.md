@@ -144,3 +144,28 @@ Decision: repository `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository u
 Authority/evidence: EAX archive conversation `conv-20261224-ncgs-pilot-001`; Owner record `EAX-NCGS-LEVEL2-OWNER-106`; exact blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`; archive commit `7c68b8df54036c0a661e9e0b278023266f9fcd82`.
 
 Boundaries: this decision authorizes repository-level inventory and provenance discovery. It does not approve any candidate artifact as a standalone contract, assign new NCGS IDs, decide source-artifact versus contract identity, approve lifecycle/classification values, authorize product implementation, approve OD-007, or mark the index COMPLETE. The prior eight candidate artifacts and newly observed ADR-001…ADR-005 remain subject to OD-005 classification and evidence-based deduplication. No normative NCGS contract change is made by this decision.
+
+
+## I. ENG-NCGS-OD-009 — delegated Owner authority for NCGS contract decisions
+
+**Status:** GRANTED / ACTIVE WITHIN SCOPE  
+**Grant date:** 2027-01-01  
+**Granting actor:** Owner  
+**Delegated actor:** NAGAPLAS Engineering Assistant, exercising delegated Owner authority  
+**Exact Owner instruction:** “я разрешаю все изменения которые должен делать владелец в контракте ncgs, делать инженеру”.
+
+### Decision
+
+The Owner delegates authority to Engineering to make and apply the Owner-level decisions necessary to develop, correct, amend and complete the NCGS contract itself, including NCGS-specific normative clauses, definitions, authority/lifecycle rules, classifications, relationship semantics, identifier policy, schemas, registry structures, evidence/traceability controls, acceptance criteria and supporting NCGS artifacts.
+
+This includes adjudicating prior NCGS-only Owner-gated decisions (including OD-007) when the evidence and contract rules support a defensible decision. It does not mean OD-007 or any other prior proposal is automatically approved; Engineering must issue a separate reasoned decision entry before implementation.
+
+### Boundaries
+
+The delegation does not extend to ADR-006 or another independent contract; product direction or unrelated architecture; NCGS Rev0.3.2 on main; Frozen F001–F120; protected branch operations, merges, releases or deployments; repository settings, credentials, secrets or access controls; Auditor-owned records; independent audit verdicts; or final Owner/human acceptance.
+
+### Mandatory controls
+
+Every delegated decision must be append-only and identify the delegation, decision ID, exact scope, evidence, source revisions, alternatives, rationale, assumptions/unknowns, affected requirements/files/tests, implementation and verification criteria, exact Git identities and independent-audit status. Engineering must preserve prior records, use the NAGAPLAS Independent Critical Thinking Protocol and submit changed exact SHAs for independent verification. If evidence is insufficient, defer rather than guess.
+
+**Mandate source:** Prompts/001_engineering_ncgs_promt.md, §1.1.1 and §26.

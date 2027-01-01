@@ -239,3 +239,23 @@ The mandatory execution-gate validator and its five regression tests **PASSED** 
 Root cause confirmed: `contract-index-expected-inventory.rev040.engineering.json` pinned stale Owner Decision Register blob `b61d79406a33a5181c14a28d8a2585d9e81e0bf8`, while the live branch file is blob `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`. The expected inventory also contained a stale scope notice saying Bimob had not yet been Owner-confirmed, contradicting OD-008. The Engineering candidate expected-inventory file is being corrected to bind the live register and accurately state that Bimob is in scope while candidate classification remains incomplete and the index stays PARTIAL. The Owner Decision Register itself is not changed.
 
 This is an EDIT-003/EDIT-009 linked evidence correction, not a normative amendment. New evidence row `NCGS-ENG-EVD-135`. CI must be rerun on the exact corrected SHA; no overall CI pass is claimed until every workflow step passes.
+
+
+## 18. Execution update 010 — protocol CI verified and inventory binding corrected (2027-01-01)
+
+<badge>Protocol gate CI verified</badge>
+
+Workflow run #53100260579, job 164431465077, completed SUCCESS on exact Documents commit `a85da53a0146bfa97592d1d93822c0b9f5f37aaa`. All workflow steps passed, including:
+- mandatory execution-gate validator;
+- five execution-gate regression tests;
+- complete configured contract-index, preview and date-time test suite;
+- contract-index instance and expected-inventory validation;
+- all 758 registry object and Audit 065 mismatch crosswalk reconciliation.
+
+The two earlier workflow runs #53099936575 and #53100076774 correctly exposed a stale OD-005 source binding. The expected-inventory candidate was corrected to live Owner Decision Register blob `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`; its scope notice now reflects Owner-confirmed Bimob inclusion while keeping global inventory PARTIAL. The Owner Decision Register itself was not changed.
+
+Raw job log saved as `contracts/NCGS/remediation/evidence/NCGS_EXECUTION_GATE_CI_RUN_105_SUCCESS_LOG_20270101.txt`, blob `e5c29ac4ebb62bc8e49602e5b636b02495a1f843`. Workflow run #105 artifact ID `18384639702`, size 1346 bytes, GitHub-reported ZIP SHA-256 `766d51cc6140b9e42d1853016d487ff16e9071cb0c92a090318ce680211c7cf6` (artifact bytes not downloaded/recomputed; metadata only).
+
+The new protocol is CI-verified for its configured schema/selection checks on the exact commit above. This does not prove that the assistant can never deviate, that every source claim is true without read-back, or that NCGS is accepted. Documents ↔ NCVES mirror for the protocol increment was verified for the 13-file set listed in Checkpoint 025; the subsequent CI log and closeout update still require mirror/read-back.
+
+Current Resume rule remains EDIT-007/008 evidence reconciliation. EDIT-006 historical IDs 000751–000757 remain UNPROVEN. NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.

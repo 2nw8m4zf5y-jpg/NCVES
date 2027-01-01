@@ -597,3 +597,8 @@ Unknowns: v1.2 canonical value/localization policy, v1.1 lifecycle, workspace/gr
 ## 64. EDIT-003 / EDIT-009 — stale expected-inventory source binding
 
 CI runs #53099936575 and #53100076774 passed the new execution-gate validator and all 55 configured unittest methods, including five execution-gate tests, but failed at the contract-index CLI with `source decision register blob SHA differs from expected inventory`. Direct source comparison confirmed expected-inventory source binding was stale (`b61d79406a33a5181c14a28d8a2585d9e81e0bf8`) while live OD-005 Owner Decision Register blob is `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`. The expected-inventory file is corrected to the live blob and its scope notice now reflects Owner-confirmed Bimob scope while retaining PARTIAL inventory status. No Owner Decision Register or normative source is modified. CI retest pending.
+
+
+## 65. NCGS mandatory execution protocol — CI verification
+
+Workflow run #53100260579 / job 164431465077 completed SUCCESS on exact source commit `a85da53a0146bfa97592d1d93822c0b9f5f37aaa`. The execution-gate validator, five gate regression tests, full configured unittest suite, contract-index CLI and 758-object registry reconciliation all passed. Raw job log blob: `e5c29ac4ebb62bc8e49602e5b636b02495a1f843`. The expected-inventory OD-005 register SHA was corrected from stale `b61d794...` to live `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`; Bimob scope notice now reflects OD-008 while global index remains PARTIAL. This validates configured CI only; it is not Auditor or Owner acceptance.

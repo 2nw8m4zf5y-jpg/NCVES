@@ -1762,3 +1762,29 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - No requirement, mapping, Gate, phase, Contract, Roadmap or Owner Decision was accepted or closed.
 
 **End of EDIT NCVES Rev0.3.5.**
+
+
+## 28. Rev0.3.6 — Owner-delegated NCVES decision authority proposal
+
+### NCVES-EDIT-0097 — Broad delegated project decision authority requires controlled mandate activation
+
+- **Severity:** HIGH — project governance / decision-authority control.
+- **Source instruction:** Owner explicitly instructed the NCVES Engineering Assistant to make all project decisions on the Owner's behalf for NCVES and requested a mandate update.
+- **Proposed artifact:** `specifications/NCVES_ENGINEERING_MANDATE_Rev0.7.7.md`.
+- **Canonical Documents path:** `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.7.7.md`.
+- **Artifact blob SHA:** `399bb5c7f448d691c2fafc0bccc9ab7fb4ce1d2e`.
+- **Scope:** proposes broad delegated decision authority over project requirements, product direction, architecture, technical trade-offs, roadmap sequencing, working scope, research methods, implementation, defect remediation, quality strategy and phase/gate decisions where prerequisites and independent review requirements are satisfied.
+- **Boundaries:** preserves legal/account-holder actions, unapproved spending, credential/access/security administration, prohibited actions, human attestations, and Independent Auditor independence. Does not authorize bypass of branch protections or required CI/review.
+- **Activation:** Rev0.7.7 is DRAFT / OWNER APPROVAL REQUIRED. The Owner's instruction authorizes preparation of the delegation proposal but does not approve the complete artifact by its exact final blob SHA. Rev0.7.1 remains active until exact-artifact approval and activation evidence are completed.
+- **Publication:** NCVES and Documents working-branch copies are byte-identical and read-back verified at the time of publication. No main branch was modified.
+- **Status:** PROPOSED / PUBLISHED / READ-BACK VERIFIED / OWNER APPROVAL REQUIRED / NOT ACTIVE.
+
+### Revision and acceptance boundary
+
+- NCVES-EDIT-0001…0097 are intended to remain 97 unique sequential stable IDs; NCVES-EDIT-0097 records this mandate-governance change.
+- Rev0.7.7 does not supersede Rev0.7.1 until the exact approval and activation procedure succeeds.
+- No current requirement, contract, roadmap, phase, gate, finding or prior Owner Decision is automatically accepted or closed.
+- FND-003 remains INCOMPLETE; FND-012 remains OPEN / AUDITOR RETEST REQUIRED.
+- PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
+
+**End of EDIT NCVES Rev0.3.6.**

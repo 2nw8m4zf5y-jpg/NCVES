@@ -453,3 +453,12 @@ This is configured Engineering CI evidence only. Historical chronology for the s
 ## 45. Bimob inventory scan addendum 002
 
 Eight unique contract/proposal blobs were verified across selected Bimob branches. The Bimob v1.2.0 JSON variant differs from the original Documents Library JSON only in performance_budgets_v1_2.status. The two wall proposals and ADR-007 remain non-normative/proposed. Workspace Design/Grid/Coordinate artifacts require Owner classification and approval provenance. Bimob is not yet confirmed as an authorized NCGS repository; no candidate was added to the index and no new ID was assigned.
+
+
+## 46. F-011 expected inventory validation — CI run #100
+
+An independent expected inventory derived from ENG-NCGS-OD-005 was added for the five currently approved/evidenced contract identities. The validator checks exact set equality, rejects missing/extra IDs, and compares revision, lifecycle, subject-family classifications, refinement levels, cross-cutting flag, and canonical source repository/path/blob SHA. The expected inventory schema is validated by Draft 2020-12.
+
+Run #100 (53082109375), job 164374053262, exact SHA 8465e5d63a8f1291f367d3dcf406f3a3f46c5211: SUCCESS; 45 tests passed; expected inventory exact match 5/5; scope PARTIAL. The validator prevents promotion to COMPLETE while expected inventory scope is PARTIAL.
+
+This addresses the known OD-005 inventory slice. It does not prove complete coverage of all authorized repositories. Bimob and any additional repository scope remain Owner-pending; OD-007 is not approved. F-011 remains open pending global scope confirmation and Independent Auditor retest.

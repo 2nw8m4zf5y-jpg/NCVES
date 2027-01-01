@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.2.4  
+**Revision:** 0.2.5  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1377,3 +1377,16 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - Total: 86 unique stable EDIT IDs, 0001…0086.
 
 **End of EDIT NCVES Rev0.2.4.**
+
+
+## 17. Rev0.2.5 — process-control correction implemented after NCVES-INC-001
+
+- Incident NCVES-INC-001 remains OPEN / WAITING_OWNER for the decision whether to revert/remove the two main-branch correction files. No cleanup has been performed.
+- Engineering process correction is now implemented: NCVES-MCP-001 Rev0.1.1 (blob cd25bb6d563462cf4b31f5ec07871c6ff5419c15) adds MCP-GATE-13; Gate Register Rev0.1.1 (blob 008b39d1d0cf69de7074c1cdb8965635ddf4fd85) includes the explicit branch guard; draft mandate Rev0.7.5 (blob 44dd2b0dd220afd03530b82ea2315da0307002ff) proposes binding §49 to those controls.
+- All new working-branch write actions after detection explicitly passed branch=engineering/ncves-ph00-layer00-rev050-20261226; target and main refs were checked before/after. Main refs remained NCVES 0b03d828dcdff9da40116560bb1cd3ed1ae35444 and Documents 39fa46c4769f70eba6a74be6fc8104fd387df1c7.
+- The correction addendum is now byte-identical between main and the authorized working branch in both repositories; shared blob ce3ad43584401f117b6e5b21221ac070838697e4.
+- Exact-head CI run 53101774870 succeeded on NCVES HEAD 18333226725d575c276c554715cb59f81c72c4ab; all substantive workflow steps passed. This was before the later correction-file synchronization commits; a new exact-head CI run must be checked for the current branch.
+- Engineering status for EDIT-0086: CONTROL CORRECTION IMPLEMENTED / RETEST REQUIRED; MAIN CLEANUP BLOCKED / WAITING_OWNER; Independent Auditor disposition NOT YET REVIEWED.
+- No new EDIT ID is created; the register remains 86 unique sequential IDs, NCVES-EDIT-0001…0086.
+
+**End of EDIT NCVES Rev0.2.5.**

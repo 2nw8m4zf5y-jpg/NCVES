@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NCGS Owner-approved Expected Contract Inventory — Engineering Draft",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "inventory_id",
+    "inventory_revision",
+    "source_decision_ref",
+    "scope_status",
+    "scope_notice",
+    "source_decision_register",
+    "expected_contracts"
+  ],
+  "properties": {
+    "inventory_id": {
+      "const": "NAGAPLAS-CONTRACT-INVENTORY-OD005-001"
+    },
+    "inventory_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_decision_ref": {
+      "const": "ENG-NCGS-OD-005"
+    },
+    "scope_status": {
+      "enum": [
+        "PARTIAL",
+        "COMPLETE"
+      ]
+    },
+    "scope_notice": {
+      "type": "string",
+      "minLength": 20
+    },
+    "source_decision_register": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "branch",
+        "path",
+        "blob_sha"
+      ],
+      "properties": {
+        "repository": {
+          "const": "2nw8m4zf5y-jpg/Documents"
+        },
+        "branch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "const": "contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md"
+        },
+        "blob_sha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        }
+      }
+    },
+    "expected_contracts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "contract_id",
+          "revision",
+          "lifecycle_state",
+          "primary_subject_family",
+          "applicable_subject_families",
+          "refinement_levels",
+          "cross_cutting",
+          "canonical_source"
+        ],
+        "properties": {
+          "contract_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lifecycle_state": {
+            "enum": [
+              "DRAFT",
+              "PROPOSED",
+              "IN_REVIEW",
+              "APPROVED",
+              "ACTIVE",
+              "SUPERSEDED",
+              "DEPRECATED",
+              "WITHDRAWN",
+              "REJECTED"
+            ]
+          },
+          "primary_subject_family": {
+            "enum": [
+              "GOVERNANCE",
+              "PRODUCT",
+              "ROADMAP_STAGE",
+              "ARCHITECTURE",
+              "SUBSYSTEM",
+              "FUNCTION",
+              "GEOMETRY_NUMERICAL",
+              "INTERFACE_PROTOCOL",
+              "DATA_PERSISTENCE",
+              "SECURITY_PRIVACY_IP",
+              "VERIFICATION_QUALITY",
+              "PERFORMANCE_RELIABILITY",
+              "BUILD_RELEASE_DELIVERY"
+            ]
+          },
+          "applicable_subject_families": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "GOVERNANCE",
+                "PRODUCT",
+                "ROADMAP_STAGE",
+                "ARCHITECTURE",
+                "SUBSYSTEM",
+                "FUNCTION",
+                "GEOMETRY_NUMERICAL",
+                "INTERFACE_PROTOCOL",
+                "DATA_PERSISTENCE",
+                "SECURITY_PRIVACY_IP",
+                "VERIFICATION_QUALITY",
+                "PERFORMANCE_RELIABILITY",
+                "BUILD_RELEASE_DELIVERY"
+              ]
+            }
+          },
+          "refinement_levels": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "L0",
+                "L1",
+                "L2",
+                "L3",
+                "L4",
+                "L5"
+              ]
+            }
+          },
+          "cross_cutting": {
+            "type": "boolean"
+          },
+          "canonical_source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "repository",
+              "path",
+              "blob_sha"
+            ],
+            "properties": {
+              "repository": {
+                "const": "2nw8m4zf5y-jpg/Documents"
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "blob_sha": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{40}$"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

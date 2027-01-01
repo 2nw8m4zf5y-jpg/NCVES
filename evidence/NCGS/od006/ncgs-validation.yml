@@ -1,0 +1,64 @@
+name: NCGS Contract Validation
+
+on:
+  push:
+    branches:
+      - "engineering/**"
+    paths:
+      - "contracts/NCGS/schemas/**"
+      - "contracts/NCGS/validation/**"
+      - "contracts/NCGS/index/**"
+      - "contracts/NCGS/registry/**"
+      - "contracts/NCGS/remediation/evidence/NCGS_AUD_065_RAW_PREVIEW_MISMATCH_REGISTER.csv"
+      - "contracts/NCGS/remediation/evidence/NCGS_AUD_008_434_ROW_DISPOSITION_MAP.csv"
+      - "contracts/NCGS/remediation/evidence/NCGS_AUD_065_BASELINE_REGISTRY_Rev0.4.0.json"
+      - "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md"
+      - ".github/workflows/ncgs-validation.yml"
+  pull_request:
+    paths:
+      - "contracts/NCGS/schemas/**"
+      - "contracts/NCGS/validation/**"
+      - "contracts/NCGS/index/**"
+      - "contracts/NCGS/registry/**"
+      - "contracts/NCGS/remediation/evidence/NCGS_AUD_065_RAW_PREVIEW_MISMATCH_REGISTER.csv"
+      - "contracts/NCGS/remediation/evidence/NCGS_AUD_008_434_ROW_DISPOSITION_MAP.csv"
+      - "contracts/NCGS/remediation/evidence/NCGS_AUD_065_BASELINE_REGISTRY_Rev0.4.0.json"
+      - "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md"
+      - ".github/workflows/ncgs-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  contract-index-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact revision
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validator dependency
+        run: python -m pip install -r contracts/NCGS/validation/requirements.txt
+      - name: Run positive and negative regression fixtures
+        working-directory: contracts/NCGS/validation
+        run: python -m unittest -v
+      - name: Validate partial contract-index instance and entry graph
+        run: python contracts/NCGS/validation/validate_contract_index.py contracts/NCGS/index/contract-index.rev040.engineering.json --expected-inventory contracts/NCGS/index/contract-index-expected-inventory.rev040.engineering.json
+      - name: Reconcile all 758 registry objects and Audit 065 mismatch crosswalk
+        run: >-
+          python contracts/NCGS/validation/validate_registry_previews.py
+          --contract contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md
+          --registry contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json
+          --raw-mismatch-register contracts/NCGS/remediation/evidence/NCGS_AUD_065_RAW_PREVIEW_MISMATCH_REGISTER.csv
+          --disposition-map contracts/NCGS/remediation/evidence/NCGS_AUD_008_434_ROW_DISPOSITION_MAP.csv
+          --baseline-registry contracts/NCGS/remediation/evidence/NCGS_AUD_065_BASELINE_REGISTRY_Rev0.4.0.json
+          --report artifacts/ncgs-rev040-preview-reconciliation.json
+      - name: Preserve validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ncgs-rev040-validation
+          path: artifacts/ncgs-rev040-preview-reconciliation.json
+          if-no-files-found: warn

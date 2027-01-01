@@ -14,6 +14,54 @@ def _iter_entries(d):
  elif isinstance(d,dict) and isinstance(d.get("entries"),list): yield from d["entries"]
  elif isinstance(d,dict): yield d
  else: raise ValueError("input must be an object, an entries object, or an array of objects")
+
+def _expected_inventory_path(): return Path(__file__).resolve().parents[1]/"index"/"contract-index-expected-inventory.rev040.engineering.json"
+def _expected_inventory_schema_path(): return Path(__file__).resolve().parents[1]/"schemas"/"contract-index-expected-inventory.schema.json"
+def validate_expected_inventory(document, expected_inventory):
+ errors=[]
+ if not isinstance(expected_inventory,dict): return ["expected inventory must be an object"]
+ if expected_inventory.get("source_decision_ref")!="ENG-NCGS-OD-005": errors.append("expected inventory must bind ENG-NCGS-OD-005")
+ scope=expected_inventory.get("scope_status")
+ if scope not in {"PARTIAL","COMPLETE"}: errors.append("expected inventory scope_status must be PARTIAL or COMPLETE")
+ try: entries=list(_iter_entries(document))
+ except Exception as exc: return errors+[f"index entries cannot be read: {exc}"]
+ expected_items=expected_inventory.get("expected_contracts")
+ if not isinstance(expected_items,list): return errors+["expected_contracts must be an array"]
+ expected_by_id={}
+ for item in expected_items:
+  if not isinstance(item,dict): errors.append("expected_contracts contains a non-object");continue
+  cid=item.get("contract_id")
+  if not isinstance(cid,str) or not cid: errors.append("expected inventory item has an invalid contract_id");continue
+  if cid in expected_by_id: errors.append(f"duplicate expected contract_id: {cid}")
+  expected_by_id[cid]=item
+ index_by_id={}
+ for item in entries:
+  if not isinstance(item,dict): continue
+  cid=item.get("contract_id")
+  if not isinstance(cid,str): continue
+  if cid in index_by_id: errors.append(f"duplicate indexed contract_id: {cid}")
+  index_by_id[cid]=item
+ expected_ids=set(expected_by_id);actual_ids=set(index_by_id)
+ missing=expected_ids-actual_ids;extra=actual_ids-expected_ids
+ if missing: errors.append(f"index omits expected contract identities: {sorted(missing)}")
+ if extra: errors.append(f"index contains identities outside the expected inventory: {sorted(extra)}")
+ for cid in sorted(expected_ids&actual_ids):
+  expected=expected_by_id[cid];actual=index_by_id[cid]
+  for field in ("revision","lifecycle_state","primary_subject_family","applicable_subject_families","refinement_levels","cross_cutting"):
+   if actual.get(field)!=expected.get(field): errors.append(f"{cid}: {field} differs from Owner-approved expected inventory")
+  source=expected.get("canonical_source",{});actual_source=actual.get("canonical_source",{})
+  if not isinstance(source,dict) or not isinstance(actual_source,dict):
+   errors.append(f"{cid}: canonical_source must be an object");continue
+  for field in ("repository","path"):
+   if actual_source.get(field)!=source.get(field): errors.append(f"{cid}: canonical_source.{field} differs from expected inventory")
+  blob=source.get("blob_sha")
+  if not isinstance(blob,str) or actual_source.get("exact_revision_identity")!=f"git-blob:{blob}":
+   errors.append(f"{cid}: canonical source exact_revision_identity differs from expected blob SHA")
+ index_status=document.get("index_status") if isinstance(document,dict) else None
+ if scope=="PARTIAL" and index_status=="COMPLETE":
+  errors.append("index cannot be COMPLETE while expected inventory scope is PARTIAL")
+ return errors
+
 def _semantic_errors(e,i):
  out=[];p=f"entry[{i}]";f=e.get("applicable_subject_families");l=e.get("refinement_levels");primary=e.get("primary_subject_family")
  if isinstance(f,list):
@@ -176,18 +224,28 @@ def validate_document(document,schema=None,root_schema=None):
  for c in _edge_cycles(valid,relation_type="SUPERSEDES"): errors.append("SUPERSEDES cycle is forbidden: "+" -> ".join(c["path"]))
  return errors
 def main():
- parser=argparse.ArgumentParser(description=__doc__);parser.add_argument("input",type=Path);args=parser.parse_args()
+ parser=argparse.ArgumentParser(description=__doc__)
+ parser.add_argument("input",type=Path)
+ parser.add_argument("--expected-inventory",type=Path,default=_expected_inventory_path())
+ args=parser.parse_args()
  try:
   d=json.loads(args.input.read_text(encoding="utf-8"));s=json.loads(_schema_path().read_text(encoding="utf-8"));r=json.loads(_root_schema_path().read_text(encoding="utf-8"))
-  Draft202012Validator.check_schema(s);Draft202012Validator.check_schema(r)
+  expected_schema=json.loads(_expected_inventory_schema_path().read_text(encoding="utf-8"))
+  expected=json.loads(args.expected_inventory.read_text(encoding="utf-8"))
+  Draft202012Validator.check_schema(s);Draft202012Validator.check_schema(r);Draft202012Validator.check_schema(expected_schema)
+  expected_schema_errors=list(Draft202012Validator(expected_schema).iter_errors(expected))
   entries=[e for e in _iter_entries(d) if isinstance(e,dict)]
   for w in graph_warnings(d): print(f"WARNING: {w}",file=sys.stderr)
   for c in _edge_cycles(entries,dependency_type="HARD_PREREQUISITE"): print(f"CYCLE_DETECTED[{'RESOLVED_STAGED_BOOTSTRAP' if c['resolved'] else 'UNRESOLVED'}]: {' -> '.join(c['path'])}")
   for c in _edge_cycles(entries,relation_type="SUPERSEDES"): print(f"CYCLE_DETECTED[FORBIDDEN_SUPERSEDES]: {' -> '.join(c['path'])}")
   errors=validate_document(d,s,r)
+  errors.extend(f"expected inventory: {x.message}" for x in expected_schema_errors)
+  if not expected_schema_errors: errors.extend(validate_expected_inventory(d,expected))
  except Exception as exc: print(f"VALIDATION_ERROR: {exc}",file=sys.stderr);return 2
  if errors:
   for e in errors: print(f"ERROR: {e}",file=sys.stderr)
   print(f"FAILED: {len(errors)} validation error(s)",file=sys.stderr);return 1
- print("PASS: Draft 2020-12 index and entry schemas; unified typed-edge graph invariants");return 0
+ print("PASS: Draft 2020-12 index and entry schemas; unified typed-edge graph invariants")
+ print(f"PASS: expected inventory exact match ({len(expected['expected_contracts'])} identities); scope={expected['scope_status']}")
+ return 0
 if __name__=="__main__": raise SystemExit(main())

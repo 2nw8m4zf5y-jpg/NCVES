@@ -1,7 +1,7 @@
 import json
 import unittest
 from pathlib import Path
-from validate_contract_index import graph_warnings, validate_document
+from validate_contract_index import graph_warnings, validate_document, validate_expected_inventory
 BASE={"contract_id":"NAGAPLAS-CGF-001","title":"NCGS","revision":"0.4.0","primary_subject_family":"GOVERNANCE","applicable_subject_families":["GOVERNANCE","SECURITY_PRIVACY_IP"],"refinement_levels":["L0","L1"],"cross_cutting":True,"lifecycle_state":"DRAFT","owner":"Owner","approver":"Owner","canonical_source":{"repository":"2nw8m4zf5y-jpg/Documents","path":"contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md","exact_revision_identity":"git-blob:0123456789012345678901234567890123456789"},"parent_contracts":[],"child_contracts":[],"implementation_authorization_status":"NOT_AUTHORIZED","verification_status":"NOT_EXECUTED","integration_status":"NOT_ASSESSED","delivery_status":"NOT_DELIVERED","acceptance_status":"PENDING","open_conflicts":[],"deviations":[],"unresolved_blockers":[],"edges":[]}
 def edge(source,target,suffix,relation="INFORMS",dependency="OPTIONAL_RELATIONSHIP",control=None,resolution=None):
  x={"relation_id":f"REL-{suffix}","source":{"contract_id":source,"revision":"1.0.0","requirement_id":"REQ-1"},"target":{"contract_id":target,"revision":"1.0.0","requirement_id":"REQ-2"},"target_revision":"1.0.0","relation_type":relation,"dependency_type":dependency,"owner":"Test Owner","version":"1.0.0","rationale":"Fixture rationale.","exit_condition":"Target requirement verified.","control":control or {"non_normative_source":"fixture"}}
@@ -69,4 +69,28 @@ class ContractIndexValidationTests(unittest.TestCase):
   a={**BASE,"contract_id":"A","revision":"1.0.0","edges":[edge("A","B","RESOLVED",dependency="HARD_PREREQUISITE",resolution=r)]}
   b={**BASE,"contract_id":"B","revision":"1.0.0","edges":[edge("B","A","UNRESOLVED",dependency="HARD_PREREQUISITE")]}
   self.assertTrue(any("HARD_PREREQUISITE cycle requires STAGED_BOOTSTRAP" in e for e in validate_document([a,b])))
+
+ def _expected_item(self, entry):
+  source=entry["canonical_source"]
+  return {"contract_id":entry["contract_id"],"revision":entry["revision"],"lifecycle_state":entry["lifecycle_state"],"primary_subject_family":entry["primary_subject_family"],"applicable_subject_families":entry["applicable_subject_families"],"refinement_levels":entry["refinement_levels"],"cross_cutting":entry["cross_cutting"],"canonical_source":{"repository":source["repository"],"path":source["path"],"blob_sha":source["exact_revision_identity"].removeprefix("git-blob:")}}
+ def _expected(self, entries):
+  return {"inventory_id":"NAGAPLAS-CONTRACT-INVENTORY-OD005-001","inventory_revision":"1.0.0-engineering-draft","source_decision_ref":"ENG-NCGS-OD-005","scope_status":"PARTIAL","scope_notice":"Five Owner-approved identities only; full authorized repository scope remains incomplete.","expected_contracts":[self._expected_item(entry) for entry in entries]}
+ def test_expected_inventory_exact_identity_set_passes(self):
+  index={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_status":"PARTIAL","entries":[BASE]}
+  self.assertEqual(validate_expected_inventory(index,self._expected([BASE])),[])
+ def test_expected_inventory_rejects_missing_identity(self):
+  index={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_status":"PARTIAL","entries":[]}
+  self.assertTrue(any("omits expected contract identities" in e for e in validate_expected_inventory(index,self._expected([BASE]))))
+ def test_expected_inventory_rejects_extra_identity(self):
+  extra={**BASE,"contract_id":"NAGAPLAS-EXTRA-001"}
+  index={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_status":"PARTIAL","entries":[BASE,extra]}
+  self.assertTrue(any("outside the expected inventory" in e for e in validate_expected_inventory(index,self._expected([BASE]))))
+ def test_expected_inventory_rejects_source_blob_mismatch(self):
+  expected=self._expected([BASE]);expected["expected_contracts"][0]["canonical_source"]["blob_sha"]="f"*40
+  index={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_status":"PARTIAL","entries":[BASE]}
+  self.assertTrue(any("exact_revision_identity differs" in e for e in validate_expected_inventory(index,expected)))
+ def test_partial_expected_inventory_cannot_mark_index_complete(self):
+  index={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_status":"COMPLETE","entries":[BASE]}
+  self.assertTrue(any("cannot be COMPLETE" in e for e in validate_expected_inventory(index,self._expected([BASE]))))
+
 if __name__=="__main__": unittest.main()

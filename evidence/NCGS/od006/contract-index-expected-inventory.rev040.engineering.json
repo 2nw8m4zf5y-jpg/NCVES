@@ -3,12 +3,12 @@
   "inventory_revision": "1.0.0-engineering-draft",
   "source_decision_ref": "ENG-NCGS-OD-005",
   "scope_status": "PARTIAL",
-  "scope_notice": "Five Owner-approved contract identities currently evidenced in Documents main plus the NCGS Rev0.4.0 candidate. Bimob and any additional authorized NAGAPLAS repositories are not included until Owner confirms repository scope. NCGS Rev0.3.2 is the same NAGAPLAS-CGF-001 identity and is not duplicated as a second current entry. The global index must remain PARTIAL.",
+  "scope_notice": "Owner has confirmed Bimob is the NAGAPLAS product repository and is in the OD-005 inventory scope. The five entries below are the currently evidenced/classified contract identities; Bimob candidate artifacts are still undergoing source-role, lineage and approval review. Therefore the expected inventory and global contract index must remain PARTIAL until every authorized repository and candidate has been classified.",
   "source_decision_register": {
     "repository": "2nw8m4zf5y-jpg/Documents",
     "branch": "engineering/ncgs-level2-audit065-remediation-20261231",
     "path": "contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md",
-    "blob_sha": "b61d79406a33a5181c14a28d8a2585d9e81e0bf8"
+    "blob_sha": "ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7"
   },
   "expected_contracts": [
     {

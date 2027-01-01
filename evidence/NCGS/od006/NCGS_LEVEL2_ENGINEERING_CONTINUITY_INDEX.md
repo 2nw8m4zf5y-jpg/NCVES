@@ -134,3 +134,26 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Evidence report: `NCGS_NAGAPLAS_CROSS_REPOSITORY_SOURCE_COMPARISON_001_20270101.md`.
 - EDIT-009 remains IN PROGRESS; no ID/index promotion; canonical index PARTIAL.
 - Next: resolve source authority/localization, v1.1 lineage, workspace/grid relationships and approval evidence; continue complete branch/path/blob occurrence matrix.
+
+
+## 14. Mandatory execution protocol v1.0.0 and Checkpoint 025
+
+- Protocol: `contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md`; operational control only, normative effect NONE.
+- Machine record: `NCGS_EXECUTION_STATE.json`; schema: `ncgs-execution-record.schema.json`.
+- Validator/tests: `contracts/NCGS/validation/validate_execution_gate.py` and `test_validate_execution_gate.py`.
+- Existing NCGS workflow invokes the execution-gate validator and regression tests on protocol changes.
+- Initial gate recovery verified EAX sequence through Engineer-113, active mandates, EDIT v1.3, owner decisions, live repository heads, core registers, checkpoint 024 and relevant open NCGS Issues/PRs.
+- Queue selection corrected to EDIT-007, matching the explicit EDIT section 4 Resume rule. EDIT-006 remains locally blocked by unavailable authoritative chronology for IDs 000751–000757; not closed. EDIT-008 follows. EDIT-009 must not jump the queue.
+- CI run #53099936575 was IN_PROGRESS when first observed; no CI pass claimed yet.
+- Documents ↔ NCVES sync is PARTIAL until exact file-pair read-back.
+- Checkpoint file: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_025_20270101.md`.
+
+
+## 15. CI feedback loop — stale expected-inventory source binding
+
+- Execution-gate validator and five regression tests passed in runs #53099936575 and #53100076774.
+- Both runs failed later at Contract Index validation: `source decision register blob SHA differs from expected inventory`.
+- Exact cause: expected inventory had stale OD-005 register blob `b61d79406a33a5181c14a28d8a2585d9e81e0bf8`; live Owner Decision Register blob is `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`.
+- Expected-inventory candidate is corrected to the live blob. Scope notice now records Owner-confirmed Bimob inclusion while keeping index scope PARTIAL pending candidate classification.
+- Owner Decision Register, main, Rev0.3.2 and Auditor-owned records are untouched.
+- Next: rerun CI on the exact correction SHA, then mirror/read back the protocol increment and resume EDIT-007.

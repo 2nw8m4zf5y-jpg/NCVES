@@ -426,3 +426,17 @@ The 2026-12-27 mapping labels F-006/F-008/F-010 as legacy dispositions, while th
 ## 42. CI run #97 — source-binding change not runtime-verified
 
 Run #97 (`53029339207`) / job `164201640607` completed FAILURE with `steps=null`, `logs_url=null`, artifacts 0. The AI Interop source-binding update therefore has exact source/read-back evidence but no runtime CI result. Cause remains UNKNOWN. Evidence EVD-097.
+
+
+## 43. CI run #98 — configured validation passed after two defect corrections
+
+Run 53081188360 / job 164371063341 / exact source SHA a58165a6ee45e89b0a065705d22f6fcfc3266592 completed SUCCESS. All configured workflow steps passed:
+- 36 Python unittest methods passed (25 contract-index, 11 registry-preview).
+- Draft 2020-12 index and entry schema validation passed.
+- Contract-index CLI passed.
+- Preview CLI reported 758 entries, 758 deterministic preview matches, zero mismatches, 159 suffix cases, 434 raw mismatch rows, 275 inline corrections and 434 disposition rows.
+- Artifact ID 18378476289, name ncgs-rev040-validation, 1346 bytes, GitHub-reported ZIP SHA-256 1dd21b9963693f447585e18e159b90d209976f2795b47f5f9171cab5f6558397. Metadata observed; archive bytes not retrieved.
+
+The retry #97 attempt 2 had revealed two real defects; both were corrected in source commit a58165a6ee45e89b0a065705d22f6fcfc3266592. Raw failure and success logs are preserved as separate evidence files.
+
+Engineering status: configured CI checks now pass. Auditor handoff remains NOT READY because historical allocation IDs 000751–000757 remain UNPROVEN, F-006/F-008/F-010 canonical disposition is conflicted, F-049 Auditor records conflict, complete authorized contract inventory is not established, and independent Auditor retest has not occurred. Index remains PARTIAL. No NCGS finding is closed by this CI run.

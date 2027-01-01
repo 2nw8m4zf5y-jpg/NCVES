@@ -16,7 +16,7 @@ Inspected feature branch: feature/nagaplas-foundation-001
 Inspected feature branch HEAD: 63770ef0903c0820ea6853951209f8eb39a6bbd2
 
 ## 2. Owner scope decision
-Owner confirmed Bimob is the NAGAPLAS product repository under its legacy name and is within NCGS scope. EAX Owner record 103 blob 16bdb92b702e3bc72d60284e09df35084d781e25; archive commit d54beda66a58549812e3710789dcf99c36247238. This authorizes repository-level read-only inventory only; no individual artifact approval, classification, ID, implementation, OD-007 or COMPLETE index.
+Owner confirmed Bimob is the NAGAPLAS product repository under its legacy name and is within NCGS scope. EAX Owner record 106 blob 56e4ef6dcd23495c1772a91a3e2177eb1378a99f; archive commit 7c68b8df54036c0a661e9e0b278023266f9fcd82. This authorizes repository-level read-only inventory only; no individual artifact approval, classification, ID, implementation, OD-007 or COMPLETE index.
 
 ## 3. Inventory progress
 GitHub branch enumeration returned 40 branches. The recursive tree of feature/nagaplas-foundation-001 exposed 14 distinct candidate artifact blobs, recorded in NCGS_CONTRACT_INVENTORY_CANDIDATE_SCAN_ADDENDUM_003_20270101.md. These are candidates, not 14 approved standalone contracts. A recursive tree scan across all 40 branch heads was not completed; complete repository inventory remains UNKNOWN / IN PROGRESS.

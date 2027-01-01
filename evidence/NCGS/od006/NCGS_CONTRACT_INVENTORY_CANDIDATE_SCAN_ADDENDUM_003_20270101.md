@@ -6,7 +6,7 @@ Authority: OD-008 authorizes repository-level read-only inventory. No individual
 
 ## 1. Owner scope decision
 
-Owner confirmed that `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under its legacy name and is within NCGS scope. Evidence: EAX archive conversation `conv-20261224-ncgs-pilot-001`, Owner record `EAX-NCGS-LEVEL2-OWNER-103`, blob `16bdb92b702e3bc72d60284e09df35084d781e25`, archive commit `d54beda66a58549812e3710789dcf99c36247238`.
+Owner confirmed that `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under its legacy name and is within NCGS scope. Evidence: EAX archive conversation `conv-20261224-ncgs-pilot-001`, Owner record `EAX-NCGS-LEVEL2-OWNER-106`, blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`, archive commit `7c68b8df54036c0a661e9e0b278023266f9fcd82`.
 
 This authorizes read-only inventory only. It does not approve any artifact as a standalone contract, assign NCGS IDs, decide lifecycle/classification, authorize implementation, approve OD-007 or make the index COMPLETE.
 

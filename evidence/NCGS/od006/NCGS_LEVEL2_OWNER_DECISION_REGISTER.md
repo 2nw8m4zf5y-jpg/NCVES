@@ -141,6 +141,6 @@ Owner statement (2027-01-01): “это тот же nagaplas, просто я н
 
 Decision: repository `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under its legacy repository name and is within the NCGS contract-inventory scope. The repository name `Bimob` does not identify a separate product for NCGS scope purposes.
 
-Authority/evidence: EAX archive conversation `conv-20261224-ncgs-pilot-001`; Owner record `EAX-NCGS-LEVEL2-OWNER-103`; exact blob `16bdb92b702e3bc72d60284e09df35084d781e25`; archive commit `d54beda66a58549812e3710789dcf99c36247238`.
+Authority/evidence: EAX archive conversation `conv-20261224-ncgs-pilot-001`; Owner record `EAX-NCGS-LEVEL2-OWNER-106`; exact blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`; archive commit `7c68b8df54036c0a661e9e0b278023266f9fcd82`.
 
 Boundaries: this decision authorizes repository-level inventory and provenance discovery. It does not approve any candidate artifact as a standalone contract, assign new NCGS IDs, decide source-artifact versus contract identity, approve lifecycle/classification values, authorize product implementation, approve OD-007, or mark the index COMPLETE. The prior eight candidate artifacts and newly observed ADR-001…ADR-005 remain subject to OD-005 classification and evidence-based deduplication. No normative NCGS contract change is made by this decision.

@@ -55,13 +55,13 @@
     {
       "repository": "2nw8m4zf5y-jpg/Documents",
       "ref": "engineering/ncgs-level2-audit065-remediation-20261231",
-      "head_sha": "e691c627a8ebdc3131a99e021b2b1d7f5526859d",
+      "head_sha": "cd4686288a88c4fd6fbce4adc1dccab1118fe35b",
       "role": "engineering source and canonical remediation records"
     },
     {
       "repository": "2nw8m4zf5y-jpg/NCVES",
       "ref": "engineering/ncgs-level2-audit065-continuation-20261231",
-      "head_sha": "86862fe8fa71f2f083051641149ed0e86fc85f2e",
+      "head_sha": "e182c7f9fa2c1b9be749ece9e695cc435aeba737",
       "role": "evidence mirror"
     },
     {
@@ -276,8 +276,8 @@
     "stop_reason": "NONE"
   },
   "sync": {
-    "documents_head": "e691c627a8ebdc3131a99e021b2b1d7f5526859d",
-    "ncves_head": "86862fe8fa71f2f083051641149ed0e86fc85f2e",
+    "documents_head": "cd4686288a88c4fd6fbce4adc1dccab1118fe35b",
+    "ncves_head": "e182c7f9fa2c1b9be749ece9e695cc435aeba737",
     "status": "VERIFIED",
     "verified_pairs": [
       {
@@ -313,25 +313,25 @@
       {
         "documents_path": "contracts/NCGS/remediation/EDIT NCGS.md",
         "ncves_path": "evidence/NCGS/od006/EDIT NCGS.md",
-        "blob_sha": "561059badbf64981c6d262f00717ff48afb2c7ab",
+        "blob_sha": "f24cd56409f5ba79cce59edd5799296ffb38e947",
         "content_equal": true
       },
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
         "ncves_path": "evidence/NCGS/od006/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
-        "blob_sha": "90a481069046525efc1e5bca796722b95a1f4ba4",
+        "blob_sha": "910c748056faf7a621d43ffc783381a39c2f9644",
         "content_equal": true
       },
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDIT065_REMEDIATION_REGISTER.md",
         "ncves_path": "evidence/NCGS/od006/NCGS_LEVEL2_AUDIT065_REMEDIATION_REGISTER.md",
-        "blob_sha": "be810139c8a24e6c8b5c796dd6985ac621979ced",
+        "blob_sha": "7485ec0ac947d9730ec5866629046626541b7929",
         "content_equal": true
       },
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_CONTINUITY_INDEX.md",
         "ncves_path": "evidence/NCGS/od006/NCGS_LEVEL2_ENGINEERING_CONTINUITY_INDEX.md",
-        "blob_sha": "d2bdb6dc31156a6bb7009174159a74ad12630f02",
+        "blob_sha": "e32d3b9e3a1a7871a19373ee679ab7212bf20bd5",
         "content_equal": true
       },
       {
@@ -362,6 +362,12 @@
         "documents_path": "contracts/NCGS/remediation/evidence/NCGS_EXECUTION_GATE_CI_RUN_105_SUCCESS_LOG_20270101.txt",
         "ncves_path": "evidence/NCGS/od006/NCGS_EXECUTION_GATE_CI_RUN_105_SUCCESS_LOG_20270101.txt",
         "blob_sha": "e5c29ac4ebb62bc8e49602e5b636b02495a1f843",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_027_20270101.md",
+        "ncves_path": "evidence/NCGS/od006/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_027_20270101.md",
+        "blob_sha": "80559eb2a428a56822a7d12d680be58db68a1e98",
         "content_equal": true
       }
     ]

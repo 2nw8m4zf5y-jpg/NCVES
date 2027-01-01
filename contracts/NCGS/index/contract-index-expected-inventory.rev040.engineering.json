@@ -1,0 +1,113 @@
+{
+  "inventory_id": "NAGAPLAS-CONTRACT-INVENTORY-OD005-001",
+  "inventory_revision": "1.0.0-engineering-draft",
+  "source_decision_ref": "ENG-NCGS-OD-005",
+  "scope_status": "PARTIAL",
+  "scope_notice": "Owner has confirmed Bimob is the NAGAPLAS product repository and is in the OD-005 inventory scope. The five entries below are the currently evidenced/classified contract identities; Bimob candidate artifacts are still undergoing source-role, lineage and approval review. Therefore the expected inventory and global contract index must remain PARTIAL until every authorized repository and candidate has been classified.",
+  "source_decision_register": {
+    "repository": "2nw8m4zf5y-jpg/Documents",
+    "branch": "engineering/ncgs-level2-audit065-remediation-20261231",
+    "path": "contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md",
+    "blob_sha": "323594e16f7fa8f57cfea468d3684f4384e9c50a"
+  },
+  "expected_contracts": [
+    {
+      "contract_id": "ADR-006",
+      "revision": "3.1-candidate",
+      "lifecycle_state": "DRAFT",
+      "primary_subject_family": "ARCHITECTURE",
+      "applicable_subject_families": [
+        "ARCHITECTURE"
+      ],
+      "refinement_levels": [
+        "L2"
+      ],
+      "cross_cutting": false,
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/ADR-006_Rev3.1_Candidate.md",
+        "blob_sha": "9c8b842ff9e9335c4973ceee867eb83ca0f3bfb5"
+      }
+    },
+    {
+      "contract_id": "NAGAPLAS-AI-INTEROP-001",
+      "revision": "1.2.0",
+      "lifecycle_state": "PROPOSED",
+      "primary_subject_family": "INTERFACE_PROTOCOL",
+      "applicable_subject_families": [
+        "INTERFACE_PROTOCOL"
+      ],
+      "refinement_levels": [
+        "L3"
+      ],
+      "cross_cutting": false,
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/sources/ai-copilot-contract-v1.2.json",
+        "blob_sha": "f741574358a746b576890db1592775abeaee55e1"
+      }
+    },
+    {
+      "contract_id": "NAGAPLAS-CGF-001",
+      "revision": "0.4.0",
+      "lifecycle_state": "DRAFT",
+      "primary_subject_family": "GOVERNANCE",
+      "applicable_subject_families": [
+        "GOVERNANCE"
+      ],
+      "refinement_levels": [
+        "L0"
+      ],
+      "cross_cutting": false,
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md",
+        "blob_sha": "01940d6ecb0d4fda6cb5df54ee9dba33cfd06a59"
+      }
+    },
+    {
+      "contract_id": "NAGAPLAS-PRODUCT-120",
+      "revision": "0.1.0",
+      "lifecycle_state": "PROPOSED",
+      "primary_subject_family": "PRODUCT",
+      "applicable_subject_families": [
+        "PRODUCT"
+      ],
+      "refinement_levels": [
+        "L1"
+      ],
+      "cross_cutting": false,
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/NAGAPLAS_120_Functions_Product_Contract_Rev0.1.md",
+        "blob_sha": "c504d649af99aed094ec24cf3153dc9f4869e57a"
+      }
+    },
+    {
+      "contract_id": "NAGAPLAS-SEC-001",
+      "revision": "0.5",
+      "lifecycle_state": "PROPOSED",
+      "primary_subject_family": "SECURITY_PRIVACY_IP",
+      "applicable_subject_families": [
+        "PRODUCT",
+        "ARCHITECTURE",
+        "INTERFACE_PROTOCOL",
+        "DATA_PERSISTENCE",
+        "SECURITY_PRIVACY_IP",
+        "BUILD_RELEASE_DELIVERY"
+      ],
+      "refinement_levels": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "cross_cutting": true,
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/SEC-001_SHIELD_Rev0.5.md",
+        "blob_sha": "78f3e9fa431518e325eee61635ffa729f47b60b5"
+      }
+    }
+  ]
+}

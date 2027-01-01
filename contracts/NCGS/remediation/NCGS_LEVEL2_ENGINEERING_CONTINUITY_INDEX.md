@@ -1,0 +1,217 @@
+# NCGS Level 2 Engineering Continuity Index
+
+**Status:** IN PROGRESS / NOT ACCEPTED / NOT VALIDATED  
+**Last verified:** 2027-01-01  
+**Purpose:** Navigational index for NCGS Level 2 Engineering remediation. This file does not replace raw conversation records, source files, CI logs, Auditor reports, or Owner decisions.
+
+## 1. Authority and scope
+
+- Operating mandate: canonical NCGS Researcher/Engineering mandate in Documents repository; EDIT NCGS was checked against it before execution.
+- Owner decisions: OD-005 defines contract-inventory rules; OD-006 authorizes the typed relation-edge candidate. Owner explicitly confirmed Bimob is the NAGAPLAS product repository and is in NCGS scope (Owner record 106, EAX archive blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`). OD-007 is a proposal only and is NOT APPROVED.
+- Normative boundary: NCGS Rev0.3.2 and main are unchanged; no Auditor-owned canonical register was edited; no merge or Owner acceptance is claimed.
+- Roadmap alignment: BLOCKED / NOT VERIFIED. No current canonical product roadmap artifact was located in the live target sources. This is contract-governance remediation, not product feature selection; no Function ID is inferred.
+
+## 2. Live repositories and exact revisions
+
+| Repository | Branch | Current HEAD / evidence SHA | Role |
+|---|---|---|---|
+| Documents | engineering/ncgs-level2-audit065-remediation-20261231 | Re-read live branch ref at resume | Canonical Engineering work branch |
+| Documents code candidate | same branch | 0c20682e3c871078f1d8a30359c8bb4fa2dc2513 | Exact code SHA verified by CI run #102 |
+| NCVES | engineering/ncgs-level2-audit065-continuation-20261231 | Re-read live branch ref at resume | Synchronized evidence mirror |
+| Bimob / NAGAPLAS product | feature/nagaplas-foundation-001 | 63770ef0903c0820ea6853951209f8eb39a6bbd2 | Owner-confirmed NCGS inventory scope; read-only source repository |
+
+Main was not modified. The current Engineering branch has no PR. PR #18 is a separate OPEN/DRAFT/UNMERGED Researcher candidate on branch research/ncgs-id-normalization-rev040-20261224, SHA 90f59b5c32bd91c0be9d9affc705083af056160e; it is not this Engineering branch.
+
+## 3. Core contract and decision sources
+
+- Rev0.4.0 candidate contract: contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md, blob 1394c265f6e4ebcd939c7752772d83b4a3e29a8d.
+- Rev0.4.0 registry: contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json, blob fe1f97ade8c0eb77a9b8138fa17e70d7a46beb96.
+- OD-005 Owner Decision Register and expected inventory: expected inventory blob e82766df5331b45aff38f19ee7d2911d16ca2686; Owner Decision Register blob b61d79406a33a5181c14a28d8a2585d9e81e0bf8.
+- OD-006 typed relation-edge candidate: contract-index-entry schema and validator in the Engineering branch; candidate only, no normative acceptance.
+- EDIT queue: contracts/NCGS/remediation/EDIT NCGS.md.
+- Remediation register: contracts/NCGS/remediation/NCGS_LEVEL2_AUDIT065_REMEDIATION_REGISTER.md.
+- Evidence register: contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv.
+- Master test register: contracts/NCGS/remediation/NCGS_LEVEL2_MASTER_TEST_REGISTER.csv.
+- Engineering response register: contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_RESPONSE_REGISTER.csv.
+- Latest checkpoint: NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_021_20270101.md.
+
+## 4. Finding and defect map
+
+| Finding | Current Engineering state | Remaining authority gate |
+|---|---|---|
+| F-006 | Rev0.4.0 §29.1 proposal amendment exists; original §9 item 1 remains visible | Canonical Auditor row restoration and Owner approval |
+| F-008 | Seven core schemas plus jsonschema[format]==4.23.0; FormatChecker tests all 12 date/date-time fields; CI #102 pass | Canonical Auditor row restoration, Owner approval, Auditor retest |
+| F-010 | Typed relation edges include source_requirement_id, target_requirement_id, exit_condition; graph/cycle tests pass | Canonical Auditor row, full split/merge rubric, Owner policy, Auditor retest |
+| F-011 | OD-005 expected inventory and source blob checks pass for five identities; Bimob repository scope Owner-confirmed | Full Bimob branch/artifact inventory, candidate classification, index coverage, Auditor retest |
+| F-049 | Researcher retraction source verified at 757-ID baseline | Auditor contradiction remains; current 758-ID candidate requires independent retest |
+| F-037 / historical tail | 000751–000757 remain UNPROVEN | Authoritative source chronology and Auditor review |
+
+Relevant EAX issues: #132 (F-006), #134 (F-008), #136 (F-010). Their comments are intake acknowledgements, not Owner/Auditor closure.
+
+F-049 Researcher source: Documents issue #36 comment 8258870925; Researcher branch research/ncgs-full-registry-20261224 HEAD 605243fc8ca62136f9eef1a5e6a5afc9780cc464; checkpoint 057 blob 6a2352294cefe92c5dd270e0557e058871d78368; final report blob 8a3eede521f01775a9b89f9cb57149e0eb41b19b; 757-ID handoff blob e1b5daa1303a6c94f09872416edca32b40d62000. This does not establish Auditor acceptance of the 758-ID candidate.
+
+## 5. Engineering work packages
+
+- EDIT-001…005: configured Engineering fixes and CI verified; Auditor retest pending.
+- EDIT-006: policy enforcement CI verified; historical chronology for 000751–000757 unresolved.
+- EDIT-007: F-008 technical fix CI verified; F-006 proposal amendment and F-010 typed-edge candidate verified; canonical rows and Owner/Auditor policy gates remain.
+- EDIT-008: Researcher F-049 retraction source verified; Auditor conflict open.
+- EDIT-009: Bimob/NAGAPLAS repository scope Owner-confirmed; five identities and six source blobs verified; full branch/artifact inventory and candidate classification IN PROGRESS; index PARTIAL.
+- EDIT-010: NOT STARTED; requires resolution of external dependencies and final integrated audit.
+
+## 6. Tests and CI evidence
+
+- Master test register contains NCGS-ENG-TST-001…035.
+- CI run #102: run ID 53083365326, job 164378059860, exact code SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513, SUCCESS.
+- 50 unittest methods passed: 33 contract-index, 15 registry-preview, 2 core-schema format methods.
+- Seven core schemas validated as Draft 2020-12; all 12 date/date-time fields tested with valid and invalid samples using FormatChecker.
+- Expected inventory: 5/5 identities, scope PARTIAL; all five canonical source blobs plus OD-005 register blob verified.
+- Registry preview: 758/758 matches; zero mismatches; 434 raw/disposition rows; seven historical UNPROVEN IDs 000751–000757.
+- Artifact ID 18378633092; size 1346; GitHub-reported ZIP SHA-256 45dab46409835d416b7334700bbf92fb1859c43841455b5f546d9840cc120edf. Metadata only; archive not retrieved.
+- Raw log: NCGS_OD006_CI_RUN_102_SUCCESS_LOG_20270101.txt, blob b91e0c266a8ef9cfb74b45ba7bfac2c45cf58b24.
+
+## 7. Synchronization and recovery
+
+Documents and NCVES mirror files were read back and matched by Git blob SHA for:
+- seven core schemas, requirements, FormatChecker test, workflow;
+- EDIT NCGS, remediation/evidence/test/response registers, readiness, checkpoints, raw CI log;
+- F-006/F-008/F-010 source recheck, F-049 conflict evidence, source recovery addendum.
+
+Resume from EDIT-007/008 evidence and authority reconciliation. Do not mark the global index COMPLETE. Do not implement OD-007; Bimob is now Owner-authorized inventory scope, but do not add individual candidates to the canonical index or assign IDs without classification/identity evidence and any required Owner decision. Do not change Rev0.3.2, main, Auditor-owned records, or normative status.
+
+
+## 8. Owner scope decision and current inventory boundary
+
+Owner record 106 in EAX archive confirms Bimob is the NAGAPLAS product repository under its legacy name and belongs to NCGS scope. This removes the prior authorization blocker. It does not approve individual Bimob artifacts or change their classification/lifecycle. A read-only re-scan of `feature/nagaplas-foundation-001` at `63770ef0903c0820ea6853951209f8eb39a6bbd2` found the previously recorded eight candidates and additional ADR-001…ADR-005 documents. Branch-name enumeration returned 40 branches; recursive tree inspection across all 40 branches, artifact deduplication and classification remain open. Index remains PARTIAL; OD-007 remains NOT APPROVED.
+
+
+## 9. Bimob branch inventory progress
+
+At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-foundation-001` branch at `63770ef0903c0820ea6853951209f8eb39a6bbd2` exposed 14 candidate artifact blobs (eight previously known candidates plus ADR-001…ADR-005 documents). These remain candidate source artifacts, not approved standalone NCGS contracts. The recursive tree scan across all 40 branches was not completed; branch-level inventory completeness is therefore UNKNOWN and index remains PARTIAL. OD-007 remains NOT APPROVED.
+
+
+## 10. Checkpoint 022 — 40-branch inventory retrieval
+
+- Documents checkpoint: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_022_20270101.md`.
+- Inventory scan: `evidence/NCGS/od006/NCGS_CONTRACT_INVENTORY_CANDIDATE_SCAN_ADDENDUM_004_20270101.md`.
+- Evidence Register: `NCGS-ENG-EVD-130` records 40/40 non-truncated recursive branch-tree retrievals.
+- Owner scope evidence corrected to EAX Owner record 106; exact blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`.
+- EDIT NCGS provenance note corrected; all 40 branch trees fetched, but candidate path-occurrence matrix, blob-level deduplication and OD-005 classification remain open.
+- Contract index remains PARTIAL; OD-007 NOT APPROVED; no additional NCGS ID or index entry created.
+- Required next action: build the full branch/path/blob occurrence matrix and inspect candidate source contents against Documents canonical sources.
+
+
+## 11. Checkpoint 023 — candidate source-role review
+
+- Classification evidence: `NCGS_CONTRACT_INVENTORY_CLASSIFICATION_ADDENDUM_005_20270101.md`.
+- 13/14 historical candidates were individually content-reviewed; ADR-007 remains pending content/approval review from its source branch.
+- Candidate roles were distinguished; no ID/index promotion or approval inference made.
+- EDIT NCGS and Evidence Register include NCGS-ENG-EVD-131; contract index remains PARTIAL.
+- Next: inspect ADR-007 on its exact source branch, build branch/path/blob occurrence matrix, compare with Documents canonical sources and current main, and resolve lineage/approval provenance.
+
+
+## 12. Checkpoint 024 — ADR-007 source and approval recheck
+
+- Exact source: Bimob/NAGAPLAS `docs/adr/007-extension-provider-contracts.md`, blob `4139d8d815346966325fe25576dd00482e7b5b11`.
+- Same path/blob observed on three branch heads: `architecture/extension-validator-pipeline-current`, `architecture/kernel-extension-contracts-current`, and `feature/kernel-extension-contracts-v1`.
+- Exact path absent from current product feature branch and main.
+- All 40 branch-head recursive tree responses in the observed snapshot were non-truncated; ADR-007 path observed on 3/40.
+- Source status is Proposed. PR #6 and PR #8 remain OPEN/DRAFT/UNMERGED; PR #8 review/comment collections returned no records.
+- ADR-006 Accepted for first registry slice does not approve ADR-007.
+- No NCGS ID or index entry created; OD-007 remains NOT APPROVED; index remains PARTIAL.
+- Evidence: `NCGS_ADR007_SOURCE_AND_APPROVAL_RECHECK_001_20270101.md`; Evidence Register row NCGS-ENG-EVD-132.
+- Next: complete candidate branch/path/blob occurrence matrix, deduplicate exact blobs while retaining all occurrences, compare with Documents/main and resolve remaining source lineage and approval provenance.
+
+
+## 13. Checkpoint 025 — cross-repository source comparison
+
+- Bimob v1.2 source blob: `2c8390e7a37d542ef0f6d0a0ecee1da0d6e537a4`; Documents canonical source blob: `f741574358a746b576890db1592775abeaee55e1`.
+- Both parse as version 1.2.0 and share top-level keys; recursive parsed JSON comparison found exactly one mismatch at `/performance_budgets_v1_2/status`: Russian localized value in Documents vs English value in Bimob.
+- No automatic replacement or authority inference. Localization rule and canonical source authority remain UNKNOWN.
+- Bimob v1.1 has no matching path in the Documents branch tree; v1.1 lineage/supersession UNKNOWN.
+- Workspace design, two grid artifacts and ADR-001…ADR-005 paths have no matching path in the Documents branch tree. Two ADR-001 documents remain distinct.
+- The 11 inspected feature paths are absent from Bimob main HEAD and present on current product feature HEAD.
+- Evidence report: `NCGS_NAGAPLAS_CROSS_REPOSITORY_SOURCE_COMPARISON_001_20270101.md`.
+- EDIT-009 remains IN PROGRESS; no ID/index promotion; canonical index PARTIAL.
+- Next: resolve source authority/localization, v1.1 lineage, workspace/grid relationships and approval evidence; continue complete branch/path/blob occurrence matrix.
+
+
+## 14. Mandatory execution protocol v1.0.0 and Checkpoint 025
+
+- Protocol: `contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md`; operational control only, normative effect NONE.
+- Machine record: `NCGS_EXECUTION_STATE.json`; schema: `ncgs-execution-record.schema.json`.
+- Validator/tests: `contracts/NCGS/validation/validate_execution_gate.py` and `test_validate_execution_gate.py`.
+- Existing NCGS workflow invokes the execution-gate validator and regression tests on protocol changes.
+- Initial gate recovery verified EAX sequence through Engineer-113, active mandates, EDIT v1.3, owner decisions, live repository heads, core registers, checkpoint 024 and relevant open NCGS Issues/PRs.
+- Queue selection corrected to EDIT-007, matching the explicit EDIT section 4 Resume rule. EDIT-006 remains locally blocked by unavailable authoritative chronology for IDs 000751–000757; not closed. EDIT-008 follows. EDIT-009 must not jump the queue.
+- CI run #53099936575 was IN_PROGRESS when first observed; no CI pass claimed yet.
+- Documents ↔ NCVES sync is PARTIAL until exact file-pair read-back.
+- Checkpoint file: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_025_20270101.md`.
+
+
+## 15. CI feedback loop — stale expected-inventory source binding
+
+- Execution-gate validator and five regression tests passed in runs #53099936575 and #53100076774.
+- Both runs failed later at Contract Index validation: `source decision register blob SHA differs from expected inventory`.
+- Exact cause: expected inventory had stale OD-005 register blob `b61d79406a33a5181c14a28d8a2585d9e81e0bf8`; live Owner Decision Register blob is `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`.
+- Expected-inventory candidate is corrected to the live blob. Scope notice now records Owner-confirmed Bimob inclusion while keeping index scope PARTIAL pending candidate classification.
+- Owner Decision Register, main, Rev0.3.2 and Auditor-owned records are untouched.
+- Next: rerun CI on the exact correction SHA, then mirror/read back the protocol increment and resume EDIT-007.
+
+
+## 16. Checkpoint 026 — mandatory execution protocol CI verification
+
+- Protocol and machine gate: `NCGS_EXECUTION_PROTOCOL.md`, `ncgs-execution-record.schema.json`, `NCGS_EXECUTION_STATE.json`, validator and five regression tests.
+- Workflow run #53100260579 / job 164431465077: SUCCESS on exact source commit `a85da53a0146bfa97592d1d93822c0b9f5f37aaa`.
+- All workflow steps passed, including execution-gate validation/tests, existing contract-index tests, contract-index CLI and 758-object preview/crosswalk reconciliation.
+- Raw log: `NCGS_EXECUTION_GATE_CI_RUN_105_SUCCESS_LOG_20270101.txt`, blob `e5c29ac4ebb62bc8e49602e5b636b02495a1f843`.
+- The stale expected-inventory OD-005 blob binding was corrected to live Owner Decision Register blob `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`; Bimob scope notice corrected, index remains PARTIAL.
+- Documents ↔ NCVES mirror of the initial 13-file protocol increment was read-back verified with identical Git blob SHAs. The CI log and this closeout increment still need mirror/read-back.
+- Current EDIT Resume selection: EDIT-007; EDIT-006 remains UNPROVEN and locally blocked; EDIT-008 follows.
+- No normative activation, Auditor acceptance or Owner acceptance.
+
+
+## 17. Checkpoint 027 — execution protocol closeout and mirror verification
+
+- Execution protocol v1.0.0 is present with JSON Schema, machine-readable execution state, validator, five regression tests and workflow integration.
+- CI run #53100260579 / job 164431465077 completed SUCCESS on exact Documents commit `a85da53a0146bfa97592d1d93822c0b9f5f37aaa`.
+- Stale expected-inventory OD-005 blob binding was corrected; full workflow rerun passed.
+- Raw log #105 saved and mirrored; blob `e5c29ac4ebb62bc8e49602e5b636b02495a1f843`.
+- Initial 13-file protocol increment plus six-file CI/closeout increment were mirrored and read back. All 15 distinct file pairs have matching content and Git blob SHA. The execution state itself was mirrored last and independently read back with blob `6594e384ccc02bb5ae9e22eda2fd29f3687e3232`.
+- Documents HEAD at state update: `7ff8f73138e95517cf747eca56e8c1109f74ed6f`; NCVES HEAD after state mirror: `9489d6fb07c9bd00583e55b3842afc1f4d2b6a7a`.
+- State record `NCGS_EXECUTION_STATE.json` reports sync VERIFIED and selects EDIT-007.
+- Next work: continue EDIT-007, then EDIT-008 and the next actionable queue item; do not stop after one item.
+- NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+
+
+## 18. Continuity checkpoint — 2027-01-01, full EDIT remediation
+
+- Delegation ENG-NCGS-OD-009 remains active within NCGS-only scope.
+- OD-010 applied the §29.1 immutable document-identity wording to §9 item 1 in the Rev0.4.0 candidate; source ID NCGS-000214 preserved.
+- F-006 regression NCGS-ENG-TST-036 was added. CI run #113 failed on a wrong repository-root path; run #114 failed on an incorrect negative assertion. Both defects were corrected; final exact-SHA CI is still pending.
+- Master Test Register TST-014 and TST-015 false CI-pass claims were corrected to NOT_EXECUTED_SCOPE_PARTIAL and NOT_EXECUTED_ROLE_BOUNDARY.
+- OD-011 keeps IDs 751–757 UNPROVEN; the introducing commit does not establish intra-commit chronology.
+- F-010 OD-006 implementation is present and CI-verified with limitations; missing Auditor row/acceptance rubric and no populated production edges remain open.
+- EDIT-009 broad scan is now complete for the 40 captured Bimob branch tips: 889 path/blob occurrences, 61 unique paths, 66 blob variants. Full path/blob batch matrices and classification matrix are preserved.
+- Remaining engineering work: final exact-SHA CI; F-049/758-ID evidence package and Auditor clarification; verify remaining global source-owner/approval/ID bindings; complete final integration/hand-off.
+- Do not modify NCGS Rev0.3.2 on main, Frozen F001–F120, protected operations or Auditor-owned records. Do not mark Level 2 accepted.
+
+
+## 19. Exact-SHA CI checkpoint — workflow #125
+
+- Run 53186563360 / job 164702065173 / commit 8572d8806ec5a04f3b34d0f88d6f068d0d968e4d: SUCCESS.
+- 5 execution-gate tests and 60 regression tests passed.
+- 758/758 registry previews matched; 0 mismatches; 159 suffix previews; 275 inline corrections; 434 raw mismatch rows reconciled 386/48.
+- OD-012 controlled F-006 exception is validated; TST-036 and TST-037 are marked executed CI pass.
+- Current overall status remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+- Next: complete EDIT-010 integration/handoff package, mirror all updated artifacts to NCVES and EAX archive, then submit exact SHAs to Independent Auditor. No main/merge/frozen/Auditor-record changes.
+
+
+## 20. Latest exact-SHA full workflow and handoff checkpoint
+
+- Workflow run #128: 53187042023; job 164703566718; exact commit 8e5b37130ec322273d7d0895452a6a955413d54c; SUCCESS.
+- Mandatory execution gate 5/5; regression suite 60/60; schemas/typed-edge graph PASS.
+- 758/758 registry previews; 0 mismatches; 159 suffix previews; 275 inline corrections; 434 crosswalk rows = 386 included + 48 omitted.
+- TST-036 and TST-037 executed CI pass.
+- Next: complete EDIT-010 handoff manifest/package; mirror exact files to NCVES and EAX; Independent Auditor retest.
+- Overall remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.

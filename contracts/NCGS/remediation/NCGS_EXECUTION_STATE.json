@@ -1,0 +1,353 @@
+{
+  "protocol_version": "1.0.0",
+  "record_id": "NCGS-EXEC-20270101-001",
+  "updated_at": "2027-01-01T19:26:00Z",
+  "gate_status": "IN_PROGRESS",
+  "workstream": {
+    "name": "NCGS Level 2 Engineering remediation",
+    "edit_file": "contracts/NCGS/remediation/EDIT NCGS.md",
+    "edit_version": "1.7",
+    "overall_status": "IN_PROGRESS"
+  },
+  "authority_sources": [
+    {
+      "role": "RESEARCHER_MANDATE",
+      "repository": "2nw8m4zf5y-jpg/Documents",
+      "ref": "governance/ncgs-researcher-mandate-20261224",
+      "path": "мандаты/NCGS RESEARCHER MANDATE.md",
+      "blob_sha": "768a8f58abf168ffb80016effcba260b7f2deab5",
+      "status": "READ_BACK_VERIFIED"
+    },
+    {
+      "role": "ENGINEERING_AUTHORITY",
+      "repository": "2nw8m4zf5y-jpg/Documents",
+      "ref": "governance/ncgs-researcher-mandate-20261224",
+      "path": "Prompts/001_engineering_ncgs_promt.md",
+      "blob_sha": "852046e001ee062c30b9fb9200b36472743b1c05",
+      "status": "READ_BACK_VERIFIED"
+    },
+    {
+      "role": "EDIT_QUEUE",
+      "repository": "2nw8m4zf5y-jpg/Documents",
+      "ref": "engineering/ncgs-level2-audit065-remediation-20261231",
+      "path": "contracts/NCGS/remediation/EDIT NCGS.md",
+      "blob_sha": "046f494caec0749d604d0b0ca89c6e557c92cfd6",
+      "status": "READ_BACK_VERIFIED"
+    },
+    {
+      "role": "OWNER_DECISION_REGISTER",
+      "repository": "2nw8m4zf5y-jpg/Documents",
+      "ref": "engineering/ncgs-level2-audit065-remediation-20261231",
+      "path": "contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md",
+      "blob_sha": "323594e16f7fa8f57cfea468d3684f4384e9c50a",
+      "status": "READ_BACK_VERIFIED"
+    },
+    {
+      "role": "CANONICAL_SOURCE",
+      "repository": "2nw8m4zf5y-jpg/Documents",
+      "ref": "main",
+      "path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.3.2.md",
+      "blob_sha": "2eab2b84e087d60aba96e736aa000d7ae119d95d",
+      "status": "READ_BACK_VERIFIED"
+    }
+  ],
+  "baseline": [
+    {
+      "repository": "2nw8m4zf5y-jpg/Documents",
+      "ref": "engineering/ncgs-level2-audit065-remediation-20261231",
+      "head_sha": "ca39012219f72573b5fb1c122613dc4cfd129299",
+      "role": "engineering source and canonical remediation records"
+    },
+    {
+      "repository": "2nw8m4zf5y-jpg/NCVES",
+      "ref": "engineering/ncgs-level2-audit065-continuation-20261231",
+      "head_sha": "4bd6e01d11aa4c61b0569ffe46938c0c664f974e",
+      "role": "evidence mirror"
+    },
+    {
+      "repository": "2nw8m4zf5y-jpg/Bimob",
+      "ref": "feature/nagaplas-foundation-001",
+      "head_sha": "79249b74a83459ae35926950add68d556e502dc8",
+      "role": "NAGAPLAS product candidate read-only scope"
+    },
+    {
+      "repository": "2nw8m4zf5y-jpg/NAGAPLAS-EAX",
+      "ref": "conversation-archive/bootstrap",
+      "head_sha": "4f1b71b57efdc60f77cc8523b6fec3736bfd46e2",
+      "role": "conversation archive"
+    }
+  ],
+  "startup_checks": [
+    {
+      "id": "G0-EAX-RECOVERY",
+      "status": "PASS",
+      "evidence": [
+        "EAX branch head 080f0678d839f20e7e86a5e2da5674cba288f240",
+        "Owner-112 blob 64d9d075f2d434701fb76891513425f8cd492f83",
+        "Engineer-113 blob edf498a18954e866709d44844681dccd3b218f37",
+        "sequence and predecessor linkage verified"
+      ]
+    },
+    {
+      "id": "G1-AUTHORITY",
+      "status": "PASS",
+      "evidence": [
+        "Researcher mandate blob 768a8f58abf168ffb80016effcba260b7f2deab5",
+        "Engineering mandate governance ref blob 852046e001ee062c30b9fb9200b36472743b1c05",
+        "Applicable engineering skills read"
+      ]
+    },
+    {
+      "id": "G1-EDIT-AND-OWNER-DECISIONS",
+      "status": "PASS",
+      "evidence": [
+        "EDIT NCGS blob c446e2d8f1cf2ad0b85d993a060eb0a3eacf70a4",
+        "Owner Decision Register blob ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7"
+      ]
+    },
+    {
+      "id": "G2-LIVE-BASELINES",
+      "status": "PASS",
+      "evidence": [
+        "Documents HEAD 9c27c2d8e1c663ec50f51a315f426471ca3695be",
+        "NCVES HEAD 16ef1dcf41d4fa0e6a910c3e73ae72f712ac039e",
+        "Bimob feature HEAD 79249b74a83459ae35926950add68d556e502dc8",
+        "Bimob main HEAD 57d2d3b1ec1db9c9aa23779dad9973a52c6110d4"
+      ]
+    },
+    {
+      "id": "G2-REGISTERS-CHECKPOINT",
+      "status": "PASS",
+      "evidence": [
+        "EDIT NCGS v1.6 blob c18ac986799c7369b47bea438b0759e8a8092dfb",
+        "Owner Decision Register blob 323594e16f7fa8f57cfea468d3684f4384e9c50a",
+        "Evidence Register blob 3c417252a3b2a421b3afcc385ad8d1365778220e",
+        "Response Register blob 8dc27379824f1efbd3dc9ca02d851b9307d6afbe",
+        "Master Test Register updated; TST-036/037 exact CI pass",
+        "CI #125 exact commit 8572d8806ec5a04f3b34d0f88d6f068d0d968e4d"
+      ]
+    },
+    {
+      "id": "G2-AUDIT-INTAKE",
+      "status": "PASS",
+      "evidence": [
+        "F-006 OD-012 applied and CI-verified; canonical Auditor row remains missing",
+        "F-008 FormatChecker candidate implementation CI-verified; canonical Auditor row remains missing",
+        "F-010 OD-006 unified edge model CI-verified with empty production edge graph and missing requirement catalogue",
+        "F-049 Researcher retraction is 757-ID only; current candidate has 758 IDs; Auditor record conflict remains open",
+        "EDIT-009 candidate inventory classified; external approval/ID binding incomplete"
+      ]
+    },
+    {
+      "id": "G2-CANONICAL-CANDIDATE-SEPARATION",
+      "status": "PASS",
+      "evidence": [
+        "NCGS Rev0.3.2 on main remains unchanged; source blob 2eab2b84e087d60aba96e736aa000d7ae119d95d",
+        "Rev0.4.0 candidate blob 01940d6ecb0d4fda6cb5df54ee9dba33cfd06a59; candidate-only",
+        "Frozen F001–F120 remain unchanged"
+      ]
+    },
+    {
+      "id": "G3-RESUME-AND-QUEUE",
+      "status": "PASS",
+      "evidence": [
+        "EDIT-001–005 configured CI gates pass on run #125; Auditor retest pending",
+        "EDIT-006 OD-011 preserves 751–757 UNPROVEN",
+        "EDIT-007 OD-012/F-006, F-008, F-010 candidate CI pass; canonical Auditor rows missing",
+        "EDIT-008 F-049 contradiction and 758-ID retest pending",
+        "EDIT-009 40/40 branches scanned; global index PARTIAL",
+        "EDIT-010 integrated handoff package selected"
+      ]
+    },
+    {
+      "id": "G1-OWNER-DELEGATION",
+      "status": "PASS",
+      "evidence": [
+        "Owner delegation ENG-NCGS-OD-009 active",
+        "OD-010, OD-011 and OD-012 separately recorded and applied within NCGS scope",
+        "Independent audit and final Owner acceptance remain separate"
+      ]
+    },
+    {
+      "id": "G3-F006-CI-125",
+      "status": "PASS",
+      "evidence": [
+        "Run 53186563360 / job 164702065173 / commit 8572d8806ec5a04f3b34d0f88d6f068d0d968e4d",
+        "60 regression tests and 5 execution-gate tests passed",
+        "758/758 preview matches; 0 mismatches; 275 inline corrections; 434 crosswalk rows reconciled"
+      ]
+    },
+    {
+      "id": "G3-EDIT006-OD011",
+      "status": "PASS",
+      "evidence": [
+        "IDs 751–757 remain UNPROVEN; no allocation chronology fabricated",
+        "Single introducing commit and non-monotonic source-line order documented"
+      ]
+    },
+    {
+      "id": "G3-EDIT009-40-BRANCH-SCAN",
+      "status": "PASS",
+      "evidence": [
+        "40/40 captured branch trees untruncated",
+        "889 path/blob occurrences; 61 unique paths; 66 variants",
+        "18 candidate contracts/specifications still need source-owner/canonical-ID/approval evidence; index PARTIAL"
+      ]
+    },
+    {
+      "id": "G3-F010-OD006",
+      "status": "PASS",
+      "evidence": [
+        "Unified edges[] schema/validator CI-verified on run #112",
+        "No populated production edges and no authoritative requirement catalogue; Auditor row/retest pending"
+      ]
+    },
+    {
+      "id": "G3-CI-128",
+      "status": "PASS",
+      "evidence": [
+        "Run 53187042023 / job 164703566718 / exact commit 8e5b37130ec322273d7d0895452a6a955413d54c",
+        "5 execution-gate tests and 60 regression tests passed",
+        "758/758 previews; 0 mismatches; 159 suffix previews; 275 inline corrections; 434 crosswalk rows 386/48",
+        "Normative acceptance NOT ESTABLISHED"
+      ]
+    }
+  ],
+  "queue": [
+    {
+      "item_id": "EDIT-001",
+      "order": 1,
+      "status": "ENGINEERING_CI_VERIFIED_AUDITOR_RETEST_PENDING",
+      "actionable": false,
+      "next_action": "Wait for Independent Auditor retest; do not self-close.",
+      "blockers": [
+        "AUDITOR_AUTHORITY"
+      ]
+    },
+    {
+      "item_id": "EDIT-002",
+      "order": 2,
+      "status": "ENGINEERING_CI_VERIFIED_AUDITOR_RETEST_PENDING",
+      "actionable": false,
+      "next_action": "Provide exact evidence to Auditor when handoff gate is reached.",
+      "blockers": [
+        "AUDITOR_AUTHORITY"
+      ]
+    },
+    {
+      "item_id": "EDIT-003",
+      "order": 3,
+      "status": "ENGINEERING_CI_VERIFIED_RUNTIME_LIMITATION_AUDITOR_RETEST_PENDING",
+      "actionable": false,
+      "next_action": "Re-run when authorized runtime/CI is available; preserve runner failure evidence.",
+      "blockers": [
+        "TOOL",
+        "AUDITOR_AUTHORITY"
+      ]
+    },
+    {
+      "item_id": "EDIT-004",
+      "order": 4,
+      "status": "ENGINEERING_CI_VERIFIED_AUDITOR_RETEST_PENDING",
+      "actionable": false,
+      "next_action": "Auditor retest of 34 paragraph cases.",
+      "blockers": [
+        "AUDITOR_AUTHORITY"
+      ]
+    },
+    {
+      "item_id": "EDIT-005",
+      "order": 5,
+      "status": "ENGINEERING_CI_VERIFIED_AUDITOR_RETEST_PENDING",
+      "actionable": false,
+      "next_action": "Auditor retest of code-tree edges.",
+      "blockers": [
+        "AUDITOR_AUTHORITY"
+      ]
+    },
+    {
+      "item_id": "EDIT-006",
+      "order": 6,
+      "status": "ENGINEERING_DISPOSITION_COMPLETE_UNPROVEN_HISTORY_AUDITOR_REVIEW_PENDING",
+      "actionable": false,
+      "next_action": "Keep IDs 000751–000757 UNPROVEN; reopen only on new authoritative chronology or Auditor disposition.",
+      "blockers": [
+        "EVIDENCE",
+        "AUDITOR_AUTHORITY"
+      ]
+    },
+    {
+      "item_id": "EDIT-007",
+      "order": 7,
+      "status": "ENGINEERING_IMPLEMENTATION_CI_VERIFIED_CANONICAL_AUDITOR_ROWS_MISSING",
+      "actionable": false,
+      "next_action": "Submit F-006/F-008/F-010 exact candidate evidence for Independent Auditor row restoration and retest.",
+      "blockers": [
+        "AUDITOR_AUTHORITY",
+        "EVIDENCE"
+      ]
+    },
+    {
+      "item_id": "EDIT-008",
+      "order": 8,
+      "status": "ENGINEERING_SOURCE_RECONCILIATION_COMPLETE_AUDITOR_CONTRADICTION_OPEN",
+      "actionable": false,
+      "next_action": "Independent Auditor must reconcile F-049 status conflict and retest exact 758-ID candidate.",
+      "blockers": [
+        "AUDITOR_AUTHORITY",
+        "EVIDENCE"
+      ]
+    },
+    {
+      "item_id": "EDIT-009",
+      "order": 9,
+      "status": "ENGINEERING_DISCOVERY_CLASSIFICATION_COMPLETE_GLOBAL_INDEX_PARTIAL",
+      "actionable": false,
+      "next_action": "Obtain source-owner identity, canonical IDs and approval/lifecycle evidence for 18 candidate contracts/specifications; keep index PARTIAL.",
+      "blockers": [
+        "OWNER_AUTHORITY",
+        "EVIDENCE"
+      ]
+    },
+    {
+      "item_id": "EDIT-010",
+      "order": 10,
+      "status": "ENGINEERING_INTEGRATION_HANDOFF_PACKAGE_PENDING",
+      "actionable": true,
+      "next_action": "Prepare exact-SHA integrated handoff manifest and package; preserve all open Auditor/source-owner blockers.",
+      "blockers": [
+        "DEPENDENCY",
+        "AUDITOR_AUTHORITY"
+      ]
+    }
+  ],
+  "selection": {
+    "item_id": "EDIT-010",
+    "reason": "Engineering-actionable work for EDIT-001–009 is complete or explicitly blocked by Auditor/source-owner authority. The final integration package and exact-SHA manifest are prepared; remaining action is synchronized handoff, not acceptance.",
+    "selection_evidence": [
+      "EDIT NCGS v1.7",
+      "Final integration package NCGS_LEVEL2_ENGINEERING_FINAL_INTEGRATION_PACKAGE_001_20270101.md",
+      "Handoff manifest NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
+      "CI #128 exact commit 8e5b37130ec322273d7d0895452a6a955413d54c",
+      "EAX archive records 118–120 verified"
+    ]
+  },
+  "execution": {
+    "continuous_until_queue_exhausted": true,
+    "last_completed_item": "EDIT-001–009 Engineering work dispositioned; OD-012 F-006 correction and latest full CI #128 pass; EDIT-009 40-branch discovery complete; EDIT-010 integration package and 33-row handoff manifest created.",
+    "next_atomic_action": "Mirror current NCGS mandate/remediation/candidate/test/evidence artifacts into NCVES and read back exact content/blob SHAs; archive the final visible response in EAX; then submit the handoff manifest to Independent Auditor.",
+    "stop_reason": "NONE"
+  },
+  "sync": {
+    "documents_head": "ca39012219f72573b5fb1c122613dc4cfd129299",
+    "ncves_head": "4bd6e01d11aa4c61b0569ffe46938c0c664f974e",
+    "status": "PARTIAL",
+    "verified_pairs": []
+  },
+  "archive": {
+    "status": "RECOVERED_VERIFIED",
+    "conversation_id": "conv-20261224-ncgs-pilot-001",
+    "last_record_id": "EAX-NCGS-ENGINEER-120",
+    "last_record_blob_sha": "0d886c334d35d9ff5228c3b9d069a4c0deef3e0a"
+  }
+}

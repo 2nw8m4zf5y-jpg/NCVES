@@ -1,16 +1,16 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.3.3  
+**Revision:** 0.3.4  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
 **Canonical NCVES path:** `research/PH00/EDIT_NCVES.md`  
 **Documents mirror path:** `ncves отчеты/исследования/PH00/EDIT_NCVES.md`  
 **Baseline NCVES branch:** `engineering/ncves-ph00-layer00-rev050-20261226`  
-**Baseline NCVES HEAD:** `8e0b7ba446f054d322f907b8d0e1656b1c3a650b`  
+**Baseline NCVES HEAD:** `77330a0f7f615a3d64c6639d8d2fdc146be891ff`  
 **Baseline Documents branch:** `engineering/ncves-ph00-layer00-rev050-20261226`  
-**Baseline Documents HEAD:** `65964049e9acf44011a61dcbad0fb58edb945a70`  
+**Baseline Documents HEAD:** `177d29f588fe233d35c2f5f4c02de40807c4be66`  
 **Created:** 2027-01-01  
 **Purpose:** Полный координационный индекс подтверждённых проблем, частично исправленных замечаний, owner/auditor blockers и отдельно маркированных улучшений, выявленных в доступных NCVES source records. EDIT не заменяет и не отменяет ни один исходный документ, реестр, отчёт, контракт, решение или evidence artifact.
 
@@ -1712,3 +1712,29 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
 
 **End of EDIT NCVES Rev0.3.3.**
+
+ 
+## 26. Rev0.3.4 — NCVES-INC-002 accidental main write
+
+### NCVES-EDIT-0096 — Checkpoint 040 was accidentally committed to NCVES main
+
+- **Severity:** HIGH — protected-branch process violation.
+- **Incident ID:** NCVES-INC-002.
+- **Observed:** A GitHub create-file call for `research/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_040.md` omitted the explicit `branch` argument. GitHub defaulted to `main`.
+- **Exact main commit:** `bdd1f4382de6eed0aa59cd49da86034c414691ca`; parent `b380fb6ce776f5df094e1275cdeef5dfc84c9b5a`.
+- **Exact change set:** one added file only, `research/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_040.md`, blob `b82af6581541c73f2186fb5ab49c87ac332141c1`; 80 additions, 0 deletions.
+- **Working-branch containment:** the incident record and correction addendum were published only on the authorized engineering branch and mirrored to Documents. NCVES-INC-002 blob `f9dd103c7c2de4db0db3b25da60efb48c868d902`; Checkpoint040 Correction Addendum 001 blob `3fb540b51ff44aefe275f0e6e6df7aabe3190bf4`.
+- **Impact:** Checkpoint040's statement that NCVES main was unchanged is void. Other content in Checkpoint040 remains subject to its independently verified evidence.
+- **Containment:** no additional main write, revert, force-push, deletion, reset or history rewrite was performed. Documents main remains unchanged.
+- **Authority:** the prior Owner authorization for NCVES-INC-001 does not authorize a revert of NCVES-INC-002. Explicit Owner direction is required to either forward-revert this one-file commit or retain it on main.
+- **Status:** OPEN / OWNER DECISION REQUIRED / REVERT NOT AUTHORIZED.
+
+### Revision and acceptance boundary
+
+- NCVES-EDIT-0001…0096 are present: 96 unique sequential stable IDs, no gaps or duplicate issue definitions.
+- NCVES-INC-002 and Checkpoint040 Correction Addendum 001 are exact mirrors between NCVES and Documents working branches.
+- NCVES main remains at `bdd1f4382de6eed0aa59cd49da86034c414691ca`; no further main write was performed.
+- NCVES-REPORT-040 remains valid as a Documents working-branch RDX publication; the accidental NCVES main write occurred later during the attempted Checkpoint040 publication.
+- No finding, requirement, mapping, Gate, phase, Contract, Roadmap or Owner Decision was accepted or closed.
+
+**End of EDIT NCVES Rev0.3.4.**

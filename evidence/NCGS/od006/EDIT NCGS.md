@@ -1,7 +1,7 @@
 # EDIT NCGS
 ## Приоритетный список инженерных исправлений NCVES-AUDIT-065
 
-Версия 1.4 | Дата 2027-01-01
+Версия 1.7 | Дата 2027-01-01
 Статус IN PROGRESS / NOT ACCEPTED / NOT VALIDATED
 Область: только инженерный кандидат NCGS Rev0.4.0.
 
@@ -279,3 +279,106 @@ Engineering may decide and apply NCGS-specific normative amendments and related 
 The delegation does not authorize changes to ADR-006 or other independent contracts, NCGS Rev0.3.2 on main, Frozen F001–F120, protected branches, merges, releases, deployments, repository settings, credentials or Auditor-owned records. It does not permit Engineering to claim independent audit closure or Owner/human acceptance. The Owner may revoke or narrow the delegation.
 
 This authorization supersedes earlier EDIT restrictions that required a separate Owner approval for a decision clearly within this NCGS-only delegation. It does not retroactively convert earlier proposals into approved decisions; each must be explicitly adjudicated and recorded by Engineering under ENG-NCGS-OD-009.
+
+
+## 13. Authoritative remediation status after ENG-NCGS-OD-009 / OD-010 — 2027-01-01
+
+This section is the current Engineering status snapshot and supersedes earlier provisional status notes where they conflict. Historical records and Auditor-owned findings remain immutable. A CI pass is not an independent audit verdict.
+
+| Item | Current Engineering status | Remaining exit dependency |
+|---|---|---|
+| EDIT-001 | CONFIGURED CI VERIFIED on parent commit 1380ce4641b6f613cd184b49935180dd4e8e5770 (run #112, job 164482324783; all configured steps successful). | Independent Auditor retest of exact candidate and semantic/oracle evidence. |
+| EDIT-002 | STATIC AND CONFIGURED-CI VERIFIED WITH LIMITATIONS; 434-row disposition map and 758/758 preview reconstruction pass. | Independent Auditor reproduces the full 434/386/48 reconciliation and all affected objects. |
+| EDIT-003 | TYPED-EDGE/INDEX/EXPECTED-INVENTORY/FORMAT ASSERTION CHECKS CONFIGURED-CI VERIFIED. | Global authorized contract inventory remains PARTIAL; Auditor retest required. |
+| EDIT-004 | CONFIGURED-CI VERIFIED for the defined paragraph-boundary regression set. | Independent Auditor retests every affected ID and boundary case. |
+| EDIT-005 | CONFIGURED-CI VERIFIED for hierarchy/continuation rules. | Independent Auditor retests every CODE_TREE_NODE hierarchy and continuation edge. |
+| EDIT-006 | PARTIALLY IMPLEMENTED; IDs NCGS-000751–000757 remain UNPROVEN. | Recover authoritative introducing-commit chronology or preserve the seven IDs as unresolved; Auditor disposition required. |
+| EDIT-007 | F-006 §9 contradiction corrected under OD-010; F-008 FormatChecker correction CI verified; F-010 unified typed-edge model CI verified under OD-006. Canonical Auditor rows for F-006/F-008/F-010 remain absent from the pinned 43-row register. | New F-006 regression is implemented; exact final CI is pending. Auditor/Researcher must restore or formally disposition canonical rows and independently retest exact candidate. F-010 split/merge criteria are not claimed as Auditor-authored criteria. |
+| EDIT-008 | Researcher F-049 retraction source verified for the 757-ID candidate; OD-004 object-boundary decision applied to the 758-ID candidate. | Auditor-owned records conflict; exact 758-ID candidate retest/clarification remains required. |
+| EDIT-009 | 40/40 branch-tree enumeration was recorded as complete; first-pass source-role review and ADR-007 recheck exist. | Complete branch/path/blob occurrence matrix, remaining artifact classification, cross-repository lineage and approval provenance; index stays PARTIAL. |
+| EDIT-010 | FINAL INTEGRATION NOT STARTED as a closure package. | Depends on engineering work above and exact Auditor retest; Owner acceptance remains separate. |
+
+**Correction of test-register claims:** NCGS-ENG-TST-014 (global inventory completeness) and NCGS-ENG-TST-015 (independent F-049 verification) were incorrectly marked EXECUTED_CI_PASS by the prior register. CI cannot prove either claim. They are corrected to NOT_EXECUTED_SCOPE_PARTIAL and NOT_EXECUTED_ROLE_BOUNDARY respectively. Their prior false-positive labels are preserved in the append-only correction evidence. New F-006 regression is NCGS-ENG-TST-036. Workflow run #113 failed because the test path was wrong; run #114 corrected that path but failed because the negative assertion treated prohibited terms inside a prohibition sentence as a defect. The test assertion was corrected in commit 8ed0c9fbcc0151db48b6f49d3f7c55221c09732a; a successful exact-SHA workflow is still pending.
+
+**Current next action:** finish EDIT-006 historical chronology investigation, then EDIT-008/009 evidence reconciliation and full final integration. Do not stop after the F-006 slice.
+
+
+## 14. EDIT-006 / EDIT-009 evidence-led disposition — 2027-01-01
+
+### EDIT-006 — historical IDs 751–757
+
+**Engineering disposition:** RESOLVED WITH LIMITATION / UNPROVEN CHRONOLOGY PRESERVED. ENG-NCGS-OD-011 records that all seven IDs were introduced in one commit, but their source-line order is 751, 752, 755, 756, 757, 753, 754. A single commit and non-monotonic source positions do not prove intra-commit allocation chronology. All seven IDs remain present, UNPROVEN and without fabricated allocation_batch_id; no renumbering or deletion is authorized. This closes the Engineering decision about how to handle the evidence gap, not the historical chronology or Auditor acceptance.
+
+### EDIT-009 — branch/path/blob discovery
+
+**Engineering discovery and classification:** COMPLETE WITH EXTERNAL AUTHORITY LIMITATIONS. All 40 captured Bimob branch tips were recursively scanned; 40/40 trees were untruncated. The broad docs/root-document scan records 889 branch/path/blob occurrences, 61 unique paths and 66 path/blob variants. The 66 variants classify into 18 potential normative/architecture/protocol candidates, 2 explicit non-normative proposals, 4 D1 recovery artifacts, 24 audit/source evidence artifacts, 7 status snapshots, 2 prompts, 2 implementation-step records, 6 draft test-registry artifacts and 1 verification record. Only two paths have multiple content variants, both status snapshots. Exact occurrence evidence is preserved in the four batch matrices and aggregate classification matrix.
+
+No external contract was assigned a fabricated NCGS ID or promoted into the normative Contract Index. The 18 candidates still need source-owner identity, canonical revision, approval/lifecycle evidence and stable contract-ID binding. The two proposals and four D1 recovery artifacts remain non-normative/recovery-only. Therefore the NCGS Contract Index remains PARTIAL and TST-014 remains NOT_EXECUTED_SCOPE_PARTIAL.
+
+Report: NCGS_EDIT009_BRANCH_SCAN_REPORT_001_20270101.md. This closes the Engineering discovery/classification work for the 40 captured branch tips; it does not close global normative inventory coverage or independent audit acceptance.
+
+
+## 15. Current exact-work status after full 40-branch discovery — 2027-01-01
+
+| EDIT | Engineering disposition | Remaining blocker |
+|---|---|---|
+| EDIT-001 | Previous configured CI run #112 passed on SHA 1380ce4641b6f613cd184b49935180dd4e8e5770. | Re-run full workflow on the final post-remediation SHA; Auditor retest. |
+| EDIT-002 | 434-row disposition and 758/758 preview reconstruction were CI-verified on the prior candidate. | Exact-SHA rerun and Auditor retest. |
+| EDIT-003 | Typed-edge/index/format checks were CI-verified on the prior candidate; global inventory remains partial. | Exact-SHA rerun, external requirement-catalogue gap and Auditor retest. |
+| EDIT-004 | Defined paragraph-boundary regression set CI-verified on prior candidate. | Exact-SHA rerun and Auditor retest. |
+| EDIT-005 | Hierarchy/continuation checks CI-verified on prior candidate. | Exact-SHA rerun and Auditor retest. |
+| EDIT-006 | OD-011 resolves Engineering handling: IDs 751–757 remain UNPROVEN; no fabricated chronology or batch. | Historical chronology itself remains unknown; reopen only on new authoritative source evidence. |
+| EDIT-007 | F-006 wording/registry/index correction applied; F-008 FormatChecker and F-010 unified edges[] implementation remain CI-verified on run #112. | F-006 exact-SHA CI pending; canonical Auditor rows/criteria and independent retest remain absent. |
+| EDIT-008 | F-049 source contradiction documented; current candidate remains 758 IDs with NCGS-000758 under OD-004. | Auditor-owned records conflict; Independent Auditor must clarify and retest exact 758-ID source/registry. |
+| EDIT-009 | Broad 40/40 branch scan complete: 889 path/blob occurrences, 61 unique paths, 66 variants, all classified. | 18 candidate contracts/specifications still need source-owner, canonical ID and approval/lifecycle evidence; global index stays PARTIAL. |
+| EDIT-010 | Final integration package not yet complete. | Start after exact-SHA CI; include unresolved external gates without misrepresenting acceptance. |
+
+**Current next atomic action:** create a direct Git commit containing the corrected F-006 regression and current evidence, trigger the full configured NCGS workflow, inspect every job/step and record exact-SHA results. Then prepare EDIT-010's bounded engineering handoff package. Do not claim independent acceptance.
+
+
+## 16. Exact-SHA CI result and final EDIT status — 2027-01-01
+
+<badge>CI RUN #125 — SUCCESS</badge>
+
+Workflow run 53186563360, job 164702065173, exact commit 8572d8806ec5a04f3b34d0f88d6f068d0d968e4d:
+
+- Execution-gate tests: 5/5 PASS.
+- Contract-index/preview/date-time regression tests: 60/60 PASS.
+- Contract Index and entry schemas: PASS; unified typed-edge graph invariants: PASS.
+- Expected inventory: 5/5 identities; scope remains PARTIAL.
+- Registry reconciliation: 758/758 deterministic previews; 0 mismatches.
+- Suffix previews after Owner decision: 159.
+- Inline preview corrections: 275.
+- Raw mismatch crosswalk: 434 rows = 386 included + 48 omitted.
+- F-006 source blob: 01940d6ecb0d4fda6cb5df54ee9dba33cfd06a59; SHA-256 6a64fd38fdd234aa81af89d672b26df2e3df70555f8ae88c6de0c55a8400e1e5.
+
+### Current queue disposition
+
+| EDIT | Engineering status | Remaining dependency |
+|---|---|---|
+| EDIT-001 | Configured execution/registry CI gates PASS on exact candidate SHA. | Independent semantic/oracle retest. |
+| EDIT-002 | 434-row disposition and 758/758 preview reconciliation PASS. | Independent Auditor retest and approval-boundary confirmation. |
+| EDIT-003 | Typed-edge/index/expected-inventory validation PASS. | Global normative inventory remains PARTIAL; requirement catalogue absent. |
+| EDIT-004 | Paragraph/marker preview regression suite PASS. | Independent Auditor retest. |
+| EDIT-005 | Hierarchy/continuation checks PASS. | Independent Auditor retest. |
+| EDIT-006 | OD-011 Engineering disposition complete with limitation; IDs 751–757 remain UNPROVEN. | Historical chronology remains unknown; reopen only on new authoritative evidence. |
+| EDIT-007 | F-006 OD-012 correction, F-008 FormatChecker and F-010 unified edge model configured CI PASS. | Canonical Auditor rows/criteria and independent retest remain pending. |
+| EDIT-008 | F-049 source contradiction documented against exact 758-ID candidate. | Auditor-owned status conflict and independent 758-ID retest. |
+| EDIT-009 | 40/40 branch trees scanned; 889 occurrences, 61 paths, 66 variants classified. | 18 candidate contracts/specifications still need source-owner/canonical-ID/approval evidence; index remains PARTIAL. |
+| EDIT-010 | Engineering final integration package can now proceed. | Must preserve all unresolved Auditor/Owner acceptance boundaries. |
+
+**Important:** CI PASS is not NCGS Level 2 acceptance. The workflow report explicitly states normative acceptance NOT ESTABLISHED. No Auditor-owned record was modified, no external contract was promoted, and no protected baseline was changed.
+
+
+## 17. Latest full configured CI and EDIT-010 readiness — 2027-01-01
+
+Workflow #128 / run ID 53187042023 / job 164703566718 passed on exact commit 8e5b37130ec322273d7d0895452a6a955413d54c.
+
+- Mandatory execution gate: 5/5 PASS.
+- Regression suite: 60/60 PASS.
+- Contract Index/entry schemas and typed-edge graph: PASS.
+- Registry reconciliation: 758/758 previews; 0 mismatches; 159 suffix previews; 275 inline corrections.
+- Raw mismatch crosswalk: 434 rows = 386 included + 48 omitted.
+- F-006 OD-012 wording, registry excerpt whitespace, explicit disposition-map exception and TST-036/TST-037 are validated.
+
+**EDIT-010 may proceed as an Engineering integration/handoff package only.** The package must preserve: NCGS Level 2 NOT ACCEPTED; Contract Index PARTIAL; F-006/F-008/F-010 canonical Auditor rows/criteria missing; F-049 Auditor record conflict and 758-ID retest pending; IDs 751–757 UNPROVEN; 18 external candidate contracts/specifications without complete source-owner/canonical-ID/approval provenance. No independent audit closure or final Owner acceptance is claimed.

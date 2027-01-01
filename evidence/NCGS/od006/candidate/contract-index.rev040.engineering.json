@@ -1,0 +1,202 @@
+{
+  "index_id": "NAGAPLAS-CONTRACT-INDEX-001",
+  "index_revision": "0.4.0-engineering-draft.3",
+  "index_status": "PARTIAL",
+  "authority": "ENGINEERING_DRAFT",
+  "scope_notice": "Owner-approved inventory policy applied to the five contract identities currently evidenced in Documents main and the NCGS Rev0.4.0 candidate. This index remains PARTIAL and ENGINEERING_DRAFT: repository-wide coverage across all authorized NAGAPLAS repositories has not been established. Drafts and proposals are included with explicit lifecycle/approval separation; research reports and test evidence are excluded as standalone contracts unless independently governed as normative contracts.",
+  "entries": [
+    {
+      "contract_id": "ADR-006",
+      "title": "ADR-006 Candidate Engineering Contract",
+      "revision": "3.1-candidate",
+      "primary_subject_family": "ARCHITECTURE",
+      "applicable_subject_families": [
+        "ARCHITECTURE"
+      ],
+      "refinement_levels": [
+        "L2"
+      ],
+      "cross_cutting": false,
+      "lifecycle_state": "DRAFT",
+      "owner": "Owner",
+      "approver": "Owner",
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/ADR-006_Rev3.1_Candidate.md",
+        "exact_revision_identity": "git-blob:9c8b842ff9e9335c4973ceee867eb83ca0f3bfb5"
+      },
+      "parent_contracts": [],
+      "child_contracts": [],
+      "open_conflicts": [
+        "Rev3.1 is an engineering synthesis candidate, not an approved architecture decision or implementation authorization.",
+        "NCGS Rev0.4.0 materials identify an older Rev2.7 working entry; Rev3.1 candidate is indexed as the latest observed canonical candidate but no revision promotion or approval is inferred."
+      ],
+      "deviations": [],
+      "unresolved_blockers": [
+        "Historical source authenticity and Owner adoption are not established."
+      ],
+      "implementation_authorization_status": "NOT_AUTHORIZED",
+      "verification_status": "NOT_EXECUTED",
+      "integration_status": "NOT_ASSESSED",
+      "delivery_status": "NOT_DELIVERED",
+      "acceptance_status": "PENDING",
+      "edges": []
+    },
+    {
+      "contract_id": "NAGAPLAS-AI-INTEROP-001",
+      "title": "NAGAPLAS AI Copilot & C++20 Core Interop Protocol",
+      "revision": "1.2.0",
+      "primary_subject_family": "INTERFACE_PROTOCOL",
+      "applicable_subject_families": [
+        "INTERFACE_PROTOCOL"
+      ],
+      "refinement_levels": [
+        "L3"
+      ],
+      "cross_cutting": false,
+      "lifecycle_state": "PROPOSED",
+      "owner": "Owner",
+      "approver": "Owner",
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/sources/ai-copilot-contract-v1.2.json",
+        "exact_revision_identity": "git-blob:f741574358a746b576890db1592775abeaee55e1"
+      },
+      "parent_contracts": [],
+      "child_contracts": [],
+      "open_conflicts": [
+        "Original Owner-provided Library JSON v1.2.0 is preserved exactly at contracts/canonical/sources/ai-copilot-contract-v1.2.json. The Markdown file contracts/canonical/AI_Copilot_CPP20_Interop_Protocol_v1.2.0.md is a separate readable review wrapper, not the canonical JSON source.",
+        "The Bimob feature/nagaplas-foundation-001 copy ai-copilot-contract-v1.2.json has the same declared version 1.2.0 and top-level identity but differs from the Library source in performance_budgets_v1_2.status (Russian vs English). It is preserved as a non-byte-identical variant; its authority/derivation is unresolved and it is not silently substituted."
+      ],
+      "deviations": [],
+      "unresolved_blockers": [
+        "Implementation conformance is not verified.",
+        "Authority and derivation of the non-byte-identical Bimob v1.2.0 JSON variant remain unresolved."
+      ],
+      "implementation_authorization_status": "NOT_AUTHORIZED",
+      "verification_status": "NOT_EXECUTED",
+      "integration_status": "NOT_ASSESSED",
+      "delivery_status": "NOT_DELIVERED",
+      "acceptance_status": "PENDING",
+      "edges": []
+    },
+    {
+      "contract_id": "NAGAPLAS-CGF-001",
+      "title": "NAGAPLAS Contract Governance Standard",
+      "revision": "0.4.0",
+      "primary_subject_family": "GOVERNANCE",
+      "applicable_subject_families": [
+        "GOVERNANCE"
+      ],
+      "refinement_levels": [
+        "L0"
+      ],
+      "cross_cutting": false,
+      "lifecycle_state": "DRAFT",
+      "owner": "Owner",
+      "approver": "Owner",
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md",
+        "exact_revision_identity": "git-blob:01940d6ecb0d4fda6cb5df54ee9dba33cfd06a59"
+      },
+      "parent_contracts": [],
+      "child_contracts": [],
+      "open_conflicts": [
+        "Rev0.3.2 remains the observed main baseline; Rev0.4.0 is a draft candidate and is not approved, active or implementation-authorizing."
+      ],
+      "deviations": [],
+      "unresolved_blockers": [
+        "Owner-approved lifecycle sidecar/event chain for Rev0.4.0 has not been established.",
+        "Full inventory across all authorized NAGAPLAS repositories remains incomplete."
+      ],
+      "implementation_authorization_status": "NOT_AUTHORIZED",
+      "verification_status": "NOT_EXECUTED",
+      "integration_status": "NOT_ASSESSED",
+      "delivery_status": "NOT_DELIVERED",
+      "acceptance_status": "PENDING",
+      "edges": []
+    },
+    {
+      "contract_id": "NAGAPLAS-PRODUCT-120",
+      "title": "NAGAPLAS Product Requirements Contract — 120 Functions",
+      "revision": "0.1.0",
+      "primary_subject_family": "PRODUCT",
+      "applicable_subject_families": [
+        "PRODUCT"
+      ],
+      "refinement_levels": [
+        "L1"
+      ],
+      "cross_cutting": false,
+      "lifecycle_state": "PROPOSED",
+      "owner": "Owner",
+      "approver": "Owner",
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/NAGAPLAS_120_Functions_Product_Contract_Rev0.1.md",
+        "exact_revision_identity": "git-blob:c504d649af99aed094ec24cf3153dc9f4869e57a"
+      },
+      "parent_contracts": [],
+      "child_contracts": [],
+      "open_conflicts": [
+        "Proposed source-based parent product baseline; not Owner-approved."
+      ],
+      "deviations": [],
+      "unresolved_blockers": [
+        "Approval and alignment to the live canonical roadmap/function registry remain unverified."
+      ],
+      "implementation_authorization_status": "NOT_AUTHORIZED",
+      "verification_status": "NOT_EXECUTED",
+      "integration_status": "NOT_ASSESSED",
+      "delivery_status": "NOT_DELIVERED",
+      "acceptance_status": "PENDING",
+      "edges": []
+    },
+    {
+      "contract_id": "NAGAPLAS-SEC-001",
+      "title": "SEC-001 SHIELD — Intellectual Property, Software and Data Protection",
+      "revision": "0.5",
+      "primary_subject_family": "SECURITY_PRIVACY_IP",
+      "applicable_subject_families": [
+        "PRODUCT",
+        "ARCHITECTURE",
+        "INTERFACE_PROTOCOL",
+        "DATA_PERSISTENCE",
+        "SECURITY_PRIVACY_IP",
+        "BUILD_RELEASE_DELIVERY"
+      ],
+      "refinement_levels": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "cross_cutting": true,
+      "lifecycle_state": "PROPOSED",
+      "owner": "Owner",
+      "approver": "Owner",
+      "canonical_source": {
+        "repository": "2nw8m4zf5y-jpg/Documents",
+        "path": "contracts/canonical/SEC-001_SHIELD_Rev0.5.md",
+        "exact_revision_identity": "git-blob:78f3e9fa431518e325eee61635ffa729f47b60b5"
+      },
+      "parent_contracts": [],
+      "child_contracts": [],
+      "open_conflicts": [
+        "Rev0.5 is a proposed draft. Rev0.4 remains retained and is not formally superseded.",
+        "F-049 retraction has not been independently verified; no retraction acceptance is claimed."
+      ],
+      "deviations": [],
+      "unresolved_blockers": [
+        "Approval, activation and implementation authorization are not established."
+      ],
+      "implementation_authorization_status": "NOT_AUTHORIZED",
+      "verification_status": "NOT_EXECUTED",
+      "integration_status": "NOT_ASSESSED",
+      "delivery_status": "NOT_DELIVERED",
+      "acceptance_status": "PENDING",
+      "edges": []
+    }
+  ]
+}

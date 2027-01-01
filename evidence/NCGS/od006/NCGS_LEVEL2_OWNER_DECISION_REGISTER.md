@@ -169,3 +169,135 @@ The delegation does not extend to ADR-006 or another independent contract; produ
 Every delegated decision must be append-only and identify the delegation, decision ID, exact scope, evidence, source revisions, alternatives, rationale, assumptions/unknowns, affected requirements/files/tests, implementation and verification criteria, exact Git identities and independent-audit status. Engineering must preserve prior records, use the NAGAPLAS Independent Critical Thinking Protocol and submit changed exact SHAs for independent verification. If evidence is insufficient, defer rather than guess.
 
 **Mandate source:** Prompts/001_engineering_ncgs_promt.md, §1.1.1 and §26.
+
+
+## J. ENG-NCGS-OD-010 — apply immutable document identity rule to Rev0.4.0 §9.1
+
+**Status:** APPROVED UNDER ENG-NCGS-OD-009 / APPLIED TO ENGINEERING CANDIDATE ONLY  
+**Decision date:** 2027-01-01  
+**Finding:** NCGS-F-006 / NAGAPLAS-EAX issue #132  
+**Affected object:** NCGS-000214  
+**Affected revision:** NAGAPLAS-CGF-001 Rev0.4.0 Engineering draft
+
+### Decision
+
+Apply the exact corrective wording already specified by candidate §29.1 to §9 item 1. The item now requires stable contract identity (contract ID, title, revision, accountable owner role and canonical location) and a static pointer to authoritative metadata/lifecycle records. Current lifecycle state, approval decision, reviewer assignments, current review outcome and generated timestamps are maintained only in validated metadata and append-only records, not as mutable normative-Markdown fields. Static historical dates are allowed only when immutable properties of the specific revision.
+
+Retain the existing stable source-object ID NCGS-000214. Do not allocate a new ID, renumber any object, or alter unrelated §9 items. Update the candidate registry preview and source-blob bindings to the exact revised candidate bytes.
+
+### Evidence and rationale
+
+- Rev0.4.0 opening notice already prohibits mutable lifecycle/approval state in Markdown.
+- §§24.4 and 28.2 separate immutable normative identity from mutable workflow metadata.
+- §29.1 already specifies the corrective replacement; leaving the old §9 item in place creates a direct internal contradiction.
+- NAGAPLAS-EAX issue #132 preserves the stable HIGH finding identity and describes the same conflict.
+- The correction is the narrowest consistent application of the existing candidate amendment; deleting document control entirely would remove useful identity/provenance requirements.
+
+### Alternatives rejected
+
+1. Retain the old checklist and rely on §29.1 as an un-applied proposal — rejected because the candidate would continue to contradict itself.
+2. Remove §9 item 1 — rejected because stable identity and metadata-location pointers remain required.
+3. Modify Rev0.3.2 on main — out of scope and prohibited.
+
+### Acceptance and verification criteria
+
+1. §9 item 1 text equals the §29.1 replacement, excluding only the stable marker token.
+2. The item contains no mutable current status/reviewer/outcome/generated timestamp field.
+3. NCGS-000214 retains its ID, parent and source-line binding; its registry excerpt exactly matches the new source preview.
+4. Candidate registry target Git blob SHA and SHA-256 bind the exact changed contract bytes; Contract Index and OD-005 expected inventory bind the same Git blob SHA.
+5. A regression test fails on the prior contradictory wording and passes on the corrected candidate.
+6. CI passes on the exact resulting commit. Independent Auditor retest remains required; no Auditor finding is closed by Engineering CI.
+
+### Scope and limits
+
+This decision applies only to the Rev0.4.0 Engineering candidate and directly supporting NCGS artifacts. It does not amend NCGS Rev0.3.2 on main, approve or activate Rev0.4.0 as a whole, change any Frozen F001–F120 artifact, edit Auditor-owned records, or constitute independent verification or final Owner acceptance.
+
+**Delegation:** ENG-NCGS-OD-009.  
+**Candidate source blob after application:** f9bffd2a824b6ad648c4d35696147dcc4dfe0ac5  
+**Candidate source SHA-256:** b92a9a48a1842d4a2404929145f2ed56970edc48fdddd71938498cde64de1f92
+
+
+## K. ENG-NCGS-OD-011 — preserve historical IDs 751–757 as UNPROVEN
+
+**Status:** APPROVED UNDER ENG-NCGS-OD-009 / APPLIED TO REV0.4.0 CANDIDATE REGISTRY ONLY  
+**Decision date:** 2027-01-01  
+**Affected IDs:** NCGS-000751 through NCGS-000757  
+**Introducing commit:** 90f59b5c32bd91c0be9d9affc705083af056160e
+
+### Decision
+
+Retain all seven historical IDs as UNPROVEN. Do not assign them to a fabricated allocation batch, do not infer an allocation chronology from numeric ID order, and do not renumber or remove them.
+
+### Evidence
+
+The introducing commit adds all seven IDs in one Git commit. Their source-line order in the exact Rev0.4.0 candidate is:
+
+- NCGS-000751 — line 119
+- NCGS-000752 — line 120
+- NCGS-000755 — line 448
+- NCGS-000756 — line 449
+- NCGS-000757 — line 450
+- NCGS-000753 — line 660
+- NCGS-000754 — line 666
+
+The observed source-line order is therefore 751, 752, 755, 756, 757, 753, 754, not numeric allocation order. A single introducing commit does not provide sub-commit timestamps or a trustworthy intra-commit allocation sequence. Source position is not proof of allocation chronology.
+
+### Rationale and alternatives
+
+- Preserve the seven IDs as UNPROVEN: APPROVED. This is the only evidence-led state.
+- Create a synthetic sub-batch based on numeric order: REJECTED; no source evidence supports it.
+- Reorder source objects or renumber IDs: REJECTED; this would destroy historical identity and conceal the provenance gap.
+- Delete the seven IDs: REJECTED; the objects exist in the source and registry and must remain traceable.
+
+### Acceptance criteria and limits
+
+1. All seven registry entries remain present and have allocation_status UNPROVEN.
+2. All seven have no invented allocation_batch_id.
+3. The declared unproven range exactly covers NCGS-000751–NCGS-000757.
+4. Historical source and current candidate bytes remain preserved.
+5. The limitation is visible in EDIT-006 and the Contract Index remains PARTIAL until the full authorized inventory is proven.
+
+This decision resolves Engineering's handling policy, not the missing historical chronology. It does not claim that the allocation order is known, close any Auditor finding, or make the global index COMPLETE.
+
+**Delegation:** ENG-NCGS-OD-009.
+
+
+## L. ENG-NCGS-OD-012 — preserve F-006 inline whitespace in concise document identity wording
+
+**Status:** APPROVED UNDER ENG-NCGS-OD-009 / APPLIED TO REV0.4.0 CANDIDATE ONLY  
+**Decision date:** 2027-01-01  
+**Supersedes:** OD-010 exact wording only; OD-010 scope and rationale remain in force  
+**Affected source objects:** NCGS-000214 (§9.1) and NCGS-000664 (§29.1)
+
+### Decision
+
+Use the following identical replacement wording for both §9 item 1 and the §29.1 replacement:
+
+1. **Document identity:** stable contract ID, title, revision, accountable owner and canonical location. Mutable lifecycle, approval, reviewer, outcome and generated timestamps MUST live only in validated metadata and append-only records, not normative Markdown. Provide a static pointer to authoritative metadata and lifecycle records.
+
+Keep exactly one U+0020 immediately before each inline NCGS-ID marker. Preserve both stable IDs and their parent/source-line bindings.
+
+### Evidence and rationale
+
+- The raw Audit 065 disposition row for NCGS-000214 explicitly requires PRESERVE_PRECEDING_U+0020.
+- The previous longer wording exceeded the registry preview limit, causing the exact trailing source space to be omitted from the excerpt and failing the configured validator.
+- The concise wording preserves the same core identity, metadata separation and static-pointer requirements while remaining within the preview limit.
+- Both §9 and §29.1 must carry identical wording to avoid a new internal contradiction.
+
+### Exact candidate bindings
+
+- Contract source blob: 01940d6ecb0d4fda6cb5df54ee9dba33cfd06a59
+- Contract SHA-256: 6a64fd38fdd234aa81af89d672b26df2e3df70555f8ae88c6de0c55a8400e1e5
+- Registry blob: 4ccd83c7324cd348883ee55cde75b31282e3c751
+- Contract Index blob: c4e32173987419c0695bd9186fd2ee173bebb8a8
+- Expected Inventory blob: 5ef8d7b24a4cdb0ab01c0df7443bd81765115434
+
+### Acceptance criteria
+
+1. §9 and §29.1 wording is identical after removing only the marker token and its preceding space.
+2. NCGS-000214 and NCGS-000664 each retain exactly one U+0020 before the marker.
+3. Registry excerpts for both IDs preserve that exact trailing source space.
+4. Registry target and source_line_binding, Contract Index and expected inventory bind the exact candidate source blob.
+5. NCGS-ENG-TST-036 passes on the exact final commit.
+6. Independent Auditor retest remains required; no finding closure or final Owner acceptance is claimed.
+

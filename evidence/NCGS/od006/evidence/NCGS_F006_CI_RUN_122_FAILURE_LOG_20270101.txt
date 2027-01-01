@@ -1,0 +1,359 @@
+﻿2027-01-01T19:15:12.7395122Z Current runner version: '2.338.2'
+2027-01-01T19:15:12.7423092Z ##[group]Runner Image Provisioner
+2027-01-01T19:15:12.7424156Z Hosted Compute Agent
+2027-01-01T19:15:12.7424894Z Version: 20261216.650
+2027-01-01T19:15:12.7425635Z Commit: 986ba954cf47196e0e30b8eb79190c7831863610
+2027-01-01T19:15:12.7426647Z Build Date: 2026-12-16T19:58:31Z
+2027-01-01T19:15:12.7427505Z Worker ID: {dc72c5cb-b75c-4cda-b837-699d277a808d}
+2027-01-01T19:15:12.7428363Z Region: eastus2
+2027-01-01T19:15:12.7429409Z Cloud: Azure
+2027-01-01T19:15:12.7430083Z ##[endgroup]
+2027-01-01T19:15:12.7431858Z ##[group]Operating System
+2027-01-01T19:15:12.7432617Z Ubuntu
+2027-01-01T19:15:12.7433198Z 26.04.1
+2027-01-01T19:15:12.7433895Z LTS
+2027-01-01T19:15:12.7434503Z ##[endgroup]
+2027-01-01T19:15:12.7435253Z ##[group]Runner Image
+2027-01-01T19:15:12.7436020Z Image: ubuntu-26.04
+2027-01-01T19:15:12.7436703Z Version: 20261220.41.1
+2027-01-01T19:15:12.7438344Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261220.41/images/ubuntu/Ubuntu2604-Readme.md
+2027-01-01T19:15:12.7441119Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261220.41
+2027-01-01T19:15:12.7442482Z ##[endgroup]
+2027-01-01T19:15:12.7443920Z ##[group]GITHUB_TOKEN Permissions
+2027-01-01T19:15:12.7446287Z Contents: read
+2027-01-01T19:15:12.7447110Z Metadata: read
+2027-01-01T19:15:12.7447890Z ##[endgroup]
+2027-01-01T19:15:12.7450213Z Secret source: Actions
+2027-01-01T19:15:12.7451422Z Cache mode: write
+2027-01-01T19:15:12.7452691Z Prepare workflow directory
+2027-01-01T19:15:12.7849487Z Prepare all required actions
+2027-01-01T19:15:12.7929686Z Getting action download info
+2027-01-01T19:15:13.0996269Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2027-01-01T19:15:13.3505506Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2027-01-01T19:15:13.6184482Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2027-01-01T19:15:13.9457222Z Complete job name: contract-index-validation
+2027-01-01T19:15:14.0216292Z ##[group]Run actions/checkout@v4
+2027-01-01T19:15:14.0217011Z with:
+2027-01-01T19:15:14.0217402Z   repository: 2nw8m4zf5y-jpg/Documents
+2027-01-01T19:15:14.0220837Z   token: ***
+2027-01-01T19:15:14.0221194Z   ssh-strict: true
+2027-01-01T19:15:14.0221555Z   ssh-user: git
+2027-01-01T19:15:14.0221919Z   persist-credentials: true
+2027-01-01T19:15:14.0222316Z   clean: true
+2027-01-01T19:15:14.0222673Z   sparse-checkout-cone-mode: true
+2027-01-01T19:15:14.0223097Z   fetch-depth: 1
+2027-01-01T19:15:14.0223444Z   fetch-tags: false
+2027-01-01T19:15:14.0223800Z   show-progress: true
+2027-01-01T19:15:14.0224187Z   lfs: false
+2027-01-01T19:15:14.0224535Z   submodules: false
+2027-01-01T19:15:14.0224910Z   set-safe-directory: true
+2027-01-01T19:15:14.0225319Z   allow-unsafe-pr-checkout: false
+2027-01-01T19:15:14.0225893Z ##[endgroup]
+2027-01-01T19:15:14.1204217Z Syncing repository: 2nw8m4zf5y-jpg/Documents
+2027-01-01T19:15:14.1206838Z ##[group]Getting Git version info
+2027-01-01T19:15:14.1208032Z Working directory is '/home/runner/work/Documents/Documents'
+2027-01-01T19:15:14.1227071Z [command]/usr/bin/git version
+2027-01-01T19:15:14.1295625Z git version 2.56.1
+2027-01-01T19:15:14.1331941Z ##[endgroup]
+2027-01-01T19:15:14.1362052Z Temporarily overriding HOME='/home/runner/work/_temp/8dd6588e-79ae-475c-977d-3f273fcf1ba9' before making global git config changes
+2027-01-01T19:15:14.1390348Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-01T19:15:14.1410618Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Documents/Documents
+2027-01-01T19:15:14.1489887Z Deleting the contents of '/home/runner/work/Documents/Documents'
+2027-01-01T19:15:14.1501668Z ##[group]Initializing the repository
+2027-01-01T19:15:14.1503127Z [command]/usr/bin/git init /home/runner/work/Documents/Documents
+2027-01-01T19:15:14.1575711Z hint: Using 'master' as the name for the initial branch. This default branch name
+2027-01-01T19:15:14.1578152Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2027-01-01T19:15:14.1595524Z hint: to use in all of your new repositories, which will suppress this warning,
+2027-01-01T19:15:14.1607306Z hint: call:
+2027-01-01T19:15:14.1608987Z hint:
+2027-01-01T19:15:14.1610270Z hint: 	git config --global init.defaultBranch <name>
+2027-01-01T19:15:14.1611769Z hint:
+2027-01-01T19:15:14.1613173Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2027-01-01T19:15:14.1614898Z hint: 'development'. The just-created branch can be renamed via this command:
+2027-01-01T19:15:14.1616093Z hint:
+2027-01-01T19:15:14.1617131Z hint: 	git branch -m <name>
+2027-01-01T19:15:14.1617996Z hint:
+2027-01-01T19:15:14.1619689Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2027-01-01T19:15:14.1622937Z Initialized empty Git repository in /home/runner/work/Documents/Documents/.git/
+2027-01-01T19:15:14.1625275Z [command]/usr/bin/git remote add origin https://github.com/2nw8m4zf5y-jpg/Documents
+2027-01-01T19:15:14.1696229Z ##[endgroup]
+2027-01-01T19:15:14.1697931Z ##[group]Disabling automatic garbage collection
+2027-01-01T19:15:14.1714850Z [command]/usr/bin/git config --local gc.auto 0
+2027-01-01T19:15:14.1816740Z ##[endgroup]
+2027-01-01T19:15:14.1817872Z ##[group]Setting up auth
+2027-01-01T19:15:14.1819330Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-01T19:15:14.1863347Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-01T19:15:14.2443460Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-01T19:15:14.2477775Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-01T19:15:14.2749869Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-01T19:15:14.2783555Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-01T19:15:14.3065276Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2027-01-01T19:15:14.3099925Z ##[endgroup]
+2027-01-01T19:15:14.3101462Z ##[group]Fetching the repository
+2027-01-01T19:15:14.3110704Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e920c3c65147ace8b269aeec75f33923854d3e5a:refs/remotes/origin/engineering/ncgs-level2-audit065-remediation-20261231
+2027-01-01T19:15:15.0135720Z From https://github.com/2nw8m4zf5y-jpg/Documents
+2027-01-01T19:15:15.0154770Z  * [new ref]         e920c3c65147ace8b269aeec75f33923854d3e5a -> origin/engineering/ncgs-level2-audit065-remediation-20261231
+2027-01-01T19:15:15.0182693Z ##[endgroup]
+2027-01-01T19:15:15.0184362Z ##[group]Determining the checkout info
+2027-01-01T19:15:15.0185964Z ##[endgroup]
+2027-01-01T19:15:15.0186878Z [command]/usr/bin/git sparse-checkout disable
+2027-01-01T19:15:15.0234847Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2027-01-01T19:15:15.0269096Z ##[group]Checking out the ref
+2027-01-01T19:15:15.0274538Z [command]/usr/bin/git checkout --progress --force -B engineering/ncgs-level2-audit065-remediation-20261231 refs/remotes/origin/engineering/ncgs-level2-audit065-remediation-20261231
+2027-01-01T19:15:15.2124750Z Switched to a new branch 'engineering/ncgs-level2-audit065-remediation-20261231'
+2027-01-01T19:15:15.2139747Z branch 'engineering/ncgs-level2-audit065-remediation-20261231' set up to track 'origin/engineering/ncgs-level2-audit065-remediation-20261231'.
+2027-01-01T19:15:15.2146519Z ##[endgroup]
+2027-01-01T19:15:15.2192039Z [command]/usr/bin/git log -1 --format=%H
+2027-01-01T19:15:15.2217642Z e920c3c65147ace8b269aeec75f33923854d3e5a
+2027-01-01T19:15:15.2649327Z ##[group]Run actions/setup-python@v5
+2027-01-01T19:15:15.2650651Z with:
+2027-01-01T19:15:15.2651414Z   python-version: 3.12
+2027-01-01T19:15:15.2652259Z   check-latest: false
+2027-01-01T19:15:15.2660630Z   token: ***
+2027-01-01T19:15:15.2661438Z   update-environment: true
+2027-01-01T19:15:15.2662321Z   allow-prereleases: false
+2027-01-01T19:15:15.2663192Z   freethreaded: false
+2027-01-01T19:15:15.2663981Z ##[endgroup]
+2027-01-01T19:15:15.3822012Z ##[group]Installed versions
+2027-01-01T19:15:15.3934195Z (node:2042) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2027-01-01T19:15:15.3958857Z Successfully set up CPython (3.12.16)
+2027-01-01T19:15:15.3961263Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2027-01-01T19:15:15.3964335Z ##[endgroup]
+2027-01-01T19:15:15.4232258Z ##[group]Run python -m pip install -r contracts/NCGS/validation/requirements.txt
+2027-01-01T19:15:15.4234986Z [36;1mpython -m pip install -r contracts/NCGS/validation/requirements.txt[0m
+2027-01-01T19:15:15.4336796Z shell: /usr/bin/bash -e {0}
+2027-01-01T19:15:15.4338173Z env:
+2027-01-01T19:15:15.4339630Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:15.4341793Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2027-01-01T19:15:15.4343949Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:15.4345898Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:15.4347855Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:15.4350188Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2027-01-01T19:15:15.4351933Z ##[endgroup]
+2027-01-01T19:15:16.9389239Z Collecting jsonschema==4.23.0 (from jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:16.9763145Z   Downloading jsonschema-4.23.0-py3-none-any.whl.metadata (7.9 kB)
+2027-01-01T19:15:16.9933104Z Collecting attrs>=22.2.0 (from jsonschema==4.23.0->jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:16.9999461Z   Downloading attrs-26.2.0-py3-none-any.whl.metadata (10 kB)
+2027-01-01T19:15:17.0149538Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema==4.23.0->jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.0226147Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+2027-01-01T19:15:17.0457104Z Collecting referencing>=0.28.4 (from jsonschema==4.23.0->jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.0525344Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+2027-01-01T19:15:17.2868213Z Collecting rpds-py>=0.7.1 (from jsonschema==4.23.0->jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.2941525Z   Downloading rpds_py-2026.12.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.1 kB)
+2027-01-01T19:15:17.3091078Z Collecting fqdn (from jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.3159536Z   Downloading fqdn-1.6.0-py3-none-any.whl.metadata (9.4 kB)
+2027-01-01T19:15:17.3498762Z Collecting idna (from jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.3571412Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+2027-01-01T19:15:17.3705175Z Collecting isoduration (from jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.3778291Z   Downloading isoduration-20.11.0-py3-none-any.whl.metadata (5.7 kB)
+2027-01-01T19:15:17.3935973Z Collecting jsonpointer>1.13 (from jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.4004551Z   Downloading jsonpointer-3.13-py3-none-any.whl.metadata (2.7 kB)
+2027-01-01T19:15:17.4132956Z Collecting rfc3339-validator (from jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.4200260Z   Downloading rfc3339_validator-0.1.4-py2.py3-none-any.whl.metadata (1.5 kB)
+2027-01-01T19:15:17.4334212Z Collecting rfc3987 (from jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.4403638Z   Downloading rfc3987-1.3.8-py2.py3-none-any.whl.metadata (7.5 kB)
+2027-01-01T19:15:17.4535936Z Collecting uri-template (from jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.4619524Z   Downloading uri_template-1.3.0-py3-none-any.whl.metadata (8.8 kB)
+2027-01-01T19:15:17.4776253Z Collecting webcolors>=1.11 (from jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.4846665Z   Downloading webcolors-26.12.1-py3-none-any.whl.metadata (2.2 kB)
+2027-01-01T19:15:17.5055429Z Collecting typing-extensions>=4.4.0 (from referencing>=0.28.4->jsonschema==4.23.0->jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.5126026Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2027-01-01T19:15:17.5340804Z Collecting arrow>=0.15.0 (from isoduration->jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.5422729Z   Downloading arrow-1.4.0-py3-none-any.whl.metadata (7.7 kB)
+2027-01-01T19:15:17.5879458Z Collecting python-dateutil>=2.7.0 (from arrow>=0.15.0->isoduration->jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.5949799Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2027-01-01T19:15:17.6108907Z Collecting tzdata (from arrow>=0.15.0->isoduration->jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.6177514Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2027-01-01T19:15:17.6326941Z Collecting six (from rfc3339-validator->jsonschema[format]==4.23.0->-r contracts/NCGS/validation/requirements.txt (line 1))
+2027-01-01T19:15:17.6394103Z   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+2027-01-01T19:15:17.6507490Z Downloading jsonschema-4.23.0-py3-none-any.whl (88 kB)
+2027-01-01T19:15:17.6656762Z Downloading attrs-26.2.0-py3-none-any.whl (70 kB)
+2027-01-01T19:15:17.6757859Z Downloading jsonpointer-3.13-py3-none-any.whl (10 kB)
+2027-01-01T19:15:17.6850507Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+2027-01-01T19:15:17.6938116Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+2027-01-01T19:15:17.7027777Z Downloading rpds_py-2026.12.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (370 kB)
+2027-01-01T19:15:17.7403290Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2027-01-01T19:15:17.7501777Z Downloading webcolors-26.12.1-py3-none-any.whl (16 kB)
+2027-01-01T19:15:17.7615997Z Downloading fqdn-1.6.0-py3-none-any.whl (12 kB)
+2027-01-01T19:15:17.7726542Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+2027-01-01T19:15:17.7819791Z Downloading isoduration-20.11.0-py3-none-any.whl (11 kB)
+2027-01-01T19:15:17.7906960Z Downloading arrow-1.4.0-py3-none-any.whl (68 kB)
+2027-01-01T19:15:17.8001456Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2027-01-01T19:15:17.8113967Z Downloading rfc3339_validator-0.1.4-py2.py3-none-any.whl (3.5 kB)
+2027-01-01T19:15:17.8198080Z Downloading rfc3987-1.3.8-py2.py3-none-any.whl (13 kB)
+2027-01-01T19:15:17.8283433Z Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+2027-01-01T19:15:17.8379354Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2027-01-01T19:15:17.8517136Z Downloading uri_template-1.3.0-py3-none-any.whl (11 kB)
+2027-01-01T19:15:17.9644319Z Installing collected packages: rfc3987, webcolors, uri-template, tzdata, typing-extensions, six, rpds-py, jsonpointer, idna, fqdn, attrs, rfc3339-validator, referencing, python-dateutil, jsonschema-specifications, arrow, jsonschema, isoduration
+2027-01-01T19:15:18.3646643Z 
+2027-01-01T19:15:18.3666044Z Successfully installed arrow-1.4.0 attrs-26.2.0 fqdn-1.6.0 idna-3.22 isoduration-20.11.0 jsonpointer-3.13 jsonschema-4.23.0 jsonschema-specifications-2025.9.1 python-dateutil-4.0.0 referencing-0.37.0 rfc3339-validator-0.1.4 rfc3987-1.3.8 rpds-py-2026.12.2 six-1.17.0 typing-extensions-4.16.0 tzdata-2026.6 uri-template-1.3.0 webcolors-26.12.1
+2027-01-01T19:15:18.4337631Z ##[group]Run python contracts/NCGS/validation/validate_execution_gate.py --schema contracts/NCGS/remediation/ncgs-execution-record.schema.json --record contracts/NCGS/remediation/NCGS_EXECUTION_STATE.json
+2027-01-01T19:15:18.4339052Z [36;1mpython contracts/NCGS/validation/validate_execution_gate.py --schema contracts/NCGS/remediation/ncgs-execution-record.schema.json --record contracts/NCGS/remediation/NCGS_EXECUTION_STATE.json[0m
+2027-01-01T19:15:18.4376958Z shell: /usr/bin/bash -e {0}
+2027-01-01T19:15:18.4377196Z env:
+2027-01-01T19:15:18.4377416Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.4377776Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2027-01-01T19:15:18.4378106Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.4378406Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.4378992Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.4379334Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2027-01-01T19:15:18.4379598Z ##[endgroup]
+2027-01-01T19:15:18.6599877Z NCGS EXECUTION GATE: PASS (record structure and deterministic queue selection)
+2027-01-01T19:15:18.6619442Z NOTE: source truth and external evidence still require read-back verification.
+2027-01-01T19:15:18.6821660Z ##[group]Run python -m unittest -v test_validate_execution_gate
+2027-01-01T19:15:18.6822033Z [36;1mpython -m unittest -v test_validate_execution_gate[0m
+2027-01-01T19:15:18.6859968Z shell: /usr/bin/bash -e {0}
+2027-01-01T19:15:18.6860185Z env:
+2027-01-01T19:15:18.6860406Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.6860747Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2027-01-01T19:15:18.6861077Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.6861374Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.6861670Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.6861963Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2027-01-01T19:15:18.6862214Z ##[endgroup]
+2027-01-01T19:15:18.8348383Z test_accepts_first_actionable_item (test_validate_execution_gate.ExecutionGateTests.test_accepts_first_actionable_item) ... ok
+2027-01-01T19:15:18.8350041Z test_rejects_missing_startup_gate (test_validate_execution_gate.ExecutionGateTests.test_rejects_missing_startup_gate) ... ok
+2027-01-01T19:15:18.8369780Z test_rejects_non_continuous_execution (test_validate_execution_gate.ExecutionGateTests.test_rejects_non_continuous_execution) ... ok
+2027-01-01T19:15:18.8371156Z test_rejects_non_pass_startup_gate (test_validate_execution_gate.ExecutionGateTests.test_rejects_non_pass_startup_gate) ... ok
+2027-01-01T19:15:18.8372469Z test_rejects_skipping_first_actionable_item (test_validate_execution_gate.ExecutionGateTests.test_rejects_skipping_first_actionable_item) ... ok
+2027-01-01T19:15:18.8373302Z 
+2027-01-01T19:15:18.8373612Z ----------------------------------------------------------------------
+2027-01-01T19:15:18.8374175Z Ran 5 tests in 0.004s
+2027-01-01T19:15:18.8374467Z 
+2027-01-01T19:15:18.8374707Z OK
+2027-01-01T19:15:18.8575213Z ##[group]Run python -m unittest -v
+2027-01-01T19:15:18.8575479Z [36;1mpython -m unittest -v[0m
+2027-01-01T19:15:18.8612851Z shell: /usr/bin/bash -e {0}
+2027-01-01T19:15:18.8613051Z env:
+2027-01-01T19:15:18.8613265Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.8613777Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2027-01-01T19:15:18.8614124Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.8614427Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.8614732Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:18.8615026Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2027-01-01T19:15:18.8615291Z ##[endgroup]
+2027-01-01T19:15:19.0600582Z test_document_identity_requires_static_metadata_pointer (test_ncgs_document_control_consistency.NCGSDocumentControlConsistencyTests.test_document_identity_requires_static_metadata_pointer) ... ok
+2027-01-01T19:15:19.0629952Z test_inline_marker_preserves_exactly_one_preceding_space (test_ncgs_document_control_consistency.NCGSDocumentControlConsistencyTests.test_inline_marker_preserves_exactly_one_preceding_space) ... ok
+2027-01-01T19:15:19.0649780Z test_section_9_document_identity_matches_section_29_1_amendment (test_ncgs_document_control_consistency.NCGSDocumentControlConsistencyTests.test_section_9_document_identity_matches_section_29_1_amendment) ... ok
+2027-01-01T19:15:19.0679698Z test_section_9_separates_mutable_workflow_metadata (test_ncgs_document_control_consistency.NCGSDocumentControlConsistencyTests.test_section_9_separates_mutable_workflow_metadata) ... ok
+2027-01-01T19:15:19.1367175Z test_all_seven_core_schemas_are_valid_draft_2020_12 (test_ncgs_format_assertions.NCGSFormatAssertionTests.test_all_seven_core_schemas_are_valid_draft_2020_12) ... ok
+2027-01-01T19:15:19.1381494Z test_all_twelve_declared_date_and_datetime_formats_are_asserted (test_ncgs_format_assertions.NCGSFormatAssertionTests.test_all_twelve_declared_date_and_datetime_formats_are_asserted) ... ok
+2027-01-01T19:15:19.1848505Z test_cross_cutting_is_derived_from_both_arrays (test_validate_contract_index.ContractIndexValidationTests.test_cross_cutting_is_derived_from_both_arrays) ... ok
+2027-01-01T19:15:19.2271160Z test_cycle_resolution_is_rejected_on_acyclic_hard_edge (test_validate_contract_index.ContractIndexValidationTests.test_cycle_resolution_is_rejected_on_acyclic_hard_edge) ... ok
+2027-01-01T19:15:19.2810517Z test_cycle_resolution_is_rejected_outside_hard_prerequisite_cycle (test_validate_contract_index.ContractIndexValidationTests.test_cycle_resolution_is_rejected_outside_hard_prerequisite_cycle) ... ok
+2027-01-01T19:15:19.3240028Z test_deprecated_lifecycle_projection_is_supported (test_validate_contract_index.ContractIndexValidationTests.test_deprecated_lifecycle_projection_is_supported) ... ok
+2027-01-01T19:15:19.3652448Z test_duplicate_contract_ids_are_rejected_for_array_input (test_validate_contract_index.ContractIndexValidationTests.test_duplicate_contract_ids_are_rejected_for_array_input) ... ok
+2027-01-01T19:15:19.4075789Z test_duplicate_relation_ids_are_rejected_across_all_edges (test_validate_contract_index.ContractIndexValidationTests.test_duplicate_relation_ids_are_rejected_across_all_edges) ... ok
+2027-01-01T19:15:19.4491586Z test_edge_requires_source_and_target_requirement_ids (test_validate_contract_index.ContractIndexValidationTests.test_edge_requires_source_and_target_requirement_ids) ... ok
+2027-01-01T19:15:19.4944712Z test_every_hard_cycle_edge_requires_resolution (test_validate_contract_index.ContractIndexValidationTests.test_every_hard_cycle_edge_requires_resolution) ... ok
+2027-01-01T19:15:19.4948240Z test_expected_inventory_exact_identity_set_passes (test_validate_contract_index.ContractIndexValidationTests.test_expected_inventory_exact_identity_set_passes) ... ok
+2027-01-01T19:15:19.4956602Z test_expected_inventory_rejects_canonical_file_blob_mismatch (test_validate_contract_index.ContractIndexValidationTests.test_expected_inventory_rejects_canonical_file_blob_mismatch) ... ok
+2027-01-01T19:15:19.4958258Z test_expected_inventory_rejects_extra_identity (test_validate_contract_index.ContractIndexValidationTests.test_expected_inventory_rejects_extra_identity) ... ok
+2027-01-01T19:15:19.4959963Z test_expected_inventory_rejects_missing_identity (test_validate_contract_index.ContractIndexValidationTests.test_expected_inventory_rejects_missing_identity) ... ok
+2027-01-01T19:15:19.4963734Z test_expected_inventory_rejects_owner_decision_blob_mismatch (test_validate_contract_index.ContractIndexValidationTests.test_expected_inventory_rejects_owner_decision_blob_mismatch) ... ok
+2027-01-01T19:15:19.4965411Z test_expected_inventory_rejects_source_blob_mismatch (test_validate_contract_index.ContractIndexValidationTests.test_expected_inventory_rejects_source_blob_mismatch) ... ok
+2027-01-01T19:15:19.4969235Z test_expected_inventory_verifies_repository_source_blobs (test_validate_contract_index.ContractIndexValidationTests.test_expected_inventory_verifies_repository_source_blobs) ... ok
+2027-01-01T19:15:19.5387199Z test_family_array_must_be_canonically_ordered (test_validate_contract_index.ContractIndexValidationTests.test_family_array_must_be_canonically_ordered) ... ok
+2027-01-01T19:15:19.5799743Z test_hard_prerequisite_cycle_requires_resolution (test_validate_contract_index.ContractIndexValidationTests.test_hard_prerequisite_cycle_requires_resolution) ... ok
+2027-01-01T19:15:20.4348261Z test_long_hard_prerequisite_chain_avoids_recursion_limit (test_validate_contract_index.ContractIndexValidationTests.test_long_hard_prerequisite_chain_avoids_recursion_limit) ... ok
+2027-01-01T19:15:20.5028461Z test_parent_child_reciprocity_is_enforced (test_validate_contract_index.ContractIndexValidationTests.test_parent_child_reciprocity_is_enforced) ... ok
+2027-01-01T19:15:20.5475254Z test_partial_engineering_index_instance_validates (test_validate_contract_index.ContractIndexValidationTests.test_partial_engineering_index_instance_validates) ... ok
+2027-01-01T19:15:20.5477107Z test_partial_expected_inventory_cannot_mark_index_complete (test_validate_contract_index.ContractIndexValidationTests.test_partial_expected_inventory_cannot_mark_index_complete) ... ok
+2027-01-01T19:15:20.5479043Z test_partial_index_emits_unresolved_child_warning (test_validate_contract_index.ContractIndexValidationTests.test_partial_index_emits_unresolved_child_warning) ... ok
+2027-01-01T19:15:20.5480779Z test_partial_index_emits_unresolved_parent_warning (test_validate_contract_index.ContractIndexValidationTests.test_partial_index_emits_unresolved_parent_warning) ... ok
+2027-01-01T19:15:20.5482427Z test_partial_index_emits_unresolved_target_warning (test_validate_contract_index.ContractIndexValidationTests.test_partial_index_emits_unresolved_target_warning) ... ok
+2027-01-01T19:15:20.5884862Z test_primary_family_must_be_applicable (test_validate_contract_index.ContractIndexValidationTests.test_primary_family_must_be_applicable) ... ok
+2027-01-01T19:15:20.6292603Z test_refinement_array_must_be_canonically_ordered (test_validate_contract_index.ContractIndexValidationTests.test_refinement_array_must_be_canonically_ordered) ... ok
+2027-01-01T19:15:20.6704952Z test_required_contract_index_fields_are_enforced (test_validate_contract_index.ContractIndexValidationTests.test_required_contract_index_fields_are_enforced) ... ok
+2027-01-01T19:15:20.7132863Z test_staged_bootstrap_cycle_is_explicitly_permitted (test_validate_contract_index.ContractIndexValidationTests.test_staged_bootstrap_cycle_is_explicitly_permitted) ... ok
+2027-01-01T19:15:20.7553940Z test_supersedes_cycles_are_rejected (test_validate_contract_index.ContractIndexValidationTests.test_supersedes_cycles_are_rejected) ... ok
+2027-01-01T19:15:20.7968428Z test_target_revision_must_equal_target_reference_revision (test_validate_contract_index.ContractIndexValidationTests.test_target_revision_must_equal_target_reference_revision) ... ok
+2027-01-01T19:15:20.8381411Z test_unknown_contract_index_property_is_rejected (test_validate_contract_index.ContractIndexValidationTests.test_unknown_contract_index_property_is_rejected) ... ok
+2027-01-01T19:15:20.8793441Z test_valid_complete_entry (test_validate_contract_index.ContractIndexValidationTests.test_valid_complete_entry) ... ok
+2027-01-01T19:15:20.9221051Z test_verifies_relation_requires_oracle_and_evidence_controls (test_validate_contract_index.ContractIndexValidationTests.test_verifies_relation_requires_oracle_and_evidence_controls) ... ok
+2027-01-01T19:15:20.9229664Z test_accepts_first_actionable_item (test_validate_execution_gate.ExecutionGateTests.test_accepts_first_actionable_item) ... ok
+2027-01-01T19:15:20.9236123Z test_rejects_missing_startup_gate (test_validate_execution_gate.ExecutionGateTests.test_rejects_missing_startup_gate) ... ok
+2027-01-01T19:15:20.9242520Z test_rejects_non_continuous_execution (test_validate_execution_gate.ExecutionGateTests.test_rejects_non_continuous_execution) ... ok
+2027-01-01T19:15:20.9248482Z test_rejects_non_pass_startup_gate (test_validate_execution_gate.ExecutionGateTests.test_rejects_non_pass_startup_gate) ... ok
+2027-01-01T19:15:20.9254940Z test_rejects_skipping_first_actionable_item (test_validate_execution_gate.ExecutionGateTests.test_rejects_skipping_first_actionable_item) ... ok
+2027-01-01T19:15:20.9256625Z test_allocation_batch_id_must_be_declared (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_allocation_batch_id_must_be_declared) ... ok
+2027-01-01T19:15:20.9258506Z test_authorized_batch_source_order_must_match_registry (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_authorized_batch_source_order_must_match_registry) ... ok
+2027-01-01T19:15:20.9260513Z test_code_block_marker_precedes_opening_fence (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_code_block_marker_precedes_opening_fence) ... ok
+2027-01-01T19:15:20.9262193Z test_continuation_edges_bind_to_first_logical_node (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_continuation_edges_bind_to_first_logical_node) ... ok
+2027-01-01T19:15:20.9263893Z test_continuation_parent_must_equal_logical_node (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_continuation_parent_must_equal_logical_node) ... ok
+2027-01-01T19:15:20.9265497Z test_declared_allocation_range_must_match_entries (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_declared_allocation_range_must_match_entries) ... ok
+2027-01-01T19:15:20.9267184Z test_historical_allocation_batches_require_source_order (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_historical_allocation_batches_require_source_order) ... ok
+2027-01-01T19:15:20.9269035Z test_inline_list_marker_preserves_preceding_source_space (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_inline_list_marker_preserves_preceding_source_space) ... ok
+2027-01-01T19:15:20.9270854Z test_inline_paragraph_marker_preserves_preceding_source_space (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_inline_paragraph_marker_preserves_preceding_source_space) ... ok
+2027-01-01T19:15:20.9272766Z test_standalone_paragraph_marker_is_omitted_and_blank_separator_excluded (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_standalone_paragraph_marker_is_omitted_and_blank_separator_excluded) ... ok
+2027-01-01T19:15:20.9274876Z test_suffix_marker_preceding_space_is_preserved_in_candidate_interpretation (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_suffix_marker_preceding_space_is_preserved_in_candidate_interpretation) ... ok
+2027-01-01T19:15:20.9276745Z test_table_row_marker_preserves_whitespace_on_both_sides (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_table_row_marker_preserves_whitespace_on_both_sides) ... ok
+2027-01-01T19:15:20.9278355Z test_unproven_allocation_cannot_claim_batch (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_unproven_allocation_cannot_claim_batch) ... ok
+2027-01-01T19:15:20.9280225Z test_unproven_allocation_must_be_in_declared_range (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_unproven_allocation_must_be_in_declared_range) ... ok
+2027-01-01T19:15:20.9281817Z test_unproven_historical_allocation_does_not_claim_epoch (test_validate_registry_previews.RegistryPreviewReconstructionTests.test_unproven_historical_allocation_does_not_claim_epoch) ... ok
+2027-01-01T19:15:20.9282934Z 
+2027-01-01T19:15:20.9283237Z ----------------------------------------------------------------------
+2027-01-01T19:15:20.9283730Z Ran 59 tests in 1.868s
+2027-01-01T19:15:20.9284000Z 
+2027-01-01T19:15:20.9284196Z OK
+2027-01-01T19:15:20.9487543Z ##[group]Run python contracts/NCGS/validation/validate_contract_index.py contracts/NCGS/index/contract-index.rev040.engineering.json --expected-inventory contracts/NCGS/index/contract-index-expected-inventory.rev040.engineering.json
+2027-01-01T19:15:20.9489082Z [36;1mpython contracts/NCGS/validation/validate_contract_index.py contracts/NCGS/index/contract-index.rev040.engineering.json --expected-inventory contracts/NCGS/index/contract-index-expected-inventory.rev040.engineering.json[0m
+2027-01-01T19:15:20.9527324Z shell: /usr/bin/bash -e {0}
+2027-01-01T19:15:20.9527530Z env:
+2027-01-01T19:15:20.9527759Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:20.9528123Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2027-01-01T19:15:20.9528452Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:20.9528960Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:20.9529308Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:20.9529610Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2027-01-01T19:15:20.9529868Z ##[endgroup]
+2027-01-01T19:15:21.1979861Z PASS: Draft 2020-12 index and entry schemas; unified typed-edge graph invariants
+2027-01-01T19:15:21.1983642Z PASS: expected inventory exact match (5 identities); scope=PARTIAL
+2027-01-01T19:15:21.2277542Z ##[group]Run python contracts/NCGS/validation/validate_registry_previews.py --contract contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md --registry contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json --raw-mismatch-register contracts/NCGS/remediation/evidence/NCGS_AUD_065_RAW_PREVIEW_MISMATCH_REGISTER.csv --disposition-map contracts/NCGS/remediation/evidence/NCGS_AUD_008_434_ROW_DISPOSITION_MAP.csv --baseline-registry contracts/NCGS/remediation/evidence/NCGS_AUD_065_BASELINE_REGISTRY_Rev0.4.0.json --report artifacts/ncgs-rev040-preview-reconciliation.json
+2027-01-01T19:15:21.2283120Z [36;1mpython contracts/NCGS/validation/validate_registry_previews.py --contract contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md --registry contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json --raw-mismatch-register contracts/NCGS/remediation/evidence/NCGS_AUD_065_RAW_PREVIEW_MISMATCH_REGISTER.csv --disposition-map contracts/NCGS/remediation/evidence/NCGS_AUD_008_434_ROW_DISPOSITION_MAP.csv --baseline-registry contracts/NCGS/remediation/evidence/NCGS_AUD_065_BASELINE_REGISTRY_Rev0.4.0.json --report artifacts/ncgs-rev040-preview-reconciliation.json[0m
+2027-01-01T19:15:21.2341609Z shell: /usr/bin/bash -e {0}
+2027-01-01T19:15:21.2341837Z env:
+2027-01-01T19:15:21.2342064Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:21.2342425Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2027-01-01T19:15:21.2342757Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:21.2343068Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:21.2343366Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:21.2343655Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2027-01-01T19:15:21.2343911Z ##[endgroup]
+2027-01-01T19:15:21.5807329Z FAILED: NCGS-000214: inline correction must preserve exactly one trailing source U+0020
+2027-01-01T19:15:21.6013275Z ##[error]Process completed with exit code 1.
+2027-01-01T19:15:21.6079078Z ##[group]Run actions/upload-artifact@v4
+2027-01-01T19:15:21.6079334Z with:
+2027-01-01T19:15:21.6079517Z   name: ncgs-rev040-validation
+2027-01-01T19:15:21.6079781Z   path: artifacts/ncgs-rev040-preview-reconciliation.json
+2027-01-01T19:15:21.6080206Z   if-no-files-found: warn
+2027-01-01T19:15:21.6080394Z   compression-level: 6
+2027-01-01T19:15:21.6080574Z   overwrite: false
+2027-01-01T19:15:21.6080756Z   include-hidden-files: false
+2027-01-01T19:15:21.6080947Z env:
+2027-01-01T19:15:21.6081155Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:21.6081489Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2027-01-01T19:15:21.6081814Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:21.6082117Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:21.6082431Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2027-01-01T19:15:21.6082763Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2027-01-01T19:15:21.6083020Z ##[endgroup]
+2027-01-01T19:15:21.7533601Z (node:2082) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2027-01-01T19:15:21.7534774Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2027-01-01T19:15:21.7561502Z ##[warning]No files were found with the provided path: artifacts/ncgs-rev040-preview-reconciliation.json. No artifacts will be uploaded.
+2027-01-01T19:15:21.7862911Z Post job cleanup.
+2027-01-01T19:15:21.8845524Z [command]/usr/bin/git version
+2027-01-01T19:15:21.8909892Z git version 2.56.1
+2027-01-01T19:15:21.8965391Z Temporarily overriding HOME='/home/runner/work/_temp/ca82e37f-ec9a-49a7-821c-1976c9cd277a' before making global git config changes
+2027-01-01T19:15:21.8967383Z Adding repository directory to the temporary git global config as a safe directory
+2027-01-01T19:15:21.8968445Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Documents/Documents
+2027-01-01T19:15:21.9059395Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2027-01-01T19:15:21.9150926Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2027-01-01T19:15:21.9589610Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2027-01-01T19:15:21.9647571Z http.https://github.com/.extraheader
+2027-01-01T19:15:21.9747585Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2027-01-01T19:15:21.9761597Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2027-01-01T19:15:22.0495038Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2027-01-01T19:15:22.0559384Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2027-01-01T19:15:22.1140510Z Cleaning up orphan processes
+2027-01-01T19:15:22.1440140Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

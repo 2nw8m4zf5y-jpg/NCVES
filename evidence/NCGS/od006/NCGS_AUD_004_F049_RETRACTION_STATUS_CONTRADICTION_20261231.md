@@ -78,3 +78,17 @@ NCGS-AUD-2026-004 remains OPEN until the Independent Auditor verifies the exact 
 ## 6. Current 758-ID candidate CI result
 
 The current Engineering candidate SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513 passed CI run #102 (53083365326), including 50 tests, all 12 date/date-time format assertions, expected inventory 5/5 (scope PARTIAL), and 758/758 registry preview matches. This is not a F-049-specific independent test and does not resolve the Auditor record conflict. The Researcher retraction remains tied to the 757-ID SHA 90f59b5c32bd91c0be9d9affc705083af056160e. Auditor retest of the exact 758-ID candidate remains required.
+
+
+## 7. Exact 758-ID candidate after ENG-NCGS-OD-010 — 2027-01-01
+
+The current Engineering branch still contains 758 registered IDs, including NCGS-000758 under OD-004. The F-006 document-identity correction changed only the wording of NCGS-000214 and preserved its ID; it did not alter the 758-ID object boundary.
+
+- Documents engineering branch HEAD at checkpoint 028: 42c77942df98ab204b7b184115e30b3282adcaa2.
+- Candidate contract blob: f9bffd2a824b6ad648c4d35696147dcc4dfe0ac5.
+- Candidate registry blob: 38f1e30d69b58a931a9001484b42e2690052d52a.
+- Contract Index blob: bb80d18a51744f5dc3722d294f6a48f82a0d7b40; expected-inventory blob: 78e2249a8aae414dd0e4ede7c2262ae17942c1ba.
+- Registry entries: 758; NCGS-000758 present: true.
+- Expected inventory includes SEC-001 Rev0.5: true.
+
+The Researcher retraction evidence remains tied to the 757-ID candidate commit 90f59b5c32bd91c0be9d9affc705083af056160e. The 758-ID candidate requires an Independent Auditor retest against the exact source and registry blobs above. The Auditor record contradiction remains unresolved; Engineering does not amend the Auditor closeout or claim F-049 closed.

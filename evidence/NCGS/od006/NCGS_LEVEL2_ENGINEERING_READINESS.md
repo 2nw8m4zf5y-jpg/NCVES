@@ -485,3 +485,28 @@ F-006 remains a proposal amendment in §29.1 with Owner approval and canonical A
 The current Engineering remediation branch has no associated PR. Existing PR #18 is a separate Researcher candidate branch at SHA 90f59b5c32bd91c0be9d9affc705083af056160e, OPEN/DRAFT/UNMERGED. It is not the Engineering remediation branch and remains a 757-ID candidate. No Draft PR is created for the current Engineering branch while Owner/Auditor and global-scope gates remain open; no main write or merge occurred.
 
 The NCGS Level 2 Engineering Continuity Index is now maintained as a navigational aid. It links the exact candidate SHA, decisions, findings, tests, CI run, evidence, and resume point without replacing raw evidence or EAX transcript records.
+
+
+## 9. Delegated Owner decisions and full EDIT remediation update — 2027-01-01
+
+- ENG-NCGS-OD-009 is active and bounded to NCGS contract decisions and directly supporting NCGS artifacts.
+- ENG-NCGS-OD-010 applies immutable document identity wording to Rev0.4.0 §9 item 1; NCGS-000214 is preserved. The F-006 regression is implemented but final exact-SHA CI is pending after two test-authoring corrections.
+- ENG-NCGS-OD-011 preserves NCGS-000751–000757 as UNPROVEN because a single introducing commit and non-monotonic source-line order do not prove intra-commit allocation chronology.
+- F-010 implementation status is superseded by Addendum 002: OD-006 unified edges[] schema/validator/tests are present and CI-verified on run #112, but no populated production edges or authoritative requirement catalogue exist; Auditor source row and independent retest remain pending.
+- EDIT-009 broad scan: 40/40 Bimob branch tips, 889 branch/path/blob occurrences, 61 unique paths, 66 path/blob variants. Classification: 18 potential normative candidates, 2 explicit proposals, 4 D1 recovery artifacts, 24 audit/source evidence, 7 status snapshots, 2 prompts, 2 implementation records, 6 draft test-registry artifacts and 1 verification record.
+- Global Contract Index remains PARTIAL. No external contract ID or approval was fabricated. Independent Auditor retest and final Owner acceptance remain separate gates.
+
+
+## 10. Exact-SHA configured CI verification — 2027-01-01
+
+- Workflow run #125 / ID 53186563360 / job 164702065173 passed on exact commit 8572d8806ec5a04f3b34d0f88d6f068d0d968e4d.
+- Execution gate 5/5; regression suite 60/60; schema/typed-edge validation PASS; expected inventory 5/5; registry previews 758/758 with zero mismatches; 159 suffix previews; 275 inline corrections; 434 mismatch rows reconciled as 386 included and 48 omitted.
+- F-006 OD-012 source blob 01940d6ecb0d4fda6cb5df54ee9dba33cfd06a59; source SHA-256 6a64fd38fdd234aa81af89d672b26df2e3df70555f8ae88c6de0c55a8400e1e5.
+- NCGS normative acceptance remains NOT ESTABLISHED; Contract Index remains PARTIAL; independent Auditor retest and final Owner acceptance remain separate.
+
+
+## 11. Latest full configured CI and integration readiness
+
+Workflow #128 / 53187042023 / job 164703566718 passed on exact commit 8e5b37130ec322273d7d0895452a6a955413d54c. The mandatory gate passed 5/5 and the configured regression suite 60/60; registry preview reconciliation passed 758/758 with 0 mismatches; 159 suffix previews and 275 inline corrections were verified; 434 raw mismatch rows reconciled as 386 included/48 omitted. The validator explicitly reports normative acceptance NOT ESTABLISHED.
+
+EDIT-010 is ready only for a bounded Engineering handoff package. Open Auditor and external source-owner blockers remain; NCGS Level 2 and the Contract Index are not accepted/complete.

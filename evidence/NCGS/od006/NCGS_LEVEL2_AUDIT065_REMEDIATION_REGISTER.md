@@ -607,3 +607,36 @@ Workflow run #53100260579 / job 164431465077 completed SUCCESS on exact source c
 ## 66. Final protocol synchronization verification
 
 Documents ↔ NCVES synchronization is VERIFIED for the execution protocol increment, the updated EDIT/register/checkpoint artifacts and the full raw CI run #105 log. Exact content and Git blob SHA were compared after read-back. The execution-state file itself was separately read back from both repositories with matching blob `6594e384ccc02bb5ae9e22eda2fd29f3687e3232`. Protocol CI run #53100260579 passed all configured workflow steps. This does not constitute Auditor or Owner acceptance of NCGS.
+
+
+## 8. Owner delegation and current engineering dispositions — 2027-01-01
+
+The Owner has granted ENG-NCGS-OD-009, delegating NCGS-specific Owner-level contract decisions to Engineering. This supersedes earlier requirements for a separate Owner approval only where a decision is clearly within the NCGS contract and direct supporting NCGS artifacts. It does not extend to independent contracts, protected/frozen baselines, Auditor-owned records, independent audit verdicts or final human acceptance.
+
+### 8.1 Decisions applied
+
+- **OD-010 / F-006:** apply the §29.1 immutable document-identity wording to Rev0.4.0 §9 item 1; preserve NCGS-000214; update registry/index bindings. The regression test is added; exact successful CI is still pending.
+- **OD-011 / EDIT-006:** preserve NCGS-000751–000757 as UNPROVEN because their single introducing commit and non-monotonic source-line order do not establish allocation chronology. No synthetic sub-batch, renumbering or deletion.
+- **OD-006 / F-010:** unified edges[] schema/validator implementation is present and CI-verified on run #112 with limitations documented in Addendum 002. Missing Auditor row and acceptance rubric remain open.
+
+### 8.2 Other EDIT items
+
+- EDIT-001–005: prior configured CI/static checks passed on run #112; exact final-SHA rerun and Auditor retest remain required.
+- EDIT-007: F-006/F-008/F-010 candidate engineering work is implemented; F-006 final CI and canonical Auditor source-row restoration/retest remain open.
+- EDIT-008: Researcher F-049 retraction evidence remains tied to the 757-ID candidate; current 758-ID candidate is bound to the exact source/registry blobs in the F-049 reconciliation report. Auditor-owned records conflict and require Auditor clarification/retest.
+- EDIT-009: all 40 captured Bimob branch tips were scanned recursively; broad document scan contains 889 branch/path/blob occurrences, 61 unique paths and 66 variants. The 18 candidate contracts/specifications require source-owner, canonical ID and approval/lifecycle evidence before index promotion. Global Contract Index remains PARTIAL.
+- EDIT-010: final integration package is not yet complete.
+
+### 8.3 Authority and acceptance boundary
+
+Engineering may implement and document supported NCGS-only decisions under OD-009. Engineering must not change Auditor-owned reports/registers, claim independent closure, promote an external candidate without source-owner/canonical identity/approval evidence, or mark NCGS Level 2 accepted. The main branch, NCGS Rev0.3.2 and Frozen F001–F120 remain unchanged.
+
+
+### 8.4 Exact-SHA configured CI result
+
+Workflow #125 (53186563360), job 164702065173, exact commit 8572d8806ec5a04f3b34d0f88d6f068d0d968e4d — SUCCESS. Five execution-gate tests and 60 regression tests passed; all 758 registry previews matched; 0 mismatches; 159 suffix previews; 275 inline corrections; the 434-row mismatch crosswalk reconciled as 386 included and 48 omitted. F-006 OD-012 exception is explicitly validated. This is Engineering CI only; normative acceptance remains NOT ESTABLISHED and Independent Auditor retest remains required.
+
+
+### 8.5 Latest full configured CI and EDIT-010 boundary
+
+Workflow #128 / 53187042023 / job 164703566718 passed on exact commit 8e5b37130ec322273d7d0895452a6a955413d54c. Execution gate 5/5 and regression suite 60/60 passed; 758/758 previews matched; 434 crosswalk rows reconciled 386/48. This enables Engineering to prepare the EDIT-010 handoff package, but does not close missing Auditor records, the F-049 Auditor contradiction, the 18 source-owner/approval candidate bindings, or final Owner acceptance.

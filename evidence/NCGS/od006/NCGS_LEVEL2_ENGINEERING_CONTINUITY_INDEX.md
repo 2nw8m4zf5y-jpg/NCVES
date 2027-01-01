@@ -182,3 +182,36 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - State record `NCGS_EXECUTION_STATE.json` reports sync VERIFIED and selects EDIT-007.
 - Next work: continue EDIT-007, then EDIT-008 and the next actionable queue item; do not stop after one item.
 - NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+
+
+## 18. Continuity checkpoint — 2027-01-01, full EDIT remediation
+
+- Delegation ENG-NCGS-OD-009 remains active within NCGS-only scope.
+- OD-010 applied the §29.1 immutable document-identity wording to §9 item 1 in the Rev0.4.0 candidate; source ID NCGS-000214 preserved.
+- F-006 regression NCGS-ENG-TST-036 was added. CI run #113 failed on a wrong repository-root path; run #114 failed on an incorrect negative assertion. Both defects were corrected; final exact-SHA CI is still pending.
+- Master Test Register TST-014 and TST-015 false CI-pass claims were corrected to NOT_EXECUTED_SCOPE_PARTIAL and NOT_EXECUTED_ROLE_BOUNDARY.
+- OD-011 keeps IDs 751–757 UNPROVEN; the introducing commit does not establish intra-commit chronology.
+- F-010 OD-006 implementation is present and CI-verified with limitations; missing Auditor row/acceptance rubric and no populated production edges remain open.
+- EDIT-009 broad scan is now complete for the 40 captured Bimob branch tips: 889 path/blob occurrences, 61 unique paths, 66 blob variants. Full path/blob batch matrices and classification matrix are preserved.
+- Remaining engineering work: final exact-SHA CI; F-049/758-ID evidence package and Auditor clarification; verify remaining global source-owner/approval/ID bindings; complete final integration/hand-off.
+- Do not modify NCGS Rev0.3.2 on main, Frozen F001–F120, protected operations or Auditor-owned records. Do not mark Level 2 accepted.
+
+
+## 19. Exact-SHA CI checkpoint — workflow #125
+
+- Run 53186563360 / job 164702065173 / commit 8572d8806ec5a04f3b34d0f88d6f068d0d968e4d: SUCCESS.
+- 5 execution-gate tests and 60 regression tests passed.
+- 758/758 registry previews matched; 0 mismatches; 159 suffix previews; 275 inline corrections; 434 raw mismatch rows reconciled 386/48.
+- OD-012 controlled F-006 exception is validated; TST-036 and TST-037 are marked executed CI pass.
+- Current overall status remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+- Next: complete EDIT-010 integration/handoff package, mirror all updated artifacts to NCVES and EAX archive, then submit exact SHAs to Independent Auditor. No main/merge/frozen/Auditor-record changes.
+
+
+## 20. Latest exact-SHA full workflow and handoff checkpoint
+
+- Workflow run #128: 53187042023; job 164703566718; exact commit 8e5b37130ec322273d7d0895452a6a955413d54c; SUCCESS.
+- Mandatory execution gate 5/5; regression suite 60/60; schemas/typed-edge graph PASS.
+- 758/758 registry previews; 0 mismatches; 159 suffix previews; 275 inline corrections; 434 crosswalk rows = 386 included + 48 omitted.
+- TST-036 and TST-037 executed CI pass.
+- Next: complete EDIT-010 handoff manifest/package; mirror exact files to NCVES and EAX; Independent Auditor retest.
+- Overall remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.

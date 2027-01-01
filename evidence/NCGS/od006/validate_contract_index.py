@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Validate NCGS contract-index entries and unified typed-edge graph."""
 from __future__ import annotations
-import argparse,json,sys
+import argparse
+import hashlib,json,sys
 from pathlib import Path
 from typing import Any,Iterable
 from jsonschema import Draft202012Validator
@@ -17,7 +18,7 @@ def _iter_entries(d):
 
 def _expected_inventory_path(): return Path(__file__).resolve().parents[1]/"index"/"contract-index-expected-inventory.rev040.engineering.json"
 def _expected_inventory_schema_path(): return Path(__file__).resolve().parents[1]/"schemas"/"contract-index-expected-inventory.schema.json"
-def validate_expected_inventory(document, expected_inventory):
+def validate_expected_inventory(document, expected_inventory, repository_root=None):
  errors=[]
  if not isinstance(expected_inventory,dict): return ["expected inventory must be an object"]
  if expected_inventory.get("source_decision_ref")!="ENG-NCGS-OD-005": errors.append("expected inventory must bind ENG-NCGS-OD-005")
@@ -57,6 +58,40 @@ def validate_expected_inventory(document, expected_inventory):
   blob=source.get("blob_sha")
   if not isinstance(blob,str) or actual_source.get("exact_revision_identity")!=f"git-blob:{blob}":
    errors.append(f"{cid}: canonical source exact_revision_identity differs from expected blob SHA")
+ if repository_root is not None:
+  root=Path(repository_root).resolve()
+  decision=expected_inventory.get("source_decision_register")
+  if not isinstance(decision,dict):
+   errors.append("expected inventory source_decision_register must be an object")
+  else:
+   relative=decision.get("path")
+   if not isinstance(relative,str) or not relative:
+    errors.append("expected inventory source decision register path is invalid")
+   else:
+    target=(root/relative).resolve()
+    try: target.relative_to(root)
+    except ValueError: errors.append("source decision register path escapes repository root");target=None
+    if target is not None:
+     if not target.is_file(): errors.append("source decision register file is missing from repository checkout")
+     else:
+      data=target.read_bytes()
+      actual_sha=hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\0"+data).hexdigest()
+      if actual_sha!=decision.get("blob_sha"): errors.append("source decision register blob SHA differs from expected inventory")
+  for cid,item in expected_by_id.items():
+   source=item.get("canonical_source",{})
+   relative=source.get("path") if isinstance(source,dict) else None
+   if not isinstance(relative,str) or not relative:
+    errors.append(f"{cid}: expected canonical source path is invalid")
+    continue
+   target=(root/relative).resolve()
+   try: target.relative_to(root)
+   except ValueError: errors.append(f"{cid}: canonical source path escapes repository root");continue
+   if not target.is_file():
+    errors.append(f"{cid}: canonical source file is missing from repository checkout")
+    continue
+   data=target.read_bytes()
+   actual_sha=hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\0"+data).hexdigest()
+   if actual_sha!=source.get("blob_sha"): errors.append(f"{cid}: canonical source file blob SHA differs from expected inventory")
  index_status=document.get("index_status") if isinstance(document,dict) else None
  if scope=="PARTIAL" and index_status=="COMPLETE":
   errors.append("index cannot be COMPLETE while expected inventory scope is PARTIAL")
@@ -240,7 +275,7 @@ def main():
   for c in _edge_cycles(entries,relation_type="SUPERSEDES"): print(f"CYCLE_DETECTED[FORBIDDEN_SUPERSEDES]: {' -> '.join(c['path'])}")
   errors=validate_document(d,s,r)
   errors.extend(f"expected inventory: {x.message}" for x in expected_schema_errors)
-  if not expected_schema_errors: errors.extend(validate_expected_inventory(d,expected))
+  if not expected_schema_errors: errors.extend(validate_expected_inventory(d,expected,Path.cwd()))
  except Exception as exc: print(f"VALIDATION_ERROR: {exc}",file=sys.stderr);return 2
  if errors:
   for e in errors: print(f"ERROR: {e}",file=sys.stderr)

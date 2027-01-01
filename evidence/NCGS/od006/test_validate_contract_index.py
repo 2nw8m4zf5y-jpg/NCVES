@@ -1,4 +1,6 @@
+import hashlib
 import json
+import tempfile
 import unittest
 from pathlib import Path
 from validate_contract_index import graph_warnings, validate_document, validate_expected_inventory
@@ -92,5 +94,39 @@ class ContractIndexValidationTests(unittest.TestCase):
  def test_partial_expected_inventory_cannot_mark_index_complete(self):
   index={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_status":"COMPLETE","entries":[BASE]}
   self.assertTrue(any("cannot be COMPLETE" in e for e in validate_expected_inventory(index,self._expected([BASE]))))
+
+
+ def _test_git_blob_sha(self, data):
+  return hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\0"+data).hexdigest()
+ def test_expected_inventory_verifies_repository_source_blobs(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root=Path(directory);owner_path=root/"owner.md";source_path=root/"contract.md"
+   owner_data=b"approved owner decision";source_data=b"canonical contract source"
+   owner_path.write_bytes(owner_data);source_path.write_bytes(source_data)
+   source_sha=self._test_git_blob_sha(source_data);owner_sha=self._test_git_blob_sha(owner_data)
+   entry={**BASE,"canonical_source":{"repository":"2nw8m4zf5y-jpg/Documents","path":"contract.md","exact_revision_identity":f"git-blob:{source_sha}"}}
+   expected=self._expected([entry]);expected["source_decision_register"]={"repository":"2nw8m4zf5y-jpg/Documents","branch":"test","path":"owner.md","blob_sha":owner_sha}
+   expected["expected_contracts"][0]["canonical_source"]["path"]="contract.md"
+   expected["expected_contracts"][0]["canonical_source"]["blob_sha"]=source_sha
+   index={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_status":"PARTIAL","entries":[entry]}
+   self.assertEqual(validate_expected_inventory(index,expected,root),[])
+ def test_expected_inventory_rejects_canonical_file_blob_mismatch(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root=Path(directory);(root/"owner.md").write_bytes(b"approved owner decision");(root/"contract.md").write_bytes(b"actual contract")
+   owner_sha=self._test_git_blob_sha(b"approved owner decision");wrong_sha="f"*40
+   entry={**BASE,"canonical_source":{"repository":"2nw8m4zf5y-jpg/Documents","path":"contract.md","exact_revision_identity":f"git-blob:{wrong_sha}"}}
+   expected=self._expected([entry]);expected["source_decision_register"]={"repository":"2nw8m4zf5y-jpg/Documents","branch":"test","path":"owner.md","blob_sha":owner_sha}
+   expected["expected_contracts"][0]["canonical_source"]["path"]="contract.md";expected["expected_contracts"][0]["canonical_source"]["blob_sha"]=wrong_sha
+   index={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_status":"PARTIAL","entries":[entry]}
+   self.assertTrue(any("canonical source file blob SHA differs" in e for e in validate_expected_inventory(index,expected,root)))
+ def test_expected_inventory_rejects_owner_decision_blob_mismatch(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root=Path(directory);(root/"owner.md").write_bytes(b"actual owner decision");(root/"contract.md").write_bytes(b"canonical contract source")
+   source_sha=self._test_git_blob_sha(b"canonical contract source")
+   entry={**BASE,"canonical_source":{"repository":"2nw8m4zf5y-jpg/Documents","path":"contract.md","exact_revision_identity":f"git-blob:{source_sha}"}}
+   expected=self._expected([entry]);expected["source_decision_register"]={"repository":"2nw8m4zf5y-jpg/Documents","branch":"test","path":"owner.md","blob_sha":"f"*40}
+   expected["expected_contracts"][0]["canonical_source"]["path"]="contract.md";expected["expected_contracts"][0]["canonical_source"]["blob_sha"]=source_sha
+   index={"index_id":"NAGAPLAS-CONTRACT-INDEX-001","index_status":"PARTIAL","entries":[entry]}
+   self.assertTrue(any("source decision register blob SHA differs" in e for e in validate_expected_inventory(index,expected,root)))
 
 if __name__=="__main__": unittest.main()

@@ -592,3 +592,8 @@ A recursive JSON comparison of the two v1.2 source files found exactly one value
 Bimob v1.1 has no matching v1.1 path in the Documents branch tree. Workspace design, two separate grid files and ADR-001…ADR-005 paths likewise have no matching path there. ADR-001 persistence and ADR-001 CommandBus are distinct files. Source status claims are not treated as independent Owner acceptance. See `NCGS_NAGAPLAS_CROSS_REPOSITORY_SOURCE_COMPARISON_001_20270101.md`.
 
 Unknowns: v1.2 canonical value/localization policy, v1.1 lifecycle, workspace/grid relationship and approval provenance, and ADR approval/implementation evidence. EDIT-009 remains IN PROGRESS; index PARTIAL.
+
+
+## 64. EDIT-003 / EDIT-009 — stale expected-inventory source binding
+
+CI runs #53099936575 and #53100076774 passed the new execution-gate validator and all 55 configured unittest methods, including five execution-gate tests, but failed at the contract-index CLI with `source decision register blob SHA differs from expected inventory`. Direct source comparison confirmed expected-inventory source binding was stale (`b61d79406a33a5181c14a28d8a2585d9e81e0bf8`) while live OD-005 Owner Decision Register blob is `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`. The expected-inventory file is corrected to the live blob and its scope notice now reflects Owner-confirmed Bimob scope while retaining PARTIAL inventory status. No Owner Decision Register or normative source is modified. CI retest pending.

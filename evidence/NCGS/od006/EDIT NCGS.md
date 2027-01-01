@@ -215,3 +215,27 @@ EDIT-009: CROSS-REPOSITORY COMPARISON FOUND A SOURCE DISCREPANCY. Bimob/NAGAPLAS
 Bimob v1.1 has no matching v1.1 path in the Documents branch tree; lineage/supersession is UNKNOWN. Workspace design, two distinct grid documents and ADR-001…ADR-005 paths were also not found in the Documents branch tree. Their source claims and stage-bounded statuses are preserved in `NCGS_NAGAPLAS_CROSS_REPOSITORY_SOURCE_COMPARISON_001_20270101.md`. The two ADR-001 files remain distinct artifacts. The 11 inspected feature-branch paths are absent from Bimob main and present on the inspected feature branch.
 
 No NCGS IDs, canonical index entries, Owner approvals, or normative changes were inferred. EDIT-009 remains IN PROGRESS; index remains PARTIAL. Next: determine authoritative v1.2 source/localization rule, v1.1 lineage, workspace/grid relationships, and ADR approval/implementation evidence; continue full branch/path/blob matrix.
+
+
+
+
+## 16. Mandatory execution gate — protocol v1.0.0 (2027-01-01)
+
+The NCGS workstream now uses the mandatory execution control at `contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md`. Its machine-readable record is `NCGS_EXECUTION_STATE.json`, validated against `ncgs-execution-record.schema.json` by `contracts/NCGS/validation/validate_execution_gate.py`. Regression tests are in `contracts/NCGS/validation/test_validate_execution_gate.py`; the NCGS CI workflow invokes both the validator and tests on protocol-file changes.
+
+The protocol does not replace or amend the Researcher Mandate, Engineering authority, Owner Decision Register, or this EDIT queue. It operationalizes startup recovery, authority loading, exact baseline pinning, deterministic Resume-rule selection, continuous queue execution, local-blocker continuation, read-back synchronization, checkpointing and role-separated closure.
+
+Initial execution record: `NCGS-EXEC-20270101-001`. Startup gates G0–G3 were populated from current read-back evidence. **Selected item: EDIT-007**, exactly as required by the live section 4 Resume rule. EDIT-006 remains UNPROVEN and locally blocked pending authoritative historical chronology; it is not silently closed. EDIT-008 is the next linked evidence-reconciliation item. EDIT-009 must not be selected merely because it is easier.
+
+Protocol validator and tests are integrated into `.github/workflows/ncgs-validation.yml`. Workflow run #53099936575 was observed IN_PROGRESS at the time of this checkpoint; no CI result is claimed until it completes on the exact commit. Documents ↔ NCVES synchronization is PARTIAL until the new protocol artifacts and this update are mirrored and read back.
+
+The validator's structural and deterministic-selection checks do not prove source truth; exact GitHub read-back evidence remains mandatory. No normative effect, Auditor acceptance, Owner acceptance or overall NCGS completion is claimed.
+
+
+## 17. Execution update 009 — execution-gate CI and stale inventory source binding (2027-01-01)
+
+The mandatory execution-gate validator and its five regression tests **PASSED** in workflow runs `53099936575` and `53100076774`. Both runs then failed at the existing Contract Index validation step with the exact error: `source decision register blob SHA differs from expected inventory`.
+
+Root cause confirmed: `contract-index-expected-inventory.rev040.engineering.json` pinned stale Owner Decision Register blob `b61d79406a33a5181c14a28d8a2585d9e81e0bf8`, while the live branch file is blob `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`. The expected inventory also contained a stale scope notice saying Bimob had not yet been Owner-confirmed, contradicting OD-008. The Engineering candidate expected-inventory file is being corrected to bind the live register and accurately state that Bimob is in scope while candidate classification remains incomplete and the index stays PARTIAL. The Owner Decision Register itself is not changed.
+
+This is an EDIT-003/EDIT-009 linked evidence correction, not a normative amendment. New evidence row `NCGS-ENG-EVD-135`. CI must be rerun on the exact corrected SHA; no overall CI pass is claimed until every workflow step passes.

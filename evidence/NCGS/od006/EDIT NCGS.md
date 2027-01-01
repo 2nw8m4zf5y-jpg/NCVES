@@ -1,7 +1,7 @@
 # EDIT NCGS
 ## Приоритетный список инженерных исправлений NCVES-AUDIT-065
 
-Версия 1.3 | Дата 2027-01-01
+Версия 1.4 | Дата 2027-01-01
 Статус IN PROGRESS / NOT ACCEPTED / NOT VALIDATED
 Область: только инженерный кандидат NCGS Rev0.4.0.
 
@@ -268,3 +268,14 @@ The final closeout increment is synchronized. Documents and NCVES read-back chec
 The exact per-file pairs are listed in `NCGS_EXECUTION_STATE.json` (14 non-self-referential pairs); the state record's own Documents/NCVES equality was separately read-back verified. Protocol sync status: VERIFIED. Documents HEAD at state-record update: `7ff8f73138e95517cf747eca56e8c1109f74ed6f`; NCVES HEAD after state mirror: `9489d6fb07c9bd00583e55b3842afc1f4d2b6a7a`.
 
 Next action remains EDIT-007. The protocol is now implemented and configured-CI-verified; it is not a guarantee of zero model error or a platform-wide automatic hook. It makes required startup, queue selection, continuous execution and evidence claims externally inspectable. NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+
+
+## 12. Owner delegation ENG-NCGS-OD-009 — ACTIVE
+
+On 2027-01-01 the Owner explicitly delegated to Engineering the Owner-level decisions required to amend, correct and complete the NCGS contract itself. The controlling authority text is §1.1.1/§26 of Prompts/001_engineering_ncgs_promt.md; the append-only decision is recorded in the Owner Decision Register, Section I.
+
+Engineering may decide and apply NCGS-specific normative amendments and related schema, registry, identifier, classification, lifecycle, evidence, traceability and acceptance-model changes without requesting a separate approval for each such decision. Each decision must be recorded with evidence, rationale, alternatives, affected IDs, exact source revision, implementation criteria and verification status.
+
+The delegation does not authorize changes to ADR-006 or other independent contracts, NCGS Rev0.3.2 on main, Frozen F001–F120, protected branches, merges, releases, deployments, repository settings, credentials or Auditor-owned records. It does not permit Engineering to claim independent audit closure or Owner/human acceptance. The Owner may revoke or narrow the delegation.
+
+This authorization supersedes earlier EDIT restrictions that required a separate Owner approval for a decision clearly within this NCGS-only delegation. It does not retroactively convert earlier proposals into approved decisions; each must be explicitly adjudicated and recorded by Engineering under ENG-NCGS-OD-009.

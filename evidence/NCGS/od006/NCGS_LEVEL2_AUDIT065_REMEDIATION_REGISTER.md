@@ -528,3 +528,27 @@ Run 53082109375 / job 164374053262 / exact source SHA 8465e5d63a8f1291f367d3dcf4
 - Raw job log preserved at NCGS_OD006_CI_RUN_100_SUCCESS_LOG_20270101.txt, blob 8df565bc26f5a5a08724582c760b7096e98a457b.
 
 The expected inventory proves the exact five-identity OD-005 known scope only. It does not resolve repository authorization, Bimob candidates, or full global contract inventory.
+
+
+## 56. Expected inventory source provenance verification
+
+A further review found that the expected inventory's source blob fields were compared with the index but not yet recomputed from the checked-out repository files. Corrected in commit 8ca3414c96993eba0b775c6853d6f7e31b7a4898:
+- validator computes Git blob SHA-1 for the OD-005 Owner Decision Register file;
+- validator computes Git blob SHA-1 for every expected canonical contract source file;
+- missing files and repository-root path escapes fail closed;
+- exact file blobs must match the expected inventory and the index source identity.
+
+Verified source blobs: OD-005 register b61d79406a33a5181c14a28d8a2585d9e81e0bf8; ADR-006 9c8b842ff9e9335c4973ceee867eb83ca0f3bfb5; AI Copilot f741574358a746b576890db1592775abeaee55e1; NCGS candidate 1394c265f6e4ebcd939c7752772d83b4a3e29a8d; Product 120 c504d649af99aed094ec24cf3153dc9f4869e57a; SEC-001 78f3e9fa431518e325eee61635ffa729f47b60b5.
+
+## 57. CI run #101 — repository blob provenance passed
+
+Run 53082451170 / job 164375155890 / exact source SHA 8ca3414c96993eba0b775c6853d6f7e31b7a4898. Conclusion SUCCESS.
+- 48 unittest methods passed (33 contract-index + 15 registry-preview).
+- Draft 2020-12 schemas passed.
+- Expected inventory exact match: 5 identities; scope PARTIAL.
+- All five canonical source files and the OD-005 Owner Decision Register blob SHA checks passed.
+- Preview reconciliation remains 758/758 matches, zero mismatches; 434 raw/disposition rows; seven UNPROVEN IDs 000751–000757.
+- Artifact ID 18377723313; size 1346 bytes; GitHub-reported ZIP SHA-256 9a8f80b51eafd8b67ac9623ce927c83665b960fbd88b455d5021eb1bd980cbdf. Metadata only; archive not retrieved.
+- Raw log preserved at NCGS_OD006_CI_RUN_101_SUCCESS_LOG_20270101.txt, blob 717b4b3f4e15804b3586d15e7305963f8808be80.
+
+This proves repository source provenance for the five-identity OD-005 known scope only. It does not prove complete global inventory or authorize Bimob.

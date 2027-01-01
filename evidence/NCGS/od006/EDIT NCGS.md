@@ -124,3 +124,14 @@ EDIT-001 through EDIT-006: configured CI checks reverified on exact SHA 8465e5d6
 EDIT-007 and EDIT-008 remain blocked/open pending Researcher/Auditor canonical-source and F-049 adjudication. EDIT-010 remains NOT STARTED.
 
 **Next engineering resume point:** prepare exact restoration/clarification evidence for EDIT-007 and EDIT-008, then request Owner confirmation for the global inventory scope in EDIT-009. Do not mark the global index COMPLETE.
+
+
+## 10. Execution update 004 — expected inventory source-file provenance verified (2027-01-01)
+
+EDIT-009: EXPECTED INVENTORY + SOURCE PROVENANCE CI VERIFIED FOR FIVE OD-005 IDENTITIES / GLOBAL SCOPE STILL PARTIAL. The validator now computes Git blob SHA-1 for each of the five canonical source files and the exact Owner Decision Register file in the CI checkout, and compares them with the expected inventory. Path traversal and missing source files fail closed. Run #101 passed 48 tests; expected inventory matched 5/5; all canonical source and OD-005 source-register blob checks passed. Global scope remains PARTIAL; Bimob and any additional repository scope require Owner confirmation.
+
+EDIT-001 through EDIT-006: configured checks reverified on exact SHA 8ca3414c96993eba0b775c6853d6f7e31b7a4898. EDIT-006 historical provenance limitation remains.
+
+EDIT-007 and EDIT-008 remain blocked/open pending Researcher/Auditor canonical-source and F-049 adjudication. EDIT-010 remains NOT STARTED.
+
+**Next engineering resume point:** complete evidence reconciliation for EDIT-007/008 and prepare Owner scope confirmation for EDIT-009. No global COMPLETE status.

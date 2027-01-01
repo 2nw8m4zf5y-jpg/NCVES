@@ -15,9 +15,9 @@
 
 | Repository | Branch | Current HEAD / evidence SHA | Role |
 |---|---|---|---|
-| Documents | engineering/ncgs-level2-audit065-remediation-20261231 | bb828c2c0424e5a24482be119eeea3a2648fa119 | Canonical Engineering work branch |
+| Documents | engineering/ncgs-level2-audit065-remediation-20261231 | See latest numbered checkpoint | Canonical Engineering work branch |
 | Documents code candidate | same branch | 0c20682e3c871078f1d8a30359c8bb4fa2dc2513 | Exact code SHA verified by CI run #102 |
-| NCVES | engineering/ncgs-level2-audit065-continuation-20261231 | 9cb43b8778325ece7c56d7ce05549874cc7fe947 | Synchronized evidence mirror |
+| NCVES | engineering/ncgs-level2-audit065-continuation-20261231 | See latest numbered checkpoint | Synchronized evidence mirror |
 | Bimob | feature/nagaplas-foundation-001 | A-Z ledger update commit aea08576721d9bf175e024d2ca2c4f64a1863ded | Plugin completion ledger observation only |
 
 Main was not modified. The current Engineering branch has no PR. PR #18 is a separate OPEN/DRAFT/UNMERGED Researcher candidate on branch research/ncgs-id-normalization-rev040-20261224, SHA 90f59b5c32bd91c0be9d9affc705083af056160e; it is not this Engineering branch.

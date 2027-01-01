@@ -1,7 +1,7 @@
 # EDIT NCGS
 ## Приоритетный список инженерных исправлений NCVES-AUDIT-065
 
-Версия 1.0 | Дата 2027-01-01
+Версия 1.1 | Дата 2027-01-01
 Статус IN PROGRESS / NOT ACCEPTED / NOT VALIDATED
 Область: только инженерный кандидат NCGS Rev0.4.0.
 
@@ -12,7 +12,7 @@
 ### 2. Baseline
 Auditor baseline: candidate commit 90f59b5c32bd91c0be9d9affc705083af056160e; contract blob 5a3544cf3f10610918408ff9a04e1aabfc525657; registry blob 5e25f7b774d7ae68e5522a0fa1c7cbaa2a6d6c1b; closeout blob ecb8388677be7f3312960498fa0a142a2cfd95fe.
 Auditor verdicts: 757/757; PASS 172, PASS WITH LIMITATIONS 569, UNDERSPECIFIED 16, FAIL 0, BLOCKED 0. Overall NOT ACCEPTED / NOT VALIDATED.
-Engineering branch: engineering/ncgs-level2-audit065-remediation-20261231; HEAD cf99497b6042f7c1eb2d26888a2537d6845e7ddb; contract blob 1394c265f6e4ebcd939c7752772d83b4a3e29a8d; registry blob fe1f97ade8c0eb77a9b8138fa17e70d7a46beb96; schema blob dc5a08eb0dc9bf5d3a8d29ba3920d023b265fd68; registry schema a2e41545b4e43fc4d5963df2838e0f2d78cc4bbb; validator a99dbfbb7fb7d2e17224bf52140575106354b10e; tests f14b87ebe94bbcbd5ba412ece1bafc6757b57e6; index fbeaf5b76546d830a5ac5326dbe840307ecfaa86. PR #18 OPEN / DRAFT / NOT MERGED.
+Engineering branch: engineering/ncgs-level2-audit065-remediation-20261231; current code/validation SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513; Documents HEAD before this checkpoint e068052ac204befa56120d068da34a6bc2419f59; NCVES evidence mirror HEAD before this checkpoint 6ce24f70217151a541946c386795dfbaf59fcfd1. Contract source blob 1394c265f6e4ebcd939c7752772d83b4a3e29a8d; registry blob fe1f97ade8c0eb77a9b8138fa17e70d7a46beb96; expected inventory and source provenance are CI-verified; seven core schemas and FormatChecker regression are added. PR #18 OPEN / DRAFT / NOT MERGED. CI run #102 is bound to code SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513; subsequent commits are documentation/evidence synchronization only.
 Never mix Auditor baseline SHAs with Engineering candidate SHAs.
 
 ### 3. Prioritized execution queue
@@ -75,7 +75,7 @@ Actions: run tests/schema/CLI/static oracles on final exact SHA; reconcile relat
 Exit: mandatory criteria evidenced and Auditor re-verification complete.
 
 ### 4. Resume rule
-Resume from first not-closed item: EDIT-001. If hosted-runner failure remains externally blocked, continue independent EDIT-002 onward. After every measurable increment update this file, Evidence Register, Remediation Register and numbered checkpoint; synchronize affected records Documents ↔ NCVES; read back all changed files and record exact SHAs.
+Resume from the first Engineering-actionable open item, not from already CI-verified work. Current next workstream: EDIT-007/008 evidence reconciliation; EDIT-001…005 have configured Engineering fixes CI-verified and await Independent Auditor retest; EDIT-006 policy enforcement is CI-verified but historical IDs 000751–000757 remain UNPROVEN; EDIT-009 known scope is 5/5 verified but global scope is PARTIAL and Owner-pending; EDIT-010 is not started. Do not edit Auditor-owned canonical records, infer missing chronology, or implement OD-007 without Owner approval. After every measurable increment update this file, Evidence Register, Remediation Register and numbered checkpoint; synchronize Documents ↔ NCVES and read back exact SHAs.
 
 ### 5. Prohibited actions
 No main/protected branch changes; no PR merge or retarget; no Rev0.3.2/Frozen F001–F120 changes; no Auditor-owned file edits; no OD-007 implementation without Owner approval; no invented F-010 criteria or 751–757 allocation epochs; no automatic acceptance; no Level 3 start.
@@ -135,3 +135,23 @@ EDIT-001 through EDIT-006: configured checks reverified on exact SHA 8ca3414c969
 EDIT-007 and EDIT-008 remain blocked/open pending Researcher/Auditor canonical-source and F-049 adjudication. EDIT-010 remains NOT STARTED.
 
 **Next engineering resume point:** complete evidence reconciliation for EDIT-007/008 and prepare Owner scope confirmation for EDIT-009. No global COMPLETE status.
+
+
+## 11. Current execution ledger — supersedes earlier provisional status notes
+
+| Item | Current state | Remaining gate |
+|---|---|---|
+| EDIT-001 | Engineering runtime/CI corrections verified; runs #98–#102 successful | Independent Auditor retest |
+| EDIT-002 | 758/758 preview matches; 0 mismatches; 434 raw/disposition rows; 386/48 crosswalk | Auditor retest of all affected records |
+| EDIT-003 | Typed-edge/index validator, expected inventory and source-blob verification pass; five known identities exact | Global authorized repository scope and Auditor retest |
+| EDIT-004 | Paragraph-boundary correction and regression tests pass | Auditor retest of affected records |
+| EDIT-005 | Continuation/hierarchy correction and regression tests pass | Auditor retest of affected records |
+| EDIT-006 | Allocation-policy validator passes; 750 source-order verified, seven IDs 000751–000757 UNPROVEN, one Owner-authorized 000758 | Authoritative historical chronology and Auditor review |
+| EDIT-007 | F-006 proposal amendment present; F-008 FormatChecker and all 12 date/date-time assertions pass; F-010 typed relation schema candidate passes | Canonical Auditor rows, F-006 Owner approval, F-010 split/merge rubric and Owner policy, Auditor retest |
+| EDIT-008 | Researcher F-049 retraction source verified on 757-ID candidate | Auditor conflict remains; exact 758-ID candidate retest required |
+| EDIT-009 | OD-005 expected inventory and six source-file blobs exact, 5/5; index remains PARTIAL | Owner confirmation of Bimob/other repository scope; OD-007 remains NOT APPROVED |
+| EDIT-010 | NOT STARTED | Begins only after engineering gates and Owner/Auditor dependencies are resolved |
+
+**Latest CI:** run #102 / 50 tests / exact code SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513. Seven core schemas validated; 12 date/date-time fields asserted with FormatChecker. Expected inventory 5/5, scope PARTIAL; registry preview 758/758, zero mismatches.
+
+**Current resume point:** EDIT-007/008 evidence and authority reconciliation. The F-008 engineering correction is complete for the current candidate; no Auditor closure is implied. Do not mark the global index COMPLETE.

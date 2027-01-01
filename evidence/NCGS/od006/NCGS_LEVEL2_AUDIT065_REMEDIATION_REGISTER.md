@@ -552,3 +552,20 @@ Run 53082451170 / job 164375155890 / exact source SHA 8ca3414c96993eba0b775c6853
 - Raw log preserved at NCGS_OD006_CI_RUN_101_SUCCESS_LOG_20270101.txt, blob 717b4b3f4e15804b3586d15e7305963f8808be80.
 
 This proves repository source provenance for the five-identity OD-005 known scope only. It does not prove complete global inventory or authorize Bimob.
+
+
+## 58. F-008 — current Rev0.4.0 candidate format assertion implemented
+
+The current candidate previously lacked the seven core schema files and a FormatChecker-backed regression test, despite the historical Rev0.3.2 proposal evidence. Added the seven core schema files from the exact PR #4 candidate source, pinned jsonschema[format]==4.23.0, and added a FormatChecker-backed test covering all 12 declared date/date-time fields with valid and invalid samples. The test also validates all seven core schemas as Draft 2020-12.
+
+Commit 0c20682e3c871078f1d8a30359c8bb4fa2dc2513; validator/test suite now 50 tests. CI run #102 passed. This is Engineering candidate verification only; Owner approval and Independent Auditor retest remain pending. The Rev0.3.2 frozen baseline and main were not changed.
+
+## 59. F-049 — Researcher retraction source recovered, Auditor conflict remains
+
+Documents issue #36 comment 8258870925 (2026-12-31T15:57:29Z) explicitly records NCGS-RESEARCH-175's F-049 disposition as RETRACTED. Exact source package was read at Researcher branch HEAD 605243fc8ca62136f9eef1a5e6a5afc9780cc464: checkpoint 057 blob 6a2352294cefe92c5dd270e0557e058871d78368; final reconciliation report blob 8a3eede521f01775a9b89f9cb57149e0eb41b19b; corrected 757-ID handoff blob e1b5daa1303a6c94f09872416edca32b40d62000.
+
+This is Researcher evidence, not Auditor acceptance. Researcher handoff is 757-ID SHA 90f59b5c32bd91c0be9d9affc705083af056160e; current Engineering candidate is 758-ID and code SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513. Auditor retest of exact 758-ID candidate and explicit F-049 disposition remain required.
+
+## 60. F-006/F-008/F-010 live source recheck
+
+EAX issues #132/#134/#136 were re-read. Their Engineering acknowledgement comments are intake acknowledgements, not closure: F-006 and F-008 remain OWNER APPROVAL PENDING; F-010 remains OWNER POLICY OPEN / NOT NORMATIVE. The current candidate now passes F-008 format assertions and F-010 typed-edge tests; F-006 §29.1 remains a proposal amendment and canonical Auditor rows for all three findings remain missing. Full split/merge rubric is not established by issue #136. See NCGS_F006_F008_F010_EAX_SOURCE_RECHECK_20270101.md and updated source recovery addendum.

@@ -471,3 +471,10 @@ The expected inventory is now checked against actual repository bytes. The valid
 Run #101 (53082451170), job 164375155890, exact SHA 8ca3414c96993eba0b775c6853d6f7e31b7a4898: SUCCESS; 48 tests passed; expected inventory exact match 5/5, scope PARTIAL; all six repository source blob checks passed.
 
 This resolves the source-provenance weakness for the five known OD-005 identities. It does not resolve global inventory scope, Bimob authorization, F-006/F-008/F-010 canonical register restoration, F-049 Auditor conflict, or the seven historical allocation chronology limitations. Auditor retest and Owner acceptance remain outstanding.
+
+
+## 48. F-008 format enforcement and source recheck — CI run #102
+
+The current Rev0.4.0 Engineering candidate now includes the seven core NCGS schemas, pins jsonschema[format]==4.23.0, and runs FormatChecker-backed regression assertions for all 12 declared date/date-time fields using valid and invalid samples. CI run #102 on exact code SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513 passed 50 tests.
+
+F-006 remains a proposal amendment in §29.1 with Owner approval and canonical Auditor row pending. F-010 typed-edge schema candidate is CI verified, but the canonical row, full split/merge rubric and Owner policy remain unresolved. F-049 Researcher retraction source is verified at the 757-ID baseline; Auditor conflict remains open for the current 758-ID candidate. F-011 known scope 5/5 and source blob checks pass; global repository scope remains PARTIAL. No normative acceptance is claimed.

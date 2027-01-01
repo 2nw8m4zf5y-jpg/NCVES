@@ -58,3 +58,23 @@ The Independent Auditor should issue an append-only correction or clarification 
 - Engineering does not invalidate the Auditor's verified-retraction addendum.
 - No Auditor-owned file was modified.
 - No Owner acceptance or overall NCGS conformance is inferred.
+
+
+## 5. Researcher retraction source verified — Auditor conflict remains open
+
+A precise source for the Researcher retraction was recovered. It is Documents issue #36, comment 8258870925 (2026-12-31T15:57:29Z), not NAGAPLAS-EAX issue #36:
+https://github.com/2nw8m4zf5y-jpg/Documents/issues/36#issuecomment-8258870925
+
+The comment identifies the latest Researcher package NCGS-RESEARCH-175 and records F-049 as RETRACTED after exact-source recheck because Rev0.4 and Rev0.5 both appear in §26.2 and the pinned security tree. The cited Researcher evidence was independently read from branch research/ncgs-full-registry-20261224 at HEAD 605243fc8ca62136f9eef1a5e6a5afc9780cc464:
+- Checkpoint 057: blob 6a2352294cefe92c5dd270e0557e058871d78368.
+- Final reconciliation report: blob 8a3eede521f01775a9b89f9cb57149e0eb41b19b.
+- Corrected 757-ID Auditor handoff: blob e1b5daa1303a6c94f09872416edca32b40d62000.
+
+This is verified Researcher evidence, not Independent Auditor acceptance. The Researcher handoff is pinned to candidate SHA 90f59b5c32bd91c0be9d9affc705083af056160e with 757 IDs. The current Engineering candidate is a different 758-ID baseline containing NCGS-000758 under OD-004; current candidate code SHA at this recheck is 0c20682e3c871078f1d8a30359c8bb4fa2dc2513. Therefore the 757-ID retraction evidence cannot be transferred as Auditor acceptance of the 758-ID candidate.
+
+NCGS-AUD-2026-004 remains OPEN until the Independent Auditor verifies the exact 758-ID candidate, the Researcher retraction evidence and the OD-004 object-boundary correction. No retraction acceptance or Auditor closure is claimed.
+
+
+## 6. Current 758-ID candidate CI result
+
+The current Engineering candidate SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513 passed CI run #102 (53083365326), including 50 tests, all 12 date/date-time format assertions, expected inventory 5/5 (scope PARTIAL), and 758/758 registry preview matches. This is not a F-049-specific independent test and does not resolve the Auditor record conflict. The Researcher retraction remains tied to the 757-ID SHA 90f59b5c32bd91c0be9d9affc705083af056160e. Auditor retest of the exact 758-ID candidate remains required.

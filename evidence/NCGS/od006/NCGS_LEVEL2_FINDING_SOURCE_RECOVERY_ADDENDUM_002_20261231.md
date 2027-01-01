@@ -84,3 +84,21 @@ New evidence makes the source-restoration task better grounded, but does not aut
 - Historical EAX candidate CI is not current Documents CI.
 - OD-006 implementation is not independent F-010 closure.
 - NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+
+
+## 5. Live EAX issue-source recheck — 2027-01-01
+
+The three source issues remain OPEN in NAGAPLAS-EAX. Their exact issue bodies and Engineering acknowledgement comments were re-read.
+
+| Finding | Source issue | Comment evidence | Current source disposition |
+|---|---|---|---|
+| NCGS-F-006 | https://github.com/2nw8m4zf5y-jpg/NAGAPLAS-EAX/issues/132 | Comment 7713921502, 2026-12-14T21:07:22Z | CORRECTED IN PROPOSAL / SYNC_VERIFIED / OWNER APPROVAL PENDING; acknowledgement is not closure. |
+| NCGS-F-008 | https://github.com/2nw8m4zf5y-jpg/NAGAPLAS-EAX/issues/134 | Comment 7713924625, 2026-12-14T21:07:29Z | CORRECTED IN PROPOSAL / SYNC_VERIFIED / OWNER APPROVAL PENDING; acknowledgement is not closure. |
+| NCGS-F-010 | https://github.com/2nw8m4zf5y-jpg/NAGAPLAS-EAX/issues/136 | Comment 7713927870, 2026-12-14T21:07:36Z | INTEGRATED CANDIDATE TESTS PASS / OWNER POLICY OPEN / NOT NORMATIVE; acknowledgement is not closure. |
+
+Technical distinction:
+- F-006 issue source concerns separating immutable revision identity from mutable document-control metadata. The Rev0.4.0 candidate contains §29.1 wording directing replacement of §9 item 1, but §9 still displays the original wording. This is a DRAFT proposal correction, not Owner-approved normative closure.
+- F-008 issue source concerns actual assertion of all 12 declared date/date-time schema fields. The current engineering candidate did not previously include the seven core schema files or a FormatChecker-backed test. A focused candidate implementation is now added in commit 0c20682e3c871078f1d8a30359c8bb4fa2dc2513; CI run #102 is pending at this addendum's creation.
+- F-010 issue source requires relation edges to carry source_requirement_id, target_requirement_id and exit_condition, with tests. The current candidate index schema and validator implement typed edges and graph checks; CI run #101 passed 48 tests. The issue body does not provide the full Auditor split/merge rubric; canonical finding row and Owner policy remain unresolved.
+
+The current 43-row canonical Auditor Findings Register snapshot does not contain F-006, F-008 or F-010. No Auditor-owned canonical register was edited. Researcher/EAX issue bodies are preserved as source evidence, not substituted for the missing canonical Auditor records.

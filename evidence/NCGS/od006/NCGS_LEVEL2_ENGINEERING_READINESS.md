@@ -478,3 +478,10 @@ This resolves the source-provenance weakness for the five known OD-005 identitie
 The current Rev0.4.0 Engineering candidate now includes the seven core NCGS schemas, pins jsonschema[format]==4.23.0, and runs FormatChecker-backed regression assertions for all 12 declared date/date-time fields using valid and invalid samples. CI run #102 on exact code SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513 passed 50 tests.
 
 F-006 remains a proposal amendment in §29.1 with Owner approval and canonical Auditor row pending. F-010 typed-edge schema candidate is CI verified, but the canonical row, full split/merge rubric and Owner policy remain unresolved. F-049 Researcher retraction source is verified at the 757-ID baseline; Auditor conflict remains open for the current 758-ID candidate. F-011 known scope 5/5 and source blob checks pass; global repository scope remains PARTIAL. No normative acceptance is claimed.
+
+
+## 49. Branch/PR separation and continuity
+
+The current Engineering remediation branch has no associated PR. Existing PR #18 is a separate Researcher candidate branch at SHA 90f59b5c32bd91c0be9d9affc705083af056160e, OPEN/DRAFT/UNMERGED. It is not the Engineering remediation branch and remains a 757-ID candidate. No Draft PR is created for the current Engineering branch while Owner/Auditor and global-scope gates remain open; no main write or merge occurred.
+
+The NCGS Level 2 Engineering Continuity Index is now maintained as a navigational aid. It links the exact candidate SHA, decisions, findings, tests, CI run, evidence, and resume point without replacing raw evidence or EAX transcript records.

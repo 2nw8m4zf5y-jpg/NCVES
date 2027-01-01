@@ -12,7 +12,7 @@
 ### 2. Baseline
 Auditor baseline: candidate commit 90f59b5c32bd91c0be9d9affc705083af056160e; contract blob 5a3544cf3f10610918408ff9a04e1aabfc525657; registry blob 5e25f7b774d7ae68e5522a0fa1c7cbaa2a6d6c1b; closeout blob ecb8388677be7f3312960498fa0a142a2cfd95fe.
 Auditor verdicts: 757/757; PASS 172, PASS WITH LIMITATIONS 569, UNDERSPECIFIED 16, FAIL 0, BLOCKED 0. Overall NOT ACCEPTED / NOT VALIDATED.
-Engineering branch: engineering/ncgs-level2-audit065-remediation-20261231; current code/validation SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513; Documents HEAD before this checkpoint e068052ac204befa56120d068da34a6bc2419f59; NCVES evidence mirror HEAD before this checkpoint 6ce24f70217151a541946c386795dfbaf59fcfd1. Contract source blob 1394c265f6e4ebcd939c7752772d83b4a3e29a8d; registry blob fe1f97ade8c0eb77a9b8138fa17e70d7a46beb96; expected inventory and source provenance are CI-verified; seven core schemas and FormatChecker regression are added. PR #18 OPEN / DRAFT / NOT MERGED. CI run #102 is bound to code SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513; subsequent commits are documentation/evidence synchronization only.
+Engineering branch: engineering/ncgs-level2-audit065-remediation-20261231; current code/validation SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513; Documents HEAD before this checkpoint e068052ac204befa56120d068da34a6bc2419f59; NCVES evidence mirror HEAD before this checkpoint 6ce24f70217151a541946c386795dfbaf59fcfd1. Contract source blob 1394c265f6e4ebcd939c7752772d83b4a3e29a8d; registry blob fe1f97ade8c0eb77a9b8138fa17e70d7a46beb96; expected inventory and source provenance are CI-verified; seven core schemas and FormatChecker regression are added. Existing PR #18 is separate: head branch research/ncgs-id-normalization-rev040-20261224, head SHA 90f59b5c32bd91c0be9d9affc705083af056160e, base main, OPEN / DRAFT / NOT MERGED. It does not contain this Engineering remediation branch. The current Engineering branch has no PR; no PR is opened while Owner/Auditor gates and candidate scope remain unresolved. CI run #102 is bound to code SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513; subsequent commits are documentation/evidence synchronization only.
 Never mix Auditor baseline SHAs with Engineering candidate SHAs.
 
 ### 3. Prioritized execution queue
@@ -155,3 +155,10 @@ EDIT-007 and EDIT-008 remain blocked/open pending Researcher/Auditor canonical-s
 **Latest CI:** run #102 / 50 tests / exact code SHA 0c20682e3c871078f1d8a30359c8bb4fa2dc2513. Seven core schemas validated; 12 date/date-time fields asserted with FormatChecker. Expected inventory 5/5, scope PARTIAL; registry preview 758/758, zero mismatches.
 
 **Current resume point:** EDIT-007/008 evidence and authority reconciliation. The F-008 engineering correction is complete for the current candidate; no Auditor closure is implied. Do not mark the global index COMPLETE.
+
+
+## 12. PR and branch separation
+
+PR #18 is a separate Researcher candidate PR: head branch research/ncgs-id-normalization-rev040-20261224, head SHA 90f59b5c32bd91c0be9d9affc705083af056160e, base main, OPEN / DRAFT / NOT MERGED. It is not the current Engineering remediation branch and remains a 757-ID candidate.
+
+Current Engineering remediation branch: engineering/ncgs-level2-audit065-remediation-20261231, HEAD bb828c2c0424e5a24482be119eeea3a2648fa119 before this checkpoint. No PR is associated with this branch. A separate Draft PR is not created while the candidate is not Owner-approved and F-006/F-010/F-049/global-scope Auditor gates remain open. No main write or merge occurred.

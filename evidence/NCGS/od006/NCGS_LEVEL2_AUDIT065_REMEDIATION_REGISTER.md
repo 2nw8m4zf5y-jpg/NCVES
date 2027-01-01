@@ -569,3 +569,8 @@ This is Researcher evidence, not Auditor acceptance. Researcher handoff is 757-I
 ## 60. F-006/F-008/F-010 live source recheck
 
 EAX issues #132/#134/#136 were re-read. Their Engineering acknowledgement comments are intake acknowledgements, not closure: F-006 and F-008 remain OWNER APPROVAL PENDING; F-010 remains OWNER POLICY OPEN / NOT NORMATIVE. The current candidate now passes F-008 format assertions and F-010 typed-edge tests; F-006 §29.1 remains a proposal amendment and canonical Auditor rows for all three findings remain missing. Full split/merge rubric is not established by issue #136. See NCGS_F006_F008_F010_EAX_SOURCE_RECHECK_20270101.md and updated source recovery addendum.
+
+
+## 61. PR separation and current engineering branch
+
+Verified PR #18 is the separate Researcher candidate branch research/ncgs-id-normalization-rev040-20261224 at SHA 90f59b5c32bd91c0be9d9affc705083af056160e, base main, OPEN / DRAFT / NOT MERGED. It is not the Engineering remediation branch. The current Engineering branch engineering/ncgs-level2-audit065-remediation-20261231 has no associated PR. No PR is created or merged while Owner/Auditor and global-scope gates remain open. Main is unchanged.

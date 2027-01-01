@@ -41,7 +41,7 @@ jobs:
           python-version: "3.12"
       - name: Install validator dependency
         run: python -m pip install -r contracts/NCGS/validation/requirements.txt
-      - name: Run positive and negative regression fixtures
+      - name: Run contract-index, preview and date-time format regression fixtures
         working-directory: contracts/NCGS/validation
         run: python -m unittest -v
       - name: Validate partial contract-index instance and entry graph

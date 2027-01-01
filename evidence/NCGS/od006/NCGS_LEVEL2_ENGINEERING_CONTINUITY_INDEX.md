@@ -88,3 +88,14 @@ Owner record 106 in EAX archive confirms Bimob is the NAGAPLAS product repositor
 ## 9. Bimob branch inventory progress
 
 At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-foundation-001` branch at `63770ef0903c0820ea6853951209f8eb39a6bbd2` exposed 14 candidate artifact blobs (eight previously known candidates plus ADR-001…ADR-005 documents). These remain candidate source artifacts, not approved standalone NCGS contracts. The recursive tree scan across all 40 branches was not completed; branch-level inventory completeness is therefore UNKNOWN and index remains PARTIAL. OD-007 remains NOT APPROVED.
+
+
+## 10. Checkpoint 022 — 40-branch inventory retrieval
+
+- Documents checkpoint: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_022_20270101.md`.
+- Inventory scan: `evidence/NCGS/od006/NCGS_CONTRACT_INVENTORY_CANDIDATE_SCAN_ADDENDUM_004_20270101.md`.
+- Evidence Register: `NCGS-ENG-EVD-130` records 40/40 non-truncated recursive branch-tree retrievals.
+- Owner scope evidence corrected to EAX Owner record 106; exact blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`.
+- EDIT NCGS provenance note corrected; all 40 branch trees fetched, but candidate path-occurrence matrix, blob-level deduplication and OD-005 classification remain open.
+- Contract index remains PARTIAL; OD-007 NOT APPROVED; no additional NCGS ID or index entry created.
+- Required next action: build the full branch/path/blob occurrence matrix and inspect candidate source contents against Documents canonical sources.

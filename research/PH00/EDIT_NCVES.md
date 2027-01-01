@@ -1,16 +1,16 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.3.0  
+**Revision:** 0.3.2  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
 **Canonical NCVES path:** `research/PH00/EDIT_NCVES.md`  
 **Documents mirror path:** `ncves отчеты/исследования/PH00/EDIT_NCVES.md`  
 **Baseline NCVES branch:** `engineering/ncves-ph00-layer00-rev050-20261226`  
-**Baseline NCVES HEAD:** `2b883991154fabb54180a1cec31d63524dd2d172`  
+**Baseline NCVES HEAD:** `07744691c176b8485171657178fbb75a8b219be1`  
 **Baseline Documents branch:** `engineering/ncves-ph00-layer00-rev050-20261226`  
-**Baseline Documents HEAD:** `200e9d9d5ba1cf9d56265518e72314c6035accd5`  
+**Baseline Documents HEAD:** `5dc5f33b7874e296bda4630b04e07940c55770db`  
 **Created:** 2027-01-01  
 **Purpose:** Полный координационный индекс подтверждённых проблем, частично исправленных замечаний, owner/auditor blockers и отдельно маркированных улучшений, выявленных в доступных NCVES source records. EDIT не заменяет и не отменяет ни один исходный документ, реестр, отчёт, контракт, решение или evidence artifact.
 
@@ -1628,3 +1628,48 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
 
 **End of EDIT NCVES Rev0.3.1.**
+
+ 
+## 24. Rev0.3.2 — B06 active-index and disposition wording correction
+
+### Existing issue status update — NCVES-EDIT-0090
+
+- **Original issue:** Active Evidence Index 004 omitted later B06 successor artifacts.
+- **Correction chain:** Active Evidence Index 005 and 006 were preserved; Index007 was prepared as a successor but contained an incorrect Documents path for the Requirements Register and a guessed Roadmap mirror path.
+- **Current verified index:** Active Evidence Index 008 at:
+  - NCVES: `research/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS051_SYS062_INDEX_004.md`, blob `3342573c18e7eda80ff82d01128b3824cb376b8d`.
+  - Documents: `ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS051_SYS062_INDEX_004.md`, same blob `3342573c18e7eda80ff82d01128b3824cb376b8d`.
+- Index008 lists B06 report Rev0.2.4, evidence matrix Rev0.2.2, mapping disposition Rev0.2.6, review report Rev0.1.2, review matrix Rev0.1.2 and source register Rev0.1.0, with exact shared blob identities.
+- Requirements Register Rev0.1.0 is NCVES-only in the working branch; a complete Documents tree search did not find a matching file. Index008 explicitly marks the Documents mirror as NOT PRESENT rather than claiming synchronization.
+- Roadmap Rev1.2.0 is mirrored at the actual Documents path `ncves отчеты/дорожные карты/NCVES_UNIVERSAL_ROADMAP_Rev1.2.0.md`; shared blob `dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7`.
+- **Status:** ENGINEERING FIXED / AUDITOR RETEST REQUIRED / NOT CLOSED. Index008 is the active successor; Index004/005/006/007 remain immutable history.
+
+### NCVES-EDIT-0093 — B06 review report retained stale current-discrepancy wording after ODR-REQ-003
+
+- **Severity:** MODERATE — stale disposition text could mislead downstream review.
+- **Source:** SYS-051…SYS-062 Review Report Rev0.1.1, blob `27030e355c0ce10e47d8ba32199394b7b8ee36b8`; Owner Disposition Record 001, blob `06b77bb3dd162ea9f00555ab264743c3b6519535`.
+- **Observed:** SYS-056 and SYS-059 correctly recorded rejection of the additional PH-03 WI-003 mapping, but their disposition labels still said `MAPPING DISCREPANCY` after ODR-REQ-003 Option B had been applied to active successor mapping fields.
+- **Correction:** Review Report Rev0.1.2, blob `adf37da929c527d20c3affd9987c927fadb07972`, changes the two disposition labels to `OWNER-DIRECTED MAPPING DISPOSITION APPLIED`; it preserves the semantic gaps and non-acceptance. Mapping Disposition Rev0.2.6, blob `8bdfde9d342077d08875037395e2508873de9b7a`, references the corrected review report.
+- **Status:** ENGINEERING FIXED / AUDITOR RETEST REQUIRED / NOT CLOSED.
+
+### NCVES-EDIT-0094 — Active Evidence Index 007 contained unverified Documents source paths
+
+- **Severity:** MODERATE — false mirror claims would undermine source provenance.
+- **Source:** Active Evidence Index 007, blob `c03e3bc43960562ba37dd697f26fccfa5bdc161f`.
+- **Observed:** Index007 listed the NCVES Requirements Register path as if it also existed in Documents and used a non-existent Documents Roadmap path. Direct tree/file checks showed the Requirements Register was not present in the Documents working branch; the Roadmap was present under `ncves отчеты/дорожные карты/`.
+- **Correction:** Active Evidence Index 008, blob `3342573c18e7eda80ff82d01128b3824cb376b8d`, records the actual Roadmap path and shared blob, and explicitly states that no Requirements Register mirror is claimed.
+- **Status:** ENGINEERING FIXED / AUDITOR RETEST REQUIRED / NOT CLOSED.
+
+### Revision and acceptance boundary
+
+- NCVES-EDIT-0001…0094 are present: 94 unique sequential stable IDs, no gaps or duplicate issue definitions.
+- Index008 is synchronized between NCVES and Documents; exact content and Git blob SHA read-back verified.
+- Review Report Rev0.1.2 and Mapping Disposition Rev0.2.6 are synchronized between NCVES and Documents; exact content and Git blob SHA read-back verified.
+- No Requirements Register, Roadmap, Contract, Owner Decision, Auditor-owned artifact or normative source was modified.
+- No dedicated B06 research branch was modified; it remains a Rev0.1.0 baseline.
+- No frozen Auditor test, mutation test, acceptance test or PH-00 readiness test was executed.
+- FND-012 remains OPEN / AUDITOR RETEST REQUIRED; FND-003 remains OPEN pending full independent audit and change-history reconciliation.
+- PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
+- No main cleanup, merge, release, deployment or normative activation was performed.
+
+**End of EDIT NCVES Rev0.3.2.**

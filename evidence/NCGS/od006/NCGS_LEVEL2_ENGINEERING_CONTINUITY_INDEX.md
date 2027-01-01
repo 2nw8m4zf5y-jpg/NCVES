@@ -33,7 +33,7 @@ Main was not modified. The current Engineering branch has no PR. PR #18 is a sep
 - Evidence register: contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv.
 - Master test register: contracts/NCGS/remediation/NCGS_LEVEL2_MASTER_TEST_REGISTER.csv.
 - Engineering response register: contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_RESPONSE_REGISTER.csv.
-- Latest checkpoint: NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_019_20270101.md.
+- Latest checkpoint: NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_021_20270101.md.
 
 ## 4. Finding and defect map
 

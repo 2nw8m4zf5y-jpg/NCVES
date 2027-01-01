@@ -462,3 +462,12 @@ An independent expected inventory derived from ENG-NCGS-OD-005 was added for the
 Run #100 (53082109375), job 164374053262, exact SHA 8465e5d63a8f1291f367d3dcf406f3a3f46c5211: SUCCESS; 45 tests passed; expected inventory exact match 5/5; scope PARTIAL. The validator prevents promotion to COMPLETE while expected inventory scope is PARTIAL.
 
 This addresses the known OD-005 inventory slice. It does not prove complete coverage of all authorized repositories. Bimob and any additional repository scope remain Owner-pending; OD-007 is not approved. F-011 remains open pending global scope confirmation and Independent Auditor retest.
+
+
+## 47. Expected inventory source-file provenance — CI run #101
+
+The expected inventory is now checked against actual repository bytes. The validator computes Git blob SHA-1 for the OD-005 Owner Decision Register and all five canonical source files, rejects missing files and path escapes, and compares each computed SHA with the expected inventory and index.
+
+Run #101 (53082451170), job 164375155890, exact SHA 8ca3414c96993eba0b775c6853d6f7e31b7a4898: SUCCESS; 48 tests passed; expected inventory exact match 5/5, scope PARTIAL; all six repository source blob checks passed.
+
+This resolves the source-provenance weakness for the five known OD-005 identities. It does not resolve global inventory scope, Bimob authorization, F-006/F-008/F-010 canonical register restoration, F-049 Auditor conflict, or the seven historical allocation chronology limitations. Auditor retest and Owner acceptance remain outstanding.

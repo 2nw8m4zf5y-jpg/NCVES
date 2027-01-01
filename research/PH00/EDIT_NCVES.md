@@ -1606,4 +1606,25 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
 - No main cleanup, merge, release, deployment or normative activation was performed.
 
-**End of EDIT NCVES Rev0.3.0.**
+## 23. Rev0.3.1 — NCVES-INC-001 owner-authorized revert verified
+
+### Existing issue status update — NCVES-EDIT-0086
+
+- Owner explicitly authorized rollback in the current conversation.
+- NCVES main accidental addition was reverted by forward commit `b380fb6ce776f5df094e1275cdeef5dfc84c9b5a`; main now points to that revert commit.
+- Documents main accidental addition was reverted by forward commit `3963e3963a031dccd9deacf180dfe2d572087fd2`; main now points to that revert commit.
+- Both revert commits restore the exact tree of their respective incident parents, are parented by the incident commits, and delete exactly the accidental correction file with no other path changes.
+- Both main refs were updated with `force=false` and exact `expected_sha`; both paths were fetched after the update and confirmed absent.
+- The correction addendum remains preserved on the authorized working branch.
+- **Status:** REVERT IMPLEMENTED / ENGINEERING VERIFIED / INDEPENDENT AUDITOR REVIEW REQUIRED. Do not mark NCVES-INC-001 fully CLOSED until independent verification of the incident and process-control effectiveness is recorded.
+
+### Revision and acceptance boundary
+
+- All existing NCVES-EDIT-0001…0092 entries are retained; no new issue ID was created for the same incident.
+- The prior statements that main cleanup was pending Owner authorization are historical and superseded by this Rev0.3.1 update.
+- The incident's root cause remains an Engineer process failure: two writes omitted the explicit branch argument.
+- Automated branch enforcement remains NOT IMPLEMENTED; MCP-GATE-13 is manually enforced.
+- No Auditor finding, frozen test, gate, phase, requirement, contract, roadmap, release or deployment is accepted or closed by this update.
+- PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
+
+**End of EDIT NCVES Rev0.3.1.**

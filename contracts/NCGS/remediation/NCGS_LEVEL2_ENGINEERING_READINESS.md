@@ -1,6 +1,6 @@
 # NCGS Level 2 Audit 065 — Engineering Readiness Checkpoint
 
-**Status: NOT READY FOR INDEPENDENT AUDITOR HANDOFF.**
+**Status: ENGINEERING HANDOFF PACKAGE READY / NOT SUBMITTED / NOT ACCEPTED.**
 **Engineering mode:** REMEDIATION / IMPLEMENTED IN PART / STATICALLY CHECKED WITH LIMITATIONS.
 **No Auditor handoff has been submitted. No finding is independently closed.**
 
@@ -510,3 +510,14 @@ The NCGS Level 2 Engineering Continuity Index is now maintained as a navigationa
 Workflow #128 / 53187042023 / job 164703566718 passed on exact commit 8e5b37130ec322273d7d0895452a6a955413d54c. The mandatory gate passed 5/5 and the configured regression suite 60/60; registry preview reconciliation passed 758/758 with 0 mismatches; 159 suffix previews and 275 inline corrections were verified; 434 raw mismatch rows reconciled as 386 included/48 omitted. The validator explicitly reports normative acceptance NOT ESTABLISHED.
 
 EDIT-010 is ready only for a bounded Engineering handoff package. Open Auditor and external source-owner blockers remain; NCGS Level 2 and the Contract Index are not accepted/complete.
+
+
+## 12. Exact mirror and handoff status — 2027-01-01
+
+The 34-row handoff manifest was corrected to remove a stale mutable Execution State snapshot binding and to include the governing Engineering mandate and final integration package. Manifest blob: 192f48fecb8915775cf189aef86cd836bcbd06e3.
+
+- Documents source branch at publication: f6d68e12ce75b7b40368cbd6eaf71b9c7b84f74d.
+- NCVES mirror commit: 3118b5a44bce89a1e3cb85f48af4ef7aad663820.
+- Exact read-back: 36/36 items verified; 34 manifest rows, the manifest itself and the separately synchronized mutable Execution State snapshot. All Git blob SHAs match.
+- The package is ready for Independent Auditor handoff but has not been submitted: no Auditor action is available in this Engineering tool session. Do not claim receipt, review or acceptance.
+- All existing Auditor/source-owner blockers remain unchanged; NCGS Level 2 remains NOT ACCEPTED / NOT VALIDATED.

@@ -1,7 +1,7 @@
 # EDIT NCGS
 ## Приоритетный список инженерных исправлений NCVES-AUDIT-065
 
-Версия 1.7 | Дата 2027-01-01
+Версия 1.8 | Дата 2027-01-01
 Статус IN PROGRESS / NOT ACCEPTED / NOT VALIDATED
 Область: только инженерный кандидат NCGS Rev0.4.0.
 
@@ -382,3 +382,15 @@ Workflow #128 / run ID 53187042023 / job 164703566718 passed on exact commit 8e5
 - F-006 OD-012 wording, registry excerpt whitespace, explicit disposition-map exception and TST-036/TST-037 are validated.
 
 **EDIT-010 may proceed as an Engineering integration/handoff package only.** The package must preserve: NCGS Level 2 NOT ACCEPTED; Contract Index PARTIAL; F-006/F-008/F-010 canonical Auditor rows/criteria missing; F-049 Auditor record conflict and 758-ID retest pending; IDs 751–757 UNPROVEN; 18 external candidate contracts/specifications without complete source-owner/canonical-ID/approval provenance. No independent audit closure or final Owner acceptance is claimed.
+
+
+## 18. EDIT-010 — exact mirror verification and Auditor handoff readiness
+
+- The corrected 34-row handoff manifest includes the Engineering mandate and the final integration package; the mutable execution-state snapshot is synchronized separately and is not treated as immutable Auditor evidence.
+- Manifest blob: 192f48fecb8915775cf189aef86cd836bcbd06e3.
+- Documents source branch HEAD at manifest publication: f6d68e12ce75b7b40368cbd6eaf71b9c7b84f74d.
+- NCVES mirror commit: 3118b5a44bce89a1e3cb85f48af4ef7aad663820.
+- Exact read-back: 36/36 artifacts verified (34 manifest rows + manifest + execution-state snapshot); every mirror Git blob SHA equals the corresponding Documents Git blob SHA.
+- EDIT-010 Engineering integration package is prepared and synchronized. This is **HANDOFF READY / NOT SUBMITTED**: no Independent Auditor action is exposed in the current Engineering tool session, so no submission or Auditor receipt is claimed.
+- Remaining gate: Independent Auditor must receive and independently review the exact-SHA manifest/package, restore or disposition missing canonical finding rows, retest the candidate, and report its own verdict.
+- NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED. Contract Index remains PARTIAL. No protected baseline, Auditor-owned record, main branch or release operation was changed.

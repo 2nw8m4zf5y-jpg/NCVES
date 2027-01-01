@@ -640,3 +640,15 @@ Workflow #125 (53186563360), job 164702065173, exact commit 8572d8806ec5a04f3b34
 ### 8.5 Latest full configured CI and EDIT-010 boundary
 
 Workflow #128 / 53187042023 / job 164703566718 passed on exact commit 8e5b37130ec322273d7d0895452a6a955413d54c. Execution gate 5/5 and regression suite 60/60 passed; 758/758 previews matched; 434 crosswalk rows reconciled 386/48. This enables Engineering to prepare the EDIT-010 handoff package, but does not close missing Auditor records, the F-049 Auditor contradiction, the 18 source-owner/approval candidate bindings, or final Owner acceptance.
+
+
+### 8.4 EDIT-010 exact mirror and handoff disposition — 2027-01-01
+
+The 34-row handoff manifest was corrected and the Engineering package synchronized to NCVES. The mutable Execution State snapshot is synchronized separately rather than being included as immutable Auditor evidence.
+
+- Manifest blob: 192f48fecb8915775cf189aef86cd836bcbd06e3.
+- Documents branch at manifest publication: f6d68e12ce75b7b40368cbd6eaf71b9c7b84f74d.
+- NCVES mirror commit: 3118b5a44bce89a1e3cb85f48af4ef7aad663820.
+- Exact read-back: 36/36 artifacts verified with matching Git blob SHAs.
+- EDIT-010 status: ENGINEERING HANDOFF READY / NOT SUBMITTED. The Independent Auditor action is not exposed in the current Engineering session; no submission or receipt is claimed.
+- Independent Auditor review and final Owner acceptance remain open. No NCGS Level 2 acceptance is claimed.

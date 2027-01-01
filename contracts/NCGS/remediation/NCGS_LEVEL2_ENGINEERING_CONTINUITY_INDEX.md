@@ -215,3 +215,15 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - TST-036 and TST-037 executed CI pass.
 - Next: complete EDIT-010 handoff manifest/package; mirror exact files to NCVES and EAX; Independent Auditor retest.
 - Overall remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+
+
+## 21. EDIT-010 exact mirror checkpoint — 2027-01-01
+
+- Corrected 34-row Auditor handoff manifest includes the Engineering mandate and integration package; mutable Execution State is synchronized separately.
+- Manifest blob: 192f48fecb8915775cf189aef86cd836bcbd06e3.
+- Documents branch at publication: f6d68e12ce75b7b40368cbd6eaf71b9c7b84f74d.
+- NCVES mirror commit: 3118b5a44bce89a1e3cb85f48af4ef7aad663820.
+- Read-back verification: 36/36 artifacts; all corresponding Git blob SHAs match.
+- EDIT-010 is Engineering HANDOFF READY / NOT SUBMITTED. No Independent Auditor tool is exposed in this Engineering session; no handoff receipt or independent verdict is claimed.
+- Separate checkpoint 029: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_029_20270101.md` (blob `3c26b6c6aa63ad96793175a3b169d48d46e25cf8`).
+- Next: transfer the exact manifest/package to Independent Auditor and wait for its independent retest. Keep NCGS Level 2 IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.

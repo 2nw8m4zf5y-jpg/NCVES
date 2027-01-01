@@ -500,3 +500,31 @@ Run #99 (53081599341) on exact SHA 367f625412b6b5e24c427742b2ac1a48170f56d5 pass
 ## 53. Bimob candidate inventory addendum 002
 
 Read-only scan evidence is preserved in NCGS_CONTRACT_INVENTORY_CANDIDATE_SCAN_ADDENDUM_002_20270101.md. Eight unique Bimob contract/proposal artifacts were verified across selected branches. Main had zero targeted contract/ADR/workspace/grid path hits. Repeated branch copies share exact blobs. The Bimob v1.2.0 AI Copilot variant differs from the original Documents Library JSON only in performance_budgets_v1_2.status. Bimob authorization and candidate classification remain Owner-pending under OD-007; no index or ID mutation was made.
+
+
+## 54. F-011 known-scope expected inventory enforcement
+
+The previous contract-index validator could accept a schema-valid but incomplete subset because it did not consume an independent expected inventory. Added an Owner-decision-derived Engineering expected inventory for the five identities explicitly classified under ENG-NCGS-OD-005. The expected inventory is separate from the index and bound to the exact Owner Decision Register blob.
+
+New files:
+- contract-index-expected-inventory.rev040.engineering.json — blob e82766df5331b45aff38f19ee7d2911d16ca2686.
+- contract-index-expected-inventory.schema.json — blob 84f22d3bf4eb59fac7d44db74174603183b8857c.
+
+Validator/test/workflow:
+- validate_contract_index.py — blob 1308d8fd1e00ae9b16016c4d76d9955d05f61624.
+- test_validate_contract_index.py — blob 0db744b8c28b9553be13284613afc794640efa6b.
+- ncgs-validation.yml — blob 36e0575a71014bfe5506c7a391c617a6637e09f4.
+
+Validator checks exact identity set, no missing/extra IDs, revision, lifecycle, family/levels/cross-cutting classifications, canonical source repository/path/blob SHA, and prevents COMPLETE status while expected scope is PARTIAL. Five negative/positive regression tests were added. Run #100 passed 45 tests and exact 5/5 expected inventory matching. The global scope remains PARTIAL because Bimob and any other authorized repositories are not confirmed/inventoried. This is not a global completeness claim.
+
+## 55. CI run #100 — expected inventory check passed
+
+Run 53082109375 / job 164374053262 / exact source SHA 8465e5d63a8f1291f367d3dcf406f3a3f46c5211. Conclusion SUCCESS.
+- 45 unittest methods passed (30 contract-index + 15 registry-preview).
+- Draft 2020-12 schemas and contract-index CLI passed.
+- Expected inventory exact match: 5 identities; scope=PARTIAL.
+- Preview CLI: 758/758 deterministic matches, zero mismatches; 434 raw/disposition rows; 386/48 crosswalk; 159 suffix; 275 inline; 2 continuation edges; seven UNPROVEN IDs 000751–000757.
+- Artifact ID 18378814202, size 1346 bytes, GitHub-reported ZIP SHA-256 f2c37c8e8d2cfb6715a32fb5a6e9896edcfec8e1e2c6e1d93c63a9a7f2e7d8f4 (metadata only; archive not retrieved).
+- Raw job log preserved at NCGS_OD006_CI_RUN_100_SUCCESS_LOG_20270101.txt, blob 8df565bc26f5a5a08724582c760b7096e98a457b.
+
+The expected inventory proves the exact five-identity OD-005 known scope only. It does not resolve repository authorization, Bimob candidates, or full global contract inventory.

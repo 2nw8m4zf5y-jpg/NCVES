@@ -111,3 +111,16 @@ EDIT-009: Bimob read-only scan addendum 002 records eight unique contract/propos
 EDIT-007 and EDIT-008 remain blocked/open pending Researcher/Auditor canonical-source and F-049 adjudication. EDIT-010 remains NOT STARTED.
 
 **Next engineering resume point:** continue the EDIT-007/008 source-evidence reconciliation and prepare the exact Owner scope decision for EDIT-009. Historical IDs 000751–000757 remain UNPROVEN until authoritative chronology is supplied.
+
+
+## 9. Execution update 003 — expected-inventory completeness validation (2027-01-01)
+
+EDIT-009: KNOWN OD-005 SCOPE EXACT-MATCH CI VERIFIED / GLOBAL SCOPE REMAINS PARTIAL. Added an independent Owner-decision-derived expected inventory for the five currently approved/evidenced contract identities. The contract-index validator now checks exact contract-ID set equality, no extra identities, exact revision/lifecycle/classification, and exact canonical source repository/path/blob SHA. The expected-inventory schema is validated in CI. The inventory scope is explicitly PARTIAL; a PARTIAL inventory cannot be promoted to COMPLETE. Run #100 passed with exact match for all five identities. This does not claim global repository completeness.
+
+Bimob and any additional NAGAPLAS repositories remain outside the approved known scope until Owner confirms authorization. OD-007 remains NOT APPROVED. No Bimob candidate was added to the index and no new NCGS ID was assigned.
+
+EDIT-001 through EDIT-006: configured CI checks reverified on exact SHA 8465e5d63a8f1291f367d3dcf406f3a3f46c5211. EDIT-006 historical provenance limitation remains.
+
+EDIT-007 and EDIT-008 remain blocked/open pending Researcher/Auditor canonical-source and F-049 adjudication. EDIT-010 remains NOT STARTED.
+
+**Next engineering resume point:** prepare exact restoration/clarification evidence for EDIT-007 and EDIT-008, then request Owner confirmation for the global inventory scope in EDIT-009. Do not mark the global index COMPLETE.

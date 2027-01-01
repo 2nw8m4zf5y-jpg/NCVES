@@ -1738,3 +1738,27 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - No finding, requirement, mapping, Gate, phase, Contract, Roadmap or Owner Decision was accepted or closed.
 
 **End of EDIT NCVES Rev0.3.4.**
+
+
+## 27. Rev0.3.5 — NCVES-INC-002 owner-authorized forward revert
+
+### Status history update — NCVES-EDIT-0096
+
+- Owner explicitly authorized a forward revert of the exact NCVES-INC-002 commit `bdd1f4382de6eed0aa59cd49da86034c414691ca`.
+- Engineering created forward-revert commit `d3285b848945fd3a40bab93d8c5196d3cd566a7e`, parent `bdd1f4382de6eed0aa59cd49da86034c414691ca`.
+- The revert removes exactly one file: `research/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_040.md`; 0 additions / 80 deletions. The file is absent from the resulting main tree.
+- No force-push, reset, history rewrite, or additional main-file change was performed. The original incident commit remains in history, followed by the forward revert.
+- Current NCVES main after the revert: `d3285b848945fd3a40bab93d8c5196d3cd566a7e`.
+- CI for the revert SHA: NOT OBSERVED / NOT EXECUTED at checkpoint time.
+- The engineering process correction is implemented and Git-diff verified. This does not independently close the broader governance finding or establish Owner acceptance of PH-00.
+- **Status:** ENGINEERING FIXED / EVIDENCE VERIFIED / CI NOT EXECUTED / AUDITOR RETEST REQUIRED / NOT CLOSED.
+
+### Revision and acceptance boundary
+
+- NCVES-EDIT-0001…0096 remain 96 unique sequential IDs; NCVES-EDIT-0096 retains its stable identity.
+- This revision records status history only for NCVES-EDIT-0096; the original incident record and prior revisions remain immutable.
+- FND-003 remains INCOMPLETE; FND-012 remains OPEN / AUDITOR RETEST REQUIRED.
+- PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
+- No requirement, mapping, Gate, phase, Contract, Roadmap or Owner Decision was accepted or closed.
+
+**End of EDIT NCVES Rev0.3.5.**

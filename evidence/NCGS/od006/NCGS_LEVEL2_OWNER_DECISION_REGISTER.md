@@ -133,3 +133,14 @@ Decision: replace relationships[] and dependencies[] with one edges[] collection
 Graph rules: HARD_PREREQUISITE cycles require STAGED_BOOTSTRAP on every cycle edge; SUPERSEDES cycles are forbidden; other relation cycles are not inherently invalid. Parent/child declarations must be reciprocal whenever both endpoints are indexed. Missing targets in PARTIAL indexes are explicit warnings; in COMPLETE indexes they are errors. Requirement-ID existence remains unverified until an authoritative requirement catalogue is available. DEPRECATED is added as a lifecycle projection only.
 
 Scope: this approval authorizes the bounded Engineering candidate change to entry schema, validator, tests and five-entry index shape plus linked evidence/documentation. It does not amend canonical NCGS Markdown, change classifications, make the index COMPLETE, approve NCGS Rev0.4.0, close F-010 or establish Auditor verification/Owner acceptance. The current index has no populated edges, so no populated-edge migration is needed. Preserve historical blobs and unrelated branches/PRs.
+
+
+## H. ENG-NCGS-OD-008 — NAGAPLAS repository identity and NCGS scope — OWNER CONFIRMED
+
+Owner statement (2027-01-01): “это тот же nagaplas, просто я не успел переименовать репозиторию, да именно ncgs мы делаем под nagaplas!”
+
+Decision: repository `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under its legacy repository name and is within the NCGS contract-inventory scope. The repository name `Bimob` does not identify a separate product for NCGS scope purposes.
+
+Authority/evidence: EAX archive conversation `conv-20261224-ncgs-pilot-001`; Owner record `EAX-NCGS-LEVEL2-OWNER-103`; exact blob `16bdb92b702e3bc72d60284e09df35084d781e25`; archive commit `d54beda66a58549812e3710789dcf99c36247238`.
+
+Boundaries: this decision authorizes repository-level inventory and provenance discovery. It does not approve any candidate artifact as a standalone contract, assign new NCGS IDs, decide source-artifact versus contract identity, approve lifecycle/classification values, authorize product implementation, approve OD-007, or mark the index COMPLETE. The prior eight candidate artifacts and newly observed ADR-001…ADR-005 remain subject to OD-005 classification and evidence-based deduplication. No normative NCGS contract change is made by this decision.

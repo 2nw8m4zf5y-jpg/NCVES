@@ -1,11 +1,12 @@
 # EDIT NCGS
 ## Приоритетный список инженерных исправлений NCVES-AUDIT-065
 
-Версия 1.1 | Дата 2027-01-01
+Версия 1.3 | Дата 2027-01-01
 Статус IN PROGRESS / NOT ACCEPTED / NOT VALIDATED
 Область: только инженерный кандидат NCGS Rev0.4.0.
 
 ### 1. Проверка мандата — PASSED
+Owner scope clarification 2027-01-01: Owner confirmed that repository `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under its legacy repository name and is within NCGS scope. This authorizes repository-level read-only contract inventory. It does not approve any individual candidate artifact, classification, lifecycle, normative relation, schema migration or OD-007. Source: EAX conversation archive `conv-20261224-ncgs-pilot-001`, owner record 103, blob `16bdb92b702e3bc72d60284e09df35084d781e25`, archive commit `d54beda66a58549812e3710789dcf99c36247238`.
 Проверен NCGS RESEARCHER MANDATE.md, Documents branch governance/ncgs-researcher-mandate-20261224, blob 768a8f58abf168ffb80016effcba260b7f2deab5.
 Список не противоречит мандату: не меняет main, Rev0.3.2, Frozen F001–F120, Auditor-owned records; не сливает PR #18; не объявляет Rev0.4.0 принятым; не изобретает критерии или ID; сохраняет независимость аудитора. OD-001…OD-006 применяются только в одобренной области. OD-007 не утверждён и не реализуется. Level 3 не запускается.
 
@@ -64,10 +65,10 @@ Actions: Auditor clarifies contradiction; verify source/revision boundary; keep 
 Exit: Auditor resolves conflict and independently verifies.
 
 #### EDIT-009 — P1 — Contract inventory / PARTIAL index / OD-007
-Status BLOCKED / PARTIAL.
-Five contract identities are indexed. Additional Bimob candidates and ADR-007 were found. Full Owner-authorized repository scope and complete artifact inventory are not proven. OD-007 composite identity/source_artifacts proposal remains NOT APPROVED.
-Actions: continue read-only inventory only within authorized scope; preserve uncertain candidates as UNKNOWN/PENDING; do not implement OD-007; do not mark index COMPLETE without proven coverage.
-Exit: authorized scope and full inventory proven; any new schema model separately approved; Auditor verifies exact index.
+Status OWNER SCOPE CONFIRMED / INVENTORY IN PROGRESS / INDEX PARTIAL.
+Owner explicitly confirmed that `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under its legacy repository name and is within NCGS scope. The previous Owner-authorization blocker is removed. Read-only scan at Bimob branch `feature/nagaplas-foundation-001`, HEAD `63770ef0903c0820ea6853951209f8eb39a6bbd2`, re-observed the previously recorded eight candidate artifacts and found additional contract-like ADR files 001–005. Their existence does not itself establish that each is a standalone NCGS contract or determine its lifecycle/classification. The current five-entry index is therefore still PARTIAL. OD-007 composite identity/source_artifacts proposal remains NOT APPROVED.
+Actions: enumerate all 40 currently listed Bimob branches and scan each branch tree; the branch-name enumeration is complete, but recursive tree inspection across all branches is not yet complete; deduplicate identical blobs across branches; classify source artifacts versus standalone contracts under OD-005; preserve uncertain candidates as UNKNOWN/PENDING; do not implement OD-007; do not mark index COMPLETE without proven coverage.
+Exit: complete authorized repository/branch inventory and evidence-backed classification; any schema model separately approved; Auditor verifies exact index.
 
 #### EDIT-010 — P1 — Final integration and Independent Auditor retest
 Status NOT STARTED; depends on EDIT-001…009.
@@ -75,7 +76,7 @@ Actions: run tests/schema/CLI/static oracles on final exact SHA; reconcile relat
 Exit: mandatory criteria evidenced and Auditor re-verification complete.
 
 ### 4. Resume rule
-Resume from the first Engineering-actionable open item, not from already CI-verified work. Current next workstream: EDIT-007/008 evidence reconciliation; EDIT-001…005 have configured Engineering fixes CI-verified and await Independent Auditor retest; EDIT-006 policy enforcement is CI-verified but historical IDs 000751–000757 remain UNPROVEN; EDIT-009 known scope is 5/5 verified but global scope is PARTIAL and Owner-pending; EDIT-010 is not started. Do not edit Auditor-owned canonical records, infer missing chronology, or implement OD-007 without Owner approval. After every measurable increment update this file, Evidence Register, Remediation Register and numbered checkpoint; synchronize Documents ↔ NCVES and read back exact SHAs.
+Resume from the first Engineering-actionable open item, not from already CI-verified work. Current next workstream: EDIT-007/008 evidence reconciliation; EDIT-001…005 have configured Engineering fixes CI-verified and await Independent Auditor retest; EDIT-006 policy enforcement is CI-verified but historical IDs 000751–000757 remain UNPROVEN; EDIT-009 Bimob repository scope is Owner-confirmed; inventory/classification remains IN PROGRESS and index PARTIAL; EDIT-010 is not started. Do not edit Auditor-owned canonical records, infer missing chronology, or implement OD-007 without Owner approval. After every measurable increment update this file, Evidence Register, Remediation Register and numbered checkpoint; synchronize Documents ↔ NCVES and read back exact SHAs.
 
 ### 5. Prohibited actions
 No main/protected branch changes; no PR merge or retarget; no Rev0.3.2/Frozen F001–F120 changes; no Auditor-owned file edits; no OD-007 implementation without Owner approval; no invented F-010 criteria or 751–757 allocation epochs; no automatic acceptance; no Level 3 start.
@@ -162,3 +163,19 @@ EDIT-007 and EDIT-008 remain blocked/open pending Researcher/Auditor canonical-s
 PR #18 is a separate Researcher candidate PR: head branch research/ncgs-id-normalization-rev040-20261224, head SHA 90f59b5c32bd91c0be9d9affc705083af056160e, base main, OPEN / DRAFT / NOT MERGED. It is not the current Engineering remediation branch and remains a 757-ID candidate.
 
 Current Engineering remediation branch: engineering/ncgs-level2-audit065-remediation-20261231; last verified pre-checkpoint HEAD 04a82e65c9df42597a50835ae05e063c1aa00611. Checkpoint 019 records the exact pre-write Documents/NCVES heads. Re-read live refs on resume. No PR is associated with this branch. A separate Draft PR is not created while the candidate is not Owner-approved and F-006/F-010/F-049/global-scope Auditor gates remain open. No main write or merge occurred.
+
+
+## 13. Owner scope clarification — Bimob is NAGAPLAS (2027-01-01)
+
+Owner explicitly confirmed: “это тот же nagaplas, просто я не успел переименовать репозиторию, да именно ncgs мы делаем под nagaplas!” This is authoritative clarification that `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under a legacy repository name and is within NCGS scope. It removes the prior repository-authorization uncertainty in EDIT-009.
+
+Evidence: EAX archive conversation `conv-20261224-ncgs-pilot-001`; Owner record `EAX-NCGS-LEVEL2-OWNER-103`; blob `16bdb92b702e3bc72d60284e09df35084d781e25`; archive commit `d54beda66a58549812e3710789dcf99c36247238`.
+
+This decision authorizes inclusion of the repository in read-only inventory. It does not approve any individual artifact as a standalone contract, assign a contract ID, approve a classification/lifecycle, authorize implementation, approve OD-007, or make the five-entry index COMPLETE. Current Bimob feature branch observation: `feature/nagaplas-foundation-001` at `63770ef0903c0820ea6853951209f8eb39a6bbd2`. The prior eight candidates remain pending classification; current feature-branch re-scan also surfaced six ADR-001…ADR-005 files. GitHub branch enumeration returned 40 branches, but recursive tree inspection of all 40 branches has not been completed. EDIT-009 remains IN PROGRESS until all branch trees are scanned, candidate artifacts are deduplicated and OD-005 classification is evidenced.
+
+
+## 14. Bimob/NAGAPLAS inventory progress — branch enumeration and first-branch candidate set
+
+Owner scope is confirmed by OD-008. GitHub branch enumeration returned 40 branches at the time of this checkpoint. The feature branch `feature/nagaplas-foundation-001` is pinned at `63770ef0903c0820ea6853951209f8eb39a6bbd2`; its recursive tree exposed 14 distinct candidate artifact blobs: `ai-copilot-contract-v1.1.json` (0ed919e2ab86cb318e8454555397550b55d6d0e7), `ai-copilot-contract-v1.2.json` (2c8390e7a37d542ef0f6d0a0ecee1da0d6e537a4), `docs/NAGAPLAS_WORKSPACE_DESIGN.md` (4ae34c259198a1190ebd60288030d6e914eb4bcb), `docs/NAGAPLAS_WORKSPACE_GRID_CONTRACT.md` (7e9361becdb11509d8ab8267a8f75ba84f9f9646), `docs/NAGAPLAS_GRID_104X48.md` (73ed16a50482857df84157399f27339f3662cda1), `docs/engineering/wall-length-room-boundary-contract-proposal.md` (b9aa61060701e128bb7d2bf20f214161b1171e5b), `docs/engineering/wall-x-junction-contract-proposal.md` (bc6ef1b2682138be19384d59a175ba13f5218678), `docs/adr/007-extension-provider-contracts.md` (4139d8d815346966325fe25576dd00482e7b5b11), `docs/adr/001-commandbus-snapshot-transaction.md` (5cf120f81367d8ddc6171df6a2b72dff19cbe4ee), `docs/adr/001-persistence-format.md` (79316b0e10c38fa1ba7cfdd4442534098ccd5a31), `docs/adr/002-dependency-engine.md` (97fd1ad399cc2156ab5c39b6da75703b1bde9567), `docs/adr/003-model-session-ui-ownership.md` (7d67381eeda0ec09c48b4b9970223d61c06b8d08), `docs/adr/004-native-core-port.md` (59ef70f533758afab88dd4c772c5c623fe03743c), and `docs/adr/005-native-transaction-engine.md` (94d617ad9efeb41c38c78966eafb64e8a63915a9).
+
+These are candidate source artifacts only, not 14 approved standalone NCGS contracts. Repeated blob identities across branches must be deduplicated. A full recursive scan of all 40 branch trees was not completed in this execution window; therefore the inventory is not complete and the index remains PARTIAL. OD-007 remains NOT APPROVED and is not implemented.

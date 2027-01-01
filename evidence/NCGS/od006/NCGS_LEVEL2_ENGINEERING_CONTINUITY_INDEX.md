@@ -7,7 +7,7 @@
 ## 1. Authority and scope
 
 - Operating mandate: canonical NCGS Researcher/Engineering mandate in Documents repository; EDIT NCGS was checked against it before execution.
-- Owner decisions: OD-005 defines the five-identity expected inventory; OD-006 authorizes the typed relation-edge candidate. OD-007 is a proposal only and is NOT APPROVED.
+- Owner decisions: OD-005 defines contract-inventory rules; OD-006 authorizes the typed relation-edge candidate. Owner explicitly confirmed Bimob is the NAGAPLAS product repository and is in NCGS scope (Owner record 103, EAX archive blob `16bdb92b702e3bc72d60284e09df35084d781e25`). OD-007 is a proposal only and is NOT APPROVED.
 - Normative boundary: NCGS Rev0.3.2 and main are unchanged; no Auditor-owned canonical register was edited; no merge or Owner acceptance is claimed.
 - Roadmap alignment: BLOCKED / NOT VERIFIED. No current canonical product roadmap artifact was located in the live target sources. This is contract-governance remediation, not product feature selection; no Function ID is inferred.
 
@@ -18,7 +18,7 @@
 | Documents | engineering/ncgs-level2-audit065-remediation-20261231 | Re-read live branch ref at resume | Canonical Engineering work branch |
 | Documents code candidate | same branch | 0c20682e3c871078f1d8a30359c8bb4fa2dc2513 | Exact code SHA verified by CI run #102 |
 | NCVES | engineering/ncgs-level2-audit065-continuation-20261231 | Re-read live branch ref at resume | Synchronized evidence mirror |
-| Bimob | feature/nagaplas-foundation-001 | A-Z ledger update commit d0001e2768923811ffb4e1d2dce1158f5c689ca7 | Plugin completion ledger observation only |
+| Bimob / NAGAPLAS product | feature/nagaplas-foundation-001 | 63770ef0903c0820ea6853951209f8eb39a6bbd2 | Owner-confirmed NCGS inventory scope; read-only source repository |
 
 Main was not modified. The current Engineering branch has no PR. PR #18 is a separate OPEN/DRAFT/UNMERGED Researcher candidate on branch research/ncgs-id-normalization-rev040-20261224, SHA 90f59b5c32bd91c0be9d9affc705083af056160e; it is not this Engineering branch.
 
@@ -42,7 +42,7 @@ Main was not modified. The current Engineering branch has no PR. PR #18 is a sep
 | F-006 | Rev0.4.0 §29.1 proposal amendment exists; original §9 item 1 remains visible | Canonical Auditor row restoration and Owner approval |
 | F-008 | Seven core schemas plus jsonschema[format]==4.23.0; FormatChecker tests all 12 date/date-time fields; CI #102 pass | Canonical Auditor row restoration, Owner approval, Auditor retest |
 | F-010 | Typed relation edges include source_requirement_id, target_requirement_id, exit_condition; graph/cycle tests pass | Canonical Auditor row, full split/merge rubric, Owner policy, Auditor retest |
-| F-011 | OD-005 expected inventory and source blob checks pass for five identities | Global scope, Bimob/other repository authorization, Auditor retest |
+| F-011 | OD-005 expected inventory and source blob checks pass for five identities; Bimob repository scope Owner-confirmed | Full Bimob branch/artifact inventory, candidate classification, index coverage, Auditor retest |
 | F-049 | Researcher retraction source verified at 757-ID baseline | Auditor contradiction remains; current 758-ID candidate requires independent retest |
 | F-037 / historical tail | 000751–000757 remain UNPROVEN | Authoritative source chronology and Auditor review |
 
@@ -56,7 +56,7 @@ F-049 Researcher source: Documents issue #36 comment 8258870925; Researcher bran
 - EDIT-006: policy enforcement CI verified; historical chronology for 000751–000757 unresolved.
 - EDIT-007: F-008 technical fix CI verified; F-006 proposal amendment and F-010 typed-edge candidate verified; canonical rows and Owner/Auditor policy gates remain.
 - EDIT-008: Researcher F-049 retraction source verified; Auditor conflict open.
-- EDIT-009: known scope 5/5 and six source blobs verified; global scope PARTIAL; Owner confirmation pending.
+- EDIT-009: Bimob/NAGAPLAS repository scope Owner-confirmed; five identities and six source blobs verified; full branch/artifact inventory and candidate classification IN PROGRESS; index PARTIAL.
 - EDIT-010: NOT STARTED; requires resolution of external dependencies and final integrated audit.
 
 ## 6. Tests and CI evidence
@@ -77,4 +77,14 @@ Documents and NCVES mirror files were read back and matched by Git blob SHA for:
 - EDIT NCGS, remediation/evidence/test/response registers, readiness, checkpoints, raw CI log;
 - F-006/F-008/F-010 source recheck, F-049 conflict evidence, source recovery addendum.
 
-Resume from EDIT-007/008 evidence and authority reconciliation. Do not mark the global index COMPLETE. Do not implement OD-007 or add Bimob to the global inventory without explicit Owner authorization. Do not change Rev0.3.2, main, Auditor-owned records, or normative status.
+Resume from EDIT-007/008 evidence and authority reconciliation. Do not mark the global index COMPLETE. Do not implement OD-007; Bimob is now Owner-authorized inventory scope, but do not add individual candidates to the canonical index or assign IDs without classification/identity evidence and any required Owner decision. Do not change Rev0.3.2, main, Auditor-owned records, or normative status.
+
+
+## 8. Owner scope decision and current inventory boundary
+
+Owner record 103 in EAX archive confirms Bimob is the NAGAPLAS product repository under its legacy name and belongs to NCGS scope. This removes the prior authorization blocker. It does not approve individual Bimob artifacts or change their classification/lifecycle. A read-only re-scan of `feature/nagaplas-foundation-001` at `63770ef0903c0820ea6853951209f8eb39a6bbd2` found the previously recorded eight candidates and additional ADR-001…ADR-005 documents. Branch-name enumeration returned 40 branches; recursive tree inspection across all 40 branches, artifact deduplication and classification remain open. Index remains PARTIAL; OD-007 remains NOT APPROVED.
+
+
+## 9. Bimob branch inventory progress
+
+At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-foundation-001` branch at `63770ef0903c0820ea6853951209f8eb39a6bbd2` exposed 14 candidate artifact blobs (eight previously known candidates plus ADR-001…ADR-005 documents). These remain candidate source artifacts, not approved standalone NCGS contracts. The recursive tree scan across all 40 branches was not completed; branch-level inventory completeness is therefore UNKNOWN and index remains PARTIAL. OD-007 remains NOT APPROVED.

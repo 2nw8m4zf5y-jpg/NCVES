@@ -99,3 +99,12 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - EDIT NCGS provenance note corrected; all 40 branch trees fetched, but candidate path-occurrence matrix, blob-level deduplication and OD-005 classification remain open.
 - Contract index remains PARTIAL; OD-007 NOT APPROVED; no additional NCGS ID or index entry created.
 - Required next action: build the full branch/path/blob occurrence matrix and inspect candidate source contents against Documents canonical sources.
+
+
+## 11. Checkpoint 023 — candidate source-role review
+
+- Classification evidence: `NCGS_CONTRACT_INVENTORY_CLASSIFICATION_ADDENDUM_005_20270101.md`.
+- 13/14 historical candidates were individually content-reviewed; ADR-007 remains pending content/approval review from its source branch.
+- Candidate roles were distinguished; no ID/index promotion or approval inference made.
+- EDIT NCGS and Evidence Register include NCGS-ENG-EVD-131; contract index remains PARTIAL.
+- Next: inspect ADR-007 on its exact source branch, build branch/path/blob occurrence matrix, compare with Documents canonical sources and current main, and resolve lineage/approval provenance.

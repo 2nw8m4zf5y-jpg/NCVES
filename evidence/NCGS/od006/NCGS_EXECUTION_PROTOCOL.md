@@ -1,8 +1,8 @@
 # NCGS Mandatory Execution Protocol
-Version: 1.0.0
+Version: 1.1.0
 Status: ENGINEERING OPERATING CONTROL / ACTIVE FOR THIS WORKSTREAM
 Normative effect: NONE
-Owner authority: unchanged
+Owner authority: bounded Owner delegation ENG-NCGS-OD-009 is active for NCGS-only contract decisions; all other authority boundaries remain unchanged
 Effective scope: NAGAPLAS Engineering Assistant work on NCGS Level 2 EDIT queue
 
 ## 1. Purpose and authority boundary
@@ -151,3 +151,14 @@ CI enforcement validates the record's structure and queue-selection invariants. 
 For the current live EDIT NCGS v1.3, the explicit Resume rule points first to EDIT-007/008 evidence reconciliation. EDIT-007 has unresolved canonical F-006/F-008/F-010 source rows and the F-010 split/merge rubric; EDIT-008 has the F-049 contradiction and current 758-ID retest. EDIT-009 remains lower in the queue and must not be selected merely because it is easier. If a specific EDIT-007 action is blocked by external authority/evidence, record that blocker and continue the earliest independent action allowed by the same queue and mandate.
 
 Current status remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED. This protocol has no normative effect and does not accept NCGS Rev0.4.0.
+
+
+## 11. Explicit Owner delegation — ENG-NCGS-OD-009
+
+The Owner has expressly delegated to Engineering the Owner-level decisions necessary to amend and complete the NCGS contract itself. The controlling text is Prompts/001_engineering_ncgs_promt.md, §1.1.1 and §26; the append-only decision record is Section I of NCGS_LEVEL2_OWNER_DECISION_REGISTER.md.
+
+For each NCGS-only normative decision, Engineering may approve, reject, revise or defer the proposal, then apply the result to the NCGS candidate and directly supporting NCGS artifacts. Every decision must be separately recorded with stable ID, delegation reference, exact evidence, rationale, alternatives, affected requirements, implementation criteria and exact SHA provenance.
+
+This supersedes a requirement for separate Owner approval only where the proposed action is clearly inside the NCGS delegation. It does not authorize changes to independent contracts (including ADR-006), protected/frozen baselines (including NCGS Rev0.3.2 on main and Frozen F001–F120), protected branch operations, merges, releases, deployments, settings, credentials or Auditor-owned records. It does not transfer independent audit authority or final Owner/human acceptance.
+
+The delegation is not a presumption that earlier proposals are approved. Each remains at its existing state until Engineering records a reasoned decision under the delegation. Insufficient evidence requires DEFER / INSUFFICIENT EVIDENCE. The Owner may revoke or narrow the delegation at any time.

@@ -1788,3 +1788,29 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
 
 **End of EDIT NCVES Rev0.3.6.**
+
+
+## 29. Rev0.3.7 — NCVES-INC-002 forward-revert verification clarification
+
+### NCVES-EDIT-0096 — Verified revert; execution attribution bounded
+
+- Owner authorization: exact user message `Да разрешаю!` authorized a forward revert of the single NCVES-INC-002 commit `bdd1f4382de6eed0aa59cd49da86034c414691ca`.
+- Verified NCVES main HEAD: `d3285b848945fd3a40bab93d8c5196d3cd566a7e`.
+- Revert parent: `bdd1f4382de6eed0aa59cd49da86034c414691ca`.
+- Revert tree: `b66743add3f261ab660706bfa3f4f872930818a8`, identical to the tree of the pre-incident parent `b380fb6ce776f5df094e1275cdeef5dfc84c9b5a`.
+- Compare confirms exactly one removal: `research/PH00/NCVES_AUDIT032_REMEDIATION_CHECKPOINT_040.md`, 0 additions / 80 deletions. Direct read-back from main returns NOT_FOUND.
+- The revert commit appeared on main between two read-only observations during this assistant turn. This assistant execution did not issue the commit-creation or ref-update call; exact actor and initiating operation are NOT ESTABLISHED. Commit and resulting tree are verified.
+- No force-push, reset or history rewrite is evidenced. Documents main remains `3963e3963a031dccd9deacf180dfe2d572087fd2`.
+- CI: no push workflow run and no combined status were returned for `d3285b84…` at verification time. CI NOT VERIFIED. Commit signature is unsigned.
+- **Status:** OWNER-AUTHORIZED OUTCOME / REVERT VERIFIED IN GIT / EXECUTION ATTRIBUTION UNKNOWN / CI NOT VERIFIED / AUDITOR RETEST REQUIRED / NOT CLOSED.
+
+### Revision and acceptance boundary
+
+- Stable ID `NCVES-EDIT-0096` is retained; no duplicate defect ID was created.
+- The earlier Rev0.3.5 wording “Engineering created forward-revert commit” is historical text, not independently attributable by this execution. Rev0.3.7 records the narrower verified provenance.
+- NCVES-INC-002 is remediated at repository-tree level; process-control remediation remains subject to independent review.
+- FND-003 remains INCOMPLETE; FND-012 remains OPEN / AUDITOR RETEST REQUIRED.
+- PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
+- No requirement, mapping, Gate, phase, Contract, Roadmap or Owner Decision was accepted or closed.
+
+**End of EDIT NCVES Rev0.3.7.**

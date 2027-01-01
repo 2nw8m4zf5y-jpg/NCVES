@@ -92,6 +92,7 @@ def _edge_cycles(entries,relation_type=None,dependency_type=None):
 def _index_graph_errors(d):
  if isinstance(d,list): raw,status=d,None
  elif isinstance(d,dict) and isinstance(d.get("entries"),list): raw,status=d["entries"],d.get("index_status")
+ elif isinstance(d,dict) and isinstance(d.get("contract_id"),str): raw,status=[d],None
  else: return []
  entries=[x for x in raw if isinstance(x,dict)];by={};errors=[]
  for e in entries:

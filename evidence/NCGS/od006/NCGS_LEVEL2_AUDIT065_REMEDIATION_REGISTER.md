@@ -489,3 +489,14 @@ Run 53081188360 / attempt 1 / workflow NCGS Contract Validation / branch enginee
 - Full job log preserved at NCGS_OD006_CI_RUN_098_SUCCESS_LOG_20270101.txt, blob ebdc9c4a9f707ff156cb653ecb2b4d767e85cd3f.
 
 This CI result proves only the configured checks on exact SHA a58165a6ee45e89b0a065705d22f6fcfc3266592. It does not prove complete inventory, historical allocation provenance, Auditor acceptance or Owner acceptance.
+
+
+## 52. Allocation policy enforcement — exact ranges and statuses
+
+The second allocation review identified an under-enforcement: the validator accepted any UNPROVEN ID and did not cross-check entry batch IDs/ranges against allocation_policy declarations. This was corrected in commit 367f625412b6b5e24c427742b2ac1a48170f56d5. The registry schema now requires allocation_status and allocation_batch_id. Runtime validator checks exact declared ranges, batch identity/type, complete range membership, historical source order, authorized source_order and the exact Owner-declared unproven range. Four additional negative regression cases cover out-of-range UNPROVEN IDs, undeclared batch IDs, incomplete ranges and authorized source-order mismatch.
+
+Run #99 (53081599341) on exact SHA 367f625412b6b5e24c427742b2ac1a48170f56d5 passed 40 tests and the registry preview CLI. The report confirms 750 historical, 7 UNPROVEN IDs (000751–000757), 1 Owner-authorized ID (000758), and 2 continuation edges. Historical chronology for the seven tail IDs remains UNPROVEN; validator enforcement does not manufacture evidence.
+
+## 53. Bimob candidate inventory addendum 002
+
+Read-only scan evidence is preserved in NCGS_CONTRACT_INVENTORY_CANDIDATE_SCAN_ADDENDUM_002_20270101.md. Eight unique Bimob contract/proposal artifacts were verified across selected branches. Main had zero targeted contract/ADR/workspace/grid path hits. Repeated branch copies share exact blobs. The Bimob v1.2.0 AI Copilot variant differs from the original Documents Library JSON only in performance_budgets_v1_2.status. Bimob authorization and candidate classification remain Owner-pending under OD-007; no index or ID mutation was made.

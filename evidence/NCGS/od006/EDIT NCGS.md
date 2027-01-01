@@ -98,3 +98,16 @@ EDIT-006: validator now accepts UNPROVEN historical allocation without inventing
 EDIT-007/008/009 remain BLOCKED / OPEN as recorded. EDIT-010 remains NOT STARTED.
 
 **Next engineering resume point:** EDIT-006 historical source evidence review, then EDIT-007/008/009 independent preparation. Do not mark Auditor-only blockers as Engineering-closed.
+
+
+## 8. Execution update 002 — allocation policy enforcement and inventory evidence (2027-01-01)
+
+EDIT-006: ALLOCATION POLICY ENFORCEMENT CI VERIFIED / HISTORICAL PROVENANCE STILL OPEN. The registry schema now requires allocation_status and allocation_batch_id. The validator cross-checks each declared historical/authorized batch against its exact allocated ID range, rejects undeclared batch IDs and incomplete ranges, verifies source order, checks authorized source_order, and permits UNPROVEN only for the Owner-recorded unproven range with no batch claim. CI run #99 passed 40 tests. Registry reports 750 SOURCE_ORDER_VERIFIED_HISTORICAL, seven UNPROVEN (000751–000757), and one OWNER_AUTHORIZED (000758). The seven historical IDs remain unproven; do not close EDIT-006.
+
+EDIT-001 through EDIT-005: reverified by CI run #99 on exact source SHA 367f625412b6b5e24c427742b2ac1a48170f56d5. Auditor retest remains pending.
+
+EDIT-009: Bimob read-only scan addendum 002 records eight unique contract/proposal candidate blobs and a one-field difference between the Bimob AI Copilot v1.2.0 variant and the original Library JSON. Bimob repository authorization and candidate classification remain Owner-pending; OD-007 remains NOT APPROVED. No candidate was added to the index and no ID was assigned.
+
+EDIT-007 and EDIT-008 remain blocked/open pending Researcher/Auditor canonical-source and F-049 adjudication. EDIT-010 remains NOT STARTED.
+
+**Next engineering resume point:** continue the EDIT-007/008 source-evidence reconciliation and prepare the exact Owner scope decision for EDIT-009. Historical IDs 000751–000757 remain UNPROVEN until authoritative chronology is supplied.

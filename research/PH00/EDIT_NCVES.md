@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.2.9  
+**Revision:** 0.3.0  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1557,3 +1557,53 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - No main cleanup, PR, merge, release, deployment or normative activation was performed.
 
 **End of EDIT NCVES Rev0.2.9.**
+
+ 
+## 22. Rev0.3.0 — B06 successor lineage and ODR-REQ-003 propagation
+
+**Package:** NCVES-PKG-B06-ODR003-CORRECTION-001  
+**Pre-write NCVES HEAD:** `a9a98eec970eb6f194ccfdbd62e736d2479e6fe4`.  
+**Pre-write Documents HEAD:** `653951a02ad79954d8079886b7a3b827aa56ea16`.
+
+### NCVES-EDIT-0091 — B06 successor artifacts are not synchronized to the dedicated B06 research branch
+
+- **Observed canonical baseline:** dedicated branch `research/ncves-ph00-group06-sys049-sys062-20261224` remains at Rev0.1.0 in both repositories. Current branch heads at recheck: NCVES `f8bd8f7bc954a5e21e28fc633c982604a2827dc7`; Documents `23e4de44a9d05b0dcebe6e11a93d9f9e3c2b77f3`. Its five-artifact baseline plus verification record are exact cross-repository mirrors.
+- **Observed working successor state:** B06 report Rev0.2.3/Rev0.2.4, Evidence Matrix Rev0.2.2, Mapping Disposition Rev0.2.4/Rev0.2.5, and associated review corrections are published on `engineering/ncves-ph00-layer00-rev050-20261226`, mirrored between NCVES and Documents, but are absent from the dedicated B06 research branch.
+- **Misleading metadata corrected:** B06 report Rev0.2.4 explicitly distinguishes the Rev0.1.0 dedicated-branch baseline from the PH00 working-branch successor and does not claim promotion.
+- **Impact:** a reader following the report's historic research-branch label could incorrectly infer that successor revisions are present on the dedicated B06 branch.
+- **Required action:** keep the dedicated baseline immutable. Obtain explicit Owner authorization before publishing successor artifacts to the dedicated B06 research branch or changing its canonical status. Until then, Index005 must label the successors as PH00 working-branch drafts only.
+- **Cross-link:** NCVES-EDIT-0090 (active index freshness); NCVES-EDIT-0031 (historical B06 artifact identity/path defect).
+- **Status:** OPEN / OWNER APPROVAL REQUIRED FOR DEDICATED-BRANCH PUBLICATION.
+
+### NCVES-EDIT-0092 — ODR-REQ-003 Option B correction was not fully propagated to B06 successor artifacts
+
+- **Owner authority:** `NCVES_AUDIT032_OWNER_DISPOSITION_001.md`, blob `06b77b0e2e4a4b11cb4b7f4f4d0b72d11f8c3d6a`, records ODR-REQ-003 Option B rejecting the additional `RM-NCVES-PH-03-WI-003` candidate for SYS-056 and SYS-059.
+- **Initial defect:** B06 report Rev0.2.3 retained WI-003 in active SYS-056/SYS-059 evidence lines; SYS-051…SYS-062 Review Report Rev0.1.0 repeated the additional candidate claim; Review Matrix Rev0.1.1 retained stale mismatch text in open/source-quality fields.
+- **Correction state:** 
+  - B06 report Rev0.2.4: blob `a7014dad62d720ee3744a32d74c4fb3666cde3a1`; active evidence lines no longer cite WI-003; the two remaining mentions are explicitly historical/rejected.
+  - SYS-051…SYS-062 Review Report Rev0.1.1: blob `27030e355c0ce10e47d8ba32199394b7b8ee36b8`; records Option B and keeps mappings proposed/unapproved.
+  - SYS-051…SYS-062 Review Matrix Rev0.1.2: blob `de5cafe0ca639821f0034a0dc6c152fd7e32bfdd`; `source_ids` and `additional_report_wi_claim` no longer contain the rejected PH-03 WI-003 for SYS-056/SYS-059; open gaps no longer claim that mismatch remains unresolved.
+  - B06 Mapping Disposition Rev0.2.5: blob `9c88735fa3217aa7b7523303b454083888a5385c`; references the current report/matrix/review successors and records the applied correction.
+- **Important distinction:** `RM-NCVES-PH-02-WI-003` remains in the exact Requirements Register candidate set; it is a different work item from the rejected `RM-NCVES-PH-03-WI-003`. No candidate mapping is promoted.
+- **Unchanged:** Requirements Register, Roadmap, Contract and normative sources.
+- **Residual:** SYS-056 split/merge semantics and SYS-059 duplicate semantics remain underspecified. FND-012 remains OPEN until Independent Auditor retest.
+- **Status:** ENGINEERING CORRECTION APPLIED / AUDITOR RETEST REQUIRED / NOT CLOSED.
+
+### Existing linked issue updates
+
+- **NCVES-EDIT-0090:** remains OPEN. Index005 must include B06 report Rev0.2.4, Evidence Matrix Rev0.2.2, Mapping Disposition Rev0.2.5, Review Report Rev0.1.1 and Review Matrix Rev0.1.2, while clearly distinguishing the dedicated B06 Rev0.1.0 baseline from PH00 working-branch successors.
+- **NCVES-EDIT-0031:** remains OPEN; cross-linked to EDIT-0091 for the distinct branch-lineage issue.
+- **NCVES-EDIT-0089:** remains OPEN / AUDITOR ACTION REQUIRED for frozen Audit-032 evidence mapping.
+- **NCVES-EDIT-0067:** remains OPEN / AUDITOR RETEST REQUIRED; 38/38 current-source dispositions are recorded, not accepted.
+
+### Revision and acceptance boundary
+
+- NCVES-EDIT-0001…0092 are present: 92 unique sequential stable IDs, no gaps or duplicate issue definitions.
+- No dedicated B06 research branch was modified.
+- No Auditor-owned source artifact was edited.
+- No frozen Auditor test, mutation test, acceptance test or PH-00 readiness test was executed.
+- No requirement, mapping, gate, phase, Contract, Roadmap or Owner Decision was accepted or closed.
+- PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
+- No main cleanup, merge, release, deployment or normative activation was performed.
+
+**End of EDIT NCVES Rev0.3.0.**

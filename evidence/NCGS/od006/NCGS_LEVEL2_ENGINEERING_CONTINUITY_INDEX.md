@@ -169,3 +169,16 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Documents ↔ NCVES mirror of the initial 13-file protocol increment was read-back verified with identical Git blob SHAs. The CI log and this closeout increment still need mirror/read-back.
 - Current EDIT Resume selection: EDIT-007; EDIT-006 remains UNPROVEN and locally blocked; EDIT-008 follows.
 - No normative activation, Auditor acceptance or Owner acceptance.
+
+
+## 17. Checkpoint 027 — execution protocol closeout and mirror verification
+
+- Execution protocol v1.0.0 is present with JSON Schema, machine-readable execution state, validator, five regression tests and workflow integration.
+- CI run #53100260579 / job 164431465077 completed SUCCESS on exact Documents commit `a85da53a0146bfa97592d1d93822c0b9f5f37aaa`.
+- Stale expected-inventory OD-005 blob binding was corrected; full workflow rerun passed.
+- Raw log #105 saved and mirrored; blob `e5c29ac4ebb62bc8e49602e5b636b02495a1f843`.
+- Initial 13-file protocol increment plus six-file CI/closeout increment were mirrored and read back. All 15 distinct file pairs have matching content and Git blob SHA. The execution state itself was mirrored last and independently read back with blob `6594e384ccc02bb5ae9e22eda2fd29f3687e3232`.
+- Documents HEAD at state update: `7ff8f73138e95517cf747eca56e8c1109f74ed6f`; NCVES HEAD after state mirror: `9489d6fb07c9bd00583e55b3842afc1f4d2b6a7a`.
+- State record `NCGS_EXECUTION_STATE.json` reports sync VERIFIED and selects EDIT-007.
+- Next work: continue EDIT-007, then EDIT-008 and the next actionable queue item; do not stop after one item.
+- NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.

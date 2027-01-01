@@ -188,3 +188,10 @@ EDIT-009: RECURSIVE BRANCH-TREE FETCH COMPLETE 40/40 / CONTENT CLASSIFICATION ST
 The 40/40 result proves successful recursive tree retrieval for the branch snapshot observed in this session, not that every file is a contract or that the repository cannot change after the scan. Candidate content review, blob-level deduplication, branch/path occurrence matrix, comparison against repository main, and OD-005 classification remain open. See Addendum 004 and Checkpoint 022.
 
 Provenance correction: the Owner scope clarification is EAX record 106, not record 103. The exact Owner blob remains `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`; the earlier record-103 reference in the opening scope note was incorrect and is corrected here. No other historical evidence is rewritten.
+
+
+## 13. Execution update 006 — individual candidate source-role review (2027-01-01)
+
+EDIT-009: FIRST-PASS INDIVIDUAL CLASSIFICATION COMPLETED FOR 13/14 HISTORICAL CANDIDATES; ONE SOURCE NOT PRESENT ON CURRENT FEATURE HEAD. Addendum 005 records direct content observations for AI Copilot v1.1/v1.2, workspace design, two grid artifacts, two explicit non-normative engineering proposals, and ADR-001 through ADR-005. ADR-007 was observed in other branch trees but not present on current feature HEAD and its content was not re-read in this pass. The review found separate source roles and status claims: protocol candidates, a workspace design baseline whose approval provenance is not independently located, overlapping grid artifacts with unresolved identity, non-normative proposals, and ADRs with stage-bounded or pending acceptance. Duplicate ADR-001 numbering represents two distinct files and must not be collapsed.
+
+No candidate is promoted to the canonical index; no NCGS ID is assigned; no Owner approval is inferred; OD-007 remains NOT APPROVED. EDIT-009 remains IN PROGRESS because full branch/path/blob occurrence matrix, exact main-vs-feature comparisons, ADR-007 content/approval review, AI protocol lineage, and cross-repository canonical provenance are not complete. Contract index remains PARTIAL. See `NCGS_CONTRACT_INVENTORY_CLASSIFICATION_ADDENDUM_005_20270101.md`.

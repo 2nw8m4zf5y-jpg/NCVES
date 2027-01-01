@@ -1,0 +1,593 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nagaplas:ncgs:id-registry:0.4.0",
+  "title": "NCGS Rev0.4.0 ID Registry",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "registry_revision",
+    "target_contract_id",
+    "target_contract_revision",
+    "registry_status",
+    "source",
+    "target",
+    "ordering",
+    "status_semantics",
+    "entry_count",
+    "legacy_id_count",
+    "external_reference_count",
+    "external_reference_occurrence_count",
+    "status_applicability_model",
+    "excerpt_policy",
+    "entries",
+    "legacy_id_index",
+    "source_line_binding",
+    "allocation_policy"
+  ],
+  "properties": {
+    "registry_id": {
+      "const": "NAGAPLAS-NCGS-IDR-001"
+    },
+    "registry_revision": {
+      "type": "string"
+    },
+    "target_contract_id": {
+      "type": "string"
+    },
+    "target_contract_revision": {
+      "type": "string"
+    },
+    "registry_status": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "repository",
+        "path",
+        "ref",
+        "blob_sha"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "ref": {
+          "type": "string"
+        },
+        "blob_sha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "required": [
+        "path",
+        "content_sha256",
+        "git_blob_sha",
+        "ref"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "content_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "git_blob_sha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "ref": {
+          "type": "string"
+        }
+      }
+    },
+    "ordering": {
+      "type": "string"
+    },
+    "status_semantics": {
+      "type": "object"
+    },
+    "entry_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "legacy_id_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "external_reference_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "external_reference_occurrence_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "status_applicability_model": {
+      "type": "object"
+    },
+    "excerpt_policy": {
+      "type": "object"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "legacy_id_index": {
+      "type": "object"
+    },
+    "source_line_binding": {
+      "type": "object",
+      "required": [
+        "target_path",
+        "target_git_blob_sha",
+        "line_numbering"
+      ],
+      "properties": {
+        "target_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_git_blob_sha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "line_numbering": {
+          "const": "ONE_BASED_PHYSICAL_LINE_NUMBER_IN_EXACT_TARGET_BLOB"
+        }
+      },
+      "additionalProperties": false
+    },
+    "allocation_policy": {
+      "type": "object",
+      "required": [
+        "model",
+        "owner_decision_ref",
+        "next_unused_id",
+        "historical_batches",
+        "unproven_ranges",
+        "authorized_batches"
+      ],
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner_decision_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "next_unused_id": {
+          "type": "string",
+          "pattern": "^NCGS-[0-9]{6}$"
+        },
+        "historical_batches": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "batch_id",
+              "allocated_range",
+              "evidence_commit",
+              "source_order_status"
+            ],
+            "properties": {
+              "batch_id": {
+                "type": "string"
+              },
+              "allocated_range": {
+                "type": "string"
+              },
+              "evidence_commit": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{40}$"
+              },
+              "source_order_status": {
+                "const": "VERIFIED"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "unproven_ranges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "allocated_range",
+              "evidence_commit",
+              "reason"
+            ],
+            "properties": {
+              "allocated_range": {
+                "type": "string"
+              },
+              "evidence_commit": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{40}$"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "authorized_batches": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "batch_id",
+              "allocated_range",
+              "owner_decision_ref",
+              "source_blob_before_allocation",
+              "source_order",
+              "introducing_commit"
+            ],
+            "properties": {
+              "batch_id": {
+                "type": "string"
+              },
+              "allocated_range": {
+                "type": "string"
+              },
+              "owner_decision_ref": {
+                "type": "string"
+              },
+              "source_blob_before_allocation": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{40}$"
+              },
+              "source_order": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^NCGS-[0-9]{6}$"
+                }
+              },
+              "introducing_commit": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "status": {
+      "type": "object",
+      "required": [
+        "record_status",
+        "content_status",
+        "semantic_status",
+        "review_status",
+        "verification_status",
+        "approval_status",
+        "implementation_status",
+        "integration_status",
+        "delivery_status",
+        "owner_acceptance_status"
+      ],
+      "properties": {
+        "record_status": {
+          "enum": [
+            "REGISTERED"
+          ]
+        },
+        "content_status": {
+          "enum": [
+            "PRESENT"
+          ]
+        },
+        "semantic_status": {
+          "enum": [
+            "NOT_ASSESSED",
+            "PASS",
+            "PASS_WITH_LIMITATIONS",
+            "FAIL",
+            "BLOCKED"
+          ]
+        },
+        "review_status": {
+          "enum": [
+            "NOT_REVIEWED",
+            "REVIEWED",
+            "PASS",
+            "PASS_WITH_LIMITATIONS",
+            "FAIL",
+            "BLOCKED"
+          ]
+        },
+        "verification_status": {
+          "enum": [
+            "NOT_ASSESSED",
+            "NOT_PLANNED",
+            "PLANNED",
+            "NOT_EXECUTED",
+            "IN_PROGRESS",
+            "PASS",
+            "FAIL",
+            "INCONCLUSIVE",
+            "BLOCKED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "approval_status": {
+          "enum": [
+            "NOT_ESTABLISHED",
+            "PENDING",
+            "APPROVED",
+            "REJECTED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "implementation_status": {
+          "enum": [
+            "NOT_ASSESSED",
+            "NOT_AUTHORIZED",
+            "NOT_STARTED",
+            "IN_PROGRESS",
+            "IMPLEMENTED",
+            "BLOCKED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "integration_status": {
+          "enum": [
+            "NOT_ASSESSED",
+            "NOT_INTEGRATED",
+            "IN_PROGRESS",
+            "INTEGRATED",
+            "BLOCKED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "delivery_status": {
+          "enum": [
+            "NOT_ASSESSED",
+            "NOT_DELIVERED",
+            "IN_PROGRESS",
+            "DELIVERED",
+            "REJECTED",
+            "BLOCKED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "owner_acceptance_status": {
+          "enum": [
+            "PENDING",
+            "ACCEPTED",
+            "REJECTED",
+            "NOT_APPLICABLE"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "applicability": {
+      "type": "object",
+      "required": [
+        "record_status",
+        "content_status",
+        "semantic_status",
+        "review_status",
+        "verification_status",
+        "approval_status",
+        "implementation_status",
+        "integration_status",
+        "delivery_status",
+        "owner_acceptance_status"
+      ],
+      "properties": {
+        "record_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        },
+        "content_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        },
+        "semantic_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        },
+        "review_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        },
+        "verification_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        },
+        "approval_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        },
+        "implementation_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        },
+        "integration_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        },
+        "delivery_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        },
+        "owner_acceptance_status": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE",
+            "UNASSESSED"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "entry": {
+      "type": "object",
+      "required": [
+        "id",
+        "parent_id",
+        "kind",
+        "source_line",
+        "excerpt",
+        "legacy_ids",
+        "external_references",
+        "status",
+        "status_applicability",
+        "allocation_batch_id",
+        "allocation_status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^NCGS-[0-9]{6}$"
+        },
+        "parent_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "DOCUMENT",
+            "HEADING",
+            "PARAGRAPH",
+            "LIST_ITEM",
+            "TABLE_ROW",
+            "CODE_BLOCK",
+            "CODE_TREE_NODE"
+          ]
+        },
+        "heading_level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "excerpt": {
+          "type": "string"
+        },
+        "legacy_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^(CG-(0[1-9]|10)|NCGS-AC-0(0[1-9]|1[0-9]|2[0-2]))$"
+          }
+        },
+        "external_references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "namespace",
+              "reference_type",
+              "value"
+            ],
+            "properties": {
+              "namespace": {
+                "type": "string"
+              },
+              "reference_type": {
+                "enum": [
+                  "FUNCTION_ID",
+                  "CONTRACT_ID",
+                  "ARCHITECTURE_DECISION_ID",
+                  "REQUIREMENT_ID",
+                  "LIFECYCLE_EVENT_ID"
+                ]
+              },
+              "value": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "status_applicability": {
+          "$ref": "#/$defs/applicability"
+        },
+        "status_applicability_rationale": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "continuation_of": {
+          "type": "string",
+          "pattern": "^NCGS-[0-9]{6}$"
+        },
+        "allocation_batch_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "allocation_status": {
+          "enum": [
+            "SOURCE_ORDER_VERIFIED_HISTORICAL",
+            "UNPROVEN",
+            "OWNER_AUTHORIZED"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

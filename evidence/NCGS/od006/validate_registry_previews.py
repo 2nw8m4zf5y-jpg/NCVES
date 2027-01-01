@@ -149,30 +149,141 @@ def validate_continuation_edges(entries: list[dict[str, Any]]) -> list[str]:
     return errors
 
 
-def validate_allocation_batches(entries: list[dict[str, Any]]) -> list[str]:
+def _expand_allocation_range(value: Any) -> list[str] | None:
+    if not isinstance(value, str) or value.count("..") != 1:
+        return None
+    first, last = value.split("..")
+    if (
+        len(first) != 11
+        or len(last) != 11
+        or not first.startswith("NCGS-")
+        or not last.startswith("NCGS-")
+        or not first[5:].isdigit()
+        or not last[5:].isdigit()
+    ):
+        return None
+    start, end = int(first[5:]), int(last[5:])
+    if start < 1 or end < start or end - start > 100000:
+        return None
+    return [f"NCGS-{number:06d}" for number in range(start, end + 1)]
+
+
+def validate_allocation_batches(
+    entries: list[dict[str, Any]], allocation_policy: dict[str, Any]
+) -> list[str]:
     errors: list[str] = []
-    batches: dict[str, list[dict[str, Any]]] = {}
-    for entry in entries:
-        status, batch_id = entry.get("allocation_status"), entry.get("allocation_batch_id")
-        if status == "UNPROVEN" and batch_id is not None:
-            errors.append(f"{entry.get('id')}: UNPROVEN allocation must not claim an allocation_batch_id")
-        elif status == "UNPROVEN":
-            # Preserve unresolved historical allocations without inventing a batch epoch.
+    if not isinstance(allocation_policy, dict):
+        return ["allocation_policy must be an object"]
+
+    declared: dict[str, dict[str, Any]] = {}
+    allocated_ids: set[str] = set()
+    expected_unproven: set[str] = set()
+
+    for policy_key, expected_status in (
+        ("historical_batches", "SOURCE_ORDER_VERIFIED_HISTORICAL"),
+        ("authorized_batches", "OWNER_AUTHORIZED"),
+    ):
+        specifications = allocation_policy.get(policy_key)
+        if not isinstance(specifications, list):
+            errors.append(f"allocation_policy.{policy_key} must be an array")
             continue
+        for specification in specifications:
+            if not isinstance(specification, dict):
+                errors.append(f"allocation_policy.{policy_key} contains a non-object")
+                continue
+            batch_id = specification.get("batch_id")
+            ids = _expand_allocation_range(specification.get("allocated_range"))
+            if not isinstance(batch_id, str) or not batch_id:
+                errors.append(f"allocation_policy.{policy_key} has an invalid batch_id")
+                continue
+            if batch_id in declared:
+                errors.append(f"allocation_policy declares duplicate batch_id {batch_id}")
+                continue
+            if ids is None:
+                errors.append(f"{batch_id}: invalid allocated_range")
+                continue
+            overlap = allocated_ids.intersection(ids)
+            if overlap:
+                errors.append(f"{batch_id}: allocation range overlaps another declared range: {sorted(overlap)}")
+            allocated_ids.update(ids)
+            declared[batch_id] = {"status": expected_status, "ids": ids, "specification": specification}
+
+    specifications = allocation_policy.get("unproven_ranges")
+    if not isinstance(specifications, list):
+        errors.append("allocation_policy.unproven_ranges must be an array")
+        specifications = []
+    for specification in specifications:
+        if not isinstance(specification, dict):
+            errors.append("allocation_policy.unproven_ranges contains a non-object")
+            continue
+        ids = _expand_allocation_range(specification.get("allocated_range"))
+        if ids is None:
+            errors.append("unproven allocation range is invalid")
+            continue
+        overlap = allocated_ids.intersection(ids)
+        if overlap:
+            errors.append(f"unproven allocation range overlaps another declared range: {sorted(overlap)}")
+        allocated_ids.update(ids)
+        expected_unproven.update(ids)
+
+    actual_by_batch: dict[str, list[dict[str, Any]]] = {}
+    actual_unproven: set[str] = set()
+    for entry in entries:
+        object_id = entry.get("id")
+        status, batch_id = entry.get("allocation_status"), entry.get("allocation_batch_id")
+        if status == "UNPROVEN":
+            if batch_id is not None:
+                errors.append(f"{object_id}: UNPROVEN allocation must not claim an allocation_batch_id")
+            if object_id not in expected_unproven:
+                errors.append(f"{object_id}: UNPROVEN allocation is outside an Owner-recorded unproven range")
+            actual_unproven.add(object_id)
         elif status in {"SOURCE_ORDER_VERIFIED_HISTORICAL", "OWNER_AUTHORIZED"}:
             if not isinstance(batch_id, str) or not batch_id:
-                errors.append(f"{entry.get('id')}: proven/authorized allocation requires allocation_batch_id")
-            else:
-                batches.setdefault(batch_id, []).append(entry)
-        elif status is not None:
-            errors.append(f"{entry.get('id')}: unknown allocation_status {status}")
-    for batch_id, batch in batches.items():
+                errors.append(f"{object_id}: proven/authorized allocation requires allocation_batch_id")
+                continue
+            specification = declared.get(batch_id)
+            if specification is None:
+                errors.append(f"{object_id}: allocation_batch_id {batch_id} is not declared in allocation_policy")
+                continue
+            if specification["status"] != status:
+                errors.append(f"{object_id}: allocation_status does not match declared batch type {batch_id}")
+            actual_by_batch.setdefault(batch_id, []).append(entry)
+        else:
+            errors.append(f"{object_id}: missing or unknown allocation_status {status}")
+
+    missing_unproven = expected_unproven - actual_unproven
+    unexpected_unproven = actual_unproven - expected_unproven
+    if missing_unproven:
+        errors.append(f"allocation_policy unproven ranges have no matching UNPROVEN entries: {sorted(missing_unproven)}")
+    if unexpected_unproven:
+        errors.append(f"UNPROVEN entries are not declared in allocation_policy: {sorted(unexpected_unproven)}")
+
+    for batch_id, declaration in declared.items():
+        batch = actual_by_batch.get(batch_id, [])
+        expected_ids = set(declaration["ids"])
+        actual_ids = [entry.get("id") for entry in batch]
+        if len(actual_ids) != len(set(actual_ids)) or set(actual_ids) != expected_ids:
+            errors.append(
+                f"{batch_id}: entries do not exactly match declared allocation range; "
+                f"missing={sorted(expected_ids - set(actual_ids))}, extra={sorted(set(actual_ids) - expected_ids)}"
+            )
         ordered = sorted(batch, key=lambda item: int(item["id"][-6:]))
         lines = [item.get("source_line") for item in ordered]
         if any(not isinstance(line, int) for line in lines):
             errors.append(f"{batch_id}: source_line must be an integer")
         elif any(lines[i] > lines[i + 1] for i in range(len(lines) - 1)):
             errors.append(f"{batch_id}: IDs are not allocated in physical source order")
+        if declaration["status"] == "OWNER_AUTHORIZED":
+            specification = declaration["specification"]
+            source_order = specification.get("source_order")
+            if not isinstance(source_order, list) or set(source_order) != expected_ids or len(source_order) != len(expected_ids):
+                errors.append(f"{batch_id}: source_order must list every allocated ID exactly once")
+            elif all(isinstance(line, int) for line in lines):
+                by_source_line = [entry["id"] for entry in sorted(batch, key=lambda item: item["source_line"])]
+                if source_order != by_source_line:
+                    errors.append(f"{batch_id}: source_order does not match physical source-line order")
+            if specification.get("owner_decision_ref") != allocation_policy.get("owner_decision_ref"):
+                errors.append(f"{batch_id}: owner_decision_ref differs from allocation_policy")
     return errors
 
 
@@ -221,10 +332,10 @@ def validate_registry(
     if registry.get("entry_count") != len(entries):
         raise ValueError("entry_count does not equal len(entries)")
     continuation_errors = validate_continuation_edges(entries)
-    allocation_errors = validate_allocation_batches(entries)
+    allocation_policy = registry.get("allocation_policy", {})
+    allocation_errors = validate_allocation_batches(entries, allocation_policy)
     if continuation_errors or allocation_errors:
         raise ValueError("; ".join(continuation_errors + allocation_errors))
-    allocation_policy = registry.get("allocation_policy", {})
     if allocation_policy.get("owner_decision_ref") != "ENG-NCGS-OD-002" or allocation_policy.get("next_unused_id") != f"NCGS-{len(entries)+1:06d}":
         raise ValueError("allocation_policy does not bind the Owner decision and next unused ID")
 

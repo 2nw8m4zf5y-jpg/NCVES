@@ -76,15 +76,38 @@ class RegistryPreviewReconstructionTests(unittest.TestCase):
             {"id": "NCGS-000002", "source_line": 20, "allocation_batch_id": "B1", "allocation_status": "SOURCE_ORDER_VERIFIED_HISTORICAL"},
             {"id": "NCGS-000003", "source_line": 15, "allocation_batch_id": "B1", "allocation_status": "SOURCE_ORDER_VERIFIED_HISTORICAL"},
         ]
-        self.assertTrue(any("physical source order" in error for error in validate_allocation_batches(entries)))
+        policy = {"owner_decision_ref": "ENG-NCGS-OD-002", "historical_batches": [{"batch_id": "B1", "allocated_range": "NCGS-000001..NCGS-000003"}], "unproven_ranges": [], "authorized_batches": []}
+        self.assertTrue(any("physical source order" in error for error in validate_allocation_batches(entries, policy)))
 
     def test_unproven_historical_allocation_does_not_claim_epoch(self):
         entries = [{"id": "NCGS-000751", "source_line": 119, "allocation_batch_id": None, "allocation_status": "UNPROVEN"}]
-        self.assertEqual(validate_allocation_batches(entries), [])
+        policy = {"owner_decision_ref": "ENG-NCGS-OD-002", "historical_batches": [], "unproven_ranges": [{"allocated_range": "NCGS-000751..NCGS-000751"}], "authorized_batches": []}
+        self.assertEqual(validate_allocation_batches(entries, policy), [])
 
     def test_unproven_allocation_cannot_claim_batch(self):
         entries = [{"id": "NCGS-000751", "source_line": 119, "allocation_batch_id": "INVENTED", "allocation_status": "UNPROVEN"}]
-        self.assertTrue(any("UNPROVEN allocation must not claim an allocation_batch_id" in error for error in validate_allocation_batches(entries)))
+        policy = {"owner_decision_ref": "ENG-NCGS-OD-002", "historical_batches": [], "unproven_ranges": [{"allocated_range": "NCGS-000751..NCGS-000751"}], "authorized_batches": []}
+        self.assertTrue(any("UNPROVEN allocation must not claim an allocation_batch_id" in error for error in validate_allocation_batches(entries, policy)))
+
+    def test_unproven_allocation_must_be_in_declared_range(self):
+        entries = [{"id": "NCGS-000001", "source_line": 1, "allocation_batch_id": None, "allocation_status": "UNPROVEN"}]
+        policy = {"owner_decision_ref": "ENG-NCGS-OD-002", "historical_batches": [], "unproven_ranges": [{"allocated_range": "NCGS-000751..NCGS-000757"}], "authorized_batches": []}
+        self.assertTrue(any("outside an Owner-recorded unproven range" in error for error in validate_allocation_batches(entries, policy)))
+
+    def test_allocation_batch_id_must_be_declared(self):
+        entries = [{"id": "NCGS-000001", "source_line": 1, "allocation_batch_id": "UNKNOWN", "allocation_status": "SOURCE_ORDER_VERIFIED_HISTORICAL"}]
+        policy = {"owner_decision_ref": "ENG-NCGS-OD-002", "historical_batches": [{"batch_id": "B1", "allocated_range": "NCGS-000001..NCGS-000001"}], "unproven_ranges": [], "authorized_batches": []}
+        self.assertTrue(any("is not declared in allocation_policy" in error for error in validate_allocation_batches(entries, policy)))
+
+    def test_declared_allocation_range_must_match_entries(self):
+        entries = [{"id": "NCGS-000001", "source_line": 1, "allocation_batch_id": "B1", "allocation_status": "SOURCE_ORDER_VERIFIED_HISTORICAL"}]
+        policy = {"owner_decision_ref": "ENG-NCGS-OD-002", "historical_batches": [{"batch_id": "B1", "allocated_range": "NCGS-000001..NCGS-000002"}], "unproven_ranges": [], "authorized_batches": []}
+        self.assertTrue(any("entries do not exactly match declared allocation range" in error for error in validate_allocation_batches(entries, policy)))
+
+    def test_authorized_batch_source_order_must_match_registry(self):
+        entries = [{"id": "NCGS-000758", "source_line": 1057, "allocation_batch_id": "B2", "allocation_status": "OWNER_AUTHORIZED"}]
+        policy = {"owner_decision_ref": "ENG-NCGS-OD-002", "historical_batches": [], "unproven_ranges": [], "authorized_batches": [{"batch_id": "B2", "allocated_range": "NCGS-000758..NCGS-000758", "owner_decision_ref": "ENG-NCGS-OD-002", "source_order": ["NCGS-000759"]}]}
+        self.assertTrue(any("source_order must list every allocated ID exactly once" in error for error in validate_allocation_batches(entries, policy)))
 
 
 if __name__ == "__main__":

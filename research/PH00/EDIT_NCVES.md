@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.2.6  
+**Revision:** 0.2.7  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1428,3 +1428,40 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - NCVES-INC-001 remains OPEN / WAITING_OWNER for any main-branch cleanup. No cleanup or revert was performed.
 
 **End of EDIT NCVES Rev0.2.6.**
+
+ 
+## 19. Rev0.2.7 — Audit-032 current-source recheck batch 1 (T01…T08)
+
+**Package:** NCVES-PKG-AUD032-CURRENT-SOURCE-RECHECK-001  
+**Pre-write NCVES HEAD:** `1e9707c509b6f6bb0fc970a431d3403753de0da3`.  
+**Pre-write Documents HEAD:** `e83a7af45904769ec608050b89e4531b266cd894`.
+
+### NCVES-EDIT-0067 — 38 frozen Audit-032 cases
+
+- The authoritative Master Test Register, Audit Report, Findings Register and Evidence Matrix are now recovered by exact Git blob SHA from Documents; their canonical path/publication commit remains NOT_IDENTIFIED.
+- Derived Engineering reconciliation Rev0.1.2 and current-source recheck report T01…T08 are published and exactly mirrored.
+- 28/38 cases now have a recorded current-source disposition; 10 remain explicitly `NOT_RECHECKED_IN_THIS_PACKAGE`: T23…T27, T29…T31 and T34…T35.
+- T01…T08 current-source results: 5 PASS, 2 PASS_WITH_LIMITATIONS and 1 NO_RUNTIME_IMPLEMENTATION. Original frozen results remain unchanged.
+- Frozen Auditor tests re-executed: 0. Engineering test re-performance claimed: 0. Independent Auditor retests: 0.
+- **Status:** OPEN / ENGINEERING ACTION REQUIRED / AUDITOR RETEST REQUIRED. No acceptance or closure.
+
+### NCVES-EDIT-0083 — Engineer-to-Auditor LATEST pointer
+
+- T03 current-source recheck reconfirmed: Documents main LATEST points to REPORT-035 (blob `c8a13a99e55bc689b037d91a9444bbd2aed0d545`); the working-branch LATEST still points to REPORT-039 (blob `bc9ec0708ee9957e427fe33767e80c60712c8d7c`).
+- The NCVES branch is 906 commits ahead / 3 behind main; no PR targets the exact current HEAD. PR #4 is a separate ancestor branch; PR #5 is a cleanup proposal.
+- **Status:** OPEN / ENGINEERING ACTION REQUIRED. Required next correction remains a new Engineer RDX report bound to exact current NCVES and Documents HEADs, followed by an append-only INDEX/LATEST update on the authorized working branch. Do not write to main, merge, retarget or request Auditor review until the report and pointer are read-back verified.
+
+### NCVES-EDIT-0068 — NCVES-wide issue and improvement inventory
+
+- Remains OPEN. The next bounded source sweep continues through PH-00…PH-14 after the remaining Audit-032 source rechecks.
+- New issues are not inferred from this recheck; create new stable IDs only for separately evidenced findings.
+
+### Revision and acceptance boundary
+
+- NCVES-EDIT-0001…0088 remain present; total 88 unique sequential stable IDs, no gaps or duplicates.
+- No Auditor-owned source artifact was edited.
+- No frozen test was executed; no Auditor finding, gate, phase, requirement, Owner Decision, contract or roadmap was accepted or closed.
+- PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
+- No main cleanup, PR, merge, release, deployment or normative activation was performed.
+
+**End of EDIT NCVES Rev0.2.7.**

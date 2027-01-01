@@ -15,10 +15,10 @@
 
 | Repository | Branch | Current HEAD / evidence SHA | Role |
 |---|---|---|---|
-| Documents | engineering/ncgs-level2-audit065-remediation-20261231 | See latest numbered checkpoint | Canonical Engineering work branch |
+| Documents | engineering/ncgs-level2-audit065-remediation-20261231 | Re-read live branch ref at resume | Canonical Engineering work branch |
 | Documents code candidate | same branch | 0c20682e3c871078f1d8a30359c8bb4fa2dc2513 | Exact code SHA verified by CI run #102 |
-| NCVES | engineering/ncgs-level2-audit065-continuation-20261231 | See latest numbered checkpoint | Synchronized evidence mirror |
-| Bimob | feature/nagaplas-foundation-001 | A-Z ledger update commit aea08576721d9bf175e024d2ca2c4f64a1863ded | Plugin completion ledger observation only |
+| NCVES | engineering/ncgs-level2-audit065-continuation-20261231 | Re-read live branch ref at resume | Synchronized evidence mirror |
+| Bimob | feature/nagaplas-foundation-001 | A-Z ledger update commit d0001e2768923811ffb4e1d2dce1158f5c689ca7 | Plugin completion ledger observation only |
 
 Main was not modified. The current Engineering branch has no PR. PR #18 is a separate OPEN/DRAFT/UNMERGED Researcher candidate on branch research/ncgs-id-normalization-rev040-20261224, SHA 90f59b5c32bd91c0be9d9affc705083af056160e; it is not this Engineering branch.
 
@@ -33,7 +33,7 @@ Main was not modified. The current Engineering branch has no PR. PR #18 is a sep
 - Evidence register: contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv.
 - Master test register: contracts/NCGS/remediation/NCGS_LEVEL2_MASTER_TEST_REGISTER.csv.
 - Engineering response register: contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_RESPONSE_REGISTER.csv.
-- Latest checkpoint: NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_016_20270101.md.
+- Latest checkpoint: NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_019_20270101.md.
 
 ## 4. Finding and defect map
 

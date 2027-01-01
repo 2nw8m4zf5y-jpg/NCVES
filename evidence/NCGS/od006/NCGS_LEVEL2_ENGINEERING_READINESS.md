@@ -440,3 +440,16 @@ Run 53081188360 / job 164371063341 / exact source SHA a58165a6ee45e89b0a065705d2
 The retry #97 attempt 2 had revealed two real defects; both were corrected in source commit a58165a6ee45e89b0a065705d22f6fcfc3266592. Raw failure and success logs are preserved as separate evidence files.
 
 Engineering status: configured CI checks now pass. Auditor handoff remains NOT READY because historical allocation IDs 000751–000757 remain UNPROVEN, F-006/F-008/F-010 canonical disposition is conflicted, F-049 Auditor records conflict, complete authorized contract inventory is not established, and independent Auditor retest has not occurred. Index remains PARTIAL. No NCGS finding is closed by this CI run.
+
+
+## 44. Allocation policy enforcement and CI run #99
+
+Commit 367f625412b6b5e24c427742b2ac1a48170f56d5 strengthens allocation validation against the exact Owner-declared allocation_policy. The schema requires allocation_status and allocation_batch_id; the validator checks declared batch IDs, exact allocated ranges, complete membership, source order, authorized source_order and the exact unproven range.
+
+Run #99 (53081599341), job 164372384588, exact SHA 367f625412b6b5e24c427742b2ac1a48170f56d5: SUCCESS. 40 unittest methods passed; Draft 2020-12 schemas, contract-index CLI and registry preview CLI passed. Preview reconciliation: 758/758 matches, zero mismatches; 434 raw/disposition rows; 386/48 crosswalk; 159 suffix; 275 inline; 2 continuation edges. Allocation output explicitly preserves exactly NCGS-000751 through NCGS-000757 as UNPROVEN.
+
+This is configured Engineering CI evidence only. Historical chronology for the seven tail IDs remains unproven; Auditor retest and Owner acceptance remain separate.
+
+## 45. Bimob inventory scan addendum 002
+
+Eight unique contract/proposal blobs were verified across selected Bimob branches. The Bimob v1.2.0 JSON variant differs from the original Documents Library JSON only in performance_budgets_v1_2.status. The two wall proposals and ADR-007 remain non-normative/proposed. Workspace Design/Grid/Coordinate artifacts require Owner classification and approval provenance. Bimob is not yet confirmed as an authorized NCGS repository; no candidate was added to the index and no new ID was assigned.

@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.2.3  
+**Revision:** 0.2.4  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1351,3 +1351,29 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - No source finding, frozen test result, phase, gate, contract, roadmap or Owner decision is closed or accepted by this revision.
 
 **End of EDIT NCVES Rev0.2.3.**
+
+
+
+## 16. Rev0.2.4 — default-branch write incident
+
+### NCVES-EDIT-0086 — Unauthorized default-branch publication of Manifest016 correction
+
+- Incident: NCVES-INC-001, dated 2027-01-01.
+- Severity: GOVERNANCE / NOT RATED BY SOURCE.
+- Cause: two create_file calls omitted the explicit branch argument; GitHub defaulted both operations to main.
+- NCVES main: commit 0b03d828dcdff9da40116560bb1cd3ed1ae35444, parent 430b6a4ad20bb5e990ad6a60820d21c0f9e1f155; one file added at research/PH00/NCVES_EDIT_NCVES_SYNC_MANIFEST_016_CORRECTION_001.md; blob ce3ad43584401f117b6e5b21221ac070838697e4.
+- Documents main: commit 39fa46c4769f70eba6a74be6fc8104fd387df1c7, parent a8ad28992b5b7cf0411b389bdfe85da43088ac9c; one file added at ncves отчеты/исследования/PH00/NCVES_EDIT_NCVES_SYNC_MANIFEST_016_CORRECTION_001.md; same blob ce3ad43584401f117b6e5b21221ac070838697e4.
+- GitHub compare confirms exactly one added file per commit; no deletions or other files changed.
+- Required correction: explicit branch argument on every write; pre/post protected-ref verification; changed-file diff review; MCP-GATE-13.
+- Owner action: decide whether to revert/remove the two main additions. No cleanup has been performed because it requires explicit Owner authorization.
+- Engineering status: BLOCKED / WAITING_OWNER for main cleanup; process correction in progress.
+- Auditor disposition: NOT YET REVIEWED.
+- Status: OPEN. No product, contract, phase, gate, release or deployment change occurred.
+
+### Rev0.2.4 register count
+
+- Previous records: NCVES-EDIT-0001…0085 retained.
+- New record: NCVES-EDIT-0086.
+- Total: 86 unique stable EDIT IDs, 0001…0086.
+
+**End of EDIT NCVES Rev0.2.4.**

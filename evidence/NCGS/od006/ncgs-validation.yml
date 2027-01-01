@@ -13,6 +13,11 @@ on:
       - "contracts/NCGS/remediation/evidence/NCGS_AUD_008_434_ROW_DISPOSITION_MAP.csv"
       - "contracts/NCGS/remediation/evidence/NCGS_AUD_065_BASELINE_REGISTRY_Rev0.4.0.json"
       - "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md"
+      - "contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md"
+      - "contracts/NCGS/remediation/ncgs-execution-record.schema.json"
+      - "contracts/NCGS/remediation/NCGS_EXECUTION_STATE.json"
+      - "contracts/NCGS/validation/validate_execution_gate.py"
+      - "contracts/NCGS/validation/test_validate_execution_gate.py"
       - ".github/workflows/ncgs-validation.yml"
   pull_request:
     paths:
@@ -41,6 +46,14 @@ jobs:
           python-version: "3.12"
       - name: Install validator dependency
         run: python -m pip install -r contracts/NCGS/validation/requirements.txt
+      - name: Validate mandatory NCGS execution gate
+        run: >-
+          python contracts/NCGS/validation/validate_execution_gate.py
+          --schema contracts/NCGS/remediation/ncgs-execution-record.schema.json
+          --record contracts/NCGS/remediation/NCGS_EXECUTION_STATE.json
+      - name: Run execution-gate regression tests
+        working-directory: contracts/NCGS/validation
+        run: python -m unittest -v test_validate_execution_gate
       - name: Run contract-index, preview and date-time format regression fixtures
         working-directory: contracts/NCGS/validation
         run: python -m unittest -v

@@ -1,16 +1,16 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.3.2  
+**Revision:** 0.3.3  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
 **Canonical NCVES path:** `research/PH00/EDIT_NCVES.md`  
 **Documents mirror path:** `ncves отчеты/исследования/PH00/EDIT_NCVES.md`  
 **Baseline NCVES branch:** `engineering/ncves-ph00-layer00-rev050-20261226`  
-**Baseline NCVES HEAD:** `07744691c176b8485171657178fbb75a8b219be1`  
+**Baseline NCVES HEAD:** `8e0b7ba446f054d322f907b8d0e1656b1c3a650b`  
 **Baseline Documents branch:** `engineering/ncves-ph00-layer00-rev050-20261226`  
-**Baseline Documents HEAD:** `5dc5f33b7874e296bda4630b04e07940c55770db`  
+**Baseline Documents HEAD:** `65964049e9acf44011a61dcbad0fb58edb945a70`  
 **Created:** 2027-01-01  
 **Purpose:** Полный координационный индекс подтверждённых проблем, частично исправленных замечаний, owner/auditor blockers и отдельно маркированных улучшений, выявленных в доступных NCVES source records. EDIT не заменяет и не отменяет ни один исходный документ, реестр, отчёт, контракт, решение или evidence artifact.
 
@@ -1673,3 +1673,42 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - No main cleanup, merge, release, deployment or normative activation was performed.
 
 **End of EDIT NCVES Rev0.3.2.**
+
+ 
+## 25. Rev0.3.3 — latest B06 disposition and authority mirror reconciliation
+
+### Existing issue status update — NCVES-EDIT-0090
+
+- Active Evidence Index 009 is now the latest current B06 index:
+  - NCVES: `research/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS051_SYS062_INDEX_005.md`
+  - Documents: `ncves отчеты/исследования/PH00/NCVES_PH00_RESEARCH_REVIEW_SYS051_SYS062_INDEX_005.md`
+  - Shared blob: `b98b93cbf70b2155ea054c195342b6938befcb59`.
+- It supersedes Index008 and points to B06 Mapping Disposition Rev0.2.7, Report Rev0.2.4, Evidence Matrix Rev0.2.2, Review Report Rev0.1.2 and Review Matrix Rev0.1.2.
+- **Status:** ENGINEERING FIXED / AUDITOR RETEST REQUIRED / NOT CLOSED.
+
+### Existing issue status update — NCVES-EDIT-0094
+
+- The Requirements Register Rev0.1.0 is now present in Documents at `specifications/requirements/NCVES_SYSTEM_REQUIREMENTS_REGISTER_Rev0.1.0_DRAFT.csv`.
+- NCVES and Documents files have identical blob `48ba9c818ce27ba001fef303e790782f726b39fe` and exact content.
+- Active Evidence Index 009 records this actual path and exact mirror. The earlier no-mirror observation was accurate at its check time but has since been superseded by a separate verified mirror commit.
+- **Status:** ENGINEERING FIXED / AUDITOR RETEST REQUIRED / NOT CLOSED.
+
+### NCVES-EDIT-0095 — B06 Mapping Disposition Rev0.2.6 carried stale dedicated-branch provenance
+
+- **Severity:** LOW / PROVENANCE METADATA.
+- **Source:** Mapping Disposition Rev0.2.6, blob `8bdfde9d342077d08875037395e2508873de9b7a`.
+- **Observed:** Its Documents dedicated B06 branch SHA was stale and did not match the live branch head.
+- **Correction:** Mapping Disposition Rev0.2.7, blob `879515db6d79701a86dc2f3517c10a8045aced4e`, records the live dedicated Documents branch head `23e4de44e8f9be0f6629ead8393dd59b49bc2ba1` and unchanged NCVES dedicated branch head `f8bd8f7bc954a5e21e28fc633c982604a2827dc7`. Rev0.2.7 is mirrored exactly in Documents; Index009 points to the new revision.
+- The dedicated branch itself was not modified by this correction; it remains a historical Rev0.1.0 baseline package.
+- **Status:** ENGINEERING FIXED / AUDITOR RETEST REQUIRED / NOT CLOSED.
+
+### Revision and acceptance boundary
+
+- NCVES-EDIT-0001…0095 are present: 95 unique sequential stable IDs, no gaps or duplicate issue definitions.
+- Active Evidence Index 009 and Mapping Disposition Rev0.2.7 are mirrored exactly between NCVES and Documents.
+- Requirements Register Rev0.1.0 is mirrored exactly; no register content changed.
+- No Roadmap, Contract, Owner Decision, Auditor-owned artifact or normative source was modified.
+- FND-003 and FND-012 remain OPEN pending Independent Auditor review.
+- PH-00 remains IN_PROGRESS / NOT ACCEPTED; Gate-00 OPEN; Gate-08 NOT STARTED / OPEN / NOT ACCEPTED; PH-01 NOT AUTHORIZED.
+
+**End of EDIT NCVES Rev0.3.3.**

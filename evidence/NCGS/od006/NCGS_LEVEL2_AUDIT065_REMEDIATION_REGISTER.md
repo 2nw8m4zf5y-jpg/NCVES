@@ -602,3 +602,8 @@ CI runs #53099936575 and #53100076774 passed the new execution-gate validator an
 ## 65. NCGS mandatory execution protocol — CI verification
 
 Workflow run #53100260579 / job 164431465077 completed SUCCESS on exact source commit `a85da53a0146bfa97592d1d93822c0b9f5f37aaa`. The execution-gate validator, five gate regression tests, full configured unittest suite, contract-index CLI and 758-object registry reconciliation all passed. Raw job log blob: `e5c29ac4ebb62bc8e49602e5b636b02495a1f843`. The expected-inventory OD-005 register SHA was corrected from stale `b61d794...` to live `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`; Bimob scope notice now reflects OD-008 while global index remains PARTIAL. This validates configured CI only; it is not Auditor or Owner acceptance.
+
+
+## 66. Final protocol synchronization verification
+
+Documents ↔ NCVES synchronization is VERIFIED for the execution protocol increment, the updated EDIT/register/checkpoint artifacts and the full raw CI run #105 log. Exact content and Git blob SHA were compared after read-back. The execution-state file itself was separately read back from both repositories with matching blob `6594e384ccc02bb5ae9e22eda2fd29f3687e3232`. Protocol CI run #53100260579 passed all configured workflow steps. This does not constitute Auditor or Owner acceptance of NCGS.

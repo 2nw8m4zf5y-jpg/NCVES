@@ -451,3 +451,8 @@ The 2026-12-27 Engineering mapping classifies F-006/F-008/F-010 as legacy dispos
 ## 47. CI run #97 — AI Interop source pointer update still fails before steps
 
 The index source-binding update triggered run #97 (`53029339207`, head SHA `beb2e9476f8449df90c67f305412f57365adf446`). Job `164201640607` completed FAILURE with `steps=null`, `logs_url=null`, artifacts 0. No Python or schema runtime execution is established. Cause remains UNKNOWN. Evidence EVD-097.
+
+
+## 48. EDIT NCGS prioritized remediation tracker — 2027-01-01
+
+Created contracts/NCGS/remediation/EDIT NCGS.md as the ordered engineering work queue. It preserves Audit 065 findings, distinguishes implemented/static-only work from unresolved authority and evidence blockers, and prohibits OD-007 implementation without Owner approval. The tracker was checked against NCGS RESEARCHER MANDATE.md (governance branch blob 768a8f58abf168ffb80016effcba260b7f2deab5). It does not modify normative NCGS text, Rev0.3.2, main, Auditor-owned records or PR #18. Tracker status remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.

@@ -574,3 +574,12 @@ EAX issues #132/#134/#136 were re-read. Their Engineering acknowledgement commen
 ## 61. PR separation and current engineering branch
 
 Verified PR #18 is the separate Researcher candidate branch research/ncgs-id-normalization-rev040-20261224 at SHA 90f59b5c32bd91c0be9d9affc705083af056160e, base main, OPEN / DRAFT / NOT MERGED. It is not the Engineering remediation branch. The current Engineering branch engineering/ncgs-level2-audit065-remediation-20261231 has no associated PR. No PR is created or merged while Owner/Auditor and global-scope gates remain open. Main is unchanged.
+
+
+## 62. EDIT-009 — ADR-007 source and approval recheck
+
+Engineering inspected the exact source `docs/adr/007-extension-provider-contracts.md` at blob `4139d8d815346966325fe25576dd00482e7b5b11`. It is present on three observed Bimob branch heads and absent from the current product feature branch and main. The source's own status is Proposed. PR #8 and PR #6 are OPEN/DRAFT/UNMERGED; PR #8 review/comment surfaces returned no records. ADR-006's accepted first registry slice does not approve ADR-007.
+
+Engineering disposition: source content and identity VERIFIED; approval NOT ESTABLISHED; normative effect NOT ESTABLISHED; NCGS ID/index promotion NOT AUTHORIZED / NOT PERFORMED. This is not an Auditor verdict. See `NCGS_ADR007_SOURCE_AND_APPROVAL_RECHECK_001_20270101.md`, blob to be recorded in the next evidence update.
+
+EDIT-009 remains IN PROGRESS. The full candidate branch/path/blob occurrence matrix, exact deduplication, Documents/main cross-comparison and remaining per-artifact approval/classification work are still required. No OD-007 implementation or index promotion.

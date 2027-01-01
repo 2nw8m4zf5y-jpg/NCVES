@@ -108,3 +108,16 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Candidate roles were distinguished; no ID/index promotion or approval inference made.
 - EDIT NCGS and Evidence Register include NCGS-ENG-EVD-131; contract index remains PARTIAL.
 - Next: inspect ADR-007 on its exact source branch, build branch/path/blob occurrence matrix, compare with Documents canonical sources and current main, and resolve lineage/approval provenance.
+
+
+## 12. Checkpoint 024 — ADR-007 source and approval recheck
+
+- Exact source: Bimob/NAGAPLAS `docs/adr/007-extension-provider-contracts.md`, blob `4139d8d815346966325fe25576dd00482e7b5b11`.
+- Same path/blob observed on three branch heads: `architecture/extension-validator-pipeline-current`, `architecture/kernel-extension-contracts-current`, and `feature/kernel-extension-contracts-v1`.
+- Exact path absent from current product feature branch and main.
+- All 40 branch-head recursive tree responses in the observed snapshot were non-truncated; ADR-007 path observed on 3/40.
+- Source status is Proposed. PR #6 and PR #8 remain OPEN/DRAFT/UNMERGED; PR #8 review/comment collections returned no records.
+- ADR-006 Accepted for first registry slice does not approve ADR-007.
+- No NCGS ID or index entry created; OD-007 remains NOT APPROVED; index remains PARTIAL.
+- Evidence: `NCGS_ADR007_SOURCE_AND_APPROVAL_RECHECK_001_20270101.md`; Evidence Register row NCGS-ENG-EVD-132.
+- Next: complete candidate branch/path/blob occurrence matrix, deduplicate exact blobs while retaining all occurrences, compare with Documents/main and resolve remaining source lineage and approval provenance.

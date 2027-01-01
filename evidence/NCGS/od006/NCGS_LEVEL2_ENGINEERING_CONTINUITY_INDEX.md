@@ -157,3 +157,15 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Expected-inventory candidate is corrected to the live blob. Scope notice now records Owner-confirmed Bimob inclusion while keeping index scope PARTIAL pending candidate classification.
 - Owner Decision Register, main, Rev0.3.2 and Auditor-owned records are untouched.
 - Next: rerun CI on the exact correction SHA, then mirror/read back the protocol increment and resume EDIT-007.
+
+
+## 16. Checkpoint 026 — mandatory execution protocol CI verification
+
+- Protocol and machine gate: `NCGS_EXECUTION_PROTOCOL.md`, `ncgs-execution-record.schema.json`, `NCGS_EXECUTION_STATE.json`, validator and five regression tests.
+- Workflow run #53100260579 / job 164431465077: SUCCESS on exact source commit `a85da53a0146bfa97592d1d93822c0b9f5f37aaa`.
+- All workflow steps passed, including execution-gate validation/tests, existing contract-index tests, contract-index CLI and 758-object preview/crosswalk reconciliation.
+- Raw log: `NCGS_EXECUTION_GATE_CI_RUN_105_SUCCESS_LOG_20270101.txt`, blob `e5c29ac4ebb62bc8e49602e5b636b02495a1f843`.
+- The stale expected-inventory OD-005 blob binding was corrected to live Owner Decision Register blob `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`; Bimob scope notice corrected, index remains PARTIAL.
+- Documents ↔ NCVES mirror of the initial 13-file protocol increment was read-back verified with identical Git blob SHAs. The CI log and this closeout increment still need mirror/read-back.
+- Current EDIT Resume selection: EDIT-007; EDIT-006 remains UNPROVEN and locally blocked; EDIT-008 follows.
+- No normative activation, Auditor acceptance or Owner acceptance.

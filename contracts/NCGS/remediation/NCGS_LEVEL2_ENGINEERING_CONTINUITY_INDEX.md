@@ -225,5 +225,13 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - NCVES mirror commit: 3118b5a44bce89a1e3cb85f48af4ef7aad663820.
 - Read-back verification: 36/36 artifacts; all corresponding Git blob SHAs match.
 - EDIT-010 is Engineering HANDOFF READY / NOT SUBMITTED. No Independent Auditor tool is exposed in this Engineering session; no handoff receipt or independent verdict is claimed.
-- Separate checkpoint 029: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_029_20270101.md` (blob `3c26b6c6aa63ad96793175a3b169d48d46e25cf8`).
+- Separate checkpoint 030: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_030_20270101.md` (blob `fa744e4ec3b2e80a2091d615e56ca14d2269b0d4`); it records CI #130 fail-closed state mismatch and CI #131 pass after correction.
 - Next: transfer the exact manifest/package to Independent Auditor and wait for its independent retest. Keep NCGS Level 2 IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+
+
+## 22. Execution gate correction checkpoint — workflow #131
+
+- Workflow #130 failed closed because the gate was IN_PROGRESS with no actionable EDIT item; failure evidence is preserved in GitHub Actions run 53191251307.
+- State corrected to BLOCKED while EDIT-010 awaits Independent Auditor authority/tool access.
+- Workflow #131 / run 53191334920 / job 164717182671 passed on exact commit bc5f858dd76e30113f4a24beff5eeeaff2a1540f: 5 execution-gate tests and 60 regression tests passed; remaining configured validations succeeded.
+- This does not imply Auditor review or NCGS acceptance. Next action remains external Independent Auditor handoff.

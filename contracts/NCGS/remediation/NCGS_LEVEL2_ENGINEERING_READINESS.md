@@ -521,3 +521,8 @@ The 34-row handoff manifest was corrected to remove a stale mutable Execution St
 - Exact read-back: 36/36 items verified; 34 manifest rows, the manifest itself and the separately synchronized mutable Execution State snapshot. All Git blob SHAs match.
 - The package is ready for Independent Auditor handoff but has not been submitted: no Auditor action is available in this Engineering tool session. Do not claim receipt, review or acceptance.
 - All existing Auditor/source-owner blockers remain unchanged; NCGS Level 2 remains NOT ACCEPTED / NOT VALIDATED.
+
+
+## 13. Execution-gate fail-closed correction — workflow #131
+
+Workflow #130 correctly rejected an IN_PROGRESS state with no Engineering-actionable EDIT item. The execution record was corrected to gate_status BLOCKED because EDIT-010 is awaiting Independent Auditor authority/tool access. Full workflow #131 (run 53191334920, job 164717182671) passed on exact commit bc5f858dd76e30113f4a24beff5eeeaff2a1540f: 5 execution-gate tests and 60 regression tests passed, with contract-index, typed-edge, registry and crosswalk checks successful. This is an Engineering control validation only; the handoff remains NOT SUBMITTED and NCGS Level 2 remains NOT ACCEPTED.

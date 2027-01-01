@@ -652,3 +652,8 @@ The 34-row handoff manifest was corrected and the Engineering package synchroniz
 - Exact read-back: 36/36 artifacts verified with matching Git blob SHAs.
 - EDIT-010 status: ENGINEERING HANDOFF READY / NOT SUBMITTED. The Independent Auditor action is not exposed in the current Engineering session; no submission or receipt is claimed.
 - Independent Auditor review and final Owner acceptance remain open. No NCGS Level 2 acceptance is claimed.
+
+
+### 8.5 Fail-closed execution-gate correction
+
+Workflow #130 (53191251307) correctly rejected the execution record because it claimed IN_PROGRESS while no Engineering-actionable EDIT remained. Engineering corrected the record to BLOCKED, preserving the Auditor authority/tool blocker. Workflow #131 (53191334920, job 164717182671) passed on exact commit bc5f858dd76e30113f4a24beff5eeeaff2a1540f: 5 execution-gate tests and 60 regression tests passed. This correction is operational only; no finding was independently closed and no NCGS acceptance is claimed.

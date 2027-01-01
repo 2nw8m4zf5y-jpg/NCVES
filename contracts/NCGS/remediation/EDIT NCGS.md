@@ -1,7 +1,7 @@
 # EDIT NCGS
 ## Приоритетный список инженерных исправлений NCVES-AUDIT-065
 
-Версия 1.8 | Дата 2027-01-01
+Версия 1.9 | Дата 2027-01-01
 Статус IN PROGRESS / NOT ACCEPTED / NOT VALIDATED
 Область: только инженерный кандидат NCGS Rev0.4.0.
 
@@ -394,3 +394,12 @@ Workflow #128 / run ID 53187042023 / job 164703566718 passed on exact commit 8e5
 - EDIT-010 Engineering integration package is prepared and synchronized. This is **HANDOFF READY / NOT SUBMITTED**: no Independent Auditor action is exposed in the current Engineering tool session, so no submission or Auditor receipt is claimed.
 - Remaining gate: Independent Auditor must receive and independently review the exact-SHA manifest/package, restore or disposition missing canonical finding rows, retest the candidate, and report its own verdict.
 - NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED. Contract Index remains PARTIAL. No protected baseline, Auditor-owned record, main branch or release operation was changed.
+
+
+## 19. Fail-closed execution-gate correction — workflow #131
+
+- Workflow #130 / run 53191251307 failed the execution-gate validator because the machine state was marked IN_PROGRESS while no EDIT item remained Engineering-actionable; this was a correct fail-closed detection, not a product-code regression.
+- Corrective disposition: execution gate status changed to BLOCKED while EDIT-010 awaits Independent Auditor authority/tool access; the queue item remains non-actionable and the stop reason is AUDITOR_AUTHORITY.
+- Workflow #131 / run 53191334920 / job 164717182671 passed on the exact corrected state commit bc5f858dd76e30113f4a24beff5eeeaff2a1540f.
+- Execution-gate tests: 5/5 PASS; regression suite: 60/60 PASS; Contract Index/typed-edge validation and 758-object preview/crosswalk reconciliation completed successfully.
+- The fail-closed correction does not change any NCGS normative candidate content or acceptance status. EDIT-010 remains HANDOFF READY / NOT SUBMITTED; NCGS Level 2 remains NOT ACCEPTED / NOT VALIDATED.

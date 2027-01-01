@@ -7,7 +7,7 @@
 ## 1. Authority and scope
 
 - Operating mandate: canonical NCGS Researcher/Engineering mandate in Documents repository; EDIT NCGS was checked against it before execution.
-- Owner decisions: OD-005 defines contract-inventory rules; OD-006 authorizes the typed relation-edge candidate. Owner explicitly confirmed Bimob is the NAGAPLAS product repository and is in NCGS scope (Owner record 103, EAX archive blob `16bdb92b702e3bc72d60284e09df35084d781e25`). OD-007 is a proposal only and is NOT APPROVED.
+- Owner decisions: OD-005 defines contract-inventory rules; OD-006 authorizes the typed relation-edge candidate. Owner explicitly confirmed Bimob is the NAGAPLAS product repository and is in NCGS scope (Owner record 106, EAX archive blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`). OD-007 is a proposal only and is NOT APPROVED.
 - Normative boundary: NCGS Rev0.3.2 and main are unchanged; no Auditor-owned canonical register was edited; no merge or Owner acceptance is claimed.
 - Roadmap alignment: BLOCKED / NOT VERIFIED. No current canonical product roadmap artifact was located in the live target sources. This is contract-governance remediation, not product feature selection; no Function ID is inferred.
 
@@ -82,7 +82,7 @@ Resume from EDIT-007/008 evidence and authority reconciliation. Do not mark the 
 
 ## 8. Owner scope decision and current inventory boundary
 
-Owner record 103 in EAX archive confirms Bimob is the NAGAPLAS product repository under its legacy name and belongs to NCGS scope. This removes the prior authorization blocker. It does not approve individual Bimob artifacts or change their classification/lifecycle. A read-only re-scan of `feature/nagaplas-foundation-001` at `63770ef0903c0820ea6853951209f8eb39a6bbd2` found the previously recorded eight candidates and additional ADR-001…ADR-005 documents. Branch-name enumeration returned 40 branches; recursive tree inspection across all 40 branches, artifact deduplication and classification remain open. Index remains PARTIAL; OD-007 remains NOT APPROVED.
+Owner record 106 in EAX archive confirms Bimob is the NAGAPLAS product repository under its legacy name and belongs to NCGS scope. This removes the prior authorization blocker. It does not approve individual Bimob artifacts or change their classification/lifecycle. A read-only re-scan of `feature/nagaplas-foundation-001` at `63770ef0903c0820ea6853951209f8eb39a6bbd2` found the previously recorded eight candidates and additional ADR-001…ADR-005 documents. Branch-name enumeration returned 40 branches; recursive tree inspection across all 40 branches, artifact deduplication and classification remain open. Index remains PARTIAL; OD-007 remains NOT APPROVED.
 
 
 ## 9. Bimob branch inventory progress

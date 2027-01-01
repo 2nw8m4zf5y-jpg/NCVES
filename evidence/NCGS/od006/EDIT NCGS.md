@@ -6,7 +6,7 @@
 Область: только инженерный кандидат NCGS Rev0.4.0.
 
 ### 1. Проверка мандата — PASSED
-Owner scope clarification 2027-01-01: Owner confirmed that repository `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under its legacy repository name and is within NCGS scope. This authorizes repository-level read-only contract inventory. It does not approve any individual candidate artifact, classification, lifecycle, normative relation, schema migration or OD-007. Source: EAX conversation archive `conv-20261224-ncgs-pilot-001`, owner record 103, blob `16bdb92b702e3bc72d60284e09df35084d781e25`, archive commit `d54beda66a58549812e3710789dcf99c36247238`.
+Owner scope clarification 2027-01-01: Owner confirmed that repository `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under its legacy repository name and is within NCGS scope. This authorizes repository-level read-only contract inventory. It does not approve any individual candidate artifact, classification, lifecycle, normative relation, schema migration or OD-007. Source: EAX conversation archive `conv-20261224-ncgs-pilot-001`, owner record 103, blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`, archive commit `7c68b8df54036c0a661e9e0b278023266f9fcd82`.
 Проверен NCGS RESEARCHER MANDATE.md, Documents branch governance/ncgs-researcher-mandate-20261224, blob 768a8f58abf168ffb80016effcba260b7f2deab5.
 Список не противоречит мандату: не меняет main, Rev0.3.2, Frozen F001–F120, Auditor-owned records; не сливает PR #18; не объявляет Rev0.4.0 принятым; не изобретает критерии или ID; сохраняет независимость аудитора. OD-001…OD-006 применяются только в одобренной области. OD-007 не утверждён и не реализуется. Level 3 не запускается.
 
@@ -169,7 +169,7 @@ Current Engineering remediation branch: engineering/ncgs-level2-audit065-remedia
 
 Owner explicitly confirmed: “это тот же nagaplas, просто я не успел переименовать репозиторию, да именно ncgs мы делаем под nagaplas!” This is authoritative clarification that `2nw8m4zf5y-jpg/Bimob` is the NAGAPLAS product repository under a legacy repository name and is within NCGS scope. It removes the prior repository-authorization uncertainty in EDIT-009.
 
-Evidence: EAX archive conversation `conv-20261224-ncgs-pilot-001`; Owner record `EAX-NCGS-LEVEL2-OWNER-103`; blob `16bdb92b702e3bc72d60284e09df35084d781e25`; archive commit `d54beda66a58549812e3710789dcf99c36247238`.
+Evidence: EAX archive conversation `conv-20261224-ncgs-pilot-001`; Owner record `EAX-NCGS-LEVEL2-OWNER-106`; blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`; archive commit `7c68b8df54036c0a661e9e0b278023266f9fcd82`.
 
 This decision authorizes inclusion of the repository in read-only inventory. It does not approve any individual artifact as a standalone contract, assign a contract ID, approve a classification/lifecycle, authorize implementation, approve OD-007, or make the five-entry index COMPLETE. Current Bimob feature branch observation: `feature/nagaplas-foundation-001` at `63770ef0903c0820ea6853951209f8eb39a6bbd2`. The prior eight candidates remain pending classification; current feature-branch re-scan also surfaced six ADR-001…ADR-005 files. GitHub branch enumeration returned 40 branches, but recursive tree inspection of all 40 branches has not been completed. EDIT-009 remains IN PROGRESS until all branch trees are scanned, candidate artifacts are deduplicated and OD-005 classification is evidenced.
 

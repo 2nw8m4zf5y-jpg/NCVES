@@ -1,8 +1,8 @@
 {
   "protocol_version": "1.0.0",
   "record_id": "NCGS-EXEC-20270101-001",
-  "updated_at": "2027-01-01T19:56:09.680Z",
-  "gate_status": "IN_PROGRESS",
+  "updated_at": "2027-01-01T19:56:54.635Z",
+  "gate_status": "BLOCKED",
   "workstream": {
     "name": "NCGS Level 2 Engineering remediation",
     "edit_file": "contracts/NCGS/remediation/EDIT NCGS.md",
@@ -224,7 +224,8 @@
       "id": "G3-EDIT010-AUDITOR-SUBMISSION",
       "status": "BLOCKED",
       "evidence": [
-        "No Independent Auditor action is exposed in the current Engineering tool session; handoff is prepared but not submitted."
+        "No Independent Auditor action is exposed in the current Engineering tool session; handoff is prepared but not submitted.",
+        "CI run #130 (53191251307) correctly rejected IN_PROGRESS with no actionable EDIT item; gate status corrected to BLOCKED because EDIT-010 is awaiting Auditor authority/tool access."
       ]
     }
   ],
@@ -350,12 +351,12 @@
   "execution": {
     "continuous_until_queue_exhausted": true,
     "last_completed_item": "EDIT-001–009 Engineering dispositions complete; EDIT-010 integration package, 34-row exact-SHA manifest and checkpoint 029 synchronized; 36/36 mirror artifacts verified.",
-    "next_atomic_action": "Transfer the exact-SHA handoff manifest/package to the Independent Auditor via its own plugin/session; wait for independent retests and resume Engineering only on new authorized findings.",
+    "next_atomic_action": "Transfer the exact-SHA handoff manifest/package to the Independent Auditor via its own plugin/session; resume Engineering only when new authorized findings or actionable source-owner evidence arrives.",
     "stop_reason": "AUDITOR_AUTHORITY"
   },
   "sync": {
-    "documents_head": "b8a4d0ac91d889718b846a1610c4d271abb0fb45",
-    "ncves_head": "5c196b38486321fa17cc2c5590957419122a4cfa",
+    "documents_head": "b8df3cec2a03cbc06f5cb113b1b66c4b3df29317",
+    "ncves_head": "1fe80258003cf296bd4b781801dc280ecdf09385",
     "status": "VERIFIED",
     "verified_pairs": [
       {

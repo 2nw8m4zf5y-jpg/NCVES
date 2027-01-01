@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.2.0  
+**Revision:** 0.2.1  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1113,3 +1113,121 @@ OPEN означает, что исходный вопрос или остато�
 - Rev0.2.0 — expanded inventory: 47/47 rows from Audit-032 remediation inventory, eight earlier PH-00 coverage-gap findings, Batch008 quality/sequence blockers, branch-integration blocker, Audit-028 source-recovery gap, 38 frozen-test recovery task and repository-wide completeness task. All source IDs and status boundaries retained; no source finding, normative document, Owner disposition, phase or gate is changed.
 
 **End of EDIT NCVES Rev0.2.0.**
+
+
+## 13. Rev0.2.1 — recovered Audit-028 source and execution-control findings
+
+This revision is append-only with respect to the original 68 records. No original source finding is rewritten or closed.
+
+### Correction to NCVES-EDIT-0066 — Audit-028 source recovery
+
+- Historical statement: Rev0.2.0 reported the original Audit-028 report and individual IDs as not located in the inspected NCVES file inventory.
+- New observation: the Auditor-owned source package was recovered from the Documents repository. Primary report blob: bfe9b77d478cb388614bd246894b0a58488dde7f. Findings register blob: 530d95cb9941cdf65097d663fda952836bfd90d2. Exact paths are in the Documents Auditor report archive.
+- Current Engineering status: ENGINEERING_FIXED / RETEST_REQUIRED for the source-recovery and decomposition task only.
+- Auditor disposition: RETEST REQUIRED. No Audit-028 finding is closed.
+- The nine original IDs are separately represented as NCVES-EDIT-0069…0077. The source report remains immutable and authoritative.
+- Correction note: the earlier search was bounded to the NCVES product repository and missed the Documents Auditor report archive. Retain this as a source-coverage miss.
+
+### NCVES-EDIT-0069 — Audit-028 F-001: Validator false-PASS / missing reference integrity
+
+- Source finding: NCVES-PH00-F-001; severity HIGH; impact BLOCKING; source status OPEN.
+- Evidence: findings CSV blob 530d95cb9941cdf65097d663fda952836bfd90d2; report blob bfe9b77d478cb388614bd246894b0a58488dde7f; validator blob 9971d54075e54d3d85bd2f7db7697d45753b0e41, locators 99-105 and 171-185.
+- Observed: validator checks row/column counts, unique test IDs and NOT_EXECUTED state but does not fully validate reference validity/declaration equality; unknown or removed references can evade inspected assertions.
+- Required correction: validate every requirement/need/WI/gate reference, exact declarations, PH-00 test inventory and 38/38 coverage; reject missing, unknown and duplicate references.
+- Retest: adversarial mutated fixtures rejected; exact-SHA CI. Do not mark acceptance tests executed.
+- Status: OPEN; crosswalk potential overlap with Audit-032, no merge.
+
+### NCVES-EDIT-0070 — Audit-028 F-002: CSV parser grammar
+
+- Source finding: NCVES-PH00-F-002; severity MEDIUM; impact REQUIRED; source status OPEN.
+- Evidence: findings CSV blob 530d95cb9941cdf65097d663fda952836bfd90d2; validator blob 9971d54075e54d3d85bd2f7db7697d45753b0e41, locators 8-47.
+- Observed: parser enters quoted mode on any quote outside quoted mode and accepts characters after closing quote; malformed quote-in-field and trailing-after-quote examples were accepted in isolated reproduction.
+- Required correction: strict CSV state machine with quote-in-field, trailing characters, escaped quotes, quoted delimiters/newlines and unterminated-field tests.
+- Retest: adversarial parser fixtures and exact-SHA CI; valid CSV fields unchanged.
+- Status: OPEN; distinguish isolated reproduction from exact repository execution.
+
+### NCVES-EDIT-0071 — Audit-028 F-003: SYS-288 mandatory requirement attributes incomplete
+
+- Source finding: NCVES-PH00-F-003; severity HIGH; impact BLOCKING; source status OPEN.
+- Evidence: findings CSV blob 530d95cb9941cdf65097d663fda952836bfd90d2; requirements register blob 48ba9c818ce27ba001fef303e790782f726b39fe, rows 1-312 / SYS-288 row 289.
+- Observed: 0/310 accountable owners, priority, risk/criticality, applicability, measurable acceptance criteria, validation method and change-history references; 66/310 rationale, 83/310 verification, 66/310 evidence; 35 candidate stakeholder links and 275 unmapped.
+- Required correction: field-to-origin/attribute matrix; approved owner roles before assignment; defined priority/risk/applicability methods; separate verification/validation; decompose multi-clause requirements.
+- Retest: independent recount of 310 rows; all mandatory fields evidenced or explicitly outside baseline; no fabricated values; SYS-288 review and Owner disposition.
+- Status: OPEN.
+
+### NCVES-EDIT-0072 — Audit-028 F-004: Stakeholder needs and requirement-origin traceability
+
+- Source finding: NCVES-PH00-F-004; severity HIGH; impact BLOCKING; source status OPEN.
+- Evidence: findings CSV blob 530d95cb9941cdf65097d663fda952836bfd90d2; stakeholder needs blob 18757f851eeac672415671c5b7dcf812e1007eca; preliminary mapping blob b0af1e6192248d0ba8e11a05c20b21f66b39d8d0.
+- Observed: 12 needs PROPOSED / NOT VALIDATED; 35 requirement rows have 48 candidate edges; 275 requirements unmapped; lexical similarity is not semantic evidence.
+- Required correction: validate all 12 needs with Owner/representative evidence; review candidate edges individually; classify 275 unmapped origins with provenance without forcing stakeholder links.
+- Retest: every need has validation evidence; every requirement has justified origin/disposition; lexical scores are not semantic probabilities; Owner approval separate.
+- Status: OPEN.
+
+### NCVES-EDIT-0073 — Audit-028 F-005: Threat model lacks complete data-flow and risk assessment
+
+- Source finding: NCVES-PH00-F-005; severity HIGH; impact BLOCKING; source status OPEN.
+- Evidence: findings CSV blob 530d95cb9941cdf65097d663fda952836bfd90d2; threat model blob 9e6d98efd45395f8ab75becbfb4d0d82e9eba157, locators 28-58 and 73-88.
+- Observed: 10 assets, 9 trust boundaries and 15 threats are listed, but no structured data-flow diagram or per-threat actor, preconditions, consequence, likelihood/impact rationale, treatment owner or residual-risk acceptance evidence.
+- Required correction: model production-relevant data flows/scenarios; bind actors, entry points, abuse cases, mitigations, requirements, owners, risk ratings, residual risk, triggers and review.
+- Retest: independent threat-coverage review and Owner risk dispositions; no implemented-control claim without tests; keep real-source intake disabled until authorized.
+- Status: OPEN.
+
+### NCVES-EDIT-0074 — Audit-028 F-006: Acceptance tests are not execution-ready
+
+- Source finding: NCVES-PH00-F-006; severity HIGH; impact BLOCKING; source status OPEN.
+- Evidence: findings CSV blob 530d95cb9941cdf65097d663fda952836bfd90d2; acceptance suite blob ae4100b1cfd102d2f6bf0ac1b3d493ab42ccf075; charter matrix blob 7d0c3794c1ba748e1c13cf2dfffdc718570a5b58.
+- Observed: 55 acceptance tests (21 PH-00) and 12 charter review cases are NOT_EXECUTED; definitions lack explicit Oracle/expected-result authority, observation method, executable procedure, environment and tool/version fields.
+- Required correction: each case specifies fixture, actions, expected states/events, observation, Oracle or qualified human route, pass/fail, environment, evidence and status.
+- Retest: every case reviewed SPEC COMPLETE / READY / NOT READY; execute only after fixtures, Oracles and environment pinned; preserve exact logs and independent verdicts.
+- Status: OPEN. Do not conflate the 55-test suite with the separate 38 frozen Auditor cases.
+
+### NCVES-EDIT-0075 — Audit-028 F-007: Independent Oracle and trust root not established
+
+- Source finding: NCVES-PH00-F-007; severity HIGH; impact REQUIRED; source status OPEN.
+- Evidence: findings CSV blob 530d95cb9941cdf65097d663fda952836bfd90d2; Oracle model blob 660ddea24f1a24ac551c3e00d968ad0772b15788; threat model blob 9e6d98efd45395f8ab75becbfb4d0d82e9eba157.
+- Observed: conceptual independence dimensions exist, but no Oracle registry instances, expected-result authorities, independent execution environment, external custodian or cryptographic trust root were evidenced.
+- Required correction: versioned Oracle registry entries and per-claim bindings; identify authority, authorship, fixture/source/parser/model/evaluator dependencies and qualified human adjudication route.
+- Retest: independent challenge establishes expected-result authority and common-mode controls; otherwise NOT_ESTABLISHED/BLOCKED.
+- Status: OPEN; second plugin or repeated model call is not independent evidence.
+
+### NCVES-EDIT-0076 — Audit-028 F-008: Owner Decision Register gap
+
+- Source finding: NCVES-PH00-F-008; severity MEDIUM; impact BLOCKING; source status OPEN.
+- Evidence: findings CSV blob 530d95cb9941cdf65097d663fda952836bfd90d2; ODR blob 62b984a8d950c4e67fbe8ae4ff39af6be4614fda; Product Charter blob a633b153ccd51b480727f40842fe5274bb0ead5a.
+- Observed: all 15 ODR entries PENDING_OWNER_DECISION; Charter §15 requires methodology-reference applicability decision but no matching ODR row exists; ODR-011 combines metric definitions and numerical targets.
+- Required correction: reconcile Charter §15; prepare proposed methodology-applicability decision; split ODR-011 into metric-definition approval and workload-derived numeric-target selection without approving either.
+- Retest: unique IDs, exact question, impact, evidence, status and explicit Owner disposition for every Charter-required decision.
+- Status: OPEN / OWNER DECISION REQUIRED. No ODR or normative document changed.
+
+### NCVES-EDIT-0077 — Audit-028 F-009: Gate-08 label differs from pinned Roadmap
+
+- Source finding: NCVES-PH00-F-009; severity MEDIUM; impact REQUIRED; source status OPEN.
+- Evidence: findings CSV blob 530d95cb9941cdf65097d663fda952836bfd90d2; tracker blob 38383cd4728b7762376040d0d8980a16af05765d; Roadmap blob dcf8b0cf523f3ef91824cb32c8480ec24eadf4c7.
+- Observed: tracker labels GATE-08 Independent review while pinned Roadmap defines PH-08 / GATE-08 as Oracle and evaluation readiness.
+- Required correction: reconcile all 11 gate IDs/names/dependencies with exact pinned Roadmap; track independent review separately; do not renumber or alter gate criteria.
+- Retest: cross-document reconciliation confirms all 11 names match; Gate-08 remains NOT STARTED unless criteria are met.
+- Status: OPEN; possible overlap with later Gate-08 alignment artifacts requires crosswalk.
+
+### NCVES-EDIT-0078 — Mandate execution lacks a per-run evidence-gated conformance record
+
+- Source: Owner instruction in this workstream; approved Engineering Mandate Rev0.7.1 §47.15 and §47.15.9.
+- Severity: PROCESS CONTROL / NOT RATED.
+- Observed: active mandate specifies package transition and transition records, but previous execution reporting did not consistently expose a per-run gate-by-gate conformance record that blocks unsupported transitions. Publication-time manifest snapshots were not consistently distinguished from live branch HEADs.
+- Required correction: use NCVES-MCP-001 Rev0.1.0 and its 12-row gate register for every package; record each gate result with exact evidence; refresh live refs before writes and package transitions.
+- Retest: Independent Auditor verifies a complete control record against exact run, live HEADs, gate criteria and source read-backs. Automated enforcement is NOT IMPLEMENTED.
+- Engineering status: ENGINEERING_FIXED / RETEST_REQUIRED after publication of companion protocol and gate register.
+- Auditor disposition: NOT YET REVIEWED.
+- Authority boundary: this entry and protocol do not amend the mandate, approve the System Contract, authorize PH-01, close Gate-00 or alter protected branches.
+
+### Rev0.2.1 register count and status boundary
+
+- Previous records: NCVES-EDIT-0001…0068 retained.
+- Recovered Audit-028 findings: NCVES-EDIT-0069…0077, nine distinct source findings.
+- Execution-control process issue: NCVES-EDIT-0078.
+- Current total: 78 stable EDIT IDs, 0001…0078, no ID reuse.
+- Audit-028 source findings F-001…F-009 remain OPEN in their source register; this expansion does not close or alter them.
+- Audit-028 report recovery is complete; independent re-review of the recovery/decomposition is pending.
+- All source artifacts remain in their governing locations; EDIT is not their replacement.
+
+**End of EDIT NCVES Rev0.2.1.**

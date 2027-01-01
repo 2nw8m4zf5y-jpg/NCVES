@@ -1,12 +1,12 @@
 {
   "protocol_version": "1.0.0",
   "record_id": "NCGS-EXEC-20270101-001",
-  "updated_at": "2027-01-01T19:26:00Z",
+  "updated_at": "2027-01-01T19:56:09.680Z",
   "gate_status": "IN_PROGRESS",
   "workstream": {
     "name": "NCGS Level 2 Engineering remediation",
     "edit_file": "contracts/NCGS/remediation/EDIT NCGS.md",
-    "edit_version": "1.7",
+    "edit_version": "1.8",
     "overall_status": "IN_PROGRESS"
   },
   "authority_sources": [
@@ -31,7 +31,7 @@
       "repository": "2nw8m4zf5y-jpg/Documents",
       "ref": "engineering/ncgs-level2-audit065-remediation-20261231",
       "path": "contracts/NCGS/remediation/EDIT NCGS.md",
-      "blob_sha": "046f494caec0749d604d0b0ca89c6e557c92cfd6",
+      "blob_sha": "9a39129e4f37fe19d53b593cc7fa60e73438641a",
       "status": "READ_BACK_VERIFIED"
     },
     {
@@ -55,13 +55,13 @@
     {
       "repository": "2nw8m4zf5y-jpg/Documents",
       "ref": "engineering/ncgs-level2-audit065-remediation-20261231",
-      "head_sha": "ca39012219f72573b5fb1c122613dc4cfd129299",
+      "head_sha": "b8a4d0ac91d889718b846a1610c4d271abb0fb45",
       "role": "engineering source and canonical remediation records"
     },
     {
       "repository": "2nw8m4zf5y-jpg/NCVES",
       "ref": "engineering/ncgs-level2-audit065-continuation-20261231",
-      "head_sha": "4bd6e01d11aa4c61b0569ffe46938c0c664f974e",
+      "head_sha": "5c196b38486321fa17cc2c5590957419122a4cfa",
       "role": "evidence mirror"
     },
     {
@@ -211,6 +211,21 @@
         "758/758 previews; 0 mismatches; 159 suffix previews; 275 inline corrections; 434 crosswalk rows 386/48",
         "Normative acceptance NOT ESTABLISHED"
       ]
+    },
+    {
+      "id": "G3-EDIT010-36-OF-36-MIRROR",
+      "status": "PASS",
+      "evidence": [
+        "34 manifest entries plus manifest and separately synchronized Execution State were read back from NCVES with exact matching Git blob SHAs.",
+        "NCVES mirror commit 5c196b38486321fa17cc2c5590957419122a4cfa."
+      ]
+    },
+    {
+      "id": "G3-EDIT010-AUDITOR-SUBMISSION",
+      "status": "BLOCKED",
+      "evidence": [
+        "No Independent Auditor action is exposed in the current Engineering tool session; handoff is prepared but not submitted."
+      ]
     }
   ],
   "queue": [
@@ -312,37 +327,248 @@
     {
       "item_id": "EDIT-010",
       "order": 10,
-      "status": "ENGINEERING_INTEGRATION_HANDOFF_PACKAGE_PENDING",
-      "actionable": true,
-      "next_action": "Prepare exact-SHA integrated handoff manifest and package; preserve all open Auditor/source-owner blockers.",
+      "status": "ENGINEERING_HANDOFF_READY_AUDITOR_SUBMISSION_PENDING",
+      "actionable": false,
+      "next_action": "Submit the exact-SHA manifest/package to the Independent Auditor and await independent review.",
       "blockers": [
-        "DEPENDENCY",
+        "AUDITOR_TOOL_UNAVAILABLE",
         "AUDITOR_AUTHORITY"
       ]
     }
   ],
   "selection": {
     "item_id": "EDIT-010",
-    "reason": "Engineering-actionable work for EDIT-001–009 is complete or explicitly blocked by Auditor/source-owner authority. The final integration package and exact-SHA manifest are prepared; remaining action is synchronized handoff, not acceptance.",
+    "reason": "The final Engineering package and exact mirror are verified; no remaining independent Engineering action is available before Auditor review.",
     "selection_evidence": [
-      "EDIT NCGS v1.7",
-      "Final integration package NCGS_LEVEL2_ENGINEERING_FINAL_INTEGRATION_PACKAGE_001_20270101.md",
-      "Handoff manifest NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
-      "CI #128 exact commit 8e5b37130ec322273d7d0895452a6a955413d54c",
-      "EAX archive records 118–120 verified"
+      "EDIT NCGS v1.8 blob 9a39129e4f37fe19d53b593cc7fa60e73438641a",
+      "Handoff manifest blob 92d22cce7973b3cbfd12f5e75248d49c406d6529",
+      "Checkpoint 029 blob 3c26b6c6aa63ad96793175a3b169d48d46e25cf8",
+      "NCVES mirror commit 5c196b38486321fa17cc2c5590957419122a4cfa",
+      "36/36 exact Git blob read-backs verified"
     ]
   },
   "execution": {
     "continuous_until_queue_exhausted": true,
-    "last_completed_item": "EDIT-001–009 Engineering work dispositioned; OD-012 F-006 correction and latest full CI #128 pass; EDIT-009 40-branch discovery complete; EDIT-010 integration package and 33-row handoff manifest created.",
-    "next_atomic_action": "Mirror current NCGS mandate/remediation/candidate/test/evidence artifacts into NCVES and read back exact content/blob SHAs; archive the final visible response in EAX; then submit the handoff manifest to Independent Auditor.",
-    "stop_reason": "NONE"
+    "last_completed_item": "EDIT-001–009 Engineering dispositions complete; EDIT-010 integration package, 34-row exact-SHA manifest and checkpoint 029 synchronized; 36/36 mirror artifacts verified.",
+    "next_atomic_action": "Transfer the exact-SHA handoff manifest/package to the Independent Auditor via its own plugin/session; wait for independent retests and resume Engineering only on new authorized findings.",
+    "stop_reason": "AUDITOR_AUTHORITY"
   },
   "sync": {
-    "documents_head": "ca39012219f72573b5fb1c122613dc4cfd129299",
-    "ncves_head": "4bd6e01d11aa4c61b0569ffe46938c0c664f974e",
-    "status": "PARTIAL",
-    "verified_pairs": []
+    "documents_head": "b8a4d0ac91d889718b846a1610c4d271abb0fb45",
+    "ncves_head": "5c196b38486321fa17cc2c5590957419122a4cfa",
+    "status": "VERIFIED",
+    "verified_pairs": [
+      {
+        "documents_path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md",
+        "ncves_path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md",
+        "blob_sha": "01940d6ecb0d4fda6cb5df54ee9dba33cfd06a59",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json",
+        "ncves_path": "contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json",
+        "blob_sha": "4ccd83c7324cd348883ee55cde75b31282e3c751",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/index/contract-index.rev040.engineering.json",
+        "ncves_path": "contracts/NCGS/index/contract-index.rev040.engineering.json",
+        "blob_sha": "c4e32173987419c0695bd9186fd2ee173bebb8a8",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/index/contract-index-expected-inventory.rev040.engineering.json",
+        "ncves_path": "contracts/NCGS/index/contract-index-expected-inventory.rev040.engineering.json",
+        "blob_sha": "37b2656a76b548808a13c703a872f7fad86e8427",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/validation/validate_registry_previews.py",
+        "ncves_path": "contracts/NCGS/validation/validate_registry_previews.py",
+        "blob_sha": "1f755c7406de3d48f16f2ac11ee8e219f1c84d91",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/validation/test_validate_registry_previews.py",
+        "ncves_path": "contracts/NCGS/validation/test_validate_registry_previews.py",
+        "blob_sha": "6419d0e570923925d3f2140d105e28c12f1b55be",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/validation/test_ncgs_document_control_consistency.py",
+        "ncves_path": "contracts/NCGS/validation/test_ncgs_document_control_consistency.py",
+        "blob_sha": "f89ff846e4e636a4ecb35807d421706097000e1a",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/evidence/NCGS_AUD_008_434_ROW_DISPOSITION_MAP.csv",
+        "ncves_path": "contracts/NCGS/remediation/evidence/NCGS_AUD_008_434_ROW_DISPOSITION_MAP.csv",
+        "blob_sha": "92299cac97e343c2c27a7f5422916e46e6a36eed",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md",
+        "blob_sha": "323594e16f7fa8f57cfea468d3684f4384e9c50a",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/EDIT NCGS.md",
+        "ncves_path": "contracts/NCGS/remediation/EDIT NCGS.md",
+        "blob_sha": "9a39129e4f37fe19d53b593cc7fa60e73438641a",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md",
+        "blob_sha": "34a0e0b834a6f3940aa7a83d881a120c953e4519",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_MASTER_TEST_REGISTER.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_MASTER_TEST_REGISTER.csv",
+        "blob_sha": "fc8030c459207241b270b705e4250bfa66afb4a2",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_RESPONSE_REGISTER.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_RESPONSE_REGISTER.csv",
+        "blob_sha": "aebf9fed5f1a4f4224fc9ee988800e98c57dac9d",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
+        "blob_sha": "e30a61fbbe2c9c1ec98ecbdc78c9fbece51da679",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/evidence/NCGS_F006_DOCUMENT_CONTROL_CORRECTION_001_20270101.md",
+        "ncves_path": "contracts/NCGS/remediation/evidence/NCGS_F006_DOCUMENT_CONTROL_CORRECTION_001_20270101.md",
+        "blob_sha": "98bb697b44fd23d024b4f4cf7206d8844aa056ed",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/evidence/NCGS_F010_IMPLEMENTATION_STATUS_ADDENDUM_002_20270101.md",
+        "ncves_path": "contracts/NCGS/remediation/evidence/NCGS_F010_IMPLEMENTATION_STATUS_ADDENDUM_002_20270101.md",
+        "blob_sha": "b3cc3378e7856d3dddaf6caf298297bc53d13358",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/evidence/NCGS_AUD_004_F049_RETRACTION_STATUS_CONTRADICTION_20261231.md",
+        "ncves_path": "contracts/NCGS/remediation/evidence/NCGS_AUD_004_F049_RETRACTION_STATUS_CONTRADICTION_20261231.md",
+        "blob_sha": "73999f624d12695627e7aae2b105f0043c820833",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/evidence/NCGS_ID_751_757_PROVENANCE_DISPOSITION_001_20270101.md",
+        "ncves_path": "contracts/NCGS/remediation/evidence/NCGS_ID_751_757_PROVENANCE_DISPOSITION_001_20270101.md",
+        "blob_sha": "19e3ca4d353c6b8a2b97e49902a97758a926f78c",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/evidence/NCGS_EDIT009_BRANCH_SCAN_REPORT_001_20270101.md",
+        "ncves_path": "contracts/NCGS/remediation/evidence/NCGS_EDIT009_BRANCH_SCAN_REPORT_001_20270101.md",
+        "blob_sha": "24294d7fa4507f7fce5ca046a40915418298bb39",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_EDIT009_COMPLETE_PATH_BLOB_CLASSIFICATION_MATRIX_20270101.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_EDIT009_COMPLETE_PATH_BLOB_CLASSIFICATION_MATRIX_20270101.csv",
+        "blob_sha": "baf95436b0d7bccd3fba24d4bc630b2e4465125f",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_TIP_REGISTER_20270101.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_TIP_REGISTER_20270101.csv",
+        "blob_sha": "d50e1c8666c9ece186546c24716f5c0a10b58955",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_PATH_BLOB_MATRIX_BATCH01_20270101.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_PATH_BLOB_MATRIX_BATCH01_20270101.csv",
+        "blob_sha": "fa0441ed81a8fbb266695ca1d92115f9718ca2b9",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_PATH_BLOB_MATRIX_BATCH02_20270101.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_PATH_BLOB_MATRIX_BATCH02_20270101.csv",
+        "blob_sha": "7abf2cc237d304b6e736fdc85db682ec070f36a6",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_PATH_BLOB_MATRIX_BATCH03_20270101.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_PATH_BLOB_MATRIX_BATCH03_20270101.csv",
+        "blob_sha": "c85de847ecf20ce2faafd99ae6c21230280efc3f",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_PATH_BLOB_MATRIX_BATCH04_20270101.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_EDIT009_BRANCH_PATH_BLOB_MATRIX_BATCH04_20270101.csv",
+        "blob_sha": "c01f039bd49dbc06977e84ff42804fb181bf4b3c",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/evidence/NCGS_RELATION_EDGE_SCHEMA_INVESTIGATION_20261231.md",
+        "ncves_path": "contracts/NCGS/remediation/evidence/NCGS_RELATION_EDGE_SCHEMA_INVESTIGATION_20261231.md",
+        "blob_sha": "956c902ff3d905bb8dd136e9b80fb0b44dca085e",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/evidence/NCGS_F006_CI_FAILURE_LOGS_RUNS_116_TO_121_20270101.txt",
+        "ncves_path": "contracts/NCGS/remediation/evidence/NCGS_F006_CI_FAILURE_LOGS_RUNS_116_TO_121_20270101.txt",
+        "blob_sha": "22099f047ae40c5da83316d2560b5d02981276d1",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/evidence/NCGS_F006_CI_RUN_122_FAILURE_LOG_20270101.txt",
+        "ncves_path": "contracts/NCGS/remediation/evidence/NCGS_F006_CI_RUN_122_FAILURE_LOG_20270101.txt",
+        "blob_sha": "bbf59e04593de402b1332634fae33fa7d978e3e2",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDIT065_REMEDIATION_REGISTER.md",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDIT065_REMEDIATION_REGISTER.md",
+        "blob_sha": "ffeb1846e98163b193b6244511d552dabcfce2e6",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_READINESS.md",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_READINESS.md",
+        "blob_sha": "05ca035b7cf14d07cac4686cde97aca2e1f1a9f3",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_CONTINUITY_INDEX.md",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_CONTINUITY_INDEX.md",
+        "blob_sha": "016c76891d29c4d44fff6d34af418a169f00cf91",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_029_20270101.md",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_029_20270101.md",
+        "blob_sha": "3c26b6c6aa63ad96793175a3b169d48d46e25cf8",
+        "content_equal": true
+      },
+      {
+        "documents_path": "Prompts/001_engineering_ncgs_promt.md",
+        "ncves_path": "Prompts/001_engineering_ncgs_promt.md",
+        "blob_sha": "852046e001ee062c30b9fb9200b36472743b1c05",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_FINAL_INTEGRATION_PACKAGE_001_20270101.md",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_FINAL_INTEGRATION_PACKAGE_001_20270101.md",
+        "blob_sha": "e4157f946353bb9af806ffaebaed6ddf175a5dee",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
+        "blob_sha": "92d22cce7973b3cbfd12f5e75248d49c406d6529",
+        "content_equal": true
+      }
+    ]
   },
   "archive": {
     "status": "RECOVERED_VERIFIED",

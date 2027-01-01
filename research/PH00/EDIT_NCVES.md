@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.2.5  
+**Revision:** 0.2.6  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1390,3 +1390,41 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - No new EDIT ID is created; the register remains 86 unique sequential IDs, NCVES-EDIT-0001…0086.
 
 **End of EDIT NCVES Rev0.2.5.**
+
+ 
+## 18. Rev0.2.6 — mandate and execution-protocol consistency corrections
+
+**Package:** NCVES-PKG-MCP-CONTROL-CONSISTENCY-001  
+**Pre-write branch heads:** NCVES `e30480fa83f69a87c942d21ccb92d81f5413bd6a`; Documents `dbeca8a32fd1ef95b16f8599779759fd1e052014`.
+
+### NCVES-EDIT-0087 — Engineering Mandate Rev0.7.5 contains inconsistent successor metadata and gate references
+
+- **Source:** `specifications/NCVES_ENGINEERING_MANDATE_Rev0.7.5.md`; shared blob `44dd2b0dd220afd03530b82ea2315da0307002ff`; Documents mirror `мандаты/NCVES_ENGINEERING_MANDATE_Rev0.7.5.md`.
+- **Observed:** header mirror path points to Rev0.7.4; normative-effect line points to Rev0.7.4; §49.1 calls the document Rev0.7.4; §49.3 and §49.5 list only 12 gates although the pinned gate register has 13; §49.9 pins protocol Rev0.1.0; §49.11 references the older protocol; section end labels disagree with the document revision.
+- **Impact:** the proposed mandate does not provide a self-consistent version and control binding. It is not safe to treat the draft as a complete activation candidate.
+- **Required correction:** publish immutable successor Rev0.7.6 with correct canonical/mirror paths, active-revision statement, 13-gate enumeration, and exact companion protocol/register pins. Keep Rev0.7.1 active until explicit Owner approval and activation evidence.
+- **Engineering artifact:** Rev0.7.6, shared blob `f6c1826f97c7d225badcd4aebc56dfd61074ba95`; NCVES commit `e30480fa83f69a87c942d21ccb92d81f5413bd6a`; Documents commit `dbeca8a32fd1ef95b16f8599779759fd1e052014`.
+- **Status:** ENGINEERING_FIXED / RETEST_REQUIRED.
+- **Auditor disposition:** NOT YET REVIEWED.
+- **Owner approval / activation:** NOT RECORDED; Rev0.7.6 remains DRAFT / NON-NORMATIVE.
+
+### NCVES-EDIT-0088 — MCP Rev0.1.1 omits Gate-13 from the mandatory per-package control record
+
+- **Source:** `research/PH00/NCVES_MANDATE_EXECUTION_CONTROL_PROTOCOL_Rev0.1.1.md`; shared blob `cd25bb6d563462cf4b31f5ec07871c6ff5419c15`; Documents mirror at the matching PH00 path.
+- **Observed:** §3 defines MCP-GATE-13, but §4 requires the per-package control record to contain only MCP-GATE-01…12. §1.3 and §7 also refer only to Rev0.7.3 as the draft successor, which becomes stale as later proposals are published.
+- **Impact:** the mandatory per-package evidence record can omit the branch-targeting gate; successor-status references are not future-safe.
+- **Required correction:** publish immutable successor protocol Rev0.1.2 with MCP-GATE-01…13 in the per-package control record and generalized successor-draft status references. Keep Gate Register Rev0.1.1 (13 gates) unchanged.
+- **Engineering artifact:** protocol Rev0.1.2, shared blob `ae5ca56880e58adbac19fe5bbd9f6126cc948859`; NCVES commit `48b32f22c0e9522acca72fc28323bbb9f108e6ec`; Documents commit `22dd529f52d6941e5c14c31e1a728d5156aca9a1`.
+- **Status:** ENGINEERING_FIXED / RETEST_REQUIRED.
+- **Auditor disposition:** NOT YET REVIEWED.
+- **Activation:** Rev0.1.2 is a proposed successor; Rev0.1.1 remains the previously Owner-directed procedure pending explicit review/acceptance.
+
+### Rev0.2.6 register count and governance boundary
+
+- Previous records: NCVES-EDIT-0001…0086 retained unchanged.
+- New records: NCVES-EDIT-0087…0088.
+- Current total: 88 unique sequential stable EDIT IDs, 0001…0088; no gaps or duplicates.
+- No Independent Auditor finding, frozen test result, formal gate, phase, System Contract, Roadmap, Owner Decision, release or deployment is closed or accepted by this register update.
+- NCVES-INC-001 remains OPEN / WAITING_OWNER for any main-branch cleanup. No cleanup or revert was performed.
+
+**End of EDIT NCVES Rev0.2.6.**

@@ -1,18 +1,18 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.1.0  
+**Revision:** 0.2.0  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
 **Canonical NCVES path:** `research/PH00/EDIT_NCVES.md`  
 **Documents mirror path:** `ncves отчеты/исследования/PH00/EDIT_NCVES.md`  
 **Baseline NCVES branch:** `engineering/ncves-ph00-layer00-rev050-20261226`  
-**Baseline NCVES HEAD:** `4980a3a7bbd8d41b7e70221d6e6d2265a7812afe`  
+**Baseline NCVES HEAD:** `2b883991154fabb54180a1cec31d63524dd2d172`  
 **Baseline Documents branch:** `engineering/ncves-ph00-layer00-rev050-20261226`  
-**Baseline Documents HEAD:** `84021ca31e9a51d1ba99d4b1eead3984cc6928a6`  
+**Baseline Documents HEAD:** `200e9d9d5ba1cf9d56265518e72314c6035accd5`  
 **Created:** 2027-01-01  
-**Purpose:** Один общий, проверяемый список проблем, выявленных по ходу NCVES-аудитов и инженерной работы. Инженер использует его как рабочую очередь исправлений; аудитор независимо проверяет результат.
+**Purpose:** Полный координационный индекс подтверждённых проблем, частично исправленных замечаний, owner/auditor blockers и отдельно маркированных улучшений, выявленных в доступных NCVES source records. EDIT не заменяет и не отменяет ни один исходный документ, реестр, отчёт, контракт, решение или evidence artifact.
 
 ---
 
@@ -240,4 +240,876 @@ FND-003 не закрывается только из-за обновления 
 - Rev0.1.0 — initial owner-directed working register; captures FND-003 audit findings AUD-001…AUD-007. Does not close or alter any source finding.
 - Next revisions — append new findings, engineering remediation events, auditor retests and verified closure evidence without deleting historical content.
 
-**End of EDIT NCVES.**
+
+
+
+## 11. Расширенный NCVES issue inventory — Rev0.2.0
+
+### 11.1. Что охвачено
+
+Эта редакция добавляет в EDIT все 47 записей из NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv (47/47), сохраняя исходные Finding IDs, source statuses, Engineering states и Auditor dispositions. Также отдельно добавлены восемь ранних PH-00 findings из coverage-gap review, Batch008 quality/sequence blockers, branch-integration blocker, Audit-028 recovery gap, 38 frozen-test recovery task и задача завершить общий repository-wide inventory. Вместе с первоначальными EDIT-0001…0007 реестр содержит 68 записей.
+
+**Важно:** EDIT — только координационный индекс. Он не заменяет и не переписывает source finding registers, audit reports, remediation inventories, requirements, contracts, roadmap, Owner Decision Register, Oracle/test registers, evidence, session logs или manifests. Каждая запись ниже сохраняет ссылку на исходный ID и источник. Если исходная запись говорит UNKNOWN, OPEN, PENDING, NOT EXECUTED или WAITING_OWNER, EDIT не повышает её статус.
+
+### 11.2. Правило статуса
+
+OPEN означает, что исходный вопрос или остаточная часть ещё не закрыты. AUDITOR_VERIFIED означает только то, что конкретная ограниченная коррекция прошла независимую проверку; это не закрывает более широкий parent finding, PH-00, gate или фазу. WAITING_OWNER и BLOCKED не могут быть сняты инженером без требуемого решения/предпосылки. Инженерские статусы и аудиторские disposition ниже показаны раздельно.
+
+### 11.3. Перенесённые 47 записей из Audit-032 inventory
+
+### NCVES-EDIT-0008 — README and validator still pin legacy tracker; current Rev0.3.0 tracker is not validated, reports Gate08 conflict and references Mandate Rev0.5.0.
+
+- **Source finding:** `NCVES-AUDIT-032-F-001`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** FIXED_PENDING_AUDIT / OWNER DIRECTION APPLIED / EXACT-CURRENT-HEAD CI PASS
+- **Engineering state:** TRACKER REV0.4.2 / README REV0.2.3 / VALIDATOR REV0.2.3 / CI RUN 52969242409 PASS / AUDITOR RETEST PENDING
+- **Auditor disposition:** OPEN
+- **Observed condition:** README and validator still pin legacy tracker; current Rev0.3.0 tracker is not validated, reports Gate08 conflict and references Mandate Rev0.5.0.
+- **Required action / residual work:** Gate-08 Independent review label and tracker/README/validator alignment implemented under ODR-REQ-001 Option A; CI run 52969242409 passed on exact current branch HEAD 1a879df6e58e3a7391197715df4a8a8b7805aa4d. Gate remains NOT STARTED / OPEN / NOT ACCEPTED; Oracle independence NOT ESTABLISHED.
+- **Next action:** Independent Auditor retests the exact current tracker, README, validator, Owner disposition and exact-head CI evidence.
+- **Exit / retest criterion:** Auditor verifies source alignment and acceptance criteria; no Gate pass or PH-00 acceptance until separately authorized.
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0009 — Non-PH00 matrix canonical-ID/work-item identity correction.
+
+- **Source finding:** `NCVES-AUDIT-031-F-001`
+- **Severity:** MEDIUM.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** OPEN
+- **Engineering state:** AUDITOR_VERIFIED_NARROW_CORRECTION / NO_NEW_CHANGE_AUTHORIZED
+- **Auditor disposition:** VERIFIED_CORRECTED
+- **Observed condition:** Non-PH00 matrix canonical-ID/work-item identity correction.
+- **Required action / residual work:** Current 16-row matrix and validator checks verified.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** Exact source and auditor evidence preserved; no broader acceptance implied
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0010 — Duplicate gate assignment validation.
+
+- **Source finding:** `NCVES-AUDIT-031-F-002`
+- **Severity:** LOW.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** OPEN
+- **Engineering state:** AUDITOR_VERIFIED_NARROW_CORRECTION / NO_NEW_CHANGE_AUTHORIZED
+- **Auditor disposition:** VERIFIED_CORRECTED
+- **Observed condition:** Duplicate gate assignment validation.
+- **Required action / residual work:** Current validator and matrix duplicate checks verified.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** Exact source and auditor evidence preserved; no broader acceptance implied
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0011 — SYS180 lacks dedicated decision-record work item.
+
+- **Source finding:** `NCVES-AUDIT-031-F-003`
+- **Severity:** MEDIUM.
+- **EDIT status:** **WAITING_OWNER**.
+- **Source status:** OPEN
+- **Engineering state:** WAITING_OWNER
+- **Auditor disposition:** OPEN
+- **Observed condition:** SYS180 lacks dedicated decision-record work item.
+- **Required action / residual work:** Create dedicated WI or obtain Owner-approved mapping; PH09-WI001 candidate only.
+- **Next action:** Do not invent a WI or map to adjacent work
+- **Exit / retest criterion:** Dedicated authorized WI or explicit Owner-approved mapping with exact roadmap/register evidence
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0012 — SYS186/SYS187 model scope and historical omission statement.
+
+- **Source finding:** `NCVES-AUDIT-031-F-004`
+- **Severity:** MEDIUM.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** OPEN
+- **Engineering state:** AUDITOR_VERIFIED_NARROW_CORRECTION / NO_NEW_CHANGE_AUTHORIZED
+- **Auditor disposition:** VERIFIED_CORRECTED_NARROW
+- **Observed condition:** SYS186/SYS187 model scope and historical omission statement.
+- **Required action / residual work:** Current extension model includes both IDs; conceptual model records scope boundary.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** Exact source and auditor evidence preserved; no broader acceptance implied
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0013 — RDX handoff, PR topology and current-head linkage.
+
+- **Source finding:** `NCVES-AUDIT-031-F-005`
+- **Severity:** MEDIUM.
+- **EDIT status:** **BLOCKED**.
+- **Source status:** PARTIAL / RDX RESPONSE READY / PR TARGET BLOCKED BY BRANCH DIVERGENCE
+- **Engineering state:** CURRENT-HEAD CI PASS / RDX RESPONSE PREPARED / NO PR CREATED
+- **Auditor disposition:** PARTIAL_OPEN
+- **Observed condition:** RDX handoff, PR topology and current-head linkage.
+- **Required action / residual work:** Current branch diverges from main (839 ahead/2 behind) and previous PH-00 integration branch (660 ahead/7 behind); no safe PR base selected.
+- **Next action:** Publish complete Engineer-to-Auditor RDX report on Documents main; request Owner direction for integration target separately.
+- **Exit / retest criterion:** LATEST points to exact response; PR/integration base explicitly Owner-approved; no main mutation.
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0014 — Foundation validator source/negative-case defect.
+
+- **Source finding:** `NCVES-PH00-F-001`
+- **Severity:** HIGH.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** OPEN
+- **Engineering state:** AUDITOR_VERIFIED_NARROW_CORRECTION / NO_NEW_CHANGE_AUTHORIZED
+- **Auditor disposition:** VERIFIED_CORRECTED
+- **Observed condition:** Foundation validator source/negative-case defect.
+- **Required action / residual work:** Current source and exact-head CI evidence verified; no runtime acceptance inferred.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** Exact source and auditor evidence preserved; no broader acceptance implied
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0015 — Strict CSV parser and malformed-input handling.
+
+- **Source finding:** `NCVES-PH00-F-002`
+- **Severity:** MEDIUM.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** OPEN
+- **Engineering state:** AUDITOR_VERIFIED_NARROW_CORRECTION / NO_NEW_CHANGE_AUTHORIZED
+- **Auditor disposition:** VERIFIED_CORRECTED
+- **Observed condition:** Strict CSV parser and malformed-input handling.
+- **Required action / residual work:** Current parser and negative fixtures verified in source/CI.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** Exact source and auditor evidence preserved; no broader acceptance implied
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0016 — 310 system requirements lack complete quality attributes and accepted verification routes.
+
+- **Source finding:** `NCVES-PH00-F-003`
+- **Severity:** HIGH.
+- **EDIT status:** **OPEN**.
+- **Source status:** OPEN
+- **Engineering state:** WAITING_OWNER / WAITING_AUDITOR / SOURCE EVIDENCE
+- **Auditor disposition:** OPEN
+- **Observed condition:** 310 system requirements lack complete quality attributes and accepted verification routes.
+- **Required action / residual work:** Requirements remain proposed/draft-only/not-recorded.
+- **Next action:** Continue only discrete evidence gathering that does not change protected decisions; no acceptance claims
+- **Exit / retest criterion:** Requirement quality/origin/threat/test/oracle/ODR evidence complete, executed where required, independent review and Owner acceptance
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0017 — Requirement source provenance and stakeholder mapping incomplete.
+
+- **Source finding:** `NCVES-PH00-F-004`
+- **Severity:** HIGH.
+- **EDIT status:** **OPEN**.
+- **Source status:** OPEN
+- **Engineering state:** WAITING_OWNER / WAITING_AUDITOR / SOURCE EVIDENCE
+- **Auditor disposition:** OPEN
+- **Observed condition:** Requirement source provenance and stakeholder mapping incomplete.
+- **Required action / residual work:** 310 origins not established; 35 candidate links unaccepted; 275 unmapped.
+- **Next action:** Continue only discrete evidence gathering that does not change protected decisions; no acceptance claims
+- **Exit / retest criterion:** Requirement quality/origin/threat/test/oracle/ODR evidence complete, executed where required, independent review and Owner acceptance
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0018 — Threat/data-flow model remains untested and unaccepted.
+
+- **Source finding:** `NCVES-PH00-F-005`
+- **Severity:** HIGH.
+- **EDIT status:** **OPEN**.
+- **Source status:** OPEN
+- **Engineering state:** WAITING_OWNER / WAITING_AUDITOR / SOURCE EVIDENCE
+- **Auditor disposition:** OPEN
+- **Observed condition:** Threat/data-flow model remains untested and unaccepted.
+- **Required action / residual work:** 15 proposed threat rows; no tests or Owner acceptance.
+- **Next action:** Continue only discrete evidence gathering that does not change protected decisions; no acceptance claims
+- **Exit / retest criterion:** Requirement quality/origin/threat/test/oracle/ODR evidence complete, executed where required, independent review and Owner acceptance
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0019 — Acceptance suite and readiness evidence absent.
+
+- **Source finding:** `NCVES-PH00-F-006`
+- **Severity:** HIGH.
+- **EDIT status:** **OPEN**.
+- **Source status:** OPEN
+- **Engineering state:** WAITING_OWNER / WAITING_AUDITOR / SOURCE EVIDENCE
+- **Auditor disposition:** OPEN
+- **Observed condition:** Acceptance suite and readiness evidence absent.
+- **Required action / residual work:** 55 definitions all NOT_EXECUTED; 33 readiness cases all NOT_READY/NOT_EXECUTED.
+- **Next action:** Continue only discrete evidence gathering that does not change protected decisions; no acceptance claims
+- **Exit / retest criterion:** Requirement quality/origin/threat/test/oracle/ODR evidence complete, executed where required, independent review and Owner acceptance
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0020 — Independent Oracle registry and instances absent.
+
+- **Source finding:** `NCVES-PH00-F-007`
+- **Severity:** HIGH.
+- **EDIT status:** **OPEN**.
+- **Source status:** OPEN
+- **Engineering state:** WAITING_OWNER / WAITING_AUDITOR / SOURCE EVIDENCE
+- **Auditor disposition:** OPEN
+- **Observed condition:** Independent Oracle registry and instances absent.
+- **Required action / residual work:** Zero registered Oracle instances.
+- **Next action:** Continue only discrete evidence gathering that does not change protected decisions; no acceptance claims
+- **Exit / retest criterion:** Requirement quality/origin/threat/test/oracle/ODR evidence complete, executed where required, independent review and Owner acceptance
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0021 — Owner decisions remain pending and are not linked to full affected requirement set.
+
+- **Source finding:** `NCVES-PH00-F-008`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** OPEN
+- **Engineering state:** WAITING_OWNER / WAITING_AUDITOR / SOURCE EVIDENCE
+- **Auditor disposition:** OPEN
+- **Observed condition:** Owner decisions remain pending and are not linked to full affected requirement set.
+- **Required action / residual work:** 15 ODR rows pending; zero decisions.
+- **Next action:** Continue only discrete evidence gathering that does not change protected decisions; no acceptance claims
+- **Exit / retest criterion:** Requirement quality/origin/threat/test/oracle/ODR evidence complete, executed where required, independent review and Owner acceptance
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0022 — Gate08 label/criteria and phase-tracker alignment remain inconsistent.
+
+- **Source finding:** `NCVES-PH00-F-009`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** FIXED_PENDING_AUDIT / OWNER DIRECTION APPLIED / EXACT-CURRENT-HEAD CI PASS
+- **Engineering state:** TRACKER REV0.4.2 / README REV0.2.3 / VALIDATOR REV0.2.3 / CI RUN 52969242409 PASS / AUDITOR RETEST PENDING
+- **Auditor disposition:** REOPENED_PARTIAL
+- **Observed condition:** Gate08 label/criteria and phase-tracker alignment remain inconsistent.
+- **Required action / residual work:** Gate-08 Independent review label and tracker/README/validator alignment implemented under ODR-REQ-001 Option A; CI run 52969242409 passed on exact current branch HEAD 1a879df6e58e3a7391197715df4a8a8b7805aa4d. Gate remains NOT STARTED / OPEN / NOT ACCEPTED; Oracle independence NOT ESTABLISHED.
+- **Next action:** Independent Auditor retests the exact current tracker, README, validator, Owner disposition and exact-head CI evidence.
+- **Exit / retest criterion:** Auditor verifies source alignment and acceptance criteria; no Gate pass or PH-00 acceptance until separately authorized.
+- **Source record:** `research/PH00/NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0023 — B05 evidence matrix cites NASA configuration management without a corresponding source-register record
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-002`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED / ORIGINAL B05 SOURCE ATTRIBUTION UNKNOWN
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B05 evidence matrix cites NASA configuration management without a corresponding source-register record
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0024 — PH-00 research packages retain historical Roadmap Rev1.0.0 inputs; current alignment requires Rev1.2.0
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-003`
+- **Severity:** HIGH.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED / OWNER-DIRECTED SUCCESSOR PREPARED / BROADER FINDING OPEN
+- **Engineering state:** SUCCESSOR REVIEW REPORT/MATRIX AND DEDICATED WI PROPOSAL PREPARED / AUDITOR REVIEW PENDING
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** PH-00 research packages retain historical Roadmap Rev1.0.0 inputs; current alignment requires Rev1.2.0
+- **Required action / residual work:** Broader historical and cross-batch research-to-roadmap alignment remains unresolved; no final PH-11 WI ID or mapping promotion.
+- **Next action:** Independent Auditor reviews the SYS-148…SYS-150 successor matrix and risk taxonomy/schema/lifecycle proposal; continue remaining cross-batch FND-003 alignment separately.
+- **Exit / retest criterion:** Auditor verifies the Owner-directed correction, no final WI ID/mapping promotion, no normative changes, and all broader historical alignment residuals are closed or explicitly UNKNOWN.
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0025 — B06 source S-04 title and URL identify different SHACL editions
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-004`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED / ORIGINAL B06 SOURCE INTENT UNKNOWN
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B06 source S-04 title and URL identify different SHACL editions
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0026 — B05/B06 source records omit per-source access dates and claim-level section locators
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-005`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED BY REVIEW SOURCE REGISTER REV0.2.0 / OPEN
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B05/B06 source records omit per-source access dates and claim-level section locators
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0027 — Review matrix exact_requirement_declaration field contains NOT_FOUND for all 16 rows despite pinned declarations being available in Contract Rev0.3.0
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-006`
+- **Severity:** HIGH.
+- **EDIT status:** **OPEN**.
+- **Source status:** RETESTED / EXACT CONTRACT & REGISTER MATCH; NEGATIVE TESTS AND DUAL-REPO READ-BACK PASS; INDEPENDENT REVIEW PENDING
+- **Engineering state:** PARTIAL / AUDITOR NARROW RETEST VERIFIED / RESIDUAL OPEN
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** Review matrix exact_requirement_declaration field contains NOT_FOUND for all 16 rows despite pinned declarations being available in Contract Rev0.3.0
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Retain Audit032 T23 evidence; continue only under source-backed research authority
+- **Exit / retest criterion:** Independent Auditor closes broader finding after semantic review and evidence
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0028 — SYS-036 research interpretation does not distinguish source-issued revision timestamps from retrieval timestamps
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-007`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** OPEN / CLARIFICATION ADDED TO REVISION PACKAGE
+- **Engineering state:** PARTIAL / CLARIFICATION PUBLISHED / TEST VECTORS NOT EXECUTED
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** SYS-036 research interpretation does not distinguish source-issued revision timestamps from retrieval timestamps
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Use clarification addendum; identify a source-specific case and authorized test route before claiming PASS
+- **Exit / retest criterion:** Adversarial vectors executed against authoritative source-specific semantics; Auditor and Owner review as required
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0029 — Review matrix roadmap mappings use shortened work-item labels rather than exact Rev1.2.0 IDs
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-008`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** RETESTED / EXACT ROADMAP ID MATCH AND DUAL-REPO READ-BACK PASS; INDEPENDENT REVIEW PENDING
+- **Engineering state:** PARTIAL / AUDITOR NARROW RETEST VERIFIED / SEMANTIC MAPPING OPEN
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** Review matrix roadmap mappings use shortened work-item labels rather than exact Rev1.2.0 IDs
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Retain Audit032 T24; do not promote candidate WIs/Gates
+- **Exit / retest criterion:** Owner-approved semantic mapping and independent review
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0030 — B06 SYS-062 cites a NASA waiver analogy without a corresponding source in the B06 bibliography
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-009`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED / ORIGINAL SOURCE UNKNOWN
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B06 SYS-062 cites a NASA waiver analogy without a corresponding source in the B06 bibliography
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0031 — B06 report Rev0.2.0 path was published with unrelated B05/B06 review report content
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-010`
+- **Severity:** HIGH.
+- **EDIT status:** **OPEN**.
+- **Source status:** RETESTED / MISLABELLED REV0.2.0 FAILS IDENTITY CHECK; CORRECT REV0.2.1 PASSES; DUAL-REPO READ-BACK PASS; INDEPENDENT REVIEW PENDING
+- **Engineering state:** PARTIAL / AUDITOR NARROW RETEST VERIFIED / RESIDUAL OPEN
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B06 report Rev0.2.0 path was published with unrelated B05/B06 review report content
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Retain Audit032 T25; preserve historical Rev0.2.0 artifact
+- **Exit / retest criterion:** Auditor verifies residual provenance and package scope; no historical rewrite
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0032 — B06 SYS-060 cites NIST repeatability guidance without a source record in B06 §9
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-011`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED / NIST CLAIM REMOVED IN B06 REV0.2.2
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B06 SYS-060 cites NIST repeatability guidance without a source record in B06 §9
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0033 — B06 SYS-056/SYS-059 roadmap mapping claims conflict with Requirements Register candidate mappings
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-012`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** OWNER-DIRECTED SUCCESSOR CORRECTION PREPARED / AUDITOR RETEST PENDING
+- **Engineering state:** B06 REPORT / EVIDENCE MATRIX / REVIEW REPORT / REVIEW MATRIX SUCCESSORS PREPARED / NOT AUDITOR VERIFIED
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B06 SYS-056/SYS-059 roadmap mapping claims conflict with Requirements Register candidate mappings
+- **Required action / residual work:** Semantic adequacy of the remaining Requirements Register candidate IDs remains unaccepted; no mapping promotion.
+- **Next action:** Auditor verifies SYS-056/SYS-059 successor rows, no active WI-003 candidate, exact register candidate set, and no normative source mutation.
+- **Exit / retest criterion:** Auditor independently confirms the correction and residual limitations; finding closure remains Auditor-controlled.
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0034 — B07 source bibliography lacks per-source access dates and claim-level section locators
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-013`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED BY SYS063-SYS071 REVIEW SOURCE REGISTER / ORIGINAL REPORT UNCHANGED
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B07 source bibliography lacks per-source access dates and claim-level section locators
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0035 — B08/B09/B10/B11/B12/B13 source bibliographies lack per-source access dates and exact claim-level locators
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-014`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED BY SYS148-SYS150 REVIEW SOURCE REGISTER / ORIGINAL B13 BIBLIOGRAPHY UNCHANGED
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B08/B09/B10/B11/B12/B13 source bibliographies lack per-source access dates and exact claim-level locators
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0036 — B08 S-02 publication identifier does not match the edition returned by its URL
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-015`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED BY SOURCE IDENTITY ADDENDUM / ORIGINAL REPORT UNCHANGED
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B08 S-02 publication identifier does not match the edition returned by its URL
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0037 — B09/B12 NIST SP 800-53 citations do not identify exact Release 5.2.0 catalog version
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-016`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** OPEN / ORIGINAL RESEARCHER VERSION ATTRIBUTION UNKNOWN
+- **Engineering state:** PARTIAL / SUPPLEMENTAL NIST 5.2.0 VERIFIED / ORIGINAL ATTRIBUTION UNKNOWN
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B09/B12 NIST SP 800-53 citations do not identify exact Release 5.2.0 catalog version
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve reported generic citations and 5.2.0 review-only sources separately
+- **Exit / retest criterion:** Original consulted version established from contemporaneous records or formally retained as UNKNOWN; no retrospective attribution
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0038 — B09/B10/B11/B12 PROV-O citations lack corresponding source-register entries
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-017`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED FOR REVIEW / ORIGINAL ATTRIBUTION UNKNOWN
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B09/B10/B11/B12 PROV-O citations lack corresponding source-register entries
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0039 — B10 SYS-117 cites NIST audit controls without a corresponding source-register record
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-018`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED FOR REVIEW / ORIGINAL SOURCE ATTRIBUTION UNKNOWN
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B10 SYS-117 cites NIST audit controls without a corresponding source-register record
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0040 — B11/B12 PROV-DM and B11 PREMIS citations lack corresponding source-register entries
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-019`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED FOR REVIEW / ORIGINAL SOURCE ATTRIBUTION UNKNOWN
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B11/B12 PROV-DM and B11 PREMIS citations lack corresponding source-register entries
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0041 — B12 SYS-145 cites NASA verification/validation guidance without a source-register record
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-020`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED FOR REVIEW / ORIGINAL SOURCE ATTRIBUTION UNKNOWN
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B12 SYS-145 cites NASA verification/validation guidance without a source-register record
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0042 — B12 SYS-146 cites NIST AI RMF lifecycle guidance without a source-register record
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-021`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED FOR REVIEW / ORIGINAL SOURCE ATTRIBUTION UNKNOWN
+- **Engineering state:** PARTIAL / WAITING SOURCE ATTRIBUTION OR ORIGINAL RECORD
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B12 SYS-146 cites NIST AI RMF lifecycle guidance without a source-register record
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Preserve review-only supplemental records; search bounded authoritative source history; never infer original researcher intent
+- **Exit / retest criterion:** Original source provenance established or explicitly dispositioned UNKNOWN by authorized decision; source register and evidence references exact
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0043 — B12 SYS-143 review matrix references a source ID absent from its source register
+
+- **Source finding:** `NCVES-ENG-RESEARCH-FND-022`
+- **Severity:** MEDIUM.
+- **EDIT status:** **OPEN**.
+- **Source status:** PARTIALLY REMEDIATED / MATRIX REV0.1.1 SOURCE IDS RESOLVE 8/8; DUAL-REPOSITORY EXACT READ-BACK VERIFIED; INDEPENDENT REVIEW PENDING
+- **Engineering state:** PARTIAL / AUDITOR NARROW RETEST VERIFIED / RESIDUAL OPEN
+- **Auditor disposition:** PARTIALLY_REMEDIATED_RESIDUAL_OPEN
+- **Observed condition:** B12 SYS-143 review matrix references a source ID absent from its source register
+- **Required action / residual work:** Original source attribution and/or semantic research closure remains unresolved.
+- **Next action:** Retain Audit032 T26; no source-version attribution inferred
+- **Exit / retest criterion:** Independent Auditor verifies residual provenance and package semantics
+- **Source record:** `research/PH00/NCVES_PH00_RESEARCH_FINDING_REGISTER_Rev0.2.30_DRAFT.csv` @ blob `eac111f17f9aae7721591544d8c933c13ee70792`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0044 — Stale Batch007 package navigation
+
+- **Source finding:** `NCVES-B007-REC-F001`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** Batch007 package navigation
+- **Engineering state:** REMEDIATED_BY_SUCCESSOR_REPORT; HISTORICAL_SNAPSHOTS_RETAINED
+- **Auditor disposition:** SUCCESSOR_CREATED; CROSS_REPOSITORY_READBACK_PENDING
+- **Observed condition:** Current-package navigation text references the earlier deep-quality matrix Rev0.1.0 and split acceptance inputs rather than the integrated successor package Rev0.2.0. The earlier reports are preserved historical snapshots; their text is not silently rewritten.
+- **Required action / residual work:** NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.2.0_DRAFT.md; NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.3.0_DRAFT.md; No source Contract, Register, Worksheet, Traceability, Roadmap, Mandate, or Owner Decision changed.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** SUCCESSOR_CREATED; CROSS_REPOSITORY_READBACK_PENDING
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0045 — Noncanonical numeric requirement IDs in traceability matrix
+
+- **Source finding:** `NCVES-B007-REC-F002`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** Batch007 atomicity/traceability matrix
+- **Engineering state:** REMEDIATED_IN_REV0.2.0_SUCCESSOR; REV0.1.0_PRESERVED
+- **Auditor disposition:** SUCCESSOR_CREATED; STRUCTURAL_AND_CROSS_REPOSITORY_READBACK_PENDING
+- **Observed condition:** The requirement_id column contains numeric-only values 151–175 instead of the canonical native identifiers NCVES-SYS-151–NCVES-SYS-175 used by the source Register and companion Batch007 matrices.
+- **Required action / residual work:** NCVES_SYS288_BATCH007_TRACEABILITY_ATOMICITY_MATRIX_Rev0.2.0_DRAFT.csv; Only the identifier representation is normalized; all other source row values are preserved. No new requirement, phase, gate, WI, priority, risk, applicability, or Owner decision is created.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** SUCCESSOR_CREATED; STRUCTURAL_AND_CROSS_REPOSITORY_READBACK_PENDING
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0046 — Revision metadata mismatch between path and document body
+
+- **Source finding:** `NCVES-B007-REC-F003`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** Batch007 current-package artifact identity
+- **Engineering state:** REMEDIATED_BY_REV0.5.0_SUCCESSOR; REV0.4.0_PRESERVED_AS_HISTORICAL_SNAPSHOT
+- **Auditor disposition:** SOURCE_HEADER_AND_PATH_COMPARED; SUCCESSOR_CREATED; CROSS_REPOSITORY_READBACK_REQUIRED
+- **Observed condition:** The repository path and filename identify Rev0.4.0, while the document's own Revision field declares Rev0.3.0. The body also contains Session 036 material, proving that the file is a later successor than its header claims.
+- **Required action / residual work:** NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.5.0_DRAFT.md; No normative source, Owner-controlled field, contract, roadmap, register, worksheet or Owner Decision changed.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** SOURCE_HEADER_AND_PATH_COMPARED; SUCCESSOR_CREATED; CROSS_REPOSITORY_READBACK_REQUIRED
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0047 — Stale Master Quality Status navigation
+
+- **Source finding:** `NCVES-B007-REC-F004`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** Batch007 master quality status navigation
+- **Engineering state:** REMEDIATED_BY_REV0.4.0_STATUS_SUCCESSOR; REV0.3.0_PRESERVED_AS_HISTORICAL_SNAPSHOT
+- **Auditor disposition:** SOURCE_REFERENCES_RECONCILED; SUCCESSOR_CREATED; CROSS_REPOSITORY_READBACK_REQUIRED
+- **Observed condition:** The current status report still points to Current-Package Reconciliation Rev0.2.0 as a pending artifact and omits the already published Rev0.4.0 path, Session 036 architecture review, source/stakeholder reassessment Rev0.2.3 and current rationale/architecture successors.
+- **Required action / residual work:** NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.4.0_DRAFT.md; NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.5.0_DRAFT.md; No normative source, Owner-controlled field, contract, roadmap, register, worksheet or Owner Decision changed.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** SOURCE_REFERENCES_RECONCILED; SUCCESSOR_CREATED; CROSS_REPOSITORY_READBACK_REQUIRED
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0048 — Unapproved cross-context scope overlap and missing accepted crosswalk
+
+- **Source finding:** `NCVES-B007-REC-F005`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Source status:** Batch007 historical source and traceability boundary
+- **Engineering state:** PARTIALLY REMEDIATED / OPEN; CROSS-CONTEXT EVIDENCE RECONCILED; BOTH DRAFT CONTEXTS PRESERVED; OWNER DECISION REQUIRED BEFORE ANY MAPPING PROMOTION OR IMPORT
+- **Auditor disposition:** CROSS-CONTEXT REVIEW PUBLISHED; exact source blobs and current/historical model snapshots verified; four SYS rows compared; 0 direct ODR links; Owner decisions remain pending; no mapping import or promotion; REC-F005 remains OPEN.
+- **Observed condition:** A separate non-PH-00 proposal covers SYS-172–SYS-187 and proposes typed traceability mappings for SYS-172–SYS-175, which also belong to FND-008 Group 07 / Batch007. The report labels the work proposal-only, non-normative and not Owner-approved. The relationship between these two draft contexts is not recorded as an accepted crosswalk. The current working-branch Conceptual and Extension Model blobs differ from the historical blobs pinned by the Non-PH00 report while retaining Revision 0.1.0; exact commit history and current snapshot content were reconciled. The old Extension Model SYS186/187 omission statement is historical and superseded by the current draft amendment.
+- **Required action / residual work:** NCVES_SYS288_BATCH007_HISTORICAL_SOURCE_RECOVERY_ADDENDUM_001_Rev0.2.0_DRAFT.md; NCVES_SYS288_BATCH007_ROADMAP_PRECURSOR_CROSSWALK_Rev0.1.0_DRAFT.csv; future controlled cross-context reconciliation; Cross-Context Reconciliation SYS-172…SYS-175 Rev0.1.0; Cross-Context Matrix Rev0.1.0; Source Register Rev0.1.0; Owner questions ORQ-011…ORQ-014; No source Contract, Register, Worksheet, Roadmap, Owner Decision or Owner-controlled field changed; no phase/WI/gate mapping approved.
+- **Next action:** Preserve both draft contexts; no mapping import
+- **Exit / retest criterion:** CROSS-CONTEXT REVIEW PUBLISHED; exact source blobs and current/historical model snapshots verified; four SYS rows compared; 0 direct ODR links; Owner decisions remain pending; no mapping import or promotion; REC-F005 remains OPEN.
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0049 — Wrong Documents mirror path in Master Quality Status
+
+- **Source finding:** `NCVES-B007-REC-F006`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** Batch007 Master Quality Status cross-repository navigation
+- **Engineering state:** REMEDIATED_BY_REV0.6.0_STATUS_SUCCESSOR; HISTORICAL_REV0.5.0_PRESERVED
+- **Auditor disposition:** SUCCESSOR_CREATED; EXACT_NCVES_AND_DOCUMENTS_READBACK_REQUIRED
+- **Observed condition:** Master Quality Status Rev0.5.0 correctly identifies NCVES Current Package Reconciliation Rev0.6.0 but its Documents mirror path incorrectly points to Rev0.5.0. The Documents Rev0.6.0 mirror exists and has the same blob SHA as the NCVES source package (1fdfbe5449c56115111049959014f2abb233685c).
+- **Required action / residual work:** NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.6.0_DRAFT.md; No source Contract, Register, Worksheet, Traceability, Roadmap, Mandate, Owner Decision or Owner-controlled field changed.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** SUCCESSOR_CREATED; EXACT_NCVES_AND_DOCUMENTS_READBACK_REQUIRED
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0050 — Oracle instantiation and test-mapping gap for SYS-151…SYS-171
+
+- **Source finding:** `NCVES-B007-REC-F007`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Source status:** Batch007 SYS-151–SYS-171 Oracle instantiation and test mapping
+- **Engineering state:** OPEN; DESIGN_ONLY; ORACLE_INDEPENDENCE_NOT_ESTABLISHED; NO_ROW_SPECIFIC_EXECUTION; NOT A TEST FAILURE
+- **Auditor disposition:** SOURCE_AND_STRUCTURE_REPERFORMED; ZERO_INSTANCES_VERIFIED; EXECUTION_NOT_PERFORMED
+- **Observed condition:** The 21-row Oracle design and 21-row adversarial challenge matrices are internally aligned (exact declaration parity 21/21; challenge dependencies/dispositions reflected 21/21), but the Oracle Registry Schema is header-only and the instantiation plan explicitly records zero Oracle instances. The 55-row Foundation Acceptance Tests register and 21-row PH-00 Acceptance Test Protocol contain no direct test row mapped to SYS-151–SYS-171. The PH-00 synthetic fixture set is generic and does not instantiate the 21 row-specific Oracles. No independent execution environment, external custodian, signing identity, trust root or row-specific execution evidence is registered.
+- **Required action / residual work:** NCVES_SYS288_BATCH007_SYS151_SYS171_ORACLE_DESIGN_REPERFORMANCE_Rev0.1.0_DRAFT.md; NCVES_SYS288_BATCH007_SYS151_SYS171_ORACLE_DESIGN_REPERFORMANCE_MATRIX_Rev0.1.0_DRAFT.csv; future controlled Oracle Registry instances after expected-result authority, fixtures, environment, custody and human adjudication are established; No Owner decision, role, threshold, WI, gate, acceptance criterion or registry instance was created; no tests were executed.
+- **Next action:** Do not instantiate fictitious Oracles or claim test execution
+- **Exit / retest criterion:** SOURCE_AND_STRUCTURE_REPERFORMED; ZERO_INSTANCES_VERIFIED; EXECUTION_NOT_PERFORMED
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0051 — Unresolved template tokens in current-package report
+
+- **Source finding:** `NCVES-B007-REC-F008`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** Batch007 current package artifact identity and template substitution
+- **Engineering state:** REMEDIATED_BY_REV0.10.0_SUCCESSOR; REV0.9.0_PRESERVED_AS_HISTORICAL_SNAPSHOT
+- **Auditor disposition:** SOURCE_RE-READ_CONFIRMED; SUCCESSOR_CREATED; CROSS_REPOSITORY_READBACK_REQUIRED
+- **Observed condition:** The Rev0.9.0 current-package artifact contains four unresolved template markers for package, status, log and manifest SHA values in its deliverable table. The unresolved markers prevent those artifact references from functioning as verified identities.
+- **Required action / residual work:** NCVES_SYS288_BATCH007_CURRENT_PACKAGE_RECONCILIATION_Rev0.10.0_DRAFT.md; NCVES_SYS288_BATCH007_MASTER_QUALITY_STATUS_Rev0.9.0_DRAFT.md; No normative source, Owner-controlled field, contract, roadmap, register, worksheet or Owner Decision changed.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** SOURCE_RE-READ_CONFIRMED; SUCCESSOR_CREATED; CROSS_REPOSITORY_READBACK_REQUIRED
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0052 — Unresolved self-reference marker in Session040 manifest
+
+- **Source finding:** `NCVES-B007-REC-F009`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **AUDITOR_VERIFIED**.
+- **Source status:** Session040 Sync Manifest self-reference metadata
+- **Engineering state:** REMEDIATED_IN_SESSION042_SUCCESSOR_SECTION_23.30; PRIOR_MANIFEST_SNAPSHOT_PRESERVED
+- **Auditor disposition:** SOURCE_RE-READ_CONFIRMED; SELF_REFERENCE_TEXT_CORRECTED; CROSS_REPOSITORY_READBACK_REQUIRED
+- **Observed condition:** Sync Manifest section 23.30 contains an unresolved self-reference marker for MANIFEST_SHA. A manifest cannot embed its own final blob SHA without changing that SHA; the section should state that self-identity is established by post-commit read-back and the Git tree.
+- **Required action / residual work:** NCVES_PH00_LAYER00_SYNC_MANIFEST_001.md section 23.30 corrected in Session042 successor; No normative source, Owner-controlled field, contract, roadmap, register, worksheet or Owner Decision changed.
+- **Next action:** Retain evidence; no duplicate implementation
+- **Exit / retest criterion:** SOURCE_RE-READ_CONFIRMED; SELF_REFERENCE_TEXT_CORRECTED; CROSS_REPOSITORY_READBACK_REQUIRED
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** Only the exact narrow correction described by the source is verified; broader parent finding, PH-00, gate and phase acceptance are not implied.
+
+### NCVES-EDIT-0053 — Owner-decision input traceability gap for SYS-151…SYS-171
+
+- **Source finding:** `NCVES-B007-REC-F010`
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Source status:** Batch007 SYS-151–SYS-171 Owner decision input traceability
+- **Engineering state:** OPEN; CANDIDATE_CROSSWALK_ONLY; OWNER_AUTHORITY_NOT_ESTABLISHED
+- **Auditor disposition:** ODR_READBACK_AND_EXACT_ID_MATCH_VERIFIED_0_OF_21; ALL_15_PENDING; PROPOSALS_NOT_APPROVED
+- **Observed condition:** The controlled 15-row Owner Decision Register contains no direct affected_requirements reference to SYS-151–SYS-171; all 15 decisions remain PENDING_OWNER_DECISION. The 19-row reconciliation artifact has four proposal/successor candidates, all without recorded Owner disposition and none directly mapped to these 21 SYS requirements. Adjacent decision topics are only candidate relationships and have not been approved or imported.
+- **Required action / residual work:** NCVES_SYS288_BATCH007_SYS151_SYS171_OWNER_INPUT_DEPENDENCY_REVIEW_Rev0.1.0_DRAFT.md; NCVES_SYS288_BATCH007_SYS151_SYS171_OWNER_INPUT_DEPENDENCY_CROSSWALK_Rev0.1.0_DRAFT.csv; future Owner-authorized ODR successor or decision records; No controlled ODR row, Owner disposition, decision ID, affected_requirements field, WI, gate, acceptance criterion or Oracle instance was changed or created.
+- **Next action:** No ODR mutation or candidate promotion
+- **Exit / retest criterion:** ODR_READBACK_AND_EXACT_ID_MATCH_VERIFIED_0_OF_21; ALL_15_PENDING; PROPOSALS_NOT_APPROVED
+- **Source record:** `research/PH00/NCVES_SYS288_BATCH007_RECONCILIATION_FINDINGS_Rev0.7.0_DRAFT.csv` @ blob `6d79a171abb6edd894935263140a5e595b60aefc`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### NCVES-EDIT-0054 — Owner Decision Register has no Documents working-branch mirror; four source-only artifacts and two divergent same-basename copies remain.
+
+- **Source finding:** `NCVES-MIRROR-EXC-001`
+- **Severity:** MEDIUM.
+- **EDIT status:** **BLOCKED**.
+- **Source status:** KNOWN_EXCEPTION
+- **Engineering state:** WAITING_OWNER / BLOCKED_NO_DESTINATION_PATH
+- **Auditor disposition:** BLOCKED_NO_DESTINATION_PATH
+- **Observed condition:** Owner Decision Register has no Documents working-branch mirror; four source-only artifacts and two divergent same-basename copies remain.
+- **Required action / residual work:** Do not invent destination or overwrite divergent copies; obtain approved path and exact readback.
+- **Next action:** Do not invent path or mirror a controlled register
+- **Exit / retest criterion:** Owner authorizes exact Documents path and governance; then exact blob/commit read-back
+- **Source record:** `research/PH00/NCVES_PH00_CROSS_REPOSITORY_MIRROR_INVENTORY_Rev0.1.0_DRAFT.md` @ blob `6404751b660d95b1827cb6797d51d955b135303b`; complete 47-row Audit-032 inventory @ blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d`.
+- **Status boundary:** This entry remains open/waiting/blocked until its own source-backed exit criteria and required independent/Owner dispositions are met.
+
+### 11.4. Более ранние PH-00 coverage-gap findings
+
+### NCVES-EDIT-0055 — Requirement record lacks mandatory acceptance attributes
+
+- **Source finding:** `PH00-F-001` (source: `reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md`, blob `5ddeaa875c0e8d613c34607db4374d47af9cc960`).
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Source status:** Original review reported OPEN / conditional; current closure has not been independently established in this expansion.
+- **Required action:** Schema remediation was reported implemented, but attribute values remained open. Complete per-requirement mandatory values only from source evidence and explicit Owner decisions; preserve UNKNOWN where authority/value is absent.
+- **Potential overlap:** Potential overlap with NCVES-PH00-F-003; do not merge without a row-level crosswalk.
+- **Closure:** exact successor evidence, Owner decisions where required, and independent retest. Do not infer closure from a related later finding.
+
+### NCVES-EDIT-0056 — Stakeholder-needs trace is explicitly incomplete
+
+- **Source finding:** `PH00-F-002` (source: `reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md`, blob `5ddeaa875c0e8d613c34607db4374d47af9cc960`).
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Source status:** Original review reported OPEN / conditional; current closure has not been independently established in this expansion.
+- **Required action:** Complete the stakeholder-needs-to-requirement crosswalk, distinguish validated stakeholder intent from candidate links, and preserve unresolved origins.
+- **Potential overlap:** Potential overlap with NCVES-PH00-F-004 and B007 REC-F010; crosswalk required.
+- **Closure:** exact successor evidence, Owner decisions where required, and independent retest. Do not infer closure from a related later finding.
+
+### NCVES-EDIT-0057 — Retention/deletion policy is only an outline
+
+- **Source finding:** `PH00-F-003` (source: `reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md`, blob `5ddeaa875c0e8d613c34607db4374d47af9cc960`).
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **WAITING_OWNER**.
+- **Source status:** Original review reported OPEN / conditional; current closure has not been independently established in this expansion.
+- **Required action:** Prepare a source-backed retention/deletion decision matrix covering data classes, retention triggers, deletion, legal/confidentiality constraints and evidence; no normative policy change without Owner disposition.
+- **Potential overlap:** Separate from generic threat model; owner decision required.
+- **Closure:** exact successor evidence, Owner decisions where required, and independent retest. Do not infer closure from a related later finding.
+
+### NCVES-EDIT-0058 — Threat model has no completed risk scoring or accountable treatment assignments
+
+- **Source finding:** `PH00-F-004` (source: `reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md`, blob `5ddeaa875c0e8d613c34607db4374d47af9cc960`).
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Source status:** Original review reported OPEN / conditional; current closure has not been independently established in this expansion.
+- **Required action:** Complete risk scoring, accountable treatment ownership, residual risk and security review; retain the 15 proposed threat rows as draft until evidence and Owner acceptance exist.
+- **Potential overlap:** Potential overlap with NCVES-PH00-F-005; crosswalk required.
+- **Closure:** exact successor evidence, Owner decisions where required, and independent retest. Do not infer closure from a related later finding.
+
+### NCVES-EDIT-0059 — Untrusted-input boundary is stated but not challenged
+
+- **Source finding:** `PH00-F-005` (source: `reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md`, blob `5ddeaa875c0e8d613c34607db4374d47af9cc960`).
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Source status:** Original review reported OPEN / conditional; current closure has not been independently established in this expansion.
+- **Required action:** Retain and execute an authorized design-level negative test for untrusted input; do not claim runtime isolation or connector enforcement before later-phase implementation and authorization.
+- **Potential overlap:** No runtime claim; keep FND-011 design negative test.
+- **Closure:** exact successor evidence, Owner decisions where required, and independent retest. Do not infer closure from a related later finding.
+
+### NCVES-EDIT-0060 — Human-factors and accessibility decisions remain open
+
+- **Source finding:** `PH00-F-006` (source: `reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md`, blob `5ddeaa875c0e8d613c34607db4374d47af9cc960`).
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **WAITING_OWNER**.
+- **Source status:** Original review reported OPEN / conditional; current closure has not been independently established in this expansion.
+- **Required action:** Define target users/platforms, accessibility profile, language/human-factor targets, applicability and acceptance evidence through Owner-controlled decision; distinguish web guidance from native UI applicability.
+- **Potential overlap:** Related to SYS-196 and ODR-PH00-010 but not a direct SYS-196 decision.
+- **Closure:** exact successor evidence, Owner decisions where required, and independent retest. Do not infer closure from a related later finding.
+
+### NCVES-EDIT-0061 — Session lifecycle behavior is not fully specified
+
+- **Source finding:** `PH00-F-007` (source: `reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md`, blob `5ddeaa875c0e8d613c34607db4374d47af9cc960`).
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Source status:** Original review reported OPEN / conditional; current closure has not been independently established in this expansion.
+- **Required action:** Specify and test design-level transition guards and append-only events for start, resume, pause, cancel, reopen, interruption, scope change, exclusion and completion reconciliation; no runtime claim before implementation.
+- **Potential overlap:** Related to FND-008 SYS-179, but preserve distinct source finding.
+- **Closure:** exact successor evidence, Owner decisions where required, and independent retest. Do not infer closure from a related later finding.
+
+### NCVES-EDIT-0062 — Independence is described but not established
+
+- **Source finding:** `PH00-F-008` (source: `reports/foundation/20261224_NCVES_PH00_COVERAGE_GAP_REVIEW.md`, blob `5ddeaa875c0e8d613c34607db4374d47af9cc960`).
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Source status:** Original review reported OPEN / conditional; current closure has not been independently established in this expansion.
+- **Required action:** Establish evidence for independent review, Oracle custody, expected-result authority, signing identity and trust root; plugin separation or agreement between AI systems is not proof.
+- **Potential overlap:** Potential overlap with NCVES-PH00-F-007 and B007 REC-F007; do not duplicate Oracle instantiation work.
+- **Closure:** exact successor evidence, Owner decisions where required, and independent retest. Do not infer closure from a related later finding.
+
+### 11.5. Дополнительные programme-level blockers and completeness tasks
+
+### NCVES-EDIT-0063 — Batch008 future-group preparation while Batch007 remains open — potential sequence deviation
+
+- **Source:** `NCVES-FND008-B008-SEQUENCE-ASSESSMENT-001 / OWNER-DECISION-REQUEST-FND008-SEQUENCE-001`.
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **WAITING_OWNER**.
+- **Finding / required action:** FACT: Batch007 SYS-151…SYS-175 remains OPEN / INCOMPLETE_DRAFT; Batch008 SYS-176…SYS-200 is DRAFT / PROPOSED ONLY / NOT EXECUTED. The mandate defines 13 ordered groups but does not expressly decide whether future-group draft preparation may occur in parallel. The assessment says POTENTIAL SEQUENCE DEVIATION / NOT CONFIRMED AS A FORMAL VIOLATION. Keep Batch008 DRAFT / INACTIVE / NOT ACCEPTED / NOT EXECUTED until Batch007 reaches terminal status or an explicit Owner decision authorizes quarantined parallel preparation. Source blobs: sequence assessment `82fc2be41322306b79dfb352aad1dc23178f564e`; Owner request `451a476cdef322a3e729214b3ab8541569e60a30`.
+- **Authority boundary:** no normative change, mapping promotion, acceptance or closure is authorized by this entry. Evidence and decisions remain in their governing source artifacts.
+
+### NCVES-EDIT-0064 — Batch008 SYS-176…SYS-200 quality and Oracle design is not acceptance-ready
+
+- **Source:** `NCVES-FND008-B008-SYS176-200-RESEARCH-001`.
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Finding / required action:** All 25 rows have PENDING_OWNER_ASSIGNMENT; priority/risk and applicability UNASSESSED; acceptance criteria PENDING_DECOMPOSITION; verification method blank; validation PENDING_VALIDATION_PLAN; rationale blank; change history PENDING_CHANGE_CONTROL_RECORD. Oracle and adversarial designs are proposed only; zero row-specific Oracles/tests were executed. Complete row-level owner/applicability/risk/origin/acceptance/verification/change-history dispositions from source evidence and Owner decisions; preserve all proposed statuses and keep Batch008 quarantined. Source blobs: research/oracle design `5e30bae35a91a21d76740571aab9d05513fbce93`; quality matrix `8cc846d1f6ee10023d05675fcb9993df166d7d55`; origin matrix `7570b4fe3723e83f41b6adbece008ee7d8fdd171`.
+- **Authority boundary:** no normative change, mapping promotion, acceptance or closure is authorized by this entry. Evidence and decisions remain in their governing source artifacts.
+
+### NCVES-EDIT-0065 — No authorized safe integration base for the divergent working branch
+
+- **Source:** `NCVES-AUDIT032-BRANCH-INTEGRATION-BLOCKER-001`.
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **BLOCKED**.
+- **Finding / required action:** A PR to main or the prior integration branch would aggregate diverged history and may include unrelated/conflicting changes. No Owner-selected integration base or rebase/merge authority is established. Continue only on the exact authorized working branch; do not create PR, retarget, rebase or merge until explicit Owner direction. Source blob `8d176d815ebc3788106fe6012891c2cda014fd13`.
+- **Authority boundary:** no normative change, mapping promotion, acceptance or closure is authorized by this entry. Evidence and decisions remain in their governing source artifacts.
+
+### NCVES-EDIT-0066 — Recover and individually register the nine unresolved NCVES-AUDIT-028 findings
+
+- **Source:** `NCVES-AUDIT-028 (nine findings; individual IDs not recovered)`.
+- **Severity:** UNKNOWN.
+- **EDIT status:** **BLOCKED**.
+- **Finding / required action:** Existing NCVES-AUDIT-029 remediation report says NCVES-AUDIT-028 remains AUDIT FAILED / OPEN with nine findings. The exact original Audit-028 report and all nine finding IDs were not located in the inspected working-branch file inventory. Do not invent nine finding IDs or treat this umbrella recovery task as nine completed records. Recover the exact Auditor report, split each source finding into its own EDIT entry, preserve original severity/status and link the exact report/blob. Corroborating report blob `01992193a59fce8a8188bc15d869f38cb3f673e8`.
+- **Authority boundary:** no normative change, mapping promotion, acceptance or closure is authorized by this entry. Evidence and decisions remain in their governing source artifacts.
+
+### NCVES-EDIT-0067 — Reconcile the 38 frozen tests that remain not fully satisfied
+
+- **Source:** `NCVES-AUDIT032_REMEDIATION_PACKAGE_PLAN_Rev0.7.0_DRAFT.md`.
+- **Severity:** NOT RATED IN SOURCE.
+- **EDIT status:** **OPEN**.
+- **Finding / required action:** The current Audit-032 package plan explicitly lists 38 frozen tests not fully satisfied. The exact frozen test register and per-test disposition were not present in the inspected NCVES file inventory. Recover the authoritative frozen register, assign a separate traceable record to every unresolved test, and record exact test ID, expected result, Oracle authority, execution status, evidence, and residual gap. Do not infer pass/fail from aggregate counts or conflate these tests with the 55 Foundation Acceptance Tests. Source blob `cae4733b75492a02949d1eba1c7459d4c639da28`.
+- **Authority boundary:** no normative change, mapping promotion, acceptance or closure is authorized by this entry. Evidence and decisions remain in their governing source artifacts.
+
+### NCVES-EDIT-0068 — Complete the remaining NCVES-wide issue and improvement inventory across all phases and source records
+
+- **Source:** `NCVES project-wide source inventory / NCVES Engineering Mandate Rev0.7.3 §48.2`.
+- **Severity:** NOT APPLICABLE — completeness task.
+- **EDIT status:** **OPEN**.
+- **Finding / required action:** This expansion consolidates 47/47 rows from Audit-032 remediation inventory, seven existing FND-003 audit findings, eight earlier PH-00 coverage-gap findings, Batch008 quality/sequence blockers, branch-integration blocker, Audit-028 source-recovery gap and the 38 frozen-test recovery task. It does not prove that every file, phase, historical report, test, source record, decision and improvement candidate across the entire NCVES repository and Documents mirror has been examined. Continue a bounded source-by-source sweep across PH-00…PH-14, all audit reports, finding registers, session logs, contracts, roadmaps, requirements, Owner decisions, test/Oracle artifacts, sync manifests and cross-repository mirror records. For each newly discovered issue create its own EDIT ID; do not turn unapproved future work into normative requirements. Source inventory trees: NCVES HEAD `2b883991154fabb54180a1cec31d63524dd2d172` (1,610 entries); Documents HEAD `200e9d9d5ba1cf9d56265518e72314c6035accd5` (1,678 entries). Only bounded relevant subsets were reviewed for this update.
+- **Authority boundary:** no normative change, mapping promotion, acceptance or closure is authorized by this entry. Evidence and decisions remain in their governing source artifacts.
+
+### 11.6. Итоговый реестр и границы
+
+- NCVES-EDIT-0001…0007: первоначальные FND-003 audit findings — сохранены без переписывания.
+- NCVES-EDIT-0008…0054: 47/47 строк Audit-032 remediation inventory — перенесены с исходными finding IDs и раздельными статусами.
+- NCVES-EDIT-0055…0062: восемь более ранних PH-00 coverage-gap findings — сохранены как отдельные исходные записи; возможные пересечения отмечены, слияние не выполнено.
+- NCVES-EDIT-0063…0064: Batch008 sequence and quality/readiness blockers.
+- NCVES-EDIT-0065: branch integration strategy — BLOCKED.
+- NCVES-EDIT-0066: Audit-028 nine-finding source recovery — BLOCKED; individual IDs UNKNOWN until source report is recovered.
+- NCVES-EDIT-0067: 38 frozen-test recovery/reconciliation — OPEN.
+- NCVES-EDIT-0068: NCVES-wide source sweep — OPEN / INVENTORY INCOMPLETE.
+
+**Не включено как подтверждённый дефект:** будущая runtime/product implementation, PH-01/PH-09/PH-14 production work, любые новые normative requirements, новые WI IDs, Gate acceptance or Owner decisions. Эти вопросы остаются в своих Roadmap/Contract/Owner-controlled documents и могут быть добавлены в EDIT только как source-backed work items, не как самовольные утверждения.
+
+## 12. История документа
+
+- Rev0.1.0 — initial owner-directed working register; captures FND-003 audit findings AUD-001…AUD-007.
+- Rev0.2.0 — expanded inventory: 47/47 rows from Audit-032 remediation inventory, eight earlier PH-00 coverage-gap findings, Batch008 quality/sequence blockers, branch-integration blocker, Audit-028 source-recovery gap, 38 frozen-test recovery task and repository-wide completeness task. All source IDs and status boundaries retained; no source finding, normative document, Owner disposition, phase or gate is changed.
+
+**End of EDIT NCVES Rev0.2.0.**

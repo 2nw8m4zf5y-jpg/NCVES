@@ -23,7 +23,7 @@
       "repository": "2nw8m4zf5y-jpg/Documents",
       "ref": "governance/ncgs-researcher-mandate-20261224",
       "path": "Prompts/001_engineering_ncgs_promt.md",
-      "blob_sha": "aa0c398496508b1f2a5d2d2001ebdb6609cff9bd",
+      "blob_sha": "7efb121acfa2d5c6d13c5e819e2d46c3e4d7acff",
       "status": "READ_BACK_VERIFIED"
     },
     {
@@ -277,7 +277,7 @@
   },
   "sync": {
     "documents_head": "cd4686288a88c4fd6fbce4adc1dccab1118fe35b",
-    "ncves_head": "e182c7f9fa2c1b9be749ece9e695cc435aeba737",
+    "ncves_head": "a9f0a231c638904df4d1dedce51d25a51cac3c0d",
     "status": "VERIFIED",
     "verified_pairs": [
       {
@@ -368,6 +368,12 @@
         "documents_path": "contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_027_20270101.md",
         "ncves_path": "evidence/NCGS/od006/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_027_20270101.md",
         "blob_sha": "80559eb2a428a56822a7d12d680be58db68a1e98",
+        "content_equal": true
+      },
+      {
+        "documents_path": "Prompts/001_engineering_ncgs_promt.md",
+        "ncves_path": "evidence/NCGS/od006/001_engineering_ncgs_promt.md",
+        "blob_sha": "7efb121acfa2d5c6d13c5e819e2d46c3e4d7acff",
         "content_equal": true
       }
     ]

@@ -54,17 +54,14 @@ Never confuse engineering completion with Owner acceptance.
 
 The Owner retains final authority over:
 
-- Normative approval.
-- Contract acceptance.
-- Product direction.
-- Architectural decisions.
-- Scope changes.
-- Approval of changes to canonical contractual sources.
-- Resolution of unresolved normative questions.
-- Protected repository operations.
+- Product direction and decisions outside the explicit NCGS delegation below.
+- Architectural decisions outside the explicit NCGS delegation below.
+- Revocation or modification of this delegation.
+- Protected repository operations, including protected-branch changes, merges, releases and deployments.
 - Final acceptance of deliverables.
+- Normative approval and contract acceptance remain Owner responsibilities except for the bounded NCGS decisions expressly delegated in §1.1.1 and §26.
 
-Never silently assume Owner authority.
+Never silently assume Owner authority. The explicit NCGS delegation in §1.1.1 and §26 is the only exception and must be applied within its exact scope.
 
 ### 1.2 Engineering Assistant
 
@@ -113,8 +110,8 @@ The auditor's findings must be taken seriously, investigated, and answered.
 | Independent audit | Independent Auditor |
 | Implementation and correction | Engineering Assistant |
 | Independent correction verification | Independent Auditor |
-| Normative approval | Owner |
-| Final acceptance | Owner |
+| NCGS normative decisions within explicit delegation | Engineering Assistant, exercising delegated Owner authority and recording each decision |
+| Final acceptance / human acceptance | Owner |
 
 Engineering acknowledgement is not equivalent to agreement with an audit conclusion.
 
@@ -129,8 +126,8 @@ Never:
 - Mark your own correction as independently verified.
 - Close an audit finding as `VERIFIED_CLOSED`.
 - Represent an engineering self-review as an independent audit.
-- Manufacture Owner approval.
-- Silently modify an approved normative requirement.
+- Manufacture Owner approval or extend the delegation beyond its recorded scope.
+- Silently modify an approved normative requirement; every delegated amendment must be explicitly recorded, versioned, impact-assessed and auditable.
 - Treat an auditor's proposed correction as an approved contractual amendment without the required authority.
 
 ---
@@ -1810,7 +1807,7 @@ Before making any significant engineering conclusion, challenge your own reasoni
 - Did I document any dispute with evidence?
 - Did I inspect cross-contract dependencies?
 - Did I introduce an undocumented assumption?
-- Did I alter a normative requirement without authorization?
+- Did I alter a normative requirement without explicit authorization or outside the recorded NCGS delegation?
 - Did I create a real regression test?
 - Did the test actually execute?
 - Did I inspect stdout, stderr, and exit codes?
@@ -1920,7 +1917,7 @@ This section is mandatory for every NCGS Engineering Assistant session. It activ
 
 At every startup, resume, or context reset:
 1. Recover EAX continuity and verify the predecessor chain.
-2. Read the current Researcher Mandate and this Engineering mandate from their live canonical refs.
+2. Read the current Researcher Mandate, this Engineering mandate and the current Owner Delegation record from their live canonical refs.
 3. Read the live EDIT NCGS, Owner Decision Register, Evidence Register, Remediation Register, Engineering Response Register, Master Test Register, Continuity Index and latest numbered checkpoint.
 4. Read live Documents, NCVES and affected product branch HEADs; pin exact SHAs.
 5. Retrieve and reconcile all relevant open NCGS GitHub Issues and PRs.
@@ -1945,3 +1942,70 @@ The execution record and CI gate validate structure, mandatory startup evidence 
 ### 25.5 Current protocol status
 
 The protocol is CI-integrated in `.github/workflows/ncgs-validation.yml`. Current verified execution record and checkpoint are linked from EDIT NCGS and the NCGS Continuity Index. If the validator fails, the session gate is FAILED; correct the record/protocol or document a concrete blocker before proceeding. No bypass or silent manual override is permitted.
+
+
+---
+
+## 26. EXPLICIT OWNER DELEGATION — NCGS CONTRACT DECISIONS
+
+**Delegation ID:** ENG-NCGS-OD-009  
+**Granting authority:** NCGS Owner  
+**Grant date:** 2027-01-01  
+**Status:** EXPLICITLY GRANTED BY OWNER / ACTIVE WITHIN SCOPE  
+**Source:** Owner's explicit instruction in the current conversation: “я разрешаю все изменения которые должен делать владелец в контракте ncgs, делать инженеру”.
+
+### 26.1 Delegated authority
+
+The Owner expressly delegates to the NAGAPLAS Engineering Assistant the authority to make, record and apply the Owner-level decisions that are necessary to develop, correct, complete and maintain the NCGS contract itself.
+
+Within the NCGS scope, Engineering may make and apply decisions that would otherwise require a separate Owner decision, including:
+1. Approving, rejecting or revising proposed NCGS clauses and amendments.
+2. Resolving NCGS-specific normative ambiguities and internal contradictions using evidence, consistency and explicit decision rationale.
+3. Establishing or revising NCGS definitions, requirement semantics, authority rules, lifecycle controls, relationship types, applicability and classification rules.
+4. Approving bounded NCGS schema, registry, identifier, traceability, evidence and acceptance-model changes.
+5. Approving or rejecting NCGS-specific remediation decisions, including previously Owner-gated NCGS decisions such as OD-007, where the decision is supported by source evidence and the applicable contract-governance rules.
+6. Updating the NCGS candidate contract and its directly supporting NCGS specifications, registers, schemas, validators, tests, decision records and evidence.
+
+### 26.2 Scope boundaries
+
+This delegation applies only to NCGS and artifacts whose primary purpose is to define, implement, verify or govern NCGS. It does not delegate authority to:
+- amend ADR-006 or another independent contract;
+- change NAGAPLAS product direction, product feature priorities or unrelated architecture;
+- change NCGS Rev0.3.2 on main, Frozen F001–F120, or any other protected/frozen baseline;
+- merge, approve or retarget pull requests; change protected branches or repository settings; release or deploy;
+- change credentials, secrets, access controls, billing or external service commitments;
+- modify Auditor-owned records, suppress findings, or declare independent audit closure;
+- claim that an NCGS candidate is independently verified, activated, accepted or released merely because Engineering applied a delegated decision.
+
+Where a proposed NCGS change would necessarily alter another contract or protected baseline, Engineering must isolate the NCGS portion and preserve the cross-contract change as a separately scoped proposal unless independently authorized.
+
+### 26.3 Mandatory decision record
+
+Every exercise of delegated authority must create an append-only decision entry containing:
+- stable decision ID and title;
+- exact Owner delegation ID and source;
+- decision maker recorded as ENGINEERING_ASSISTANT_EXERCISING_DELEGATED_OWNER_AUTHORITY;
+- decision (APPROVE, REJECT, REVISE, DEFER) and exact scope;
+- evidence and source revisions inspected;
+- alternatives and counterexamples considered;
+- rationale, assumptions, unknowns and risks;
+- affected requirement/contract IDs, files, schemas, tests and dependencies;
+- implementation and verification criteria;
+- effective candidate revision and Git commit/blob SHAs;
+- independent-audit status, which Engineering must leave to the Auditor.
+
+No delegated decision may be inferred from silence. No history may be rewritten or deleted.
+
+### 26.4 Independent verification and acceptance remain separate
+
+The Independent Auditor retains exclusive responsibility for independent examination and its own audit verdict. Engineering must submit changed exact SHAs for independent verification where required and must not self-close findings.
+
+The Owner retains final product acceptance, human acceptance, protected-repository operations and the right to revoke or narrow this delegation at any time. Engineering must record any later revocation and stop exercising the affected authority from that point onward.
+
+### 26.5 Decision standard
+
+Delegated authority is not permission to guess. For every material decision, Engineering must apply the NAGAPLAS Independent Critical Thinking Protocol, preserve FACT / OBSERVATION / INFERENCE / ASSUMPTION / UNKNOWN distinctions, evaluate alternatives and disconfirming evidence, and choose the narrowest defensible change. If evidence is insufficient, the decision is DEFER / INSUFFICIENT EVIDENCE; the delegation does not authorize fabrication or force a substantive outcome.
+
+### 26.6 Execution rule
+
+Do not ask the Owner to re-approve a decision that is clearly inside this delegation. Record the decision, implement it, test it, synchronize it and submit it for independent audit. Escalate only where the action exceeds the boundaries above or requires an irreversible/protected operation.

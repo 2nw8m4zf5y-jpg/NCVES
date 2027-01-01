@@ -583,3 +583,12 @@ Engineering inspected the exact source `docs/adr/007-extension-provider-contract
 Engineering disposition: source content and identity VERIFIED; approval NOT ESTABLISHED; normative effect NOT ESTABLISHED; NCGS ID/index promotion NOT AUTHORIZED / NOT PERFORMED. This is not an Auditor verdict. See `NCGS_ADR007_SOURCE_AND_APPROVAL_RECHECK_001_20270101.md`, blob to be recorded in the next evidence update.
 
 EDIT-009 remains IN PROGRESS. The full candidate branch/path/blob occurrence matrix, exact deduplication, Documents/main cross-comparison and remaining per-artifact approval/classification work are still required. No OD-007 implementation or index promotion.
+
+
+## 63. EDIT-009 — cross-repository source comparison
+
+A recursive JSON comparison of the two v1.2 source files found exactly one value mismatch at `/performance_budgets_v1_2/status`: Documents canonical source says `ЦЕЛЕВЫЕ ПОКАЗАТЕЛИ_НЕ ИЗМЕРЕННЫЕ ГАРАНТИИ`; Bimob product source says `TARGETS_NOT_MEASURED_GUARANTEES`. Both parse and share the same top-level key set, but exact blob/content differs. No automatic source replacement is authorized.
+
+Bimob v1.1 has no matching v1.1 path in the Documents branch tree. Workspace design, two separate grid files and ADR-001…ADR-005 paths likewise have no matching path there. ADR-001 persistence and ADR-001 CommandBus are distinct files. Source status claims are not treated as independent Owner acceptance. See `NCGS_NAGAPLAS_CROSS_REPOSITORY_SOURCE_COMPARISON_001_20270101.md`.
+
+Unknowns: v1.2 canonical value/localization policy, v1.1 lifecycle, workspace/grid relationship and approval provenance, and ADR approval/implementation evidence. EDIT-009 remains IN PROGRESS; index PARTIAL.

@@ -121,3 +121,16 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - No NCGS ID or index entry created; OD-007 remains NOT APPROVED; index remains PARTIAL.
 - Evidence: `NCGS_ADR007_SOURCE_AND_APPROVAL_RECHECK_001_20270101.md`; Evidence Register row NCGS-ENG-EVD-132.
 - Next: complete candidate branch/path/blob occurrence matrix, deduplicate exact blobs while retaining all occurrences, compare with Documents/main and resolve remaining source lineage and approval provenance.
+
+
+## 13. Checkpoint 025 — cross-repository source comparison
+
+- Bimob v1.2 source blob: `2c8390e7a37d542ef0f6d0a0ecee1da0d6e537a4`; Documents canonical source blob: `f741574358a746b576890db1592775abeaee55e1`.
+- Both parse as version 1.2.0 and share top-level keys; recursive parsed JSON comparison found exactly one mismatch at `/performance_budgets_v1_2/status`: Russian localized value in Documents vs English value in Bimob.
+- No automatic replacement or authority inference. Localization rule and canonical source authority remain UNKNOWN.
+- Bimob v1.1 has no matching path in the Documents branch tree; v1.1 lineage/supersession UNKNOWN.
+- Workspace design, two grid artifacts and ADR-001…ADR-005 paths have no matching path in the Documents branch tree. Two ADR-001 documents remain distinct.
+- The 11 inspected feature paths are absent from Bimob main HEAD and present on current product feature HEAD.
+- Evidence report: `NCGS_NAGAPLAS_CROSS_REPOSITORY_SOURCE_COMPARISON_001_20270101.md`.
+- EDIT-009 remains IN PROGRESS; no ID/index promotion; canonical index PARTIAL.
+- Next: resolve source authority/localization, v1.1 lineage, workspace/grid relationships and approval evidence; continue complete branch/path/blob occurrence matrix.

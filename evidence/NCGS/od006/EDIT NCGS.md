@@ -206,3 +206,12 @@ The ADR's own status is **Proposed**. PR #8 is OPEN/DRAFT/UNMERGED, head `86283f
 Evidence: `NCGS_ADR007_SOURCE_AND_APPROVAL_RECHECK_001_20270101.md`. Full branch/path/blob occurrence matrix for all candidates, exact source deduplication, cross-repository canonical comparison and remaining artifact-specific classification are still open. Index remains PARTIAL; OD-007 remains NOT APPROVED.
 
 **Next Engineering action:** continue the complete candidate occurrence matrix and cross-repository source/lineage comparison under EDIT-009. Do not promote ADR-007 or assign an ID.
+
+
+## 15. Execution update 008 — cross-repository source comparison (2027-01-01)
+
+EDIT-009: CROSS-REPOSITORY COMPARISON FOUND A SOURCE DISCREPANCY. Bimob/NAGAPLAS `ai-copilot-contract-v1.2.json` blob `2c8390e7a37d542ef0f6d0a0ecee1da0d6e537a4` and Documents `contracts/canonical/sources/ai-copilot-contract-v1.2.json` blob `f741574358a746b576890db1592775abeaee55e1` both parse as version 1.2.0 and share the same top-level key set, but are not byte-identical. Recursive JSON comparison found exactly one value difference at `/performance_budgets_v1_2/status`: Documents has `ЦЕЛЕВЫЕ ПОКАЗАТЕЛИ_НЕ ИЗМЕРЕННЫЕ ГАРАНТИИ`; Bimob has `TARGETS_NOT_MEASURED_GUARANTEES`. No automatic replacement is authorized; source authority and localization policy remain UNKNOWN.
+
+Bimob v1.1 has no matching v1.1 path in the Documents branch tree; lineage/supersession is UNKNOWN. Workspace design, two distinct grid documents and ADR-001…ADR-005 paths were also not found in the Documents branch tree. Their source claims and stage-bounded statuses are preserved in `NCGS_NAGAPLAS_CROSS_REPOSITORY_SOURCE_COMPARISON_001_20270101.md`. The two ADR-001 files remain distinct artifacts. The 11 inspected feature-branch paths are absent from Bimob main and present on the inspected feature branch.
+
+No NCGS IDs, canonical index entries, Owner approvals, or normative changes were inferred. EDIT-009 remains IN PROGRESS; index remains PARTIAL. Next: determine authoritative v1.2 source/localization rule, v1.1 lineage, workspace/grid relationships, and ADR approval/implementation evidence; continue full branch/path/blob matrix.

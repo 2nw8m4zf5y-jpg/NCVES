@@ -456,3 +456,36 @@ The index source-binding update triggered run #97 (`53029339207`, head SHA `beb2
 ## 48. EDIT NCGS prioritized remediation tracker — 2027-01-01
 
 Created contracts/NCGS/remediation/EDIT NCGS.md as the ordered engineering work queue. It preserves Audit 065 findings, distinguishes implemented/static-only work from unresolved authority and evidence blockers, and prohibits OD-007 implementation without Owner approval. The tracker was checked against NCGS RESEARCHER MANDATE.md (governance branch blob 768a8f58abf168ffb80016effcba260b7f2deab5). It does not modify normative NCGS text, Rev0.3.2, main, Auditor-owned records or PR #18. Tracker status remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+
+
+## 49. CI retry #97 attempt 2 — real test execution and defects exposed
+
+Run 53029339207, attempt 2, source SHA beb2e9476f8449df90c67f305412f57365adf446, job 164370723096. Runner setup, checkout, Python setup and dependency install succeeded. 35 unittest methods ran; 33 passed and 2 failed:
+- test_target_revision_must_equal_target_reference_revision: graph checks were skipped for a standalone entry object because _index_graph_errors accepted only arrays or index wrappers.
+- test_unproven_historical_allocation_does_not_claim_epoch: UNPROVEN with no batch fell through to unknown allocation_status.
+
+Raw log preserved at NCGS_OD006_CI_RUN_097_ATTEMPT_002_RAW_LOG_20270101.txt, blob 80ebfe92915bbefa84e01fd43963723d2e08d6a5. This is an observed source/test failure, not a runner infrastructure failure.
+
+## 50. Corrections for CI run #97 failures
+
+Commit a58165a6ee45e89b0a065705d22f6fcfc3266592:
+- _index_graph_errors now treats a standalone contract entry as a one-entry graph, so target_revision mismatch checks execute for single-entry input.
+- validate_allocation_batches explicitly accepts UNPROVEN when no allocation_batch_id is claimed; an invented batch ID remains an error.
+- Added regression test test_unproven_allocation_cannot_claim_batch.
+
+Read-back blobs:
+- validate_contract_index.py: d3ebd9dc39a271c2357671da5023836090b54813.
+- validate_registry_previews.py: 878d88696bc99f68391d094268c9202c46e08cc6.
+- test_validate_registry_previews.py: a94d974275f7e714865ce449b3e80cb96a1676cd.
+
+## 51. CI run #98 — configured validation passed
+
+Run 53081188360 / attempt 1 / workflow NCGS Contract Validation / branch engineering/ncgs-level2-audit065-remediation-20261231 / exact HEAD SHA a58165a6ee45e89b0a065705d22f6fcfc3266592. Job 164371063341 conclusion SUCCESS. All configured steps passed:
+- 36 Python unittest methods passed (25 contract-index + 11 registry-preview).
+- Draft 2020-12 index and entry schema validation passed.
+- Contract-index CLI passed.
+- Registry preview CLI: 758 entries, 758 deterministic matches, 0 mismatches, 159 suffix cases, 434 raw mismatch rows, 275 confirmed inline corrections and 434 disposition-map rows.
+- Artifact ncgs-rev040-validation created: artifact ID 18378476289, size 1346 bytes, GitHub-reported ZIP SHA-256 1dd21b9963693f447585e18e159b90d209976f2795b47f5f9171cab5f6558397. Artifact metadata observed; archive bytes were not downloaded/independently inspected.
+- Full job log preserved at NCGS_OD006_CI_RUN_098_SUCCESS_LOG_20270101.txt, blob ebdc9c4a9f707ff156cb653ecb2b4d767e85cd3f.
+
+This CI result proves only the configured checks on exact SHA a58165a6ee45e89b0a065705d22f6fcfc3266592. It does not prove complete inventory, historical allocation provenance, Auditor acceptance or Owner acceptance.

@@ -79,3 +79,22 @@ Resume from first not-closed item: EDIT-001. If hosted-runner failure remains ex
 
 ### 5. Prohibited actions
 No main/protected branch changes; no PR merge or retarget; no Rev0.3.2/Frozen F001–F120 changes; no Auditor-owned file edits; no OD-007 implementation without Owner approval; no invented F-010 criteria or 751–757 allocation epochs; no automatic acceptance; no Level 3 start.
+
+
+## 7. Execution update 001 — CI retry and first defect correction (2027-01-01)
+
+EDIT-001: VERIFIED FOR CONFIGURED WORKFLOW CHECKS. Rerun #97 attempt 2 exposed real failures; after correction, run #98 completed SUCCESS on exact source SHA a58165a6ee45e89b0a065705d22f6fcfc3266592. Job 164371063341 passed all configured steps.
+
+EDIT-002: CI VERIFIED WITH LIMITATIONS / AUDITOR RETEST PENDING. CLI reported 758 entries, 758 deterministic preview matches, 0 mismatches, 159 suffix previews, 434 raw mismatch rows, 275 inline corrections and 434 disposition rows. Independent static set comparison also found 434/434 unique IDs and exact raw/map set equality.
+
+EDIT-003: CI VERIFIED FOR CONFIGURED CHECKS / AUDITOR RETEST PENDING. Draft 2020-12 schema/index CLI passed; 25 contract-index tests passed. Index remains PARTIAL with five entries; full authorized repository inventory and requirement catalogue are not proven.
+
+EDIT-004: CI VERIFIED FOR CONFIGURED CHECKS / AUDITOR RETEST PENDING. Standalone paragraph boundary tests passed; the preview CLI passed all 758 entries. Auditor retest of all 34 affected records remains required.
+
+EDIT-005: CI VERIFIED FOR CONFIGURED CHECKS / AUDITOR RETEST PENDING. Continuation regression tests passed and preview CLI passed. Auditor retest of all CODE_TREE_NODE hierarchy/continuation edges remains required.
+
+EDIT-006: validator now accepts UNPROVEN historical allocation without inventing a batch and rejects UNPROVEN entries that claim an allocation_batch_id. This does not resolve historical provenance for IDs 000751–000757; they remain UNPROVEN.
+
+EDIT-007/008/009 remain BLOCKED / OPEN as recorded. EDIT-010 remains NOT STARTED.
+
+**Next engineering resume point:** EDIT-006 historical source evidence review, then EDIT-007/008/009 independent preparation. Do not mark Auditor-only blockers as Engineering-closed.

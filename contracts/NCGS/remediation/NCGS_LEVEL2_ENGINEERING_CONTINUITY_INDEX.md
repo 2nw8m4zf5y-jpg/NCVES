@@ -335,3 +335,12 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Evidence Register: `NCGS-ENG-EVD-177`.
 - Four updated Documents files (Engineering Report, Evidence Register, Continuity Index, checkpoint 037) were read back in NCVES with exact matching Git blob SHAs at mirror commit `dfc0dfae7125ee48ee25856077285ee0b92988d7`.
 - Checkpoint 038 records this continuation state. Its own mirror/read-back is pending at the time of this index entry.
+
+## 32. Correction of six false/stale mirror-pair assertions — 2027-01-02
+
+- Recursive-tree verification found six mismatches among the 47 paths previously marked `content_equal=true`: three stale NCVES blobs and three missing NCVES files.
+- Corrective mirror commit: `d4b4203b8818ee4785da19f47a01883f287face1`; six exact Documents source blobs were restored in NCVES without rewriting historical commits.
+- Reconciliation against Documents snapshot `03a4b81bf92b8e24fb49e265e1e6033c512f59ca` and NCVES snapshot `d4b4203b8818ee4785da19f47a01883f287face1`: both recursive trees non-truncated; 47/47 registered pairs match; 0 mismatches.
+- Evidence Register: `NCGS-ENG-EVD-178`.
+- Sync remains PARTIAL because the 47-pair register is a scoped subset, not a complete repository-wide mirror proof.
+- Checkpoint 039 records this correction. No Auditor finding is closed by Engineering self-review.

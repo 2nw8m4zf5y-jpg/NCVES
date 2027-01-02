@@ -667,3 +667,23 @@ Investigation report: `contracts/NCGS/remediation/evidence/NCGS_WP009_SOURCE_APP
 - Artifact: `ncgs-rev040-validation`, artifact ID `18472654071`; downloaded ZIP SHA-256 computed from actual bytes: `922d83249d5d9ab574291d1bde424990b358bbb8550533c053d8941dfde20e25`, matching GitHub artifact metadata.
 - Extracted JSON remains `PASS_WITH_LIMITATIONS_OWNER_DECISIONS_APPLIED`; `normative_acceptance=NOT_ESTABLISHED`; 758/758 deterministic preview matches; 0 mismatches; IDs 751–757 remain unproven.
 - CI #160 validates the exact execution-state/checkpoint commit; it does not close any Auditor-owned finding or establish NCGS normative acceptance.
+
+## 20.19 NCGS Documents ↔ NCVES mirror integrity correction — 2027-01-02
+
+**Status:** SIX PRIOR MIRROR MISMATCHES CORRECTED / 47 OF 47 REGISTERED PAIRS VERIFIED / GLOBAL SYNC STILL PARTIAL.
+
+A recursive-tree verification against the exact commits recorded in the machine sync state found that six of the 47 declared `verified_pairs` did not match in NCVES. The previous `content_equal=true` assertions for those six paths were therefore not valid at the recorded NCVES head. This is recorded as a new correction event; the prior commit history is preserved.
+
+**Observed mismatches:**
+1. `contract-index-expected-inventory.rev040.engineering.json`: NCVES held an older blob (`b07a06d97a7081eca9df90a47b71d6452ee171be`) instead of Documents blob `d3dc77fac0abf1ceb4b32921b1adc5264fc32e6c`.
+2. `NCGS_LEVEL2_OWNER_DECISION_REGISTER.md`: NCVES held an older blob (`5d249d4f6c273e3abcc34bb3d7fbbaaae9a27819`) instead of Documents blob `2d8d73d7cb0b34ab0ae1b35e52ca1878b944e525`.
+3. `NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv`: NCVES held an older blob (`fa64e91a4627e01b55041820ac98debc9e73f01b`) instead of Documents blob `b49b6fbfde29ae60958315702c17315c57d17378`.
+4. `NCGS_CANDIDATE_ARTIFACT_CLASSIFICATION_REGISTER_001_20270102.csv` was missing from NCVES.
+5. `NCGS_OWNER_DELEGATION_OD014_20270102.md` was missing from NCVES.
+6. `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_035_20270102.md` was missing from NCVES.
+
+**Correction:** exact Documents source bytes were copied to the NCVES engineering mirror branch in commit `d4b4203b8818ee4785da19f47a01883f287face1`; no prior NCVES commit was rewritten. All six paths were read back with exact matching Git blob SHAs.
+
+**Independent tree reconciliation:** Documents snapshot `03a4b81bf92b8e24fb49e265e1e6033c512f59ca` and NCVES snapshot `d4b4203b8818ee4785da19f47a01883f287face1` both have non-truncated recursive trees. All 47 paths in the registered sync manifest now match their expected blob SHA in both repositories: **47/47 MATCH, 0 mismatches**.
+
+The sync status remains `PARTIAL`: this verifies the 47 explicitly registered paths only, not every file in either repository or complete global repository parity. No broader synchronization claim is made.

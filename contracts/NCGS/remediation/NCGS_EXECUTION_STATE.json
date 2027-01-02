@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.0",
   "record_id": "NCGS-EXEC-20270101-001",
-  "updated_at": "2027-01-02T05:06:05.376Z",
+  "updated_at": "2027-01-02T06:10:55.746Z",
   "gate_status": "BLOCKED",
   "workstream": {
     "name": "NCGS Level 2 Engineering workstream",
@@ -47,7 +47,7 @@
       "repository": "2nw8m4zf5y-jpg/Documents",
       "ref": "engineering/ncgs-level2-audit065-remediation-20261231",
       "path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md",
-      "blob_sha": "eba859e5dbbe5964353943c2b31989400b110b21",
+      "blob_sha": "ce35ac9dc93a509a3ad506484c0d5dbc6f193068",
       "status": "READ_BACK_VERIFIED"
     },
     {
@@ -71,13 +71,13 @@
     {
       "repository": "2nw8m4zf5y-jpg/Documents",
       "ref": "engineering/ncgs-level2-audit065-remediation-20261231",
-      "head_sha": "d3fa4ccdf3211e773f2b59f39d082d95623502c7",
+      "head_sha": "370842064c7846441ea4813fbcac345d5fcebf7a",
       "role": "engineering source and canonical remediation records"
     },
     {
       "repository": "2nw8m4zf5y-jpg/NCVES",
       "ref": "engineering/ncgs-level2-audit065-continuation-20261231",
-      "head_sha": "67873e153d4588a5c106047b947018ea63c7efcc",
+      "head_sha": "9dde155cc4c1bbeaedd5287d9d0b20dc3541476f",
       "role": "evidence mirror"
     },
     {
@@ -89,7 +89,7 @@
     {
       "repository": "2nw8m4zf5y-jpg/NAGAPLAS-EAX",
       "ref": "conversation-archive/bootstrap",
-      "head_sha": "4f1b71b57efdc60f77cc8523b6fec3736bfd46e2",
+      "head_sha": "a4c9aa48ebbbdff95d71156a731454a8c345f3f0",
       "role": "conversation archive"
     }
   ],
@@ -358,6 +358,37 @@
         "Run 53251881644 / job 164910812526 / exact commit d3fa4ccdf3211e773f2b59f39d082d95623502c7.",
         "Execution-gate tests 5/5 and regression suite 60/60 passed; all configured validation steps succeeded."
       ]
+    },
+    {
+      "id": "G3-CI-149",
+      "status": "PASS",
+      "evidence": [
+        "Run 53251984978 / job 164911135106 / exact tested commit 30b77df0f369445dc754acf621aedc2a5ec92f61.",
+        "All 13 workflow steps passed; execution-gate tests 5/5; regression suite 60/60; Contract Index/entry graph and 758-object registry/crosswalk validations passed. Artifact 18446553124 uploaded; ZIP SHA-256 ab342865a12a3d092788977fcf362f7a8960570737c785a4f435a787f64a0cca."
+      ]
+    },
+    {
+      "id": "G3-HANDOFF-MANIFEST-35-OF-35",
+      "status": "PASS",
+      "evidence": [
+        "35 manifest entries checked against a recursive, non-truncated Documents Git tree at HEAD 370842064c7846441ea4813fbcac345d5fcebf7a; 35/35 exact blob matches, zero mismatches.",
+        "Four stale bindings found in the prior 34-entry manifest were corrected; checkpoint 031 and current Engineering Report/Evidence Register/Continuity Index hashes are included."
+      ]
+    },
+    {
+      "id": "G3-CHECKPOINT-031",
+      "status": "PASS",
+      "evidence": [
+        "Checkpoint 031 blob 2dccc88bfe2dad8a35b52f9c11a3be5b130645c1 read back byte-for-byte.",
+        "Continuity Index §24 records the exact CI #149 and manifest reconciliation result."
+      ]
+    },
+    {
+      "id": "G3-MIRROR-5-OF-5",
+      "status": "PASS",
+      "evidence": [
+        "Engineering Report, Evidence Register, Auditor manifest, Continuity Index and Checkpoint 031 were mirrored to NCVES; all five exact Git blob SHAs matched on read-back."
+      ]
     }
   ],
   "queue": [
@@ -482,22 +513,22 @@
     "item_id": "ENG-NCGS-WP-010",
     "reason": "The final Engineering package and exact mirror are verified; no remaining independent Engineering action is available before Auditor review.",
     "selection_evidence": [
-      "Engineering Report blob b4d6031b2ba597b28216f6965c5fc3174723aadd",
-      "Handoff manifest blob 29c00657aa2c8300488f259bf4c23ccc434acebe",
-      "Checkpoint 029 blob 3c26b6c6aa63ad96793175a3b169d48d46e25cf8",
-      "NCVES mirror commit 5c196b38486321fa17cc2c5590957419122a4cfa",
-      "36/36 exact Git blob read-backs verified"
+      "Engineering Report blob ce35ac9dc93a509a3ad506484c0d5dbc6f193068",
+      "35-entry handoff manifest blob 892451a8695e353bbb5812f798e95e5c0d7505ae; 35/35 exact tree bindings",
+      "Checkpoint 031 blob 2dccc88bfe2dad8a35b52f9c11a3be5b130645c1",
+      "NCVES mirror commit 9dde155cc4c1bbeaedd5287d9d0b20dc3541476f",
+      "All existing 35 report/evidence pairs plus checkpoint 031 were read-back verified with matching Git blob SHA"
     ]
   },
   "execution": {
     "continuous_until_queue_exhausted": true,
-    "last_completed_item": "Role-owned reporting migration, duplicate queue deletion, exact mirror verification and CI #148 pass recorded.",
-    "next_atomic_action": "Submit the exact-SHA Engineering Report and updated 34-row manifest to the Independent Auditor through its own plugin/session; wait for independent review.",
+    "last_completed_item": "CI #149 verified on exact source commit; four stale manifest bindings repaired; manifest expanded to include checkpoint 031 and verified 35/35; five current artifacts mirrored to NCVES.",
+    "next_atomic_action": "Submit the exact-SHA manifest and Engineering handoff package through the Independent Auditor's own plugin/session when available; await independent review.",
     "stop_reason": "AUDITOR_AUTHORITY"
   },
   "sync": {
-    "documents_head": "d3fa4ccdf3211e773f2b59f39d082d95623502c7",
-    "ncves_head": "67873e153d4588a5c106047b947018ea63c7efcc",
+    "documents_head": "370842064c7846441ea4813fbcac345d5fcebf7a",
+    "ncves_head": "9dde155cc4c1bbeaedd5287d9d0b20dc3541476f",
     "status": "VERIFIED",
     "verified_pairs": [
       {
@@ -575,7 +606,7 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
-        "blob_sha": "60ba9b6789270bf0d5dd7c921d39eb7d4baa5806",
+        "blob_sha": "208168ae1fd1d8ca55dc13354e50299fc625e8aa",
         "content_equal": true
       },
       {
@@ -677,7 +708,7 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_CONTINUITY_INDEX.md",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_CONTINUITY_INDEX.md",
-        "blob_sha": "f339509de2d3073698e5f0031b4d77d333914685",
+        "blob_sha": "4a2334ed028ce0d3be24103ba92feceadb256aa4",
         "content_equal": true
       },
       {
@@ -701,13 +732,19 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
-        "blob_sha": "29c00657aa2c8300488f259bf4c23ccc434acebe",
+        "blob_sha": "892451a8695e353bbb5812f798e95e5c0d7505ae",
         "content_equal": true
       },
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md",
-        "blob_sha": "b4d6031b2ba597b28216f6965c5fc3174723aadd",
+        "blob_sha": "ce35ac9dc93a509a3ad506484c0d5dbc6f193068",
+        "content_equal": true
+      },
+      {
+        "documents_path": "contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_031_20270102.md",
+        "ncves_path": "contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_031_20270102.md",
+        "blob_sha": "2dccc88bfe2dad8a35b52f9c11a3be5b130645c1",
         "content_equal": true
       }
     ]
@@ -715,7 +752,7 @@
   "archive": {
     "status": "RECOVERED_VERIFIED",
     "conversation_id": "conv-20261224-ncgs-pilot-001",
-    "last_record_id": "EAX-NCGS-ENGINEER-120",
-    "last_record_blob_sha": "0d886c334d35d9ff5228c3b9d069a4c0deef3e0a"
+    "last_record_id": "EAX-NCGS-ENGINEER-124",
+    "last_record_blob_sha": "aa553d2aa347bf65b285a03fed30006ed46a7960"
   }
 }

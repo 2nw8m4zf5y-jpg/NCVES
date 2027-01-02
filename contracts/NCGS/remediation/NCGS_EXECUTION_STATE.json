@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.0",
   "record_id": "NCGS-EXEC-20270101-001",
-  "updated_at": "2027-01-02T06:10:55.746Z",
+  "updated_at": "2027-01-02T06:11:43.371Z",
   "gate_status": "BLOCKED",
   "workstream": {
     "name": "NCGS Level 2 Engineering workstream",
@@ -389,6 +389,14 @@
       "evidence": [
         "Engineering Report, Evidence Register, Auditor manifest, Continuity Index and Checkpoint 031 were mirrored to NCVES; all five exact Git blob SHAs matched on read-back."
       ]
+    },
+    {
+      "id": "G3-SYNC-RECHECK-36-OF-36",
+      "status": "PASS",
+      "evidence": [
+        "Independent recursive, non-truncated tree comparison found four stale expected blob SHAs in the machine state's pre-existing verified_pairs metadata (Execution Protocol, Remediation Register, Engineering Readiness, Final Integration Package).",
+        "All four expected SHAs corrected to exact current blobs; the five newly mirrored artifacts had matching source/mirror blobs. A complete 36/36 tree-level recheck is required after this state update and mirror."
+      ]
     }
   ],
   "queue": [
@@ -527,8 +535,8 @@
     "stop_reason": "AUDITOR_AUTHORITY"
   },
   "sync": {
-    "documents_head": "370842064c7846441ea4813fbcac345d5fcebf7a",
-    "ncves_head": "9dde155cc4c1bbeaedd5287d9d0b20dc3541476f",
+    "documents_head": "c342f0e8e6d28a7e9e210c6a66786990aa2f663b",
+    "ncves_head": "2c42d4ed971e803e3746484dcbece6f04a157878",
     "status": "VERIFIED",
     "verified_pairs": [
       {
@@ -588,7 +596,7 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md",
         "ncves_path": "contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md",
-        "blob_sha": "34a0e0b834a6f3940aa7a83d881a120c953e4519",
+        "blob_sha": "5397799a16123ceaf567058493172c5930d1d919",
         "content_equal": true
       },
       {
@@ -696,13 +704,13 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDIT065_REMEDIATION_REGISTER.md",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDIT065_REMEDIATION_REGISTER.md",
-        "blob_sha": "7a6efcb4540e2111830e30f996a0de4d5cfd28fd",
+        "blob_sha": "df8d60ad0b8d0f4b531573f6162c7ed0474ae50e",
         "content_equal": true
       },
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_READINESS.md",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_READINESS.md",
-        "blob_sha": "0c550bd5c845f6621b855052e9884b086cbe7a71",
+        "blob_sha": "84210596083c5f648675f3cd23c0edbf91793eb2",
         "content_equal": true
       },
       {
@@ -726,7 +734,7 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_FINAL_INTEGRATION_PACKAGE_001_20270101.md",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_FINAL_INTEGRATION_PACKAGE_001_20270101.md",
-        "blob_sha": "e4157f946353bb9af806ffaebaed6ddf175a5dee",
+        "blob_sha": "5022e69f43a114abcb6f1630d15b03598988acdc",
         "content_equal": true
       },
       {

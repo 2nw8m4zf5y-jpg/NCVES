@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.3.8  
+**Revision:** 0.3.9  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1880,3 +1880,44 @@ Severity MEDIUM / Status PARTIALLY_REMEDIATED / OPEN. EDIT NCVES Rev0.3.7 exists
 - This checkpoint is a reconstructed, append-only record. It does not claim completion of the 776-pair audit, independent Oracle acceptance, or Owner acceptance.
 
 **End of EDIT NCVES Rev0.3.8.**
+
+
+## 31. Rev0.3.9 — B05 title-level challenge addendum (Checkpoint 003)
+
+**Date UTC:** 2027-01-02T03:15:14.579Z  
+**Parent checkpoint:** `NCVES-FND003-IA-CP-002`  
+**Status:** B05 challenge in progress / NOT ACCEPTED  
+**Source review report:** `NCVES_FND003_B05_SOURCE_MAPPING_FANOUT_REVIEW_Rev0.1.0_DRAFT.md`, blob `ff3ffd4e2347836b047a29f4b428e4a08908533b`.  
+**Source matrix:** `NCVES_FND003_B05_SOURCE_MAPPING_FANOUT_MATRIX_Rev0.1.0_DRAFT.csv`, blob `35436bdd6e176fd38e778bf8a271fbb74efca256`.
+
+### 31.1. New finding NCVES-EDIT-0102 — B05 under-classifies SYS-040 × PH01-WI-005
+
+**Source finding ID:** `NCVES-FND003-AUD-009`  
+**Severity:** MEDIUM  
+**Status:** OPEN  
+**Exact location:** B05 matrix row 46.  
+**Observed:** `NCVES-SYS-040` requires recording source-acquisition failures, including access denials. Candidate `RM-NCVES-PH-01-WI-005` is titled “Source access, confidentiality, retention and deletion policies”. The matrix assigns `NO_DIRECT_TITLE_SIGNAL`. Under the B05 review's own rubric, the title names an adjacent/supporting source-access concern relevant to access-denial handling; the defensible title-only classification is `PARTIAL_TITLE_ALIGNMENT`, not NO_DIRECT. This does not establish semantic sufficiency.
+**Required correction:** in a versioned successor matrix, reclassify this pair to PARTIAL or provide a specific rationale proving why source-access policy has no supporting relation to access-denial recording. Preserve the current draft unchanged.
+**Retest criterion:** verify exact SYS-040 text and WI title; require a pair-specific rationale; recalculate and verify the per-requirement and total category counts.
+
+### 31.2. B05 aggregate count correction required
+
+The B05 review report currently states 17 DIRECT / 23 PARTIAL / 72 NO_DIRECT. The six previously recorded AUD-007 counterexamples include three B05 reclassifications:
+- SYS-040 × PH01-WI-004: PARTIAL → NO_DIRECT;
+- SYS-045 × PH06-WI-002: DIRECT → PARTIAL;
+- SYS-048 × PH11-WI-005: DIRECT → PARTIAL.
+
+The two additional independent findings now recorded are:
+- SYS-040 × PH01-WI-002: DIRECT → PARTIAL (`NCVES-FND003-AUD-008`, EDIT-0098);
+- SYS-040 × PH01-WI-005: NO_DIRECT → PARTIAL (`NCVES-FND003-AUD-009`, EDIT-0102).
+
+If these five pair-level corrections are accepted after engineering review and retest, the B05 title-level totals become **14 DIRECT / 26 PARTIAL / 72 NO_DIRECT**; SYS-040 becomes **0 DIRECT / 3 PARTIAL / 5 NO_DIRECT**. These are recalculated challenge counts, not an accepted replacement. The B05 report's “TITLE-LEVEL MAPPING REVIEW COMPLETE” status is not independently verified until all 112 pairs are retested and the successor matrix/report agree.
+
+### 31.3. Acceptance boundary
+
+- No candidate mapping is removed, accepted or promoted.
+- The full independent retest of all 112 B05 pairs remains IN PROGRESS; the five identified corrections do not constitute full B05 closure.
+- The 776-pair FND-003 audit remains INCOMPLETE / NOT ACCEPTED.
+- No source matrix, B05 report, Requirements Register, Roadmap, Gate, phase or main branch was modified.
+
+**End of EDIT NCVES Rev0.3.9.**

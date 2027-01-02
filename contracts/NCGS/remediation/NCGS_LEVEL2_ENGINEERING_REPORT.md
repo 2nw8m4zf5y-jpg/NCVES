@@ -522,3 +522,32 @@ This run confirms the execution record remains valid after the final Auditor han
 - All configured validation steps succeeded after the final mirror-state update.
 
 This is the latest observed configured workflow result. It does not imply the Independent Auditor received the package or accepted the candidate.
+
+
+### 20.10 Exact latest workflow and handoff-manifest reconciliation — 2027-01-02
+
+<badge color="success">CI #149 — SUCCESS</badge>
+
+- Workflow run: `53251984978`
+- Job: `164911135106`
+- Exact source commit: `30b77df0f369445dc754acf621aedc2a5ec92f61`
+- All 13 configured workflow steps completed successfully.
+- Execution-gate regression tests: 5/5 PASS.
+- Contract-index, preview and date-time regression suite: 60/60 PASS.
+- Contract Index/entry graph validation and all 758 registry-object/crosswalk reconciliation steps passed.
+- Validation artifact: `ncgs-rev040-validation`, artifact ID `18446553124`, uploaded archive SHA-256 `ab342865a12a3d092788977fcf362f7a8960570737c785a4f435a787f64a0cca`. This is the uploaded ZIP digest, not a digest of the extracted JSON payload.
+
+**Handoff manifest defect found and corrected after CI #149:** a recursive, non-truncated tree comparison against Documents HEAD `30b77df0f369445dc754acf621aedc2a5ec92f61` found four stale Git blob bindings in the 34-entry manifest. The affected artifacts were the Remediation Register, Engineering Readiness report, Engineering Continuity Index and Engineering Final Integration Package. Their bindings were replaced with the exact blob SHAs observed in the same Documents tree. The corrected manifest was read back byte-for-byte at blob `dc0ef58a03ef5ea9584da3465612cee43ae88515`.
+
+The manifest-only correction commit is `e83a528def03e10e4ada8352dbfd745b30b5b3b8`. CI #149 ran before this manifest correction; it must not be represented as testing that later commit. This correction changes evidence pointers only, not source code or normative content.
+
+**Remaining boundary:** the manifest is prepared, not submitted. No Auditor receipt, independent retest, conformance acceptance or Owner acceptance is claimed. NCGS Level 2 remains `IN_PROGRESS / NOT_ACCEPTED / NOT_VALIDATED`; Contract Index remains `PARTIAL`.
+
+
+### 20.11 Continuation checkpoint 031 and manifest integrity closure
+
+- Checkpoint 031: `contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_031_20270102.md`, blob `2dccc88bfe2dad8a35b52f9c11a3be5b130645c1`.
+- Continuity Index updated with §24; its new blob is recorded in the handoff manifest.
+- The corrected 34-entry manifest was compared against a recursive, non-truncated Documents Git tree after all manifest row updates: 34/34 exact blob matches, zero stale or missing paths, Documents HEAD `57fa5044f27005807926c059211f764108fe153e`.
+- The manifest correction and checkpoint commits are documentation/evidence changes after CI #149. They are not represented as CI-tested.
+- Current engineering gate remains BLOCKED solely at the external Auditor submission boundary for WP-010; WP-009 retains external source-owner/approval evidence gaps. No external approvals are inferred.

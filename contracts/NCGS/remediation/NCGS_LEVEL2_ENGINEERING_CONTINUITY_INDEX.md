@@ -245,3 +245,14 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Execution Protocol v1.2.0, schema, validator, tests and machine state no longer require a separate EDIT registry. Current selection is derived from Engineering Report and cross-checked against Auditor/Researcher sources and Owner decisions.
 - Exact old standalone queue file is retired from the active Engineering branch and its NCVES mirror; historical commits/checkpoints remain immutable.
 - NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED; no independent audit or Owner acceptance is claimed.
+
+
+## 24. Checkpoint 031 — exact CI #149 and handoff-manifest reconciliation (2027-01-02)
+
+- Checkpoint: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_031_20270102.md`, blob `2dccc88bfe2dad8a35b52f9c11a3be5b130645c1`.
+- Workflow #149 / run `53251984978` / job `164911135106` passed on exact commit `30b77df0f369445dc754acf621aedc2a5ec92f61`; execution gate 5/5, regression suite 60/60 and all configured validation steps passed.
+- A recursive non-truncated Documents tree comparison found four stale blob bindings in the 34-entry Auditor manifest. All four were corrected; Engineering Report and Evidence Register bindings were refreshed.
+- Final manifest blob after this reconciliation: `53f4f9d5ecfc3b5581cc50536244eb8ce1dcb24e`; 34/34 rows matched exact blob SHAs in Documents HEAD `57fa5044f27005807926c059211f764108fe153e`.
+- CI #149 predates manifest-only changes and does not validate those later documentation commits.
+- No Independent Auditor handoff receipt, independent retest, conformance acceptance or Owner acceptance exists.
+- Resume: ENG-NCGS-WP-010 remains handoff-ready / NOT SUBMITTED. The Independent Auditor tool is not exposed in the Engineering session. Do not recreate the retired standalone EDIT queue.

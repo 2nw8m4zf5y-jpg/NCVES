@@ -647,3 +647,13 @@ Investigation report: `contracts/NCGS/remediation/evidence/NCGS_WP009_SOURCE_APP
 **Additional control defect corrected:** the Execution Protocol header still declared v1.2.0 / OD-009 despite OD-013 requiring v1.3.0 / OD-013. The header now states Version 1.3.0 and OD-013; §11 remains the operative delegation text. This is a metadata alignment correction, not an expansion of authority.
 
 **Evidence limits:** no off-platform approval, legal identity, external signature trust root or human source-owner confirmation was available. No Auditor finding is closed; no Independent Auditor verdict or Owner human acceptance is claimed.
+### 20.17 Exact CI #159 verification — WP-009 provenance/protocol update
+
+- Workflow: **NCGS Contract Validation**
+- Run: `53315638371` (#159); job: `165112459039`
+- Exact tested commit: `8dff7a6a8e3ffcfba087b653304cb51bd975bc22`
+- Conclusion: **SUCCESS**; all 13 workflow steps completed successfully.
+- Execution gate: 5/5 PASS; regression suite: 60/60 PASS; Contract Index/entry graph validation PASS; all 758 registry-object and Audit 065 crosswalk reconciliation checks PASS.
+- Artifact: `ncgs-rev040-validation`, artifact ID `18472214303`; ZIP SHA-256 computed from downloaded bytes: `c01295de928a5446b3067c65abcd65dd17286774cb3eabc745cebece8d69579e`, matching GitHub artifact metadata.
+- Extracted validation JSON: `PASS_WITH_LIMITATIONS_OWNER_DECISIONS_APPLIED`; `normative_acceptance=NOT_ESTABLISHED`; 758/758 deterministic preview matches; 0 mismatches; 159 suffix previews reconstructed; 275 inline corrections; 434 raw mismatch rows; 48 crosswalk omissions; IDs 751–757 remain unproven; `owner_decision_required=false`.
+- This CI verifies only the configured checks on the exact commit above. It does not establish NCGS normative acceptance, Independent Auditor closure, or Owner human acceptance.

@@ -315,3 +315,13 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Execution Protocol header corrected to v1.3.0 / OD-013 as required by the already-active delegation; no authority boundary changed.
 - Evidence Register rows: NCGS-ENG-EVD-174 and NCGS-ENG-EVD-175.
 - Checkpoint 036 blob: `924325cfb3e8a636e802c0d97b18a3d9b352cd6f`. Mirror and exact read-back are tracked in the machine Execution State; no synchronization is claimed until both repositories are read back.
+
+## 30. Exact CI #159 and artifact integrity — 2027-01-02
+
+- CI #159 / run `53315638371` / job `165112459039` passed on exact Documents commit `8dff7a6a8e3ffcfba087b653304cb51bd975bc22`; all 13 workflow steps succeeded.
+- Execution gate 5/5; regression suite 60/60; Contract Index/entry graph and 758-object/Audit 065 crosswalk validation PASS.
+- Validation artifact ID `18472214303` was downloaded. SHA-256 computed from the actual ZIP bytes is `c01295de928a5446b3067c65abcd65dd17286774cb3eabc745cebece8d69579e`, matching GitHub metadata.
+- Extracted JSON states `PASS_WITH_LIMITATIONS_OWNER_DECISIONS_APPLIED`, normative acceptance NOT ESTABLISHED, 758/758 deterministic preview matches and zero mismatches. IDs 751–757 remain UNPROVEN; Auditor/Owner acceptance is not implied.
+- Evidence Register: `NCGS-ENG-EVD-176`.
+- Prior six-file Documents ↔ NCVES mirror (protocol, Engineering Report, Evidence Register, Continuity Index, checkpoint 036 and WP-009 investigation report) was read back with exact matching Git blob SHAs at Documents commit `8dff7a6a8e3ffcfba087b653304cb51bd975bc22` and NCVES commit `e3289ca3e67b37ff5ebb97f206b14875b2a30f53`.
+- Checkpoint 037 records the current continuation boundary. Its own mirror/read-back is pending at the time of this index entry.

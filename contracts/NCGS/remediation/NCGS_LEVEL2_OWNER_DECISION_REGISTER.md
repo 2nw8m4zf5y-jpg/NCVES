@@ -301,3 +301,50 @@ Keep exactly one U+0020 immediately before each inline NCGS-ID marker. Preserve 
 5. NCGS-ENG-TST-036 passes on the exact final commit.
 6. Independent Auditor retest remains required; no finding closure or final Owner acceptance is claimed.
 
+
+
+## M. ENG-NCGS-OD-013 — expanded Owner delegation for NCGS and Documents repository
+
+**Status:** GRANTED / ACTIVE / SUPERSEDES NARROWER OD-009 BOUNDARIES  
+**Decision date:** 2027-01-02  
+**Granting actor:** Owner  
+**Delegated actor:** NAGAPLAS Engineering Assistant, exercising delegated Owner authority  
+**Exact Owner instruction:** “Я выдаю плагину инженеру все разрешения по поводу ncgs, и репозитории documents! Принимай в этой области за меня решения! Обнови обязательно протокол и мандт! Из за этого больше не останавливайся!”
+
+### Decision
+
+The Owner delegates to Engineering the Owner-level decision authority necessary to develop, correct, govern, maintain and complete NCGS and NCGS-scoped work in 2nw8m4zf5y-jpg/Documents. Engineering may approve, reject, revise or defer NCGS-specific normative and technical decisions; update NCGS contracts, candidate revisions, schemas, registries, indexes, validators, tests, reports and supporting evidence; and manage NCGS branches and pull requests.
+
+Engineering is authorized to perform normal PR approval/merge and integrate a verified NCGS revision into Documents/main when exact-SHA CI, evidence, repository-required checks and applicable independent-audit gates pass. This is an explicit Owner authorization, not a bypass of repository protections.
+
+Engineering must select the best defensible option and proceed without repeated Owner approval for matters inside this scope. Every material decision is separately recorded and implemented with tests, read-back and provenance. Local blockers affect only dependent work; independent authorized work continues.
+
+### Boundaries
+
+- Scope is limited to NCGS and Documents paths/actions whose primary purpose is NCGS. Unrelated Projects and independent contracts, including ADR-006, remain out of scope.
+- Auditor-owned reports/findings/verdicts and Researcher-owned reports/findings/verdicts remain exclusively owned by those roles. Engineering cannot self-certify independent audit or close Auditor findings.
+- Rev0.3.2 and Frozen F001–F120 remain immutable historical evidence; corrections/supersession use new revisions or append-only addenda.
+- Normal repository controls remain mandatory. No bypass of branch protection, force-push, destructive history rewrite, disabling checks, or security-setting changes.
+- No changes to secrets, credentials, access controls, billing or external service commitments.
+- Engineering never claims HUMAN ACCEPTED / OWNER ACCEPTED. Final human attestation remains distinct from delegated operational decisions.
+
+### Alternatives considered
+
+1. Keep OD-009 unchanged and continue asking the Owner for repository/merge decisions — REJECTED because it contradicts the Owner's explicit expanded delegation and causes unnecessary pauses.
+2. Delegate all Documents repository content without scope limits — REJECTED because Documents also contains unrelated workstreams; this grant is NCGS-scoped.
+3. Allow Engineering to bypass branch protections or self-certify audit — REJECTED because neither is needed to exercise the grant and both would weaken assurance.
+4. Apply NCGS changes on working branches and integrate through normal controls — APPROVED.
+
+### Implementation and verification requirements
+
+1. Update Engineering mandate §§1.1.1, 20 and 26 to make the expanded grant explicit and remove conflicting stop/approval rules.
+2. Update NCGS Execution Protocol to version 1.3.0 and make OD-013 the active authority source.
+3. Ensure execution gate treats NCGS Owner decisions within OD-013 as actionable Engineering decisions, not blockers.
+4. Keep role-owned reporting channels separate and do not recreate a standalone EDIT findings register.
+5. Verify exact content read-back, Git blob SHAs, CI on the exact protocol/mandate commit and Documents ↔ NCVES mirror.
+6. Resume NCGS Level 2 work without waiting for repeated Owner approval.
+
+**Delegation source:** current Owner conversation, 2027-01-02.  
+**Decision maker:** ENGINEERING_ASSISTANT_EXERCISING_DELEGATED_OWNER_AUTHORITY.  
+**Independent audit:** NOT CLAIMED.  
+**Human acceptance:** NOT CLAIMED.

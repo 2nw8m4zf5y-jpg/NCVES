@@ -657,3 +657,13 @@ Investigation report: `contracts/NCGS/remediation/evidence/NCGS_WP009_SOURCE_APP
 - Artifact: `ncgs-rev040-validation`, artifact ID `18472214303`; ZIP SHA-256 computed from downloaded bytes: `c01295de928a5446b3067c65abcd65dd17286774cb3eabc745cebece8d69579e`, matching GitHub artifact metadata.
 - Extracted validation JSON: `PASS_WITH_LIMITATIONS_OWNER_DECISIONS_APPLIED`; `normative_acceptance=NOT_ESTABLISHED`; 758/758 deterministic preview matches; 0 mismatches; 159 suffix previews reconstructed; 275 inline corrections; 434 raw mismatch rows; 48 crosswalk omissions; IDs 751–757 remain unproven; `owner_decision_required=false`.
 - This CI verifies only the configured checks on the exact commit above. It does not establish NCGS normative acceptance, Independent Auditor closure, or Owner human acceptance.
+### 20.18 Exact CI #160 verification — execution-state and checkpoint validation
+
+- Workflow: **NCGS Contract Validation**
+- Run: `53316315282` (#160); job: `165114598798`
+- Exact tested commit: `6be00c320774b0f184c888a99b83dc2e3f66d599`
+- Conclusion: **SUCCESS**; all 13 workflow steps completed successfully.
+- Execution gate: 5/5 PASS; regression suite: 60/60 PASS; Contract Index/entry graph validation PASS; all 758 registry-object and Audit 065 crosswalk reconciliation checks PASS.
+- Artifact: `ncgs-rev040-validation`, artifact ID `18472654071`; downloaded ZIP SHA-256 computed from actual bytes: `922d83249d5d9ab574291d1bde424990b358bbb8550533c053d8941dfde20e25`, matching GitHub artifact metadata.
+- Extracted JSON remains `PASS_WITH_LIMITATIONS_OWNER_DECISIONS_APPLIED`; `normative_acceptance=NOT_ESTABLISHED`; 758/758 deterministic preview matches; 0 mismatches; IDs 751–757 remain unproven.
+- CI #160 validates the exact execution-state/checkpoint commit; it does not close any Auditor-owned finding or establish NCGS normative acceptance.

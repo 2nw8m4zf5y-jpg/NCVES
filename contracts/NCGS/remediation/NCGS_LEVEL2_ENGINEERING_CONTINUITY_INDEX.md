@@ -290,3 +290,28 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - The later manifest-only metadata update is not claimed as CI-tested.
 - WP-009 is now the next actionable Engineering package; its remaining 18 candidate artifacts require primary-source owner identity, canonical IDs and approval/lifecycle evidence. No inference substitutes for missing evidence.
 - Checkpoint 034 records the exact continuation state. Independent Auditor work remains separate; no Level 2 acceptance is claimed.
+
+
+## 28. ENG-NCGS-OD-014 — 18 candidate artifacts assigned stable traceability IDs
+
+- Decision: ENG-NCGS-OD-014, blob `834a9fe2a9e9c1100f0e97375da26b9e9a54a0a5`.
+- Candidate register: `contracts/NCGS/remediation/evidence/NCGS_CANDIDATE_ARTIFACT_CLASSIFICATION_REGISTER_001_20270102.csv`, blob `72d69f7631c3fe2e7a7a25847ada639690a03e23`; 18 rows, NCGS-CAND-001..018.
+- Candidate IDs are traceability references only, not Contract IDs or approval.
+- PR #1/#6/#20 are OPEN/DRAFT/UNMERGED; 0 reviews and 0 review comments. The account 2nw8m4zf5y-jpg is repository-owner/author provenance only.
+- All 18 candidate paths are absent from Bimob/main. Documents/main contains only a related AI Copilot Markdown wrapper and a different ADR-006 candidate, not exact source counterparts.
+- AI Copilot v1.2 Bimob vs Documents source differs in one field only; Bimob copy is not canonical.
+- Canonical workbook Эталончик список меню.xlsx was searched in all 40 current branch trees; absent in 40/40, all non-truncated.
+- CI #157 / run 53262965525 / job 164945936478 passed on exact commit d1f9e4bbfdc251288ca344d857972788bf4f63a7; 13 steps, gate 5/5, regression 60/60, index and 758-object reconciliation PASS.
+- All 18 remain NOT PROMOTED pending exact source approval, canonical revision and Contract ID binding. Contract Index remains PARTIAL.
+
+## 29. WP-009 exact source approval and canonical identity investigation — 2027-01-02
+
+- Investigation: `contracts/NCGS/remediation/evidence/NCGS_WP009_SOURCE_APPROVAL_CANONICAL_ID_INVESTIGATION_001_20270102.md`, blob `188c5ca377c96f205e5c9cce46156366c8162a62`.
+- Exact candidate source files inspected: 18/18; source blobs and latest observed path-touching commit SHAs are enumerated in the investigation report.
+- PR #1/#6/#20 remain OPEN/DRAFT/UNMERGED with zero submitted reviews and zero inline review threads each. Self-authored issue comments are not approvals. All 18 inspected latest path-touching commit objects report `verification.verified=false`.
+- Candidate self-declared statuses are preserved as source text, not treated as source-owner approval. Natural-person identity, legal capacity, exact approval event/spec_hash and lifecycle evidence remain UNKNOWN.
+- CAND-001/002 AI Copilot lineage unresolved; CAND-002 differs from Documents canonical v1.2 source by one field. Bimob ADR-006 (CAND-009) is distinct from Documents ADR-006 Rev3.1. CAND-017 workbook is absent from all 40 captured branch trees.
+- Disposition: all 18 candidates remain NOT_PROMOTED; no Contract IDs assigned; Contract Index remains PARTIAL; WP-009 remains IN PROGRESS / EVIDENCE BLOCKED.
+- Execution Protocol header corrected to v1.3.0 / OD-013 as required by the already-active delegation; no authority boundary changed.
+- Evidence Register rows: NCGS-ENG-EVD-174 and NCGS-ENG-EVD-175.
+- Checkpoint 036 blob: `924325cfb3e8a636e802c0d97b18a3d9b352cd6f`. Mirror and exact read-back are tracked in the machine Execution State; no synchronization is claimed until both repositories are read back.

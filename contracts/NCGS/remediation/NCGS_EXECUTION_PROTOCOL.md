@@ -1,8 +1,8 @@
 # NCGS Mandatory Execution Protocol
-Version: 1.2.0
+Version: 1.3.0
 Status: ENGINEERING OPERATING CONTROL / ACTIVE FOR THIS WORKSTREAM
 Normative effect: NONE
-Owner authority: bounded Owner delegation ENG-NCGS-OD-009 is active for NCGS-only contract decisions; all other authority boundaries remain unchanged
+Owner authority: expanded Owner delegation ENG-NCGS-OD-013 is active for NCGS and NCGS-scoped Documents work; all other authority boundaries remain unchanged
 Effective scope: NAGAPLAS Engineering Assistant work on NCGS Level 2 using role-owned reports
 
 ## 1. Purpose and authority boundary
@@ -163,3 +163,7 @@ Engineering must decide and execute NCGS-scoped matters without requesting repea
 This does not extend to unrelated Documents projects or independent contracts; editing Auditor/Researcher-owned records; bypassing branch protection; force-push or destructive history changes; secrets, credentials, access controls, billing or external commitments; or HUMAN ACCEPTED / OWNER ACCEPTED. Rev0.3.2 and Frozen F001–F120 remain immutable historical baselines and may be superseded only by new revisions or append-only addenda. The Independent Auditor retains independent verdict and closure authority.
 
 If one action is blocked by external evidence, role authority, repository policy or unavailable tooling, classify it precisely and continue all independent authorized work. Do not ask the Owner to repeat this delegation. The Owner may revoke or narrow it at any time.
+
+## 12. Revision 1.3.0 metadata alignment
+
+This revision corrects the header metadata to match the already-recorded ENG-NCGS-OD-013 delegation and the operative delegation text in §11. The prior header incorrectly retained Version 1.2.0 and OD-009 after OD-013 had been approved and implemented. No execution gate, role boundary, acceptance criterion or permission is weakened by this metadata correction.

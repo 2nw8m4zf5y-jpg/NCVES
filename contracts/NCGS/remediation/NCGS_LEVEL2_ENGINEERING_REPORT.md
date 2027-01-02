@@ -610,3 +610,40 @@ The former WP-009 OWNER_AUTHORITY blocker is removed by OD-013. The 18 candidate
 **Queue:** OD-013 removes WP-009's OWNER_AUTHORITY blocker. WP-009 is the next actionable Engineering work package. The 18 candidate contract/source artifacts still require authoritative source-owner, canonical-ID and approval/lifecycle evidence. No approval or source identity is inferred. Auditor-owned work remains pending with the Independent Auditor.
 
 NCGS Level 2 remains IN_PROGRESS / NOT ACCEPTED / NOT VALIDATED; Contract Index remains PARTIAL.
+
+
+### 20.15 ENG-NCGS-OD-014 — 18 candidate-artifact IDs assigned; normative promotion withheld
+
+**Decision:** ENG-NCGS-OD-014 approves stable candidate-artifact identifiers NCGS-CAND-001 through NCGS-CAND-018 for traceability only. These are NOT Contract IDs and do not approve any source text, establish lifecycle, or authorize implementation. The normative Contract Index remains PARTIAL and no candidate is promoted.
+
+**Source and approval evidence:**
+- Current Bimob branch enumeration remains 40/40 identical to the captured branch-tip register; all 40 recursive trees are non-truncated.
+- All 18 exact candidate paths are absent from Bimob/main at HEAD `57d2d3b1ec1db9c9aa23779dad9973a52c6110d4`.
+- Candidate sources map to PR #1 (base main), PR #6 (base feature/model-core-v1) and PR #20 (base feature/d1-wall-topology-adapter). All three PRs are OPEN / DRAFT / UNMERGED; each has zero formal reviews and zero review comments. PR #1 and PR #20 have one self-authored issue comment each; neither comment is an approval. PR #1's comment describes KERNEL_EXTENSIBILITY as a plan/contract for further implementation, not a claim that all subsystems are ready. PR #20's comment explicitly says the PR remains Draft/no merge and D1 Implementation Gate is BLOCKED / NOT AUTHORIZED.
+- PR authors and commit authors are the repository account `2nw8m4zf5y-jpg`. This proves account-level provenance only; it does not prove a natural person's identity, legal capacity or an approval event.
+- Documents/main has no exact counterpart for these 18 source files. It contains an AI Copilot v1.2 Markdown wrapper, but not the source JSON; it also contains a different ADR-006 Rev3.1 candidate, not the same extension-manifest ADR artifact.
+- Bimob AI Copilot v1.2 blob `2c8390e7a37d542ef0f6d0a0ecee1da0d6e537a4` and Documents engineering-branch source blob `f741574358a746b576890db1592775abeaee55e1` declare the same title/version but differ in exactly one field: `performance_budgets_v1_2.status`. The Bimob copy is not the canonical byte source.
+- The canonical workbook referenced by NCGS-CAND-017, `Эталончик список меню.xlsx`, was searched across all 40 current branch-head trees. It is absent from all 40 non-truncated trees; this candidate remains blocked until the workbook is recovered or an explicit replacement decision is evidenced.
+
+**Classification outcome:** candidate artifact IDs assigned; exact Contract ID binding, source approval and lifecycle remain NOT ESTABLISHED for all 18. Do not infer approval from document wording (“Approved”, “Accepted”), commit authorship, branch presence, PR metadata or CI. Candidate register: `contracts/NCGS/remediation/evidence/NCGS_CANDIDATE_ARTIFACT_CLASSIFICATION_REGISTER_001_20270102.csv`, blob `72d69f7631c3fe2e7a7a25847ada639690a03e23`.
+
+**CI #157 — SUCCESS:** run `53262965525`, job `164945936478`, exact tested commit `d1f9e4bbfdc251288ca344d857972788bf4f63a7`; all 13 workflow steps passed, execution gate 5/5, regression suite 60/60, Contract Index/entry graph and 758-object/crosswalk reconciliation passed. The later candidate-register note enrichment is an evidence-only commit and is not claimed as CI-tested.
+
+WP-009 continues with exact source-approval/canonical-identity investigation. NCGS Level 2 remains IN_PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+
+## 20.16 ENG-NCGS-WP-009 — exact source approval, canonical identity and lifecycle review
+
+**Status:** 18/18 candidate source files inspected / approval NOT ESTABLISHED / Contract Index PARTIAL.
+
+Investigation report: `contracts/NCGS/remediation/evidence/NCGS_WP009_SOURCE_APPROVAL_CANONICAL_ID_INVESTIGATION_001_20270102.md`.
+
+- Inspected all 18 exact candidate source files, exact source blob identities, latest observed path-touching commit metadata and PR #1/#6/#20 review channels.
+- PR #1/#6/#20 remain OPEN / DRAFT / UNMERGED; each has zero formal reviews and zero inline review threads. PR #1 and #20 have self-authored issue comments, not approvals; PR #6 has no comments.
+- All 18 inspected latest path-touching commit objects report `verification.verified=false`. Account-level authorship is observed; natural-person identity, legal capacity and exact approval intent are UNKNOWN.
+- Several files self-declare “Accepted” or “Approved”, but none has an exact approval event/spec_hash bound to its source blob in the inspected GitHub records. Self-declared file status is not promoted to approval.
+- CAND-001/002 AI Copilot lineage remains unresolved; CAND-002 differs from the Documents canonical v1.2 source in one status field. CAND-009's Bimob ADR-006 is distinct from Documents ADR-006 Rev3.1. CAND-017's referenced workbook remains absent from all 40 captured branch trees.
+- **Decision:** preserve OD-014; keep CAND-001..018 NOT_PROMOTED; assign no Contract IDs; keep Contract Index PARTIAL. No external approval is inferred. WP-009 remains IN PROGRESS with EVIDENCE blockers.
+
+**Additional control defect corrected:** the Execution Protocol header still declared v1.2.0 / OD-009 despite OD-013 requiring v1.3.0 / OD-013. The header now states Version 1.3.0 and OD-013; §11 remains the operative delegation text. This is a metadata alignment correction, not an expansion of authority.
+
+**Evidence limits:** no off-platform approval, legal identity, external signature trust root or human source-owner confirmation was available. No Auditor finding is closed; no Independent Auditor verdict or Owner human acceptance is claimed.

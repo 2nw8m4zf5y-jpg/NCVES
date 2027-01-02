@@ -1,7 +1,7 @@
 # EDIT NCVES — единый журнал аудиторских замечаний и инженерных исправлений
 
 **Document ID:** NCVES-EDIT-REGISTER-001  
-**Revision:** 0.3.4  
+**Revision:** 0.3.8  
 **Status:** ACTIVE WORKING REGISTER / OWNER-DIRECTED  
 **Normative effect:** NONE — operational coordination record only  
 **Project:** NCVES Universal Research and Verification System  
@@ -1814,3 +1814,69 @@ This revision retains records 0001…0083 and appends two distinct source-test f
 - No requirement, mapping, Gate, phase, Contract, Roadmap or Owner Decision was accepted or closed.
 
 **End of EDIT NCVES Rev0.3.7.**
+
+
+## 30. Rev0.3.8 — Независимая перепроверка FND-003 (Checkpoint 002)
+
+**Checkpoint ID:** `NCVES-FND003-IA-CP-002`  
+**Дата UTC:** 2027-01-02T03:13:33.188Z  
+**Роль:** NAGAPLAS Independent Auditor  
+**Статус:** IN PROGRESS / NOT ACCEPTED / NO MAPPING PROMOTED  
+**NCVES target:** `engineering/ncves-ph00-layer00-rev050-20261226` @ `abda131ca6f55e3ccfe4ceedfac66b4b7d2bc2d5`  
+**Documents mirror target:** `engineering/ncves-ph00-layer00-rev050-20261226` @ `5fef24e87f53806e7765793f4d5f1f0c778c712b`  
+**Governing authority:** Owner FND-003 audit mandate, EAX record 150; active Engineering Mandate Rev0.7.1.  
+**Previous checkpoint 001:** NOT RECOVERED from currently accessible repository/Library surfaces. This checkpoint is reconstructed only from live source artifacts and exact Git history.
+
+### 30.1. Независимо восстановленная база
+
+1. FND-003 register Rev0.2.30: blob `eac111f17f9aae7721591544d8c933c13ee70792`. Его scope содержит 104 затронутых requirement ID.
+2. Requirements Register current blob: `48ba9c818ce27ba001fef303e790782f726b39fe`; initial materialization blob: `318a5ed9058a54ee1d9236acec3f85a0ebfb0192` (Git commit `dcb400789edb9258acc6fa5283b440917b90dea7`). The 104 affected rows contain 776 unique candidate Requirement–WI pairs; no duplicate pair was found. Initial and current register versions preserve the same 104-row candidate-pair set.
+3. The 104 affected rows contain 54 unique candidate WI IDs. All 54 resolve in Roadmap Rev1.2.0; 52 resolve in Rev1.0.0 and Rev1.1.0. Two WI IDs — `RM-NCVES-PH-04-WI-006` and `RM-NCVES-PH-08-WI-007` — are absent from Rev1.0.0 and Rev1.1.0 and present in Rev1.2.0.
+4. The 27 references to those two later WIs are exactly 10 B08 pairs and 17 B11 pairs. They were already present in the initial Requirements Register blob `318a5ed9058a54ee1d9236acec3f85a0ebfb0192`. The 27 references are not proven erroneous by chronology: Roadmap Rev1.2.0 draft creation `138af4f4be935bcfd1213a6d3bcad355ecba8f63` at 2026-12-24T07:05:27Z; lineage completion `4ad2fb9d7e1e7cc57a27bf7851fbb30c4ebdc80d` at 07:05:44Z; draft handoff commit `aa3dddb8358e4bca99c5c4003619daccf807d611` at 07:07:20Z; Requirements Register creation `dcb400789edb9258acc6fa5283b440917b90dea7` at 08:31:12Z. This establishes temporal availability, not row-specific derivation, rationale or approval.
+5. In the 104 affected current register rows: 104/104 mapping statuses are `PROPOSED_CANDIDATE`; 104/104 change-history references are `PENDING_CHANGE_CONTROL_RECORD`; 104/104 owner approvals are `NOT_RECORDED`; 104/104 rationale and evidence fields are empty; 104/104 acceptance criteria and validation methods remain pending. The register has one generic mapping note and no per-row source-roadmap-revision field.
+6. Existing pair-level review artifacts reconstruct to 303 unique pairs: 286 rows across B05, B06, B07, B08 and B13 matrices, plus 27 post-Rev1.0 rows, less 10 B08 duplicates. All 303 are within the 776 candidate set after applying the B13 shorthand alias `SYS-148…SYS-150` → `NCVES-SYS-148…NCVES-SYS-150`. The remaining 473 pairs have no individual pair-level classification row in these artifacts. This is a record-count reconciliation, not independent semantic acceptance.
+7. The 286 base matrix rows use 15 unique rationale templates. The 27 post-Rev1.0 rows are preliminary title-level reviews only; none is accepted as semantic mapping. Roadmap Rev1.2.0 provides a global WI-card schema and phase profiles, but no individual WI-card artifacts were found for the 54 candidate WIs in the inspected NCVES/Documents trees. Semantic sufficiency therefore remains UNKNOWN.
+8. The B13 pair matrix and its successor review matrix consistently use shortened `SYS-148…SYS-150` labels, while the Requirements Register and cross-batch matrix use canonical `NCVES-SYS-148…NCVES-SYS-150`. The shorthand is unambiguous in the B13 artifacts but no explicit alias registry was found; normalization was applied only for this audit comparison.
+9. The six prior AUD-007 counterexamples remain present in current source matrices. The SYS-078 × PH-04-WI-006 conflict is confirmed: the B08 matrix labels it PARTIAL, while the post-Rev1.0 matrix labels it NO_DIRECT. No corrected successor matrix was found.
+10. The source artifacts above are mirrored in the Documents working branch with matching Git blob SHAs. The FND003 source files were unchanged between Engineer report target `44c06704dc38305d3e261b96f241be0ec1859ab7` and current NCVES branch HEAD `abda131ca6f55e3ccfe4ceedfac66b4b7d2bc2d5`; the 13 intervening commits affect administrative/checkpoint/incident records, not the FND003 mapping source files. Exact-head CI run #618 / `53184728507` / job `164696260356` is SUCCESS on `abda131ca6f55e3ccfe4ceedfac66b4b7d2bc2d5`; it is static/structural CI, not semantic acceptance of the 776 pairs. No main branch was modified.
+
+### 30.2. Retest updates to existing findings
+
+- **NCVES-EDIT-0001 — OPEN:** the 303/776 pair-level row count is independently reconstructed; 473 pairs still lack individual pair-level classification records. The 303 rows are not treated as independently accepted.
+- **NCVES-EDIT-0002 — OPEN:** pair-specific rationale and semantic sufficiency remain unproven; the 286-row matrix set uses 15 rationale templates, and no individual WI cards were found.
+- **NCVES-EDIT-0003 — OPEN:** 104/104 change-history references remain pending; no row-specific approval or evidence is recorded in the current register.
+- **NCVES-EDIT-0004 — OPEN:** all 27 later-WI references are verified as 10 B08 + 17 B11. Roadmap Rev1.2.0 existed before the initial register commit, so chronology alone does not invalidate them; per-row provenance and authorization remain unproven.
+- **NCVES-EDIT-0005 — OPEN:** SYS-078 × PH-04-WI-006 classification conflict remains in the current matrices.
+- **NCVES-EDIT-0006 — OPEN:** 286 rows and 15 generic rationale templates independently confirmed.
+- **NCVES-EDIT-0007 — OPEN:** all six previously identified title-level counterexamples remain in current source matrices; no corrected successor evidence found.
+
+### 30.3. New finding NCVES-EDIT-0098 — B05 overstates direct title alignment
+
+**Source finding ID:** `NCVES-FND003-AUD-008`  
+**Severity:** MEDIUM  
+**Status:** OPEN  
+**Exact location:** `research/PH00/NCVES_FND003_B05_SOURCE_MAPPING_FANOUT_MATRIX_Rev0.1.0_DRAFT.csv:43`  
+**Matrix blob:** `35436bdd6e176fd38e778bf8a271fbb74efca256`  
+**Observed:** `NCVES-SYS-040` requires recording acquisition failures, access denials, broken links, missing pages, OCR limitations and partial retrieval. Candidate `RM-NCVES-PH-01-WI-002` is titled “Supported import and connector interfaces”. The matrix labels this pair `DIRECT_TITLE_ALIGNMENT`, although the title does not name failure recording, access-denial handling, broken-link handling, OCR limitations or partial-retrieval reporting. The title supports an adjacent import/interface concern, not direct coverage of the requirement's central failure-recording obligation.
+**Required correction:** in a versioned successor review matrix, downgrade this pair to `PARTIAL_TITLE_ALIGNMENT` (or provide a detailed, source-backed WI definition that proves direct coverage). Preserve the current draft unchanged; do not promote the candidate mapping.
+**Retest criterion:** independently compare the exact SYS-040 declaration and exact WI definition; verify the corrected pair classification and specific rationale; confirm no other pair is silently changed; read back the successor artifact and its source pins.
+
+### 30.4. New findings from Auditor report NCVES-AUDIT-033
+
+**NCVES-EDIT-0099 — README label/validator false-PASS (NCVES-AUDIT-033-F-001)**  
+Severity MEDIUM / Status OPEN. `README.md:34` visibly labels the Phase Tracker Rev0.4.0 while linking to the Rev0.4.2 file (`README.md` blob `03b215c82eb7b42c0be11f0830b233b76b465c13`). Validator line 343 checks only the target path and does not check the visible label (`validate_foundation.mjs` blob `94a6132c2597722e64c96313eecbdd736f3fef18`). Required: align the visible label to Rev0.4.2 and add a negative test that rejects a label/target revision mismatch.
+
+**NCVES-EDIT-0100 — stale remediation inventory (NCVES-AUDIT-033-F-002)**  
+Severity MEDIUM / Status OPEN. `NCVES_AUDIT032_REMEDIATION_INVENTORY_Rev0.7.0_DRAFT.csv` blob `b9fcaa20a06dccaaa2315c6c9af0754962d5911d` still cites CI run #502 / ID `52969242409` and target SHA `1a879df6e58e3a7391197715df4a8a8b7805aa4d`. Current branch HEAD `abda131ca6f55e3ccfe4ceedfac66b4b7d2bc2d5` has exact-head CI run #618 / ID `53184728507` / job `164696260356`, SUCCESS. Required: publish a versioned successor inventory bound to the exact current source SHA and run; after this EDIT update advances the branch, do not claim run #618 on the new HEAD unless CI is rerun on that exact SHA.
+
+**NCVES-EDIT-0101 — EDIT register completeness (NCVES-AUDIT-033-F-003)**  
+Severity MEDIUM / Status PARTIALLY_REMEDIATED / OPEN. EDIT NCVES Rev0.3.7 exists and was mirrored with matching blob `42bd3e4e6039d13af642f62daf1bfc1cf37a4ed5`, but it did not contain Audit-033 findings F-001/F-002/F-003. This revision adds their records and the new FND-003 finding above. Required: maintain a complete source-finding-to-EDIT-ID crosswalk for every open Auditor finding; verify all entries, statuses and mirror readbacks. Full completeness is not yet established.
+
+### 30.5. Acceptance boundary and next checkpoint
+
+- FND-003 remains INCOMPLETE / NOT ACCEPTED. No requirement, candidate WI, Gate, phase, Roadmap or Contract mapping is accepted or promoted by this checkpoint.
+- No NCVES main, Documents main, protected branch, normative contract, Roadmap or Requirements Register change was made.
+- The next bounded audit unit is the complete independent pairwise retest of B05 (112 pairs), followed by B06–B13 and the remaining unreviewed pairs. Existing title-level classifications are intake evidence only; every pair requires an independent rationale and semantic sufficiency verdict.
+- This checkpoint is a reconstructed, append-only record. It does not claim completion of the 776-pair audit, independent Oracle acceptance, or Owner acceptance.
+
+**End of EDIT NCVES Rev0.3.8.**

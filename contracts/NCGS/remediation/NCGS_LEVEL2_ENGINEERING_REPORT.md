@@ -465,3 +465,18 @@ CI #142 verifies the updated machine gate and configured regression checks on it
 The role-separated reporting migration is Engineering-implemented, read-back verified and CI-verified on the exact commit above. The next external dependency is Independent Auditor review of the exact-SHA Engineering Report and handoff package. No Auditor receipt or independent verdict is claimed in this Engineering session.
 
 NCGS Level 2 remains **IN PROGRESS / NOT ACCEPTED / NOT VALIDATED**. Contract Index remains **PARTIAL**. Protected baselines, Auditor-owned records and Researcher-owned reports were not modified.
+
+
+### 20.6 Final exact-HEAD validation — workflow #144
+
+<badge color="success">CI #144 — SUCCESS</badge>
+
+- Workflow run: `53251494141`
+- Job: `164909570932`
+- Exact source commit: `e3ce5d12ee7739b253784283bb49ac250a776538`
+- Execution-gate tests: 5/5 PASS.
+- Contract-index/preview/date-time regression suite: 60/60 PASS.
+- Contract Index/entry graph validation and all 758 registry/crosswalk reconciliation steps passed.
+- Every configured workflow step completed successfully.
+
+This run validates the final report-migration execution state at the exact commit above. It does not establish Auditor acceptance, normative acceptance, global inventory completeness or Owner acceptance.

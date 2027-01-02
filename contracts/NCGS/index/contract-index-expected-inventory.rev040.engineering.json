@@ -8,7 +8,7 @@
     "repository": "2nw8m4zf5y-jpg/Documents",
     "branch": "engineering/ncgs-level2-audit065-remediation-20261231",
     "path": "contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md",
-    "blob_sha": "5d249d4f6c273e3abcc34bb3d7fbbaaae9a27819"
+    "blob_sha": "2d8d73d7cb0b34ab0ae1b35e52ca1878b944e525"
   },
   "expected_contracts": [
     {

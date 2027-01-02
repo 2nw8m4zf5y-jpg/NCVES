@@ -348,3 +348,21 @@ Engineering must select the best defensible option and proceed without repeated 
 **Decision maker:** ENGINEERING_ASSISTANT_EXERCISING_DELEGATED_OWNER_AUTHORITY.  
 **Independent audit:** NOT CLAIMED.  
 **Human acceptance:** NOT CLAIMED.
+
+
+## N. ENG-NCGS-OD-014 — stable candidate-artifact identity assignment and non-promotion decision
+
+**Status:** APPROVED FOR CANDIDATE TRACEABILITY ONLY / NOT A CONTRACT APPROVAL  
+**Date:** 2027-01-02  
+**Delegation:** ENG-NCGS-OD-013  
+**Decision maker:** ENGINEERING_ASSISTANT_EXERCISING_DELEGATED_OWNER_AUTHORITY
+
+The 18 potential normative/architecture/protocol candidates discovered in the 40-branch Bimob/NAGAPLAS scan are assigned stable candidate-artifact IDs NCGS-CAND-001 through NCGS-CAND-018 in `NCGS_CANDIDATE_ARTIFACT_CLASSIFICATION_REGISTER_001_20270102.csv`.
+
+These IDs are traceability identifiers only. They are not Contract IDs, do not approve any source, do not establish lifecycle state, and do not authorize implementation. The decision is to keep all 18 out of the normative Contract Index until exact source identity, canonical revision, accountable source owner, approval event/spec_hash and lifecycle evidence are established. The Contract Index remains PARTIAL.
+
+The repository owner/PR author account is recorded as `2nw8m4zf5y-jpg` at account level only; natural-person identity and approval intent are not inferred. PR #1, #6 and #20 are OPEN/DRAFT/UNMERGED with zero reviews. Bimob main at `57d2d3b1ec1db9c9aa23779dad9973a52c6110d4` contains none of the 18 exact candidate paths. The Bimob AI Copilot v1.2 blob differs from the Documents engineering-branch v1.2 source in exactly one status field; the Bimob copy is not the canonical byte source. The Workspace Grid candidate references a canonical workbook not found in the captured branch trees.
+
+**Decision:** APPROVE stable candidate-artifact ID assignment; REJECT promotion to normative Contract Index on current evidence; DEFER individual Contract ID binding and lifecycle approval until exact source evidence is established.
+
+**Evidence:** 40/40 current branch heads match the captured tip register; 40/40 recursive trees previously non-truncated; 18 candidates classified; PR reviews 0/0/0 for PR #1/#6/#20; AI v1.2 structural comparison 1 field difference.

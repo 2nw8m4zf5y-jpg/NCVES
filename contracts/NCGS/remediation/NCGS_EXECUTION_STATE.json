@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.0",
   "record_id": "NCGS-EXEC-20270101-001",
-  "updated_at": "2027-01-02T04:58:07.677Z",
+  "updated_at": "2027-01-02T04:58:58.736Z",
   "gate_status": "BLOCKED",
   "workstream": {
     "name": "NCGS Level 2 Engineering workstream",
@@ -285,6 +285,15 @@
         "13 updated/new report, mandate, protocol, schema, validator, tests, state and supporting artifacts mirrored to NCVES with exact matching Git blob SHAs.",
         "NCVES mirror commits 2ba4bcfac42f23536bffd79eab4e19b89342adc5 and 3c94927e67b41e7335a8d64aff8f1576b1cb4ecc."
       ]
+    },
+    {
+      "id": "G3-CI-140",
+      "status": "FAIL",
+      "evidence": [
+        "Run 53251168727 / job 164908573490 / exact commit d400b67546e5f9bdcbd48528c4877f2c88fe01fd.",
+        "Mandatory execution gate passed; 1/5 regression tests failed because test sample selection still used legacy EDIT-006 while queue used ENG-NCGS-WP-006.",
+        "Corrected fixture read-back blob b8f2bcf5d367a6d925c80847e025d01ac576ed64; full workflow rerun pending."
+      ]
     }
   ],
   "queue": [
@@ -418,14 +427,14 @@
   },
   "execution": {
     "continuous_until_queue_exhausted": true,
-    "last_completed_item": "Role-owned Engineering Report v1.0 created; execution protocol/schema/validator/state migrated to Engineering work packages; duplicate queue file and both NCVES copies deleted; 13 changed/new artifacts mirrored with exact blob equality.",
-    "next_atomic_action": "Run the full NCGS validation workflow on the exact current Documents branch HEAD; inspect all steps and correct any schema/validator/test failures. Then continue from the Engineering Report and role-owned Auditor/Researcher dependencies.",
-    "stop_reason": "NONE"
+    "last_completed_item": "Role-owned reporting migration implemented; CI #140 found and preserved one stale test-fixture identifier; fixture corrected and read back.",
+    "next_atomic_action": "Mirror the corrected test fixture, updated evidence register and execution state to NCVES with exact blob equality, then inspect the next full workflow run.",
+    "stop_reason": "TOOL_LIMIT"
   },
   "sync": {
-    "documents_head": "8777775ed5f4040c1a5f9b073b56e0ed572cedeb",
-    "ncves_head": "3c94927e67b41e7335a8d64aff8f1576b1cb4ecc",
-    "status": "VERIFIED",
+    "documents_head": "08d9b1ff50661e6422f45f8617c5a853689581c9",
+    "ncves_head": "6b3e27f493ee91c00a2594a563a5ac862b636f41",
+    "status": "PARTIAL",
     "verified_pairs": [
       {
         "documents_path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md",
@@ -502,7 +511,7 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
-        "blob_sha": "44a4f284e3cd7eb0bce63c60164ba7da45c4a206",
+        "blob_sha": "d0f7ac43486933d02807d6a1e2d6bd5b5445e2da",
         "content_equal": true
       },
       {

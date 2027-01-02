@@ -27,7 +27,7 @@ def sample():
         "gate_status":"READY",
         "queue":[{"item_id":"ENG-NCGS-WP-006","order":6,"actionable":True},
                  {"item_id":"ENG-NCGS-WP-007","order":7,"actionable":True}],
-        "selection":{"item_id":"EDIT-006"},
+        "selection":{"item_id":"ENG-NCGS-WP-006"},
         "execution":{"continuous_until_queue_exhausted":True},
         "sync":{"status":"PARTIAL","verified_pairs":[]}
     }
@@ -46,7 +46,7 @@ class ExecutionGateTests(unittest.TestCase):
 
     def test_rejects_skipping_first_actionable_item(self):
         record=sample()
-        record["selection"]["item_id"]="EDIT-007"
+        record["selection"]["item_id"]="ENG-NCGS-WP-007"
         self.assertTrue(any("skipped first actionable" in e for e in self.validate(record)))
 
     def test_rejects_missing_startup_gate(self):

@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.0",
   "record_id": "NCGS-EXEC-20270101-001",
-  "updated_at": "2027-01-02T04:58:58.736Z",
+  "updated_at": "2027-01-02T04:59:57.029Z",
   "gate_status": "BLOCKED",
   "workstream": {
     "name": "NCGS Level 2 Engineering workstream",
@@ -294,6 +294,22 @@
         "Mandatory execution gate passed; 1/5 regression tests failed because test sample selection still used legacy EDIT-006 while queue used ENG-NCGS-WP-006.",
         "Corrected fixture read-back blob b8f2bcf5d367a6d925c80847e025d01ac576ed64; full workflow rerun pending."
       ]
+    },
+    {
+      "id": "G3-CI-142",
+      "status": "PASS",
+      "evidence": [
+        "Run 53251247512 / job 164908833044 / exact commit b475ca1d90d313ba123a88f07358bdd2a864a396.",
+        "5 execution-gate tests and 60 regression tests passed; all configured validation steps succeeded."
+      ]
+    },
+    {
+      "id": "G3-HANDOFF-MANIFEST-34-ROWS",
+      "status": "PASS",
+      "evidence": [
+        "34-row manifest updated to Engineering Report blob 838b4098b6c2c7dc5aaee612fd12a46961a986d0 and Evidence Register blob bea53d7124d4ec004f09efae6985c3ee3cd8f5cf.",
+        "Manifest blob a62ea98e0f9dbbb27422a50568b77a2927ffdb47."
+      ]
     }
   ],
   "queue": [
@@ -427,13 +443,13 @@
   },
   "execution": {
     "continuous_until_queue_exhausted": true,
-    "last_completed_item": "Role-owned reporting migration implemented; CI #140 found and preserved one stale test-fixture identifier; fixture corrected and read back.",
-    "next_atomic_action": "Mirror the corrected test fixture, updated evidence register and execution state to NCVES with exact blob equality, then inspect the next full workflow run.",
-    "stop_reason": "TOOL_LIMIT"
+    "last_completed_item": "Role-owned Engineering Report migration complete; CI #142 passed 5/5 execution-gate tests and 60/60 regression tests; duplicate queue files deleted from active Documents/NCVES branches.",
+    "next_atomic_action": "Submit the exact-SHA Engineering Report and 34-row handoff manifest to the Independent Auditor through its own plugin/session; resume Engineering only if new authorized findings or source evidence arrive.",
+    "stop_reason": "AUDITOR_AUTHORITY"
   },
   "sync": {
-    "documents_head": "08d9b1ff50661e6422f45f8617c5a853689581c9",
-    "ncves_head": "6b3e27f493ee91c00a2594a563a5ac862b636f41",
+    "documents_head": "c66e0016ac96970d4023348b82441dc57cb6decc",
+    "ncves_head": "489431513408bbf474155d6e25bcc972eece5320",
     "status": "PARTIAL",
     "verified_pairs": [
       {
@@ -511,7 +527,7 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
-        "blob_sha": "d0f7ac43486933d02807d6a1e2d6bd5b5445e2da",
+        "blob_sha": "bea53d7124d4ec004f09efae6985c3ee3cd8f5cf",
         "content_equal": true
       },
       {
@@ -637,13 +653,13 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
-        "blob_sha": "d2e0e410450c7d0c6113c534df2f278078151911",
+        "blob_sha": "a62ea98e0f9dbbb27422a50568b77a2927ffdb47",
         "content_equal": true
       },
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md",
-        "blob_sha": "eba859e5dbbe5964353943c2b31989400b110b21",
+        "blob_sha": "838b4098b6c2c7dc5aaee612fd12a46961a986d0",
         "content_equal": true
       }
     ]

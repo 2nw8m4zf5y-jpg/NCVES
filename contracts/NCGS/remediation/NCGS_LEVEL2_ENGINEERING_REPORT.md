@@ -414,3 +414,54 @@ Workflow #128 / run ID 53187042023 / job 164703566718 passed on exact commit 8e5
 - Workflow #131 / run 53191334920 / job 164717182671 passed on the exact corrected state commit bc5f858dd76e30113f4a24beff5eeeaff2a1540f.
 - Execution-gate tests: 5/5 PASS; regression suite: 60/60 PASS; Contract Index/typed-edge validation and 758-object preview/crosswalk reconciliation completed successfully.
 - The fail-closed correction does not change any NCGS normative candidate content or acceptance status. ENG-NCGS-WP-010 remains HANDOFF READY / NOT SUBMITTED; NCGS Level 2 remains NOT ACCEPTED / NOT VALIDATED.
+
+
+---
+
+## 20. Role-separated reporting migration and execution-gate verification — 2027-01-02
+
+### 20.1 Reporting model
+
+The former duplicate Engineering queue has been retired. This report is now the Engineering-owned source for Engineering observations, responses to Auditor findings, implementation decisions, remediation history, test/CI outcomes, evidence, limitations and next Engineering actions.
+
+- Auditor findings, severity, evidence, verdicts and independent retest outcomes remain in the Auditor-owned report/finding channel. Engineering does not modify those records.
+- Researcher observations, individual research verdicts, sources, dependencies and revalidation remain in the Researcher master report and linked artifacts.
+- This Engineering Report may reference Auditor Finding IDs and Researcher report IDs for traceability, but it does not duplicate or replace their conclusions.
+- Supporting evidence/test records remain where they serve a distinct verification purpose; they are not a second cross-role findings queue.
+
+The former standalone duplicate register and its active NCVES copies were deleted. Git history and immutable historical checkpoints were retained. Engineering work-package labels are now `ENG-NCGS-WP-001` through `ENG-NCGS-WP-010`; these are local Engineering tracking labels, not canonical NCGS IDs or Auditor Finding IDs.
+
+### 20.2 Updated operating controls
+
+- Engineering mandate/prompt updated to require role-separated report sources and to remove dependency on a standalone queue.
+- Execution Protocol updated to v1.2.0.
+- Machine schema now binds the workstream to this Engineering Report and permits report-owned work-package identifiers.
+- Validator and regression tests no longer enforce legacy queue identifiers.
+- Execution state now identifies separate Auditor, Researcher and Engineering report sources and selects Engineering work from this report.
+- Documents ↔ NCVES mirror updated for the role-owned report, mandate, protocol, schema, validator, tests, execution state and supporting artifacts.
+- The active duplicate register file was deleted from Documents and both active NCVES mirror locations; read-back returned NOT_FOUND.
+
+### 20.3 CI failure and correction
+
+Workflow #140 / run 53251168727 / job 164908573490 failed one execution-gate regression test because the fixture's selected item still used a legacy identifier while the queue used the new Engineering work-package identifier. The execution-gate validator itself passed. The failure was preserved in Evidence Register entry NCGS-ENG-EVD-156. The fixture was corrected and read back at blob `b8f2bcf5d367a6d925c80847e025d01ac576ed64`; correction evidence is NCGS-ENG-EVD-157.
+
+### 20.4 Full configured workflow after correction
+
+<badge color="success">CI #142 — SUCCESS</badge>
+
+- Workflow run: `53251247512`
+- Job: `164908833044`
+- Exact source commit: `b475ca1d90d313ba123a88f07358bdd2a864a396`
+- Execution-gate tests: 5/5 PASS.
+- Contract-index/preview/date-time regression suite: 60/60 PASS.
+- Contract Index/entry graph validation: PASS.
+- Registry reconciliation: 758/758 previews; zero mismatches; crosswalk reconciliation completed.
+- All configured workflow steps succeeded.
+
+CI #142 verifies the updated machine gate and configured regression checks on its exact commit. It does not establish semantic acceptance, independent Auditor review, global Contract Index completeness or Owner acceptance.
+
+### 20.5 Current disposition and next action
+
+The role-separated reporting migration is Engineering-implemented, read-back verified and CI-verified on the exact commit above. The next external dependency is Independent Auditor review of the exact-SHA Engineering Report and handoff package. No Auditor receipt or independent verdict is claimed in this Engineering session.
+
+NCGS Level 2 remains **IN PROGRESS / NOT ACCEPTED / NOT VALIDATED**. Contract Index remains **PARTIAL**. Protected baselines, Auditor-owned records and Researcher-owned reports were not modified.

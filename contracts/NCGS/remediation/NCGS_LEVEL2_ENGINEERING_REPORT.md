@@ -572,3 +572,41 @@ The post-correction tree comparison verified **36/36 declared Documents ↔ NCVE
 Checkpoint 032 records the exact baseline and results. CI #151 validates the corrected machine-state commit; later report/checkpoint-only documentation commits are not claimed as CI-tested.
 
 **Unchanged boundary:** Independent Auditor submission has not occurred. The Level 2 candidate remains NOT ACCEPTED / NOT VALIDATED and Contract Index remains PARTIAL.
+
+
+### 20.13 Expanded Owner delegation ENG-NCGS-OD-013 — mandate and protocol updated
+
+**Status:** OWNER DELEGATION RECORDED / ACTIVE
+
+On 2027-01-02 the Owner explicitly expanded the Engineering delegation to cover NCGS and NCGS-scoped work in the Documents repository, including Owner-level normative/technical decisions and normal NCGS branch/PR integration. The append-only decision is ENG-NCGS-OD-013.
+
+Updated artifacts, read back byte-for-byte:
+- Engineering mandate: `Prompts/001_engineering_ncgs_promt.md`, blob `cfb2b2b391b97b4cfa523a4b474a62e2e767905d`.
+- Execution Protocol v1.3.0: `contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md`, blob `f1f806546eaf8917dc70a1167f1136abdbed5139`.
+- Owner Decision Register: `contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md`, blob `5d249d4f6c273e3abcc34bb3d7fbbaaae9a27819`.
+- Delegation record: `contracts/NCGS/remediation/owner-decisions/NCGS_OWNER_DELEGATION_OD013_20270102.md`, blob `aac44bbe46d6723fe79f686cc6879311cd914234`.
+
+The mandate now authorizes Engineering to make and execute NCGS-scoped Owner decisions without repeated approval, including normal PR approval/merge and Documents/main integration only after exact-SHA CI, evidence, repository-required checks and applicable independent-audit gates pass. Branch protections remain in force; no force-push, destructive history rewrite, security-setting changes, unrelated Documents work or role-owned report edits are authorized.
+
+The former WP-009 OWNER_AUTHORITY blocker is removed by OD-013. The 18 candidate contract/source artifacts still have EVIDENCE gaps: source-owner identity, canonical IDs and approval/lifecycle evidence must be established from primary sources; no approval or identity may be invented. WP-009 is now the next actionable Engineering work package. Auditor-only work remains separately pending.
+
+**Verification status:** mandate/protocol/decision artifacts are read-back verified on the Documents engineering branch. CI and Documents ↔ NCVES mirror verification for this update are pending. This record does not claim independent audit, final human acceptance or Level 2 completion.
+
+
+### 20.14 OD-013 dependent-index correction and exact CI #154
+
+**CI #153 — FAILURE (preserved):**
+- Run `53261175838`, job `164940326080`, exact commit `1d5ff9f197ad590b027898e8e248b732e5c35a5f`.
+- Execution gate: 5/5 PASS; regression suite: 60/60 PASS.
+- Contract Index validator failed because the expected inventory still bound the pre-OD-013 Owner Decision Register blob `323594e16f7fa8f57cfea468d3684f4384e9c50a`, while the register had correctly advanced to `5d249d4f6c273e3abcc34bb3d7fbbaaae9a27819`.
+- This was a real dependent-reference defect, not an NCGS semantic failure. No assertion was weakened.
+
+**Correction and CI #154 — SUCCESS:**
+- Expected Inventory was rebound to the exact current Owner Decision Register blob; resulting expected-inventory blob `b07a06d97a7081eca9df90a47b71d6452ee171be`.
+- CI run `53261533943`, job `164941459305`, exact tested commit `6e70724abb859ce2788ccd3e5755e61765d78ac6`.
+- All 13 configured workflow steps succeeded; execution-gate tests 5/5 PASS; regression suite 60/60 PASS; Contract Index/entry graph validation PASS; 758 registry-object and Audit 065 crosswalk reconciliation PASS; validation artifact uploaded.
+- The later manifest-only update is evidence metadata and is not represented as CI-tested.
+
+**Queue:** OD-013 removes WP-009's OWNER_AUTHORITY blocker. WP-009 is the next actionable Engineering work package. The 18 candidate contract/source artifacts still require authoritative source-owner, canonical-ID and approval/lifecycle evidence. No approval or source identity is inferred. Auditor-owned work remains pending with the Independent Auditor.
+
+NCGS Level 2 remains IN_PROGRESS / NOT ACCEPTED / NOT VALIDATED; Contract Index remains PARTIAL.

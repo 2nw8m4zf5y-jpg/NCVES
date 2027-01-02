@@ -2,17 +2,17 @@ artifact,documents_path,blob_sha,role,requested_review
 canonical candidate contract,contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md,01940d6ecb0d4fda6cb5df54ee9dba33cfd06a59,NORMATIVE_CANDIDATE,Verify F-006 and full Rev0.4.0 candidate; not accepted
 ID registry,contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json,4ccd83c7324cd348883ee55cde75b31282e3c751,REGISTRY,"Verify 758 IDs, previews and source-line binding"
 Contract Index,contracts/NCGS/index/contract-index.rev040.engineering.json,c4e32173987419c0695bd9186fd2ee173bebb8a8,INDEX,Verify partial index and typed-edge model
-Expected Inventory,contracts/NCGS/index/contract-index-expected-inventory.rev040.engineering.json,37b2656a76b548808a13c703a872f7fad86e8427,EXPECTED_INVENTORY,Verify exact source/decision-register bindings; index PARTIAL
+Expected Inventory,contracts/NCGS/index/contract-index-expected-inventory.rev040.engineering.json,b07a06d97a7081eca9df90a47b71d6452ee171be,EXPECTED_INVENTORY,Verify exact source/decision-register bindings; index PARTIAL
 Preview validator,contracts/NCGS/validation/validate_registry_previews.py,1f755c7406de3d48f16f2ac11ee8e219f1c84d91,VALIDATOR,Verify OD-012 exception is limited to NCGS-000214
 Preview validator tests,contracts/NCGS/validation/test_validate_registry_previews.py,6419d0e570923925d3f2140d105e28c12f1b55be,TESTS,Verify disposition-map exception and preview rules
 F-006 source regression test,contracts/NCGS/validation/test_ncgs_document_control_consistency.py,f89ff846e4e636a4ecb35807d421706097000e1a,TESTS,Verify §9/§29.1 wording and exact preceding U+0020
 434-row disposition map,contracts/NCGS/remediation/evidence/NCGS_AUD_008_434_ROW_DISPOSITION_MAP.csv,92299cac97e343c2c27a7f5422916e46e6a36eed,CROSSWALK,Verify OD-012 exception and 386/48 accounting
-Owner Decision Register,contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md,323594e16f7fa8f57cfea468d3684f4384e9c50a,AUTHORITY,Review OD-009 through OD-012
-Engineering Report v1.0,contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md,d8154065f7d20f1c4f25e805c7658c1da4c4d9a2,ENGINEERING_REPORT,"Review Engineering observations, responses, implementation decisions, evidence, tests and open dependencies; do not treat as Auditor acceptance."
-Execution Protocol,contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md,5397799a16123ceaf567058493172c5930d1d919,PROTOCOL,Verify bounded delegation and evidence controls
+Owner Decision Register,contracts/NCGS/remediation/NCGS_LEVEL2_OWNER_DECISION_REGISTER.md,5d249d4f6c273e3abcc34bb3d7fbbaaae9a27819,AUTHORITY,Review OD-009 through OD-012
+Engineering Report v1.0,contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md,0c6ed12ce09b5c1e5b3c9014acd770748c3d30f4,ENGINEERING_REPORT,"Review Engineering observations, responses, implementation decisions, evidence, tests and open dependencies; do not treat as Auditor acceptance."
+Execution Protocol,contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md,f1f806546eaf8917dc70a1167f1136abdbed5139,PROTOCOL,Verify bounded delegation and evidence controls
 Master Test Register,contracts/NCGS/remediation/NCGS_LEVEL2_MASTER_TEST_REGISTER.csv,fc8030c459207241b270b705e4250bfa66afb4a2,TEST_REGISTER,Review TST-036/037 and unexecuted TST-014/015
 Engineering Response Register,contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_RESPONSE_REGISTER.csv,aebf9fed5f1a4f4224fc9ee988800e98c57dac9d,FINDING_RESPONSES,Review F-006/008/010/037/049/011 status
-Evidence Register,contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv,b7813bdc9e785e3e3ee0d289764e4820fdb3f5c5,EVIDENCE_INDEX,Review exact CI and source evidence
+Evidence Register,contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv,108bb683f8cfc00713e71195dd95eb3b0fe4282a,EVIDENCE_INDEX,Review exact CI and source evidence
 F-006 correction report,contracts/NCGS/remediation/evidence/NCGS_F006_DOCUMENT_CONTROL_CORRECTION_001_20270101.md,98bb697b44fd23d024b4f4cf7206d8844aa056ed,FINDING_EVIDENCE,Review OD-012 and CI #128
 F-010 implementation addendum,contracts/NCGS/remediation/evidence/NCGS_F010_IMPLEMENTATION_STATUS_ADDENDUM_002_20270101.md,b3cc3378e7856d3dddaf6caf298297bc53d13358,FINDING_EVIDENCE,Review edge model limitations and missing Auditor row
 F-049 contradiction report,contracts/NCGS/remediation/evidence/NCGS_AUD_004_F049_RETRACTION_STATUS_CONTRADICTION_20261231.md,73999f624d12695627e7aae2b105f0043c820833,FINDING_EVIDENCE,Resolve Auditor conflict and retest 758-ID candidate
@@ -29,9 +29,12 @@ F-006 CI failure logs 116–121,contracts/NCGS/remediation/evidence/NCGS_F006_CI
 F-006 CI failure log 122,contracts/NCGS/remediation/evidence/NCGS_F006_CI_RUN_122_FAILURE_LOG_20270101.txt,bbf59e04593de402b1332634fae33fa7d978e3e2,CI_HISTORY,Review crosswalk exception defect and correction
 Remediation register,contracts/NCGS/remediation/NCGS_LEVEL2_AUDIT065_REMEDIATION_REGISTER.md,df8d60ad0b8d0f4b531573f6162c7ed0474ae50e,REMEDIATION_CONTROL,Review current authority and acceptance boundaries
 Readiness report,contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_READINESS.md,84210596083c5f648675f3cd23c0edbf91793eb2,READINESS,Review current engineering readiness
-Continuity index,contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_CONTINUITY_INDEX.md,a3de98e02a7a22f1749828152f325d4b61e1910c,CONTINUITY,Resume from exact checkpoint
+Continuity index,contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_CONTINUITY_INDEX.md,900e4dafbbd0ff6b9961227ee8af9cfc9bbe6b60,CONTINUITY,Resume from exact checkpoint
 Checkpoint 028,contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_030_20270101.md,fa744e4ec3b2e80a2091d615e56ca14d2269b0d4,CHECKPOINT,Review prior exact checkpoint
-Engineering authority mandate,Prompts/001_engineering_ncgs_promt.md,89b553b8afed56cde3c942c2e97c6ac00caf9710,AUTHORITY,Review delegated NCGS-only engineering authority and exclusions
+Engineering authority mandate,Prompts/001_engineering_ncgs_promt.md,cfb2b2b391b97b4cfa523a4b474a62e2e767905d,AUTHORITY,Review delegated NCGS-only engineering authority and exclusions
 Engineering final integration package,contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_FINAL_INTEGRATION_PACKAGE_001_20270101.md,5022e69f43a114abcb6f1630d15b03598988acdc,HANDOFF_PACKAGE,Review consolidated Engineering disposition and required Auditor actions
 Checkpoint 031,contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_031_20270102.md,2dccc88bfe2dad8a35b52f9c11a3be5b130645c1,CHECKPOINT,Resume from exact CI #149 and 34/34 manifest integrity verification; Auditor submission still pending
 Checkpoint 032,contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_032_20270102.md,1f0a1206f841b9ddec721000112b47bc06d06f05,CHECKPOINT,Resume from exact CI #151 and verified 36/36 mirror state; Auditor submission remains pending
+OD-013 Owner delegation,contracts/NCGS/remediation/owner-decisions/NCGS_OWNER_DELEGATION_OD013_20270102.md,aac44bbe46d6723fe79f686cc6879311cd914234,OWNER_AUTHORITY,Review expanded Owner delegation for NCGS and Documents-scoped work
+Checkpoint 033,contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_033_20270102.md,37d5d474a03e10e6fa8dd1b826111ce8fa0522c5,CHECKPOINT,Resume WP-009 source-owner and approval evidence investigation
+Checkpoint 034,contracts/NCGS/remediation/NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_034_20270102.md,038b1bead48821a81adaf0e6f52ed18978dfa0ce,CHECKPOINT,Resume WP-009 source-owner and approval evidence investigation after CI #154

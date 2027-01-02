@@ -267,3 +267,26 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Corrected Execution State blob: `d70ba01d20aa054fc0e37c3a74b6f741e4a5c1fc`; NCVES mirror commit `a0f37c7363e01218c90197eb8acc92ddeea630b7`.
 - Handoff manifest has 35 entries; Auditor submission remains NOT SUBMITTED. NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
 - Resume only on Independent Auditor handoff or new authorized Engineering evidence. Do not recreate the retired standalone EDIT register.
+
+
+## 26. ENG-NCGS-OD-013 — expanded Owner delegation, mandate and protocol v1.3.0
+
+- Owner delegation record: `contracts/NCGS/remediation/owner-decisions/NCGS_OWNER_DELEGATION_OD013_20270102.md`, blob `aac44bbe46d6723fe79f686cc6879311cd914234`.
+- Engineering mandate: `Prompts/001_engineering_ncgs_promt.md`, blob `cfb2b2b391b97b4cfa523a4b474a62e2e767905d`.
+- NCGS Execution Protocol v1.3.0: `contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md`, blob `f1f806546eaf8917dc70a1167f1136abdbed5139`.
+- Owner Decision Register blob: `5d249d4f6c273e3abcc34bb3d7fbbaaae9a27819`.
+- Documents commit: `1d5ff9f197ad590b027898e8e248b732e5c35a5f`.
+- OD-013 expands OD-009 to NCGS-scoped Documents content and normal branch/PR integration, subject to exact-SHA checks, required independent-audit gates and repository protection.
+- Engineering no longer waits for Owner decisions within this scope. WP-009 is the next actionable package because its previous OWNER_AUTHORITY blocker is removed.
+- EVIDENCE blockers remain for 18 candidate artifacts: source-owner identity, canonical IDs and approval/lifecycle evidence must be established, not inferred.
+- CI and Documents ↔ NCVES mirror verification for this update are pending. No Auditor acceptance or HUMAN ACCEPTED status is claimed.
+
+
+## 27. OD-013 dependent binding correction and CI #154
+
+- CI #153 failed on exact commit `1d5ff9f197ad590b027898e8e248b732e5c35a5f`: expected inventory still referenced the old Owner Decision Register blob. Execution gate 5/5 and regression suite 60/60 passed; Contract Index validation failed. Failure preserved.
+- Corrected `contract-index-expected-inventory.rev040.engineering.json` to Owner Decision Register blob `5d249d4f6c273e3abcc34bb3d7fbbaaae9a27819`; expected-inventory blob `b07a06d97a7081eca9df90a47b71d6452ee171be`.
+- CI #154 / run `53261533943` / job `164941459305` passed on exact commit `6e70724abb859ce2788ccd3e5755e61765d78ac6`; 13/13 workflow steps, execution gate 5/5, regression suite 60/60, Contract Index and 758-object/crosswalk validation all PASS.
+- The later manifest-only metadata update is not claimed as CI-tested.
+- WP-009 is now the next actionable Engineering package; its remaining 18 candidate artifacts require primary-source owner identity, canonical IDs and approval/lifecycle evidence. No inference substitutes for missing evidence.
+- Checkpoint 034 records the exact continuation state. Independent Auditor work remains separate; no Level 2 acceptance is claimed.

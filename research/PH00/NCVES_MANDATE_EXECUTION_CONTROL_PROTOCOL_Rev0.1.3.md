@@ -14,7 +14,7 @@
 1. This procedure is mandatory for every NCVES Engineering Assistant work package in this workstream from the Owner's instruction onward.
 2. It operationalizes existing approved mandate requirements; it does not create product requirements, approve the System Contract, authorize a phase, authorize a merge, change a protected branch, or transfer authority from the Owner or Independent Auditor.
 3. Rev0.7.1 remains the active mandate. All later revisions (Rev0.7.2 and above) are successor proposals and remain DRAFT / OWNER APPROVAL REQUIRED unless the exact artifact has been explicitly approved and the canonical/mirror activation evidence is verified. A later draft does not supersede Rev0.7.1 merely by being committed or referenced.
-4. Full Independent Auditor reports and their linked findings registers are the authoritative audit-delivery records. Each finding SHALL retain its source ID, exact provenance, evidence, severity, correction criteria and retest criteria in those report artifacts; no separate EDIT coordination register is required.
+4. Full Independent Auditor reports and their linked findings registers are the authoritative audit-delivery records. Each finding SHALL retain its source ID, exact provenance, evidence, severity, correction criteria and retest criteria in those report artifacts; no separate coordination register is required.
 5. The protocol cannot force the host to continue execution, bypass response/tool limits, create background execution, or guarantee that no model error is possible. Its enforceable response to missing evidence is FAIL/BLOCKED, not a claim of compliance.
 6. No gate may be marked PASS solely because the Assistant says it passed. A PASS requires the evidence fields specified below.
 

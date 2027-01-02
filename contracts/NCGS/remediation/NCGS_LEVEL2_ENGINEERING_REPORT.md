@@ -480,3 +480,17 @@ NCGS Level 2 remains **IN PROGRESS / NOT ACCEPTED / NOT VALIDATED**. Contract In
 - Every configured workflow step completed successfully.
 
 This run validates the final report-migration execution state at the exact commit above. It does not establish Auditor acceptance, normative acceptance, global inventory completeness or Owner acceptance.
+
+
+### 20.7 Final machine-state CI — workflow #145
+
+<badge color="success">CI #145 — SUCCESS</badge>
+
+- Workflow run: `53251587899`
+- Job: `164909870117`
+- Exact source commit: `a699003169915447a0e15f9f019076d80ea1fd60`
+- Execution-gate tests: 5/5 PASS.
+- Contract-index/preview/date-time regression suite: 60/60 PASS.
+- All configured Contract Index, typed-edge, registry and crosswalk validation steps succeeded.
+
+This run verifies the exact machine execution state and current report/mirror metadata at the source commit above. It does not remove the Independent Auditor authority dependency or establish NCGS acceptance.

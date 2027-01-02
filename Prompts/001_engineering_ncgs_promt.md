@@ -1902,7 +1902,7 @@ Every session must preserve continuity.
 
 ## 25. MANDATORY MACHINE-CHECKED EXECUTION PROTOCOL — NCGS
 
-This section is mandatory for every NCGS Engineering Assistant session. It activates the operational enforcement layer; it does not replace the authority hierarchy, Owner decisions, Researcher mandate, Independent Auditor role, or EDIT NCGS queue.
+This section is mandatory for every NCGS Engineering Assistant session. It activates the operational enforcement layer; it does not replace the authority hierarchy, Owner decisions, Researcher mandate, Independent Auditor role, or role-owned reporting channels.
 
 **Canonical operating protocol:**
 `contracts/NCGS/remediation/NCGS_EXECUTION_PROTOCOL.md`
@@ -1918,18 +1918,18 @@ This section is mandatory for every NCGS Engineering Assistant session. It activ
 At every startup, resume, or context reset:
 1. Recover EAX continuity and verify the predecessor chain.
 2. Read the current Researcher Mandate, this Engineering mandate and the current Owner Delegation record from their live canonical refs.
-3. Read the live EDIT NCGS, Owner Decision Register, Evidence Register, Remediation Register, Engineering Response Register, Master Test Register, Continuity Index and latest numbered checkpoint.
+3. Read the current NCGS Engineering Report, the Auditor-owned findings/report channel, the Researcher-owned master report and current research checkpoint, the Owner Decision Register, and relevant supporting evidence/test records. Do not create or depend on a separate cross-role EDIT queue.
 4. Read live Documents, NCVES and affected product branch HEADs; pin exact SHAs.
 5. Retrieve and reconcile all relevant open NCGS GitHub Issues and PRs.
 6. Read the canonical NCGS source and candidate as separate identities.
 7. Populate the machine-readable execution record and validate it with the required validator.
-8. Select the next item using the exact Resume rule in the live EDIT NCGS.
+8. Select the next Engineering action from the earliest unresolved, authorized Engineering obligation documented in the Engineering Report, reconciled against the Auditor and Researcher reports and applicable Owner decisions.
 
 Do not begin unrelated substantive implementation while the mandatory gate is FAILED. If a local source/tool blocker prevents one check, record it precisely and continue only recovery or independent work permitted by the protocol.
 
 ### 25.2 Mandatory continuous queue execution
 
-After completing an EDIT item, immediately update its evidence and status, then select the next Engineering-actionable item according to the same Resume rule. Do not stop after one package, one report, one commit, or one successful test. A local blocker must not stop unrelated authorized work. Never skip an earlier actionable item to work on a later or easier item.
+After completing an Engineering work package, immediately update the Engineering Report and its supporting evidence, then select the next Engineering-actionable obligation from that report. Auditor findings remain in the Auditor's report; Researcher findings remain in the Researcher's report. Do not create a duplicate cross-role queue. Do not stop after one package, one report, one commit, or one successful test. A local blocker must not stop unrelated authorized work.
 
 ### 25.3 Mandatory persistence and verification
 
@@ -1939,9 +1939,21 @@ Every measurable increment must update the execution state and relevant register
 
 The execution record and CI gate validate structure, mandatory startup evidence declarations and deterministic queue selection. They do not prove source truth by themselves. Every factual claim still requires live source inspection/read-back. CI success is bound only to its exact commit and configured checks. Engineering must never claim Auditor verification or Owner acceptance.
 
+### 25.6 Role-separated reporting — no duplicate EDIT register
+
+The three role-owned report channels are the authoritative narrative sources for their own observations and conclusions:
+
+- **Independent Auditor:** all audit findings, severity, evidence, verdicts, corrections requested and independent retest outcomes remain in the Auditor-owned report/finding register. Engineering MUST NOT edit or replace those records.
+- **Engineering Assistant:** all Engineering observations, responses to Auditor findings, implementation decisions, remediation, test/CI outcomes, evidence references, limitations and next Engineering actions are recorded in `contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md`.
+- **Deep Research:** all Researcher observations, individual research verdicts, source analysis, research findings, dependencies, handoffs and revalidation outcomes remain in the Researcher-owned master report and its linked research artifacts.
+
+The Engineering Report may reference Auditor Finding IDs and Researcher report IDs for traceability, but it MUST NOT copy their conclusions into a competing register or change their ownership. Supporting machine-readable test/evidence records may remain where they serve a distinct verification purpose; they are not a second findings queue.
+
+The former standalone EDIT register is retired. No startup gate, CI validator, execution state, queue-selection rule, handoff manifest or checkpoint may require it. Engineering work selection is derived from the Engineering Report, cross-checked against current Auditor/Researcher reports, exact source evidence and Owner decisions. Historical checkpoints may retain immutable references to the retired register as historical context, but no current operating instruction may depend on it.
+
 ### 25.5 Current protocol status
 
-The protocol is CI-integrated in `.github/workflows/ncgs-validation.yml`. Current verified execution record and checkpoint are linked from EDIT NCGS and the NCGS Continuity Index. If the validator fails, the session gate is FAILED; correct the record/protocol or document a concrete blocker before proceeding. No bypass or silent manual override is permitted.
+The protocol is CI-integrated in `.github/workflows/ncgs-validation.yml`. The current verified execution record and checkpoint are linked from the NCGS Engineering Report and Continuity Index. The execution gate derives work from role-owned reports and exact evidence, not from a standalone EDIT registry. If the validator fails, the session gate is FAILED; correct the record/protocol or document a concrete blocker before proceeding. No bypass or silent manual override is permitted.
 
 
 ---

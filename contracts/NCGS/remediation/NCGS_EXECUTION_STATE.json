@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.0",
   "record_id": "NCGS-EXEC-20270101-001",
-  "updated_at": "2027-01-02T04:56:19.117Z",
+  "updated_at": "2027-01-02T04:58:07.677Z",
   "gate_status": "BLOCKED",
   "workstream": {
     "name": "NCGS Level 2 Engineering workstream",
@@ -54,8 +54,8 @@
       "role": "AUDITOR_REPORT",
       "repository": "2nw8m4zf5y-jpg/Documents",
       "ref": "audit/ncgs-rev040-batch004-auditor-20261224",
-      "path": "ncves отчеты/аудитор-для-инженера/reports/20261225T081210Z-032_NCGS_REV040_FULL_757_ID_INDEPENDENT_AUDIT.md",
-      "blob_sha": "18bca839cdc4bec10c573936ce286ecac2c2b6ae",
+      "path": "ncves отчеты/аудитор-для-инженера/reports/20261231_NCGS_LEVEL2_AUDIT_065_CLOSEOUT.md",
+      "blob_sha": "ecb8388677be7f3312960498fa0a142a2cfd95fe",
       "status": "READ_BACK_VERIFIED"
     },
     {
@@ -261,6 +261,30 @@
         "Run 53191578235 / job 164717974787 / exact commit 2e6dff9df1f110dc0922cfa291794a7ceb5e074f.",
         "5 execution-gate tests and 60 regression tests passed; all configured validation steps succeeded."
       ]
+    },
+    {
+      "id": "G3-REPORT-ROLE-SEPARATION",
+      "status": "PASS",
+      "evidence": [
+        "Engineering Report blob eba859e5dbbe5964353943c2b31989400b110b21; Auditor Audit 065 closeout blob ecb8388677be7f3312960498fa0a142a2cfd95fe; Researcher master report blob 379b082326df503fcfb3c42ba9d4ced3fdedb40d.",
+        "The three reports are separately role-owned; no Auditor or Researcher report was modified."
+      ]
+    },
+    {
+      "id": "G3-LEGACY-QUEUE-DELETION",
+      "status": "PASS",
+      "evidence": [
+        "Documents active Engineering branch deleted contracts/NCGS/remediation/EDIT NCGS.md and read-back returned NOT_FOUND.",
+        "NCVES active mirror branch deleted contracts/NCGS/remediation/EDIT NCGS.md and evidence/NCGS/od006/EDIT NCGS.md; both read-backs returned NOT_FOUND."
+      ]
+    },
+    {
+      "id": "G3-REPORT-MIRROR-13-OF-13",
+      "status": "PASS",
+      "evidence": [
+        "13 updated/new report, mandate, protocol, schema, validator, tests, state and supporting artifacts mirrored to NCVES with exact matching Git blob SHAs.",
+        "NCVES mirror commits 2ba4bcfac42f23536bffd79eab4e19b89342adc5 and 3c94927e67b41e7335a8d64aff8f1576b1cb4ecc."
+      ]
     }
   ],
   "queue": [
@@ -394,14 +418,14 @@
   },
   "execution": {
     "continuous_until_queue_exhausted": true,
-    "last_completed_item": "ENG-NCGS-WP-001–009 Engineering dispositions complete; ENG-NCGS-WP-010 manifest/package and checkpoint 030 synchronized; CI #131 pass; 36/36 mirror read-backs verified.",
-    "next_atomic_action": "Complete role-separated report migration, remove the retired duplicate queue file and its mirror, verify the updated execution gate, then hand the exact-SHA Engineering Report and supporting package to the Independent Auditor.",
-    "stop_reason": "AUDITOR_AUTHORITY"
+    "last_completed_item": "Role-owned Engineering Report v1.0 created; execution protocol/schema/validator/state migrated to Engineering work packages; duplicate queue file and both NCVES copies deleted; 13 changed/new artifacts mirrored with exact blob equality.",
+    "next_atomic_action": "Run the full NCGS validation workflow on the exact current Documents branch HEAD; inspect all steps and correct any schema/validator/test failures. Then continue from the Engineering Report and role-owned Auditor/Researcher dependencies.",
+    "stop_reason": "NONE"
   },
   "sync": {
-    "documents_head": "2e6dff9df1f110dc0922cfa291794a7ceb5e074f",
-    "ncves_head": "3d8ea4de1b1d1880cc5764ee9b58abe392c726cf",
-    "status": "PARTIAL",
+    "documents_head": "8777775ed5f4040c1a5f9b073b56e0ed572cedeb",
+    "ncves_head": "3c94927e67b41e7335a8d64aff8f1576b1cb4ecc",
+    "status": "VERIFIED",
     "verified_pairs": [
       {
         "documents_path": "contracts/canonical/NCGS_Contract_Governance_Standard_Rev0.4.0_ID_NORMALIZED_DRAFT.md",

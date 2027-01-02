@@ -256,3 +256,14 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - CI #149 predates manifest-only changes and does not validate those later documentation commits.
 - No Independent Auditor handoff receipt, independent retest, conformance acceptance or Owner acceptance exists.
 - Resume: ENG-NCGS-WP-010 remains handoff-ready / NOT SUBMITTED. The Independent Auditor tool is not exposed in the Engineering session. Do not recreate the retired standalone EDIT queue.
+
+
+## 25. Checkpoint 032 — machine-state correction, CI #151 and 36/36 mirror verification
+
+- Checkpoint: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_032_20270102.md`, blob `1f0a1206f841b9ddec721000112b47bc06d06f05`.
+- Recursive tree verification found four stale blob references in `NCGS_EXECUTION_STATE.json` synchronization metadata. All four expected values were corrected to current exact Git blobs.
+- CI workflow #151 / run `53258524594` / job `164931933295` passed on exact commit `594c6de2ed8f7e85a335f430a9f7fd9588786cbe`; execution gate 5/5, regression suite 60/60 and all configured validation steps passed.
+- Final mirror tree comparison: 36/36 declared artifact pairs matched exact Git blob SHA; both recursive trees were non-truncated.
+- Corrected Execution State blob: `d70ba01d20aa054fc0e37c3a74b6f741e4a5c1fc`; NCVES mirror commit `a0f37c7363e01218c90197eb8acc92ddeea630b7`.
+- Handoff manifest has 35 entries; Auditor submission remains NOT SUBMITTED. NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
+- Resume only on Independent Auditor handoff or new authorized Engineering evidence. Do not recreate the retired standalone EDIT register.

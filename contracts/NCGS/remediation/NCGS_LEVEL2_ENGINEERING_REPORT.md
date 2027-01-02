@@ -551,3 +551,24 @@ The manifest-only correction commit is `e83a528def03e10e4ada8352dbfd745b30b5b3b8
 - The corrected 34-entry manifest was compared against a recursive, non-truncated Documents Git tree after all manifest row updates: 34/34 exact blob matches, zero stale or missing paths, Documents HEAD `57fa5044f27005807926c059211f764108fe153e`.
 - The manifest correction and checkpoint commits are documentation/evidence changes after CI #149. They are not represented as CI-tested.
 - Current engineering gate remains BLOCKED solely at the external Auditor submission boundary for WP-010; WP-009 retains external source-owner/approval evidence gaps. No external approvals are inferred.
+
+
+### 20.12 Machine-state pair reconciliation and exact CI #151
+
+<badge color="success">CI #151 — SUCCESS</badge>
+
+- Workflow run: `53258524594`
+- Job: `164931933295`
+- Exact source commit: `594c6de2ed8f7e85a335f430a9f7fd9588786cbe`
+- Execution-gate tests: 5/5 PASS.
+- Contract-index/preview/date-time regression suite: 60/60 PASS.
+- Contract Index/entry graph validation and all 758 registry-object/crosswalk reconciliation steps passed.
+- All 13 configured workflow steps succeeded.
+
+A recursive, non-truncated tree comparison found four stale expected blob SHAs in the existing machine state's synchronization metadata: Execution Protocol, Audit 065 Remediation Register, Engineering Readiness and Engineering Final Integration Package. The state was corrected to the exact current blob SHAs, mirrored, and read back.
+
+The post-correction tree comparison verified **36/36 declared Documents ↔ NCVES artifact pairs**, with zero mismatches; both trees were non-truncated. The corrected state blob is `d70ba01d20aa054fc0e37c3a74b6f741e4a5c1fc`; the mirror commit is `a0f37c7363e01218c90197eb8acc92ddeea630b7`.
+
+Checkpoint 032 records the exact baseline and results. CI #151 validates the corrected machine-state commit; later report/checkpoint-only documentation commits are not claimed as CI-tested.
+
+**Unchanged boundary:** Independent Auditor submission has not occurred. The Level 2 candidate remains NOT ACCEPTED / NOT VALIDATED and Contract Index remains PARTIAL.

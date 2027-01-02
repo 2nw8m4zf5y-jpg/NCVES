@@ -494,3 +494,17 @@ This run validates the final report-migration execution state at the exact commi
 - All configured Contract Index, typed-edge, registry and crosswalk validation steps succeeded.
 
 This run verifies the exact machine execution state and current report/mirror metadata at the source commit above. It does not remove the Independent Auditor authority dependency or establish NCGS acceptance.
+
+
+### 20.8 Execution-state synchronization validation — workflow #146
+
+<badge color="success">CI #146 — SUCCESS</badge>
+
+- Workflow run: `53251688274`
+- Job: `164910190686`
+- Exact source commit: `4c370e1da7f69e505433c215d1dc968c0b11c603`
+- Execution-gate tests: 5/5 PASS.
+- Contract-index/preview/date-time regression suite: 60/60 PASS.
+- All configured validation steps succeeded.
+
+This run confirms the execution record remains valid after the final Auditor handoff manifest and mirror-state synchronization update. It does not imply the package was submitted or accepted by the Independent Auditor.

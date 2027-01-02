@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.0",
   "record_id": "NCGS-EXEC-20270101-001",
-  "updated_at": "2027-01-02T05:03:08.337Z",
+  "updated_at": "2027-01-02T05:04:05.686Z",
   "gate_status": "BLOCKED",
   "workstream": {
     "name": "NCGS Level 2 Engineering workstream",
@@ -334,6 +334,14 @@
         "Run 53251587899 / job 164909870117 / exact commit a699003169915447a0e15f9f019076d80ea1fd60.",
         "5 execution-gate tests and 60 regression tests passed; all configured validation steps succeeded."
       ]
+    },
+    {
+      "id": "G3-CI-146",
+      "status": "PASS",
+      "evidence": [
+        "Run 53251688274 / job 164910190686 / exact commit 4c370e1da7f69e505433c215d1dc968c0b11c603.",
+        "Execution-gate tests 5/5 and regression suite 60/60 passed; all configured validation steps succeeded."
+      ]
     }
   ],
   "queue": [
@@ -467,13 +475,13 @@
   },
   "execution": {
     "continuous_until_queue_exhausted": true,
-    "last_completed_item": "Role-owned reporting migration and machine execution state validated; CI #145 passed 5/5 execution-gate tests and 60/60 regression tests.",
+    "last_completed_item": "Role-owned report migration, active duplicate queue deletion, mirror verification and CI #146 are complete.",
     "next_atomic_action": "Submit the exact-SHA Engineering Report and updated 34-row manifest to the Independent Auditor through its own plugin/session; wait for independent review.",
     "stop_reason": "AUDITOR_AUTHORITY"
   },
   "sync": {
-    "documents_head": "de29c60ea27db6cd2c74881d8a2a8bd83b10782d",
-    "ncves_head": "146bd3325100da731beee64ce97f999e458f9ce4",
+    "documents_head": "57743ea19a6082b5b876d8c7cf96dc3e036e5fdf",
+    "ncves_head": "b8dd5e67fad220a82978b104a091d52ec12126ee",
     "status": "PARTIAL",
     "verified_pairs": [
       {
@@ -551,7 +559,7 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv",
-        "blob_sha": "2dc45e68da77c08f8c76abcf174aeb54e40b8a02",
+        "blob_sha": "c739db2fd82d2bc6da631033a14117c806385844",
         "content_equal": true
       },
       {
@@ -677,13 +685,13 @@
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv",
-        "blob_sha": "c38298b66015d03da7d9f947bb7a00dccccf0ee8",
+        "blob_sha": "2b65f9205b7f61de91521ea408618efc91dcd86e",
         "content_equal": true
       },
       {
         "documents_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md",
         "ncves_path": "contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md",
-        "blob_sha": "4bea54e32404772e54a3ec20144ba404b41f0942",
+        "blob_sha": "7949e6fa3599bc086441d82673e258167925d3e9",
         "content_equal": true
       }
     ]

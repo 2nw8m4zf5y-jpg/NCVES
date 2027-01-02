@@ -10,7 +10,7 @@
 **Prepared:** 2027-01-02  
 **Proposed successor to:** NCVES-ENG-MANDATE-001 Rev0.7.7 (unapproved draft successor); Rev0.7.1 remains the active mandate until exact Rev0.7.8 approval and activation  
 **Canonical destination:** `2nw8m4zf5y-jpg/Documents/мандаты/NCVES_ENGINEERING_MANDATE_Rev0.7.8.md`  
-**Synchronized mirror:** `2nw8m4zf5y-jpg/NCVES/specifications/NCVES_ENGINEERING_MANDATE_Rev0.7.7.md`  
+**Synchronized mirror:** `2nw8m4zf5y-jpg/NCVES/specifications/NCVES_ENGINEERING_MANDATE_Rev0.7.8.md`  
 **Normative effect:** NONE — DRAFT / OWNER APPROVAL REQUIRED. Rev0.7.1 remains active until exact approval and activation of Rev0.7.8.
 
 ---
@@ -1559,7 +1559,7 @@ A cleanup operation is itself a protected-branch write and requires its own expl
 
 **End of proposed Sections 49.11–49.12 — Rev0.7.6 DRAFT.**
 
-# PROPOSED ADDITION — REV0.7.7
+# PROPOSED ADDITION — REV0.7.8
 
 ## 50. OWNER-DELEGATED PROJECT DECISION AUTHORITY
 
@@ -1667,7 +1667,7 @@ If the Auditor reports a defect, the Engineer may decide and implement the remed
 
 Every material delegated decision SHALL be recorded in an append-only decision record containing:
 - stable decision ID and UTC timestamp;
-- explicit authority basis: `OWNER-DELEGATION / NCVES-ENG-MANDATE-001 Rev0.7.7`;
+- explicit authority basis: `OWNER-DELEGATION / NCVES-ENG-MANDATE-001 Rev0.7.8`;
 - decision owner: `NCVES ENGINEERING ASSISTANT (DELEGATED OWNER AUTHORITY)`;
 - decision statement and status: APPROVED, REJECTED, DEFERRED or REVERSED;
 - alternatives considered and reason for selection;
@@ -1701,10 +1701,10 @@ The Engineer SHALL not repeatedly ask the Owner to choose between ordinary techn
 
 ### 50.11. Activation, precedence and current project status
 
-The Owner's instruction to establish broad NCVES decision delegation is the authority basis for preparing this successor proposal. It does not by itself approve the complete text of Rev0.7.7, because the exact artifact and its final Git blob SHA did not exist at the time of the instruction.
+The Owner's instruction to establish broad NCVES decision delegation is the authority basis for preparing this successor proposal. It does not by itself approve the complete text of Rev0.7.8, because the exact artifact and its final Git blob SHA did not exist at the time of the instruction.
 
-Rev0.7.7 becomes active only after:
-1. the Owner explicitly approves this exact Rev0.7.7 artifact and Git blob SHA;
+Rev0.7.8 becomes active only after:
+1. the Owner explicitly approves this exact Rev0.7.8 artifact and Git blob SHA;
 2. the canonical Documents copy and NCVES mirror are published and read back with identical content and Git blob SHA;
 3. the approval/activation record is published to both repositories;
 4. the active mandate pointer, session log and synchronization manifest are updated and read back;
@@ -1712,4 +1712,4 @@ Rev0.7.7 becomes active only after:
 
 Until all activation criteria pass, Rev0.7.1 remains the active mandate. The Owner's delegation instruction is retained as a pending authority input; Engineering shall continue under Rev0.7.1 and existing permissions and shall not claim the broader delegation is already active.
 
-**End of proposed Section 50 — Rev0.7.7 DRAFT.**
+**End of proposed Section 50 — Rev0.7.8 DRAFT.**

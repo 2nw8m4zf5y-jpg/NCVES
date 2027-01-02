@@ -526,3 +526,8 @@ The 34-row handoff manifest was corrected to remove a stale mutable Execution St
 ## 13. Execution-gate fail-closed correction — workflow #131
 
 Workflow #130 correctly rejected an IN_PROGRESS state with no Engineering-actionable EDIT item. The execution record was corrected to gate_status BLOCKED because EDIT-010 is awaiting Independent Auditor authority/tool access. Full workflow #131 (run 53191334920, job 164717182671) passed on exact commit bc5f858dd76e30113f4a24beff5eeeaff2a1540f: 5 execution-gate tests and 60 regression tests passed, with contract-index, typed-edge, registry and crosswalk checks successful. This is an Engineering control validation only; the handoff remains NOT SUBMITTED and NCGS Level 2 remains NOT ACCEPTED.
+
+
+## 14. Role-separated report migration — 2027-01-02
+
+The former duplicate Engineering work queue has been retired. The complete Engineering-owned observations, responses, dispositions, tests, CI outcomes, evidence and remaining Engineering dependencies are consolidated in `NCGS_LEVEL2_ENGINEERING_REPORT.md`. Auditor findings remain in the Auditor-owned report/finding channel; Researcher conclusions remain in the Researcher master report. Supporting evidence/test records remain only for their distinct verification purpose. Current execution selection is derived from the Engineering Report and cross-checked against the other two role-owned reports and Owner decisions. No standalone EDIT register is required.

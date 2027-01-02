@@ -6,7 +6,7 @@
 
 ## 1. Authority and scope
 
-- Operating mandate: canonical NCGS Researcher/Engineering mandate in Documents repository; EDIT NCGS was checked against it before execution.
+- Operating mandate: role-separated NCGS Researcher/Engineering mandate in Documents repository; Engineering Report is the Engineering-owned work source.
 - Owner decisions: OD-005 defines contract-inventory rules; OD-006 authorizes the typed relation-edge candidate. Owner explicitly confirmed Bimob is the NAGAPLAS product repository and is in NCGS scope (Owner record 106, EAX archive blob `56e4ef6dcd23495c1772a91a3e2177eb1378a99f`). OD-007 is a proposal only and is NOT APPROVED.
 - Normative boundary: NCGS Rev0.3.2 and main are unchanged; no Auditor-owned canonical register was edited; no merge or Owner acceptance is claimed.
 - Roadmap alignment: BLOCKED / NOT VERIFIED. No current canonical product roadmap artifact was located in the live target sources. This is contract-governance remediation, not product feature selection; no Function ID is inferred.
@@ -28,7 +28,7 @@ Main was not modified. The current Engineering branch has no PR. PR #18 is a sep
 - Rev0.4.0 registry: contracts/NCGS/registry/NCGS_ID_Registry_Rev0.4.0.json, blob fe1f97ade8c0eb77a9b8138fa17e70d7a46beb96.
 - OD-005 Owner Decision Register and expected inventory: expected inventory blob e82766df5331b45aff38f19ee7d2911d16ca2686; Owner Decision Register blob b61d79406a33a5181c14a28d8a2585d9e81e0bf8.
 - OD-006 typed relation-edge candidate: contract-index-entry schema and validator in the Engineering branch; candidate only, no normative acceptance.
-- EDIT queue: contracts/NCGS/remediation/EDIT NCGS.md.
+- Engineering Report: contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md.
 - Remediation register: contracts/NCGS/remediation/NCGS_LEVEL2_AUDIT065_REMEDIATION_REGISTER.md.
 - Evidence register: contracts/NCGS/remediation/NCGS_LEVEL2_EVIDENCE_REGISTER.csv.
 - Master test register: contracts/NCGS/remediation/NCGS_LEVEL2_MASTER_TEST_REGISTER.csv.
@@ -52,12 +52,12 @@ F-049 Researcher source: Documents issue #36 comment 8258870925; Researcher bran
 
 ## 5. Engineering work packages
 
-- EDIT-001…005: configured Engineering fixes and CI verified; Auditor retest pending.
-- EDIT-006: policy enforcement CI verified; historical chronology for 000751–000757 unresolved.
-- EDIT-007: F-008 technical fix CI verified; F-006 proposal amendment and F-010 typed-edge candidate verified; canonical rows and Owner/Auditor policy gates remain.
-- EDIT-008: Researcher F-049 retraction source verified; Auditor conflict open.
-- EDIT-009: Bimob/NAGAPLAS repository scope Owner-confirmed; five identities and six source blobs verified; full branch/artifact inventory and candidate classification IN PROGRESS; index PARTIAL.
-- EDIT-010: NOT STARTED; requires resolution of external dependencies and final integrated audit.
+- ENG-NCGS-WP-001…005: configured Engineering fixes and CI verified; Auditor retest pending.
+- ENG-NCGS-WP-006: policy enforcement CI verified; historical chronology for 000751–000757 unresolved.
+- ENG-NCGS-WP-007: F-008 technical fix CI verified; F-006 proposal amendment and F-010 typed-edge candidate verified; canonical rows and Owner/Auditor policy gates remain.
+- ENG-NCGS-WP-008: Researcher F-049 retraction source verified; Auditor conflict open.
+- ENG-NCGS-WP-009: Bimob/NAGAPLAS repository scope Owner-confirmed; five identities and six source blobs verified; full branch/artifact inventory and candidate classification IN PROGRESS; index PARTIAL.
+- ENG-NCGS-WP-010: NOT STARTED; requires resolution of external dependencies and final integrated audit.
 
 ## 6. Tests and CI evidence
 
@@ -74,10 +74,10 @@ F-049 Researcher source: Documents issue #36 comment 8258870925; Researcher bran
 
 Documents and NCVES mirror files were read back and matched by Git blob SHA for:
 - seven core schemas, requirements, FormatChecker test, workflow;
-- EDIT NCGS, remediation/evidence/test/response registers, readiness, checkpoints, raw CI log;
+- Engineering Report, protocol/schema/validator, remediation/evidence/test/response records, readiness, checkpoints and raw CI log;
 - F-006/F-008/F-010 source recheck, F-049 conflict evidence, source recovery addendum.
 
-Resume from EDIT-007/008 evidence and authority reconciliation. Do not mark the global index COMPLETE. Do not implement OD-007; Bimob is now Owner-authorized inventory scope, but do not add individual candidates to the canonical index or assign IDs without classification/identity evidence and any required Owner decision. Do not change Rev0.3.2, main, Auditor-owned records, or normative status.
+Resume from ENG-NCGS-WP-007/008 evidence and authority reconciliation. Do not mark the global index COMPLETE. Do not implement OD-007; Bimob is now Owner-authorized inventory scope, but do not add individual candidates to the canonical index or assign IDs without classification/identity evidence and any required Owner decision. Do not change Rev0.3.2, main, Auditor-owned records, or normative status.
 
 
 ## 8. Owner scope decision and current inventory boundary
@@ -132,7 +132,7 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Workspace design, two grid artifacts and ADR-001…ADR-005 paths have no matching path in the Documents branch tree. Two ADR-001 documents remain distinct.
 - The 11 inspected feature paths are absent from Bimob main HEAD and present on current product feature HEAD.
 - Evidence report: `NCGS_NAGAPLAS_CROSS_REPOSITORY_SOURCE_COMPARISON_001_20270101.md`.
-- EDIT-009 remains IN PROGRESS; no ID/index promotion; canonical index PARTIAL.
+- ENG-NCGS-WP-009 remains IN PROGRESS; no ID/index promotion; canonical index PARTIAL.
 - Next: resolve source authority/localization, v1.1 lineage, workspace/grid relationships and approval evidence; continue complete branch/path/blob occurrence matrix.
 
 
@@ -143,7 +143,7 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Validator/tests: `contracts/NCGS/validation/validate_execution_gate.py` and `test_validate_execution_gate.py`.
 - Existing NCGS workflow invokes the execution-gate validator and regression tests on protocol changes.
 - Initial gate recovery verified EAX sequence through Engineer-113, active mandates, EDIT v1.3, owner decisions, live repository heads, core registers, checkpoint 024 and relevant open NCGS Issues/PRs.
-- Queue selection corrected to EDIT-007, matching the explicit EDIT section 4 Resume rule. EDIT-006 remains locally blocked by unavailable authoritative chronology for IDs 000751–000757; not closed. EDIT-008 follows. EDIT-009 must not jump the queue.
+- Queue selection corrected to ENG-NCGS-WP-007, matching the explicit EDIT section 4 Resume rule. ENG-NCGS-WP-006 remains locally blocked by unavailable authoritative chronology for IDs 000751–000757; not closed. ENG-NCGS-WP-008 follows. ENG-NCGS-WP-009 must not jump the queue.
 - CI run #53099936575 was IN_PROGRESS when first observed; no CI pass claimed yet.
 - Documents ↔ NCVES sync is PARTIAL until exact file-pair read-back.
 - Checkpoint file: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_025_20270101.md`.
@@ -156,7 +156,7 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Exact cause: expected inventory had stale OD-005 register blob `b61d79406a33a5181c14a28d8a2585d9e81e0bf8`; live Owner Decision Register blob is `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`.
 - Expected-inventory candidate is corrected to the live blob. Scope notice now records Owner-confirmed Bimob inclusion while keeping index scope PARTIAL pending candidate classification.
 - Owner Decision Register, main, Rev0.3.2 and Auditor-owned records are untouched.
-- Next: rerun CI on the exact correction SHA, then mirror/read back the protocol increment and resume EDIT-007.
+- Next: rerun CI on the exact correction SHA, then mirror/read back the protocol increment and resume ENG-NCGS-WP-007.
 
 
 ## 16. Checkpoint 026 — mandatory execution protocol CI verification
@@ -167,7 +167,7 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Raw log: `NCGS_EXECUTION_GATE_CI_RUN_105_SUCCESS_LOG_20270101.txt`, blob `e5c29ac4ebb62bc8e49602e5b636b02495a1f843`.
 - The stale expected-inventory OD-005 blob binding was corrected to live Owner Decision Register blob `ab0a207fdc0896ed0ad7d6ce1f0b4fd3f9393fd7`; Bimob scope notice corrected, index remains PARTIAL.
 - Documents ↔ NCVES mirror of the initial 13-file protocol increment was read-back verified with identical Git blob SHAs. The CI log and this closeout increment still need mirror/read-back.
-- Current EDIT Resume selection: EDIT-007; EDIT-006 remains UNPROVEN and locally blocked; EDIT-008 follows.
+- Current EDIT Resume selection: ENG-NCGS-WP-007; ENG-NCGS-WP-006 remains UNPROVEN and locally blocked; ENG-NCGS-WP-008 follows.
 - No normative activation, Auditor acceptance or Owner acceptance.
 
 
@@ -179,8 +179,8 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Raw log #105 saved and mirrored; blob `e5c29ac4ebb62bc8e49602e5b636b02495a1f843`.
 - Initial 13-file protocol increment plus six-file CI/closeout increment were mirrored and read back. All 15 distinct file pairs have matching content and Git blob SHA. The execution state itself was mirrored last and independently read back with blob `6594e384ccc02bb5ae9e22eda2fd29f3687e3232`.
 - Documents HEAD at state update: `7ff8f73138e95517cf747eca56e8c1109f74ed6f`; NCVES HEAD after state mirror: `9489d6fb07c9bd00583e55b3842afc1f4d2b6a7a`.
-- State record `NCGS_EXECUTION_STATE.json` reports sync VERIFIED and selects EDIT-007.
-- Next work: continue EDIT-007, then EDIT-008 and the next actionable queue item; do not stop after one item.
+- State record `NCGS_EXECUTION_STATE.json` reports sync VERIFIED and selects ENG-NCGS-WP-007.
+- Next work: continue ENG-NCGS-WP-007, then ENG-NCGS-WP-008 and the next actionable queue item; do not stop after one item.
 - NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
 
 
@@ -192,7 +192,7 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Master Test Register TST-014 and TST-015 false CI-pass claims were corrected to NOT_EXECUTED_SCOPE_PARTIAL and NOT_EXECUTED_ROLE_BOUNDARY.
 - OD-011 keeps IDs 751–757 UNPROVEN; the introducing commit does not establish intra-commit chronology.
 - F-010 OD-006 implementation is present and CI-verified with limitations; missing Auditor row/acceptance rubric and no populated production edges remain open.
-- EDIT-009 broad scan is now complete for the 40 captured Bimob branch tips: 889 path/blob occurrences, 61 unique paths, 66 blob variants. Full path/blob batch matrices and classification matrix are preserved.
+- ENG-NCGS-WP-009 broad scan is now complete for the 40 captured Bimob branch tips: 889 path/blob occurrences, 61 unique paths, 66 blob variants. Full path/blob batch matrices and classification matrix are preserved.
 - Remaining engineering work: final exact-SHA CI; F-049/758-ID evidence package and Auditor clarification; verify remaining global source-owner/approval/ID bindings; complete final integration/hand-off.
 - Do not modify NCGS Rev0.3.2 on main, Frozen F001–F120, protected operations or Auditor-owned records. Do not mark Level 2 accepted.
 
@@ -204,7 +204,7 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - 758/758 registry previews matched; 0 mismatches; 159 suffix previews; 275 inline corrections; 434 raw mismatch rows reconciled 386/48.
 - OD-012 controlled F-006 exception is validated; TST-036 and TST-037 are marked executed CI pass.
 - Current overall status remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
-- Next: complete EDIT-010 integration/handoff package, mirror all updated artifacts to NCVES and EAX archive, then submit exact SHAs to Independent Auditor. No main/merge/frozen/Auditor-record changes.
+- Next: complete ENG-NCGS-WP-010 integration/handoff package, mirror all updated artifacts to NCVES and EAX archive, then submit exact SHAs to Independent Auditor. No main/merge/frozen/Auditor-record changes.
 
 
 ## 20. Latest exact-SHA full workflow and handoff checkpoint
@@ -213,18 +213,18 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 - Mandatory execution gate 5/5; regression suite 60/60; schemas/typed-edge graph PASS.
 - 758/758 registry previews; 0 mismatches; 159 suffix previews; 275 inline corrections; 434 crosswalk rows = 386 included + 48 omitted.
 - TST-036 and TST-037 executed CI pass.
-- Next: complete EDIT-010 handoff manifest/package; mirror exact files to NCVES and EAX; Independent Auditor retest.
+- Next: complete ENG-NCGS-WP-010 handoff manifest/package; mirror exact files to NCVES and EAX; Independent Auditor retest.
 - Overall remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
 
 
-## 21. EDIT-010 exact mirror checkpoint — 2027-01-01
+## 21. ENG-NCGS-WP-010 exact mirror checkpoint — 2027-01-01
 
 - Corrected 34-row Auditor handoff manifest includes the Engineering mandate and integration package; mutable Execution State is synchronized separately.
 - Manifest blob: 192f48fecb8915775cf189aef86cd836bcbd06e3.
 - Documents branch at publication: f6d68e12ce75b7b40368cbd6eaf71b9c7b84f74d.
 - NCVES mirror commit: 3118b5a44bce89a1e3cb85f48af4ef7aad663820.
 - Read-back verification: 36/36 artifacts; all corresponding Git blob SHAs match.
-- EDIT-010 is Engineering HANDOFF READY / NOT SUBMITTED. No Independent Auditor tool is exposed in this Engineering session; no handoff receipt or independent verdict is claimed.
+- ENG-NCGS-WP-010 is Engineering HANDOFF READY / NOT SUBMITTED. No Independent Auditor tool is exposed in this Engineering session; no handoff receipt or independent verdict is claimed.
 - Separate checkpoint 030: `NCGS_AUD_065_ENGINEERING_CONTINUATION_CHECKPOINT_030_20270101.md` (blob `fa744e4ec3b2e80a2091d615e56ca14d2269b0d4`); it records CI #130 fail-closed state mismatch and CI #131 pass after correction.
 - Next: transfer the exact manifest/package to Independent Auditor and wait for its independent retest. Keep NCGS Level 2 IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
 
@@ -232,6 +232,16 @@ At the last recorded scan, GitHub enumerated 40 branches. The `feature/nagaplas-
 ## 22. Execution gate correction checkpoint — workflow #131
 
 - Workflow #130 failed closed because the gate was IN_PROGRESS with no actionable EDIT item; failure evidence is preserved in GitHub Actions run 53191251307.
-- State corrected to BLOCKED while EDIT-010 awaits Independent Auditor authority/tool access.
+- State corrected to BLOCKED while ENG-NCGS-WP-010 awaits Independent Auditor authority/tool access.
 - Workflow #131 / run 53191334920 / job 164717182671 passed on exact commit bc5f858dd76e30113f4a24beff5eeeaff2a1540f: 5 execution-gate tests and 60 regression tests passed; remaining configured validations succeeded.
 - This does not imply Auditor review or NCGS acceptance. Next action remains external Independent Auditor handoff.
+
+
+## 23. Role-owned reporting migration — 2027-01-02
+
+- Engineering source of truth: `contracts/NCGS/remediation/NCGS_LEVEL2_ENGINEERING_REPORT.md` (blob `eba859e5dbbe5964353943c2b31989400b110b21`). Former work-package labels are migrated to `ENG-NCGS-WP-001`…`ENG-NCGS-WP-010` and remain Engineering-local IDs only.
+- Auditor source of truth: Auditor-owned reports and finding register; Engineering must not edit Auditor conclusions.
+- Researcher source of truth: `ncves отчеты/исследователь/RESEARCH_MASTER_REPORT.md` and linked research artifacts.
+- Execution Protocol v1.2.0, schema, validator, tests and machine state no longer require a separate EDIT registry. Current selection is derived from Engineering Report and cross-checked against Auditor/Researcher sources and Owner decisions.
+- Exact old standalone queue file is retired from the active Engineering branch and its NCVES mirror; historical commits/checkpoints remain immutable.
+- NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED; no independent audit or Owner acceptance is claimed.

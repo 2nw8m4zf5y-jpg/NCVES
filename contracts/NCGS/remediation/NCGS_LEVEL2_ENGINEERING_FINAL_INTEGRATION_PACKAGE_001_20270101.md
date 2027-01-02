@@ -28,20 +28,20 @@ This package does not claim independent Auditor closure, complete global contrac
 - Typed-edge graph and schemas: PASS.
 - Contract Index scope: PARTIAL.
 
-## 3. EDIT register — Engineering disposition
+## 3. Engineering work-package dispositions
 
 | Item | Engineering result | Remaining gate |
 |---|---|---|
-| EDIT-001 | Configured execution/registry checks PASS on exact candidate. | Independent semantic/oracle retest. |
-| EDIT-002 | 434-row disposition and 758/758 preview reconciliation PASS. | Independent Auditor retest and approval-boundary confirmation. |
-| EDIT-003 | Typed-edge/index/expected-inventory validation PASS. | Global normative inventory PARTIAL; authoritative requirement catalogue absent. |
-| EDIT-004 | Paragraph/marker preview regression suite PASS. | Independent Auditor retest. |
-| EDIT-005 | Hierarchy/continuation checks PASS. | Independent Auditor retest. |
-| EDIT-006 | OD-011 records evidence-led disposition: IDs 751–757 remain UNPROVEN; no synthetic batch, renumbering or deletion. | Historical chronology remains unknown; reopen only on new authoritative evidence. |
-| EDIT-007 | F-006 OD-012 correction, F-008 FormatChecker and F-010 unified edges[] implementation pass configured CI. | Canonical Auditor rows/criteria and independent retest remain pending. |
-| EDIT-008 | F-049 source contradiction documented against exact 758-ID candidate. | Auditor-owned status conflict and independent 758-ID retest. |
-| EDIT-009 | 40/40 captured branch trees scanned; 889 path/blob occurrences, 61 unique paths and 66 variants classified. | 18 potential normative candidates still need source-owner identity, canonical IDs and approval/lifecycle evidence; index remains PARTIAL. |
-| EDIT-010 | This integrated Engineering handoff package is prepared. | Independent Auditor review and final Owner acceptance. |
+| ENG-NCGS-WP-001 | Configured execution/registry checks PASS on exact candidate. | Independent semantic/oracle retest. |
+| ENG-NCGS-WP-002 | 434-row disposition and 758/758 preview reconciliation PASS. | Independent Auditor retest and approval-boundary confirmation. |
+| ENG-NCGS-WP-003 | Typed-edge/index/expected-inventory validation PASS. | Global normative inventory PARTIAL; authoritative requirement catalogue absent. |
+| ENG-NCGS-WP-004 | Paragraph/marker preview regression suite PASS. | Independent Auditor retest. |
+| ENG-NCGS-WP-005 | Hierarchy/continuation checks PASS. | Independent Auditor retest. |
+| ENG-NCGS-WP-006 | OD-011 records evidence-led disposition: IDs 751–757 remain UNPROVEN; no synthetic batch, renumbering or deletion. | Historical chronology remains unknown; reopen only on new authoritative evidence. |
+| ENG-NCGS-WP-007 | F-006 OD-012 correction, F-008 FormatChecker and F-010 unified edges[] implementation pass configured CI. | Canonical Auditor rows/criteria and independent retest remain pending. |
+| ENG-NCGS-WP-008 | F-049 source contradiction documented against exact 758-ID candidate. | Auditor-owned status conflict and independent 758-ID retest. |
+| ENG-NCGS-WP-009 | 40/40 captured branch trees scanned; 889 path/blob occurrences, 61 unique paths and 66 variants classified. | 18 potential normative candidates still need source-owner identity, canonical IDs and approval/lifecycle evidence; index remains PARTIAL. |
+| ENG-NCGS-WP-010 | This integrated Engineering handoff package is prepared. | Independent Auditor review and final Owner acceptance. |
 
 ## 4. Owner decisions applied
 
@@ -63,7 +63,7 @@ All decisions are append-only and evidence-bound. OD-012 supersedes OD-010 exact
 
 ## 6. External source-owner evidence required
 
-The 18 candidate contracts/specifications identified by EDIT-009 require source-owner identity, canonical revision, approval/lifecycle evidence and stable contract-ID binding before any normative Contract Index promotion. The two explicit wall proposals and four D1 recovery artifacts remain excluded from normative indexing. Audit/status/prompt/test/verification records remain evidence/support artifacts.
+The 18 candidate contracts/specifications identified by the Engineering branch/path/blob discovery require source-owner identity, canonical revision, approval/lifecycle evidence and stable contract-ID binding before any normative Contract Index promotion. The two explicit wall proposals and four D1 recovery artifacts remain excluded from normative indexing. Audit/status/prompt/test/verification records remain evidence/support artifacts.
 
 ## 7. Protected boundaries
 
@@ -74,6 +74,10 @@ The 18 candidate contracts/specifications identified by EDIT-009 require source-
 - No independent audit verdict or final Owner acceptance claimed.
 - Overall NCGS Level 2 remains IN PROGRESS / NOT ACCEPTED / NOT VALIDATED.
 
-## 8. Handoff manifest
+## 8. Engineering source report and handoff manifest
+
+The complete Engineering observations, responses, decisions, remediation history, test/CI outcomes, evidence and unresolved dependencies are recorded in `NCGS_LEVEL2_ENGINEERING_REPORT.md`. The three role-owned report channels remain separate; this package does not replace Auditor or Researcher conclusions.
+
+## 9. Handoff manifest
 
 See NCGS_LEVEL2_AUDITOR_HANDOFF_MANIFEST_001_20270101.csv for exact paths, blob SHAs, roles and requested review actions.

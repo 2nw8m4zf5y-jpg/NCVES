@@ -657,3 +657,8 @@ The 34-row handoff manifest was corrected and the Engineering package synchroniz
 ### 8.5 Fail-closed execution-gate correction
 
 Workflow #130 (53191251307) correctly rejected the execution record because it claimed IN_PROGRESS while no Engineering-actionable EDIT remained. Engineering corrected the record to BLOCKED, preserving the Auditor authority/tool blocker. Workflow #131 (53191334920, job 164717182671) passed on exact commit bc5f858dd76e30113f4a24beff5eeeaff2a1540f: 5 execution-gate tests and 60 regression tests passed. This correction is operational only; no finding was independently closed and no NCGS acceptance is claimed.
+
+
+## 8.6 Role-separated reporting migration — 2027-01-02
+
+The duplicate Engineering work queue has been retired. Engineering's complete observations, responses, remediation dispositions, test/CI outcomes, evidence and open dependencies are maintained in `NCGS_LEVEL2_ENGINEERING_REPORT.md`. Auditor findings and verdicts remain exclusively in the Auditor-owned report/finding channel; Researcher findings and individual research conclusions remain in the Researcher master report and linked artifacts. This remediation register is retained as a historical/supporting Audit 065 context artifact, not as a second active findings queue and not as an alternative to the three role-owned reports. The current execution protocol selects Engineering work from the Engineering Report and reconciles role-owned sources.
